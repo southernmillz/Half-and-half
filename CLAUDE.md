@@ -2,6 +2,8 @@
 
 Football forecasts for six competitions, drawn as knitted half-and-half scarves. A Python job downloads results, fits a model and writes JSON files. A static site shows them. There is no server, database or API key, and it costs nothing to run.
 
+The site is https://southernmillz.github.io/Half-and-half/, and the capital H matters. A commit to `main` that touches `predictor/`, `site/` or `tests/` starts the job, which publishes the site within a few minutes.
+
 README.md explains everything for people, including how each number was tested. This file has what you need before you change something. Keep both up to date.
 
 ## Commands

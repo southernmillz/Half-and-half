@@ -2,6 +2,8 @@
 
 Football forecasts, shown as knitted half-and-half scarves. Each scarf is 100 stitches long, one for each percentage point.
 
+**[Open the site](https://southernmillz.github.io/Half-and-half/)**
+
 It covers the Premier League, La Liga, the Bundesliga, Serie A, Ligue 1 and the Champions League. Open a match for the chance of each score, the likely line-ups, key players, who may be missing, rest days and, after the match, every player's statistics. The Tips page has several combinations of picks for each match day, fixed before kick-off and marked won or lost after the matches.
 
 It costs nothing to run. GitHub works out new predictions twice a day and hosts the site. There is no server, database or API key.

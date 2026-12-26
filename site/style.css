@@ -92,8 +92,8 @@ h1 { font-weight: 800; font-size: clamp(29px, 8.3vw, 60px); letter-spacing: -.02
 
 .match summary { list-style: none; cursor: pointer; display: block; }
 .match summary::-webkit-details-marker { display: none; }
-.odds { display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; gap: 12px; padding-bottom: 7px; }
-.side { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
+.odds { container-type: inline-size; display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; gap: 12px; padding-bottom: 7px; }
+.side { display: flex; align-items: baseline; gap: 0 10px; white-space: nowrap; }
 .side.away { flex-direction: row-reverse; text-align: end; }
 .side b { font: 700 18px/1.25 'Libre Franklin', Arial, sans-serif; }
 .side span, .middle span { font: 700 24px/1.15 var(--slab); font-variant-numeric: lining-nums; }
@@ -101,6 +101,12 @@ h1 { font-weight: 800; font-size: clamp(29px, 8.3vw, 60px); letter-spacing: -.02
 .middle b { font-weight: 500; font-size: 16px; }
 .middle.score { color: var(--ink); }
 .middle.score span { font-size: 30px; line-height: 1; font-weight: 800; }
+@container (max-width: 560px) { /* no room for two long names on one line, so everything goes below its name */
+  .side { flex-direction: column; white-space: normal; }
+  .side.away { flex-direction: column; align-items: flex-end; }
+  .middle { flex-direction: column; align-items: center; }
+  .middle b { font-size: 15px; line-height: 1.35; }
+}
 
 .scarf canvas { display: block; width: 100%; height: auto; }
 
@@ -332,11 +338,7 @@ footer { width: min(1240px, 100% - 2 * var(--edge)); margin-inline: auto; border
 }
 @media (max-width: 560px) {
   .top nav { gap: 4px 15px; font-size: 15px; flex-wrap: wrap; }
-  .side { flex-direction: column; }
-  .side.away { flex-direction: column; align-items: flex-end; }
   .side b { font-size: 16px; }
-  .middle { flex-direction: column; align-items: center; }
-  .middle b { font-size: 15px; line-height: 1.35; }
   .week .picker { flex: 1 1 0; }
   #leagues a { padding: 0 13px; font-size: 15px; }
   #round-note, #club-note, #day-note { flex-basis: 100%; margin-inline-start: 0; padding-top: 2px; }
