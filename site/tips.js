@@ -212,9 +212,9 @@ function drawFeatured(one) {
   $('featured').hidden = $('more').hidden = !one;
   if (!one) return;
   const some = one.featured, made = one.featured_made, since = tips.featured_since;
-  const playing = [...new Set(one.matches.map(m => m.league))];
+  const playing = [...new Set(one.matches.map(m => m.league))], begun = one.matches.filter(m => made && m.kickoff <= made).map(m => `${m.home} v ${m.away}`);
   $('featured-about').textContent = some.length
-    ? `Each one mixes winners, win or draw, goals and teams to score, and every pick has to be right. A match can be in more than one, but never with the same pick.${playing.length === 1 ? ' The other competitions have no matches on this day.' : ''}${made ? ` Fixed on ${shortDay(made)} at ${clock(made)}.` : ''}`
+    ? `Each one mixes winners, win or draw, goals and teams to score, and every pick has to be right. A match can be in more than one, but never with the same pick.${playing.length === 1 ? ' The other competitions have no matches on this day.' : ''}${made ? ` Fixed on ${shortDay(made)} at ${clock(made)}.` : ''}${begun.length ? ` ${listed(begun)} had already started, so ${begun.length === 1 ? 'it was' : 'they were'} left out.` : ''}`
     : one.matches.length < 2 ? 'There are none on this day, because they need at least two matches.'
     : since && one.day < since ? `There are none on this day. The first were fixed for ${day(since)}, and they are never added late.`
     : 'There are none on this day, because they are never added after the first kick-off.';

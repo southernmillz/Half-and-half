@@ -135,7 +135,7 @@ A match can be in more than one of the three, but never with the same pick. A da
 
 The tests cover the same period as above, on the 274 days with at least two matches. Every match added makes a combination less likely to win. The page shows the chance of each one: with five matches it was 23% on average this season, and with ten it was 5%.
 
-They are fixed and marked by the same rules as the others, but stored in `data/featured.csv` and counted in a record of their own.
+They are fixed and marked by the same rules as the others, but stored in `data/featured.csv` and counted in a record of their own. There is one exception: they began on 26 December 2026, after that day's first match had started. That day they were made from the matches still to come, and the page says so.
 
 ### Single predictions
 

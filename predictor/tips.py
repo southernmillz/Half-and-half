@@ -73,6 +73,9 @@ TOO_EASY = 0.85    # a cautious pick likelier than this says next to nothing
 LONG_SHOT = 0.08   # a long shot takes more favourites until its chance is this low...
 MOST_PICKS = 7     # ...or it has this many
 FEATURED_KINDS = ("featured_1", "featured_2", "featured_3")
+# The day the featured combinations began, a little after its first kick-off. Only there, at the
+# owner's request, they were made from the matches still to start. The page says so.
+FIRST_FEATURED = "2026-12-26"
 FEWEST_FEATURED, MOST_FEATURED = 5, 10  # picks in each, if the day has enough matches
 # The kinds of pick in a featured combination, in turn. From each match comes the likelier of the names.
 MIX = [WINNERS, ("over_1", "under_3"), ("over_2", "under_2", "both_score", "not_both"), DOUBLE_CHANCE, ("home_scores", "away_scores")]
@@ -340,6 +343,10 @@ def update_featured(current, ledger, last_season, recorded_since, now):
     The days before `recorded_since` are practice, as for the other combinations.
     """
     days = fix_coming_days(load(FEATURED), current, ledger, now, make_featured)
+    # Ten minutes leave time to publish them before the next kick-off.
+    left = [m for m in _by_day(_together(current)).get(FIRST_FEATURED, []) if m["kickoff"] > now + timedelta(minutes=10)]
+    if FIRST_FEATURED not in days and len(left) >= FEWEST_FEATURED and now.astimezone(UK).date().isoformat() == FIRST_FEATURED:
+        days[FIRST_FEATURED] = [dict(one, made_at=now) for one in make_featured([_forecast(m, ledger) for m in left])]
     save(days, FEATURED)
     matches, start = _together(current), _season_start(current)
     results = {data.key(m): m for m in matches}

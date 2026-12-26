@@ -489,6 +489,22 @@ class UpdateTests(unittest.TestCase):
         self.run_job(day - timedelta(hours=1))
         self.assertEqual(tips.FEATURED.read_text(), fixed)
 
+    def test_featured_began_with_the_matches_still_to_come(self):
+        day = self.fixtures()[1][3]
+        times = ("18:30", "18:30", "20:00", "21:00", "21:00")
+        clubs = ("Real Madrid,Valencia CF", "FC Barcelona,Getafe CF", "Sevilla FC,Villarreal CF", "Real Betis,CA Osasuna", "Athletic Club,Girona FC")
+        self.la_liga = {"results": [], "fixtures": ["1,%s,%s,%s,," % (day.date(), t, c) for t, c in zip(times, clubs)]}
+        self.results = {0: (1, 0)}
+        with mock.patch.object(tips, "FIRST_FEATURED", day.date().isoformat()):
+            self.run_job(day + timedelta(minutes=30))
+            fixed = tips.load(tips.FEATURED)[day.date().isoformat()]
+            self.assertEqual([len(one["picks"]) for one in fixed], [5, 5, 5])
+            self.assertTrue(all(p["kickoff"] > one["made_at"] for one in fixed for p in one["picks"]))
+            self.assertNotIn(day.date().isoformat(), tips.load())  # the others keep to the rule
+            saved = tips.FEATURED.read_text()
+            self.run_job(day + timedelta(hours=1))
+            self.assertEqual(tips.FEATURED.read_text(), saved)
+
     def test_combinations_are_never_added_late(self):
         self.results = {0: (1, 0)}
         self.run_job(self.fixtures()[1][3] + timedelta(minutes=1))  # the first run comes a minute after kick-off
