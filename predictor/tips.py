@@ -7,6 +7,10 @@ They are stored in data/combinations.csv, one row for each pick. Once a match
 day has been written there it is never changed, so nothing can be tidied up
 after the results. Whether each one won is worked out from the scores.
 
+The three featured combinations are made and marked the same way, but are stored in a
+file of their own, data/featured.csv. Each mixes every kind of pick and as many
+competitions as the day has.
+
 The singles are simpler: one prediction of each kind for every match of the day,
 straight from the forecasts. They need no file of their own, because the forecasts
 in data/ledger.csv freeze at kick-off, and because no match is ever left out.
@@ -15,7 +19,7 @@ in data/ledger.csv freeze at kick-off, and because no match is ever left out.
 import csv
 import json
 import math
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import timedelta
 from itertools import product
 from zoneinfo import ZoneInfo
@@ -26,6 +30,7 @@ from . import data, model
 from .leagues import LEAGUES
 
 COMBINATIONS = data.ROOT / "data" / "combinations.csv"
+FEATURED = data.ROOT / "data" / "featured.csv"
 SITE_TIPS = data.ROOT / "site" / "data" / "tips.json"
 COLUMNS = ["day", "kind", "chance", "made_at", "league", "home", "away", "kickoff", "pick", "pick_chance"]
 
@@ -67,6 +72,11 @@ SINGLE_PICKS = {name: scores for name, (_, scores) in PICKS.items()} | {"under_1
 TOO_EASY = 0.85    # a cautious pick likelier than this says next to nothing
 LONG_SHOT = 0.08   # a long shot takes more favourites until its chance is this low...
 MOST_PICKS = 7     # ...or it has this many
+FEATURED_KINDS = ("featured_1", "featured_2", "featured_3")
+FEWEST_FEATURED, MOST_FEATURED = 5, 10  # picks in each, if the day has enough matches
+# The kinds of pick in a featured combination, in turn. From each match comes the likelier of the names.
+MIX = [WINNERS, ("over_1", "under_3"), ("over_2", "under_2", "both_score", "not_both"), DOUBLE_CHANCE, ("home_scores", "away_scores")]
+BOLD = (0, 2)  # the kinds in it that are often not much more likely than not
 NO_LONG_SHOT = 0.2 # on a quiet day even that can be too likely, and then there is none
 
 
@@ -158,6 +168,63 @@ def _sensible(chosen):
     return len(set(groups)) == len(groups)
 
 
+def make_featured(forecasts):
+    """The three featured combinations for one match day, the likeliest first.
+
+    Each is a mix: different matches, every kind of pick in MIX in turn, and as many of the
+    day's competitions as possible. A day with up to five matches has them all in each. Then
+    it is half the matches, from five up to ten. No pick is in two of them. A day with a
+    single match has none.
+    """
+    forecasts = sorted(forecasts, key=lambda f: (f["kickoff"], f["home"]))
+    n = len(forecasts)
+    if n < 2:
+        return []
+    size = min(n, max(FEWEST_FEATURED, min(MOST_FEATURED, n // 2)))
+    often = math.ceil(len(FEATURED_KINDS) * size / n)  # how many of the three a match can be in
+    options = []  # (match, pick, chance, its place in MIX)
+    for i, f in enumerate(forecasts):
+        chance = {name: float(f["grid"][scores].sum()) for name, (_, scores) in PICKS.items()}
+        options += [(i, name, chance[name], k) for k, names in enumerate(MIX) for name in [max(names, key=chance.get)]]
+    place = {(f["league"], f["home"], f["away"]): i for i, f in enumerate(forecasts)}
+    others = [{(place[p["league"], p["home"], p["away"]], p["pick"]) for p in one["picks"]} for one in make_day(forecasts)]
+    made, used = [], set()
+    for _ in FEATURED_KINDS:
+        chosen = _mixed(forecasts, [o for o in options if (o[0], o[1]) not in used], size, others,
+                        busy={i for i in range(n) if sum(i == j for j, _ in used) >= often})
+        used.update((o[0], o[1]) for o in chosen)
+        made.append({"chance": math.prod(o[2] for o in chosen), "picks": [
+            dict({k: forecasts[i][k] for k in ("league", "home", "away", "kickoff")}, pick=name, chance=p)
+            for i, name, p, _ in sorted(chosen)]})
+    return _safest_first(made)
+
+
+def _mixed(forecasts, options, size, others, busy):
+    """`size` picks from different matches: each kind in turn, each from the competition with the fewest so far."""
+    chosen, league = [], lambda o: forecasts[o[0]]["league"]
+    # The boldest kinds choose first, because their chances differ most between matches.
+    for k in sorted((i % len(MIX) for i in range(size)), key=lambda k: k not in BOLD):
+        matches, picks = {o[0] for o in chosen}, {(o[0], o[1]) for o in chosen}
+        free = [o for o in options if o[0] not in matches]
+        if len(chosen) == size - 1:
+            free = [o for o in free if picks | {(o[0], o[1])} not in others]
+        # The first of these that leaves anything. The later ones are for days with few matches.
+        so_far = Counter(league(o) for o in chosen)
+        rested = [o for o in free if o[0] not in busy or league(o) not in so_far]
+        for some in ([o for o in rested if o[3] == k and (k in BOLD or o[2] <= TOO_EASY)], [o for o in rested if o[3] == k],
+                     [o for o in free if o[3] == k], free):
+            if some:
+                break
+        chosen.append(min(some, key=lambda o: (so_far[league(o)], -o[2])))
+    return chosen
+
+
+def _safest_first(made):
+    """The same combinations, renamed so that the first is the likeliest."""
+    ordered = sorted(made, key=lambda one: -one["chance"])
+    return [dict(one, kind=kind) for kind, one in zip(FEATURED_KINDS, ordered)]
+
+
 def singles(grid):
     """One prediction of each kind for a match: kind -> (pick, chance). A score is written like "2-1"."""
     made = {}
@@ -174,11 +241,11 @@ def singles(grid):
 
 # ---------------------------------------------------------------- the permanent record
 
-def load():
+def load(path=None):
     """day -> its combinations, exactly as they were fixed."""
-    days = defaultdict(dict)
-    if COMBINATIONS.exists():
-        with open(COMBINATIONS, newline="", encoding="utf-8") as f:
+    path, days = path or COMBINATIONS, defaultdict(dict)
+    if path.exists():
+        with open(path, newline="", encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 one = days[row["day"]].setdefault(row["kind"], {
                     "kind": row["kind"], "chance": float(row["chance"]), "made_at": data.parse_time(row["made_at"]), "picks": []})
@@ -188,23 +255,25 @@ def load():
     return {day: list(kinds.values()) for day, kinds in days.items()}
 
 
-def save(days):
+def save(days, path=None):
     stamp = "%Y-%m-%dT%H:%MZ"
-    data.write_rows(COMBINATIONS, COLUMNS, [
+    data.write_rows(path or COMBINATIONS, COLUMNS, [
         {"day": day, "kind": one["kind"], "chance": round(one["chance"], 4), "made_at": one["made_at"].strftime(stamp),
          "league": p["league"], "home": p["home"], "away": p["away"], "kickoff": p["kickoff"].strftime(stamp),
          "pick": p["pick"], "pick_chance": round(p["chance"], 4)}
         for day in sorted(days) for one in days[day] for p in one["picks"]])
 
 
-def fix_coming_days(days, current, ledger, now):
+def fix_coming_days(days, current, ledger, now, make=make_day):
     """Add combinations for match days starting soon. Days already fixed are left alone,
     and a day whose first match has kicked off is never added late. `current` has every
     competition's matches this season."""
     for day, matches in _by_day(_together(current)).items():
         first = min(m["kickoff"] for m in matches)
         if day not in days and now < first <= now + timedelta(days=DAYS_AHEAD):
-            days[day] = [dict(one, made_at=now) for one in make_day([_forecast(m, ledger) for m in matches])]
+            made = [dict(one, made_at=now) for one in make([_forecast(m, ledger) for m in matches])]
+            if made:
+                days[day] = made
     return days
 
 
@@ -265,7 +334,35 @@ def mark_singles(m, grid, now=None):
     return dict({k: m[k] for k in ("league", "home", "away", "kickoff")}, score=score, singles=made)
 
 
-def practice(matches, forecast):
+def update_featured(current, ledger, last_season, recorded_since, now):
+    """Fix the featured combinations of the days starting soon, and return what the page shows of them.
+
+    The days before `recorded_since` are practice, as for the other combinations.
+    """
+    days = fix_coming_days(load(FEATURED), current, ledger, now, make_featured)
+    save(days, FEATURED)
+    matches, start = _together(current), _season_start(current)
+    results = {data.key(m): m for m in matches}
+    recorded = {day: [mark(one, results, now) for one in kinds] for day, kinds in days.items() if day >= start}
+    earlier = practice(_between(matches, start, recorded_since), lambda m: _forecast(m, ledger), make_featured)
+    replayed = [one for some in last_season.values() for one in some]
+    grids = {data.key(m): fitted.score_grid(m["home"], m["away"]) for m, _, fitted in replayed}
+    before = practice([m for m, _, _ in replayed], lambda m: dict(m, grid=grids[data.key(m)]), make_featured)
+    tested = [day for some in (before, earlier) for day in some.values() if day]
+    return {"days": {**earlier, **recorded}, "since": min(recorded, default=None),
+            "record": _tally([one for day in recorded.values() for one in day]),
+            "tested": dict(_tally([one for day in tested for one in day]), days=len(tested))}
+
+
+def _season_start(current):
+    return max(m["season"] for m in _together(current))[:4] + "-07-01"
+
+
+def _between(matches, start, end):
+    return [m for m in matches if start <= m["kickoff"].astimezone(UK).date().isoformat() < end]
+
+
+def practice(matches, forecast, make=make_day):
     """What the same recipes would have picked on days already played.
 
     `forecast` turns a match into the forecast made before that day. These are for
@@ -273,25 +370,25 @@ def practice(matches, forecast):
     """
     played = [m for m in matches if m["home_goals"] is not None]
     results = {data.key(m): m for m in played}
-    return {day: [mark(one, results) for one in make_day([forecast(m) for m in ms])]
+    return {day: [mark(one, results) for one in make([forecast(m) for m in ms])]
             for day, ms in _by_day(played).items()}
 
 
 # ---------------------------------------------------------------- website data
 
-def write_site(days, current, ledger, last_season, clubs, now):
+def write_site(days, current, ledger, last_season, clubs, now, featured=None):
     """Write everything the Tips page shows.
 
     `current` and `last_season` hold every competition's matches. For last season those
-    are lists of (match, chances, fitted model) from backtest.replay.
+    are lists of (match, chances, fitted model) from backtest.replay. `featured` is what
+    update_featured returned, or nothing if that went wrong.
     """
-    matches = _together(current)
+    matches, season_start = _together(current), _season_start(current)
     results = {data.key(m): m for m in matches}
-    season_start = max(m["season"] for m in matches)[:4] + "-07-01"
+    featured = featured or {"days": {}, "since": None, "record": _tally([]), "tested": dict(_tally([]), days=0)}
     recorded = {day: [mark(one, results, now) for one in kinds] for day, kinds in days.items() if day >= season_start}
     first = min(days, default="9999")
-    earlier = practice([m for m in matches if season_start <= m["kickoff"].astimezone(UK).date().isoformat() < first],
-                       lambda m: _forecast(m, ledger))
+    earlier = practice(_between(matches, season_start, first), lambda m: _forecast(m, ledger))
     replayed = [one for some in last_season.values() for one in some]
     grids = {data.key(m): fitted.score_grid(m["home"], m["away"]) for m, _, fitted in replayed}
     before = practice([m for m, _, _ in replayed], lambda m: dict(m, grid=grids[data.key(m)]))
@@ -304,7 +401,7 @@ def write_site(days, current, ledger, last_season, clubs, now):
     replayed_alone = [mark_singles(m, grids[data.key(m)]) for m, _, _ in replayed if m["home_goals"] is not None]
 
     coming = [day for day, ms in _by_day(matches).items() if min(m["kickoff"] for m in ms) > now and day not in days]
-    shown = [p for some in (recorded, earlier) for kinds in some.values() for one in kinds for p in one["picks"]]
+    shown = [p for some in (recorded, earlier, featured["days"]) for kinds in some.values() for one in kinds for p in one["picks"]]
     shown += [m for ms in alone.values() for m in ms]
     page = {
         "updated": now.strftime("%Y-%m-%dT%H:%MZ"),
@@ -312,11 +409,14 @@ def write_site(days, current, ledger, last_season, clubs, now):
         "leagues": {league: about["name"] for league, about in LEAGUES.items()},
         "clubs": {name: data.club_colours(name, clubs) for name in sorted({p[side] for p in shown for side in ("home", "away")})},
         "next": coming[0] if coming else None,
-        "recorded": [_day(day, recorded[day], alone[day]) for day in sorted(recorded, reverse=True)],
-        "practice": [_day(day, earlier[day], alone[day]) for day in sorted(earlier, reverse=True)],
+        "recorded": [_day(day, recorded[day], alone[day], featured["days"].get(day, [])) for day in sorted(recorded, reverse=True)],
+        "practice": [_day(day, earlier[day], alone[day], featured["days"].get(day, [])) for day in sorted(earlier, reverse=True)],
         "record": _tally([one for day in recorded.values() for one in day]),
         "tested": dict(_tally([one for some in (before, earlier) for day in some.values() for one in day]),
                        days=len(before) + len(earlier), since=min([*before, *earlier], default=None)),
+        "featured_since": featured["since"],
+        "featured_record": featured["record"],
+        "featured_tested": featured["tested"],
         "singles_record": _tally_singles([m for day in recorded for m in alone[day]]),
         "singles_tested": _tally_singles(replayed_alone + [m for day in earlier for m in alone[day]]),
     }
@@ -325,15 +425,21 @@ def write_site(days, current, ledger, last_season, clubs, now):
     return page
 
 
-def _day(day, kinds, alone):
+def _day(day, kinds, alone, featured):
     stamp = "%Y-%m-%dT%H:%MZ"
-    made = [one["made_at"] for one in kinds if "made_at" in one]
-    return {"day": day, "made": min(made).strftime(stamp) if made else None, "combinations": [
-        {"kind": one["kind"], "chance": round(one["chance"], 4), "status": one["status"], "picks": [
+
+    def made(some):
+        times = [one["made_at"] for one in some if "made_at" in one]
+        return min(times).strftime(stamp) if times else None
+
+    def written(one):
+        return {"kind": one["kind"], "chance": round(one["chance"], 4), "status": one["status"], "picks": [
             {"league": p["league"], "home": p["home"], "away": p["away"], "kickoff": p["kickoff"].strftime(stamp),
              "pick": p["pick"], "chance": round(p["chance"], 3), "status": p["status"], "score": p["score"]}
             for p in one["picks"]]}
-        for one in kinds], "matches": [
+
+    return {"day": day, "made": made(kinds), "combinations": [written(one) for one in kinds],
+            "featured_made": made(featured), "featured": [written(one) for one in featured], "matches": [
         {"league": m["league"], "home": m["home"], "away": m["away"], "kickoff": m["kickoff"].strftime(stamp), "score": m["score"],
          "singles": {kind: [p["pick"], round(p["chance"], 3), p["status"]] for kind, p in m["singles"].items()}}
         for m in alone]}

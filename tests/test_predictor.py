@@ -128,6 +128,7 @@ class UpdateTests(unittest.TestCase):
                                     (scoring, "GOAL_DIR", root / "goals"),
                                     (players, "SITE_CLUBS", root / "site" / "clubs"),
                                     (tips, "COMBINATIONS", root / "combinations.csv"),
+                                    (tips, "FEATURED", root / "featured.csv"),
                                     (tips, "SITE_TIPS", root / "site" / "tips.json"),
                                     (update, "LEDGER", root / "ledger.csv"),
                                     (update, "SITE_DATA", root / "site")]:
@@ -471,10 +472,28 @@ class UpdateTests(unittest.TestCase):
         for c in after["combinations"]:
             self.assertEqual(c["status"] == "won", all(p["status"] == "right" for p in c["picks"]))
 
+    def test_featured_are_fixed_once_on_a_day_that_was_already_fixed(self):
+        self.results = {0: (1, 0)}
+        day = self.fixtures()[1][3]
+        self.la_liga = {"results": [], "fixtures": ["1,%s,21:00,FC Barcelona,Getafe CF,," % day.date(), "1,%s,18:30,Real Madrid,Valencia CF,," % day.date()]}
+        with mock.patch.object(tips, "make_featured", side_effect=ValueError), mock.patch("builtins.print"):
+            self.run_job(day - timedelta(days=2))  # a problem with these stops nothing else
+        others = tips.COMBINATIONS.read_text()
+        self.assertEqual(self.tips_page()["recorded"][0]["featured"], [])
+        self.run_job(day - timedelta(days=1))
+        fixed, page = tips.FEATURED.read_text(), self.tips_page()
+        self.assertEqual(tips.COMBINATIONS.read_text(), others)
+        self.assertEqual([c["kind"] for c in page["recorded"][0]["featured"]], list(tips.FEATURED_KINDS))
+        self.assertEqual((page["featured_since"], page["featured_record"]["all"]["waiting"]), (day.date().isoformat(), 3))
+        self.results = {0: (0, 9)}
+        self.run_job(day - timedelta(hours=1))
+        self.assertEqual(tips.FEATURED.read_text(), fixed)
+
     def test_combinations_are_never_added_late(self):
         self.results = {0: (1, 0)}
         self.run_job(self.fixtures()[1][3] + timedelta(minutes=1))  # the first run comes a minute after kick-off
         self.assertNotIn(self.fixtures()[1][3].date().isoformat(), tips.load())
+        self.assertNotIn(self.fixtures()[1][3].date().isoformat(), tips.load(tips.FEATURED))
 
     def test_a_postponed_match_stops_nothing_and_does_not_count(self):
         self.results = {0: (1, 0)}
@@ -726,6 +745,28 @@ class TipsTests(unittest.TestCase):
             self.assertEqual(self.marked(("home", (2, 1), 0), ("away", None, 0), now=self.kickoff + timedelta(hours=hours)), expected)
         # The same day at a new time still counts.
         self.assertEqual(self.marked(("home", (3, 0), 0.2), ("not_both", (3, 0), 0)), ("won", ["right", "right"]))
+
+    def test_featured(self):
+        some = [(2.4, 0.7), (1.2, 1.9), (1.4, 1.3), (1.0, 1.0), (1.8, 1.1), (0.9, 2.2)]
+        for n, size in ((0, 0), (1, 0), (2, 2), (3, 3), (5, 5), (6, 5), (11, 5), (12, 6), (17, 8), (20, 10), (30, 10)):
+            day = self.day(*(some * 5)[:n])
+            for i, f in enumerate(day):  # one competition has a single match
+                f["league"] = "serie-a" if i == 1 else ("la-liga", "ligue-1", "bundesliga")[i % 3]
+            made, playing = tips.make_featured(day), {f["league"] for f in day}
+            self.assertEqual([len(c["picks"]) for c in made], [size] * 3 if size else [], n)
+            self.assertEqual([c["kind"] for c in made], list(tips.FEATURED_KINDS) if size else [])
+            self.assertEqual([c["chance"] for c in made], sorted((c["chance"] for c in made), reverse=True))
+            every = [(p["home"], p["pick"]) for c in made for p in c["picks"]]
+            self.assertEqual(len(every), len(set(every)))
+            others = [{(p["home"], p["pick"]) for p in c["picks"]} for c in tips.make_day(day)]
+            for c in made:
+                self.assertNotIn({(p["home"], p["pick"]) for p in c["picks"]}, others)
+                self.assertEqual(len({p["home"] for p in c["picks"]}), size)
+                self.assertEqual({p["league"] for p in c["picks"]}, playing, (n, c["kind"]))
+                self.assertAlmostEqual(c["chance"], np.prod([p["chance"] for p in c["picks"]]))
+                kinds = [next(k for k, names in enumerate(tips.MIX) if p["pick"] in names) for p in c["picks"]]
+                self.assertGreaterEqual(len(set(kinds)), min(4, size))
+                self.assertLessEqual(max(kinds.count(k) for k in kinds), 2)
 
     def test_singles(self):
         grid = self.day((1.0, 1.6))[0]["grid"]

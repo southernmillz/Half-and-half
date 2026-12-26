@@ -81,7 +81,7 @@ h1 { font-weight: 800; font-size: clamp(29px, 8.3vw, 60px); letter-spacing: -.02
   color: inherit; font: 700 17px/1 var(--slab); cursor: pointer;
 }
 .picker option { background: var(--page); color: var(--ink); font: 16px 'Libre Franklin', Arial, sans-serif; }
-#round-note, #day-note { color: var(--quiet); font-size: 15px; margin-inline-start: 8px; }
+#round-note { color: var(--quiet); font-size: 15px; margin-inline-start: 8px; }
 
 /* ---------------------------------------------------------- matches */
 
@@ -298,6 +298,22 @@ h1 { font-weight: 800; font-size: clamp(29px, 8.3vw, 60px); letter-spacing: -.02
 .picks .wrong .mark { background: light-dark(#b00d1e, #ff8d8d); color: var(--page); }
 .picks .void .mark { border: 2px dashed var(--line); }
 #singles-links { padding-top: 18px; }
+#featured, #more { padding-top: 44px; }
+#featured[hidden], #more[hidden] { display: none; }
+#featured > h2, #more > h2 { font-weight: 800; font-size: clamp(29px, 3.8vw, 46px); letter-spacing: -.015em; scroll-margin-top: 20px; }
+#featured > .quiet, #more > .quiet { padding-top: 12px; font-size: 16px; }
+.featured { padding-top: 34px; }
+.featured .picks { display: table; width: 100%; border-collapse: collapse; table-layout: fixed; }
+.featured th, .featured td { padding: 10px 16px 10px 0; border-top: 1px solid var(--line); text-align: start; vertical-align: middle; font-weight: 400; line-height: 1.35; }
+.featured thead th { border: 0; padding-block: 0 8px; color: var(--quiet); font-size: 14px; }
+.featured thead th:first-child { width: 36%; }
+.featured thead th:nth-child(3), .featured thead th:nth-child(4) { width: 10%; }
+.featured thead th:nth-child(5) { width: 15%; }
+.featured .match-name b, .featured .match-name span { display: block; }
+.featured .match-name span { color: var(--quiet); font-size: 15px; }
+.featured .chance { font-weight: 700; font-variant-numeric: tabular-nums; }
+.featured .score { font: 700 19px/1 var(--slab); font-variant-numeric: lining-nums; white-space: nowrap; }
+.featured .outcome .mark { display: inline-grid; vertical-align: middle; margin-inline-end: 8px; }
 #singles { padding-top: clamp(56px, 8vw, 88px); }
 #singles > h2 { font-weight: 800; font-size: clamp(29px, 3.8vw, 46px); letter-spacing: -.015em; }
 #singles > .quiet { padding-top: 12px; font-size: 16px; }
@@ -382,13 +398,22 @@ footer { width: min(1240px, 100% - 2 * var(--edge)); margin-inline: auto; border
   .player { grid-template-columns: 58px minmax(0, 1fr) 44px 38px 44px 18px; gap: 8px; }
   .player > :nth-child(6), .player > :nth-child(7) { display: none; }
   .stats .name { min-width: 132px; }
+  .featured .picks, .featured tbody { display: block; }
+  .featured thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .featured tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding-block: 14px; border-top: 1px solid var(--line); }
+  .featured tbody th, .featured tbody td { padding: 0; border: 0; }
+  .featured .match-name { grid-column: 1 / -1; }
+  .featured .call { padding-top: 4px; }
+  .featured .chance { padding-top: 4px; text-align: end; }
+  .featured .outcome { grid-row: 3; grid-column: 1; }
+  .featured .score { text-align: end; align-self: center; }
 }
 @media (max-width: 560px) {
   .top nav { gap: 4px 15px; font-size: 15px; flex-wrap: wrap; }
   .side b { font-size: 16px; }
   .week .picker { flex: 1 1 0; }
   #leagues a { padding: 0 13px; font-size: 15px; }
-  #round-note, #club-note, #day-note { flex-basis: 100%; margin-inline-start: 0; padding-top: 2px; }
+  #round-note, #club-note { flex-basis: 100%; margin-inline-start: 0; padding-top: 2px; }
   .band, #tips .band { grid-template-columns: 92px minmax(0, 1fr) 46px; gap: 10px; }
   .calendar { font-size: 15px; }
   .calendar th, .calendar td { padding-inline: 0; }

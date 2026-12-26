@@ -52,7 +52,8 @@ def run(now=None, offline=False, get=None):
 
     combinations = tips.fix_coming_days(tips.load(), current, ledger, now)
     tips.save(combinations)
-    tips.write_site(combinations, current, ledger, last_season, clubs, now)
+    featured = extra("The featured combinations", tips.update_featured, current, ledger, last_season, min(combinations, default="9999"), now)
+    tips.write_site(combinations, current, ledger, last_season, clubs, now, featured)
 
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     cups = [c for season in {matches[0]["season"] for matches in current.values()} for c in data.load_cups(season)]

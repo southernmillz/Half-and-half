@@ -140,12 +140,35 @@ def check_meetings(pages):
 
 # ---------------------------------------------------------------- tips
 
-def check_tips(tips, matches, forecasts):
-    saved = read(ROOT / "data" / "combinations.csv")
+KINDS_OF_PICK = {"home": 0, "away": 0, "over_1": 1, "under_3": 1, "over_2": 2, "under_2": 2, "both_score": 2, "not_both": 2,
+                 "home_or_draw": 3, "away_or_draw": 3, "home_scores": 4, "away_scores": 4}
+
+
+def check_featured(tips):
+    """The three featured combinations: three a day, different matches, mixed picks and more than one competition."""
+    for part in ("recorded", "practice"):
+        for day in tips[part]:
+            n, playing = len(day["matches"]), {m["league"] for m in day["matches"]}
+            if part == "practice":
+                need(len(day["featured"]) == (3 if n > 1 else 0), "three featured combinations a day", day["day"])
+                size = n if n < 5 else min(10, max(5, n // 2))
+                need(all(len(one["picks"]) == size for one in day["featured"]), "featured combinations grow with the day", day["day"], n)
+            every = [(match_key(p["league"], p), p["pick"]) for one in day["featured"] for p in one["picks"]]
+            need(len(every) == len(set(every)), "no pick is in two featured combinations", day["day"])
+            for one in day["featured"]:
+                picks = one["picks"]
+                need(len({match_key(p["league"], p) for p in picks}) == len(picks) >= 2, "featured picks are from different matches", day["day"])
+                need(len({KINDS_OF_PICK[p["pick"]] for p in picks}) >= min(4, len(picks)) - (len(picks) < 5), "featured picks are mixed", day["day"], one["kind"])
+                need(part == "recorded" or len(playing) == 1 or len({p["league"] for p in picks}) > 1, "featured picks are from several competitions", day["day"], one["kind"])
+
+
+def check_tips(tips, matches, forecasts, listed="combinations"):
+    path = ROOT / "data" / (listed + ".csv")
+    saved = read(path) if path.exists() else []
     moved = []
     for part in ("recorded", "practice"):
         for day in tips[part]:
-            for combination in day["combinations"]:
+            for combination in day[listed]:
                 name, by_match, states = "%s %s" % (day["day"], combination["kind"]), defaultdict(list), []
                 for pick in combination["picks"]:
                     key, test = match_key(pick["league"], pick), PICKS[pick["pick"]]
@@ -171,7 +194,7 @@ def check_tips(tips, matches, forecasts):
                 if part == "practice":
                     chance = math.prod(chance_of(score_grid(forecasts[key]), *tests) for key, tests in by_match.items())
                     need(abs(chance - combination["chance"]) < 0.002, "chances of combinations", name)
-    shown = {(day["day"], c["kind"]): c for day in tips["recorded"] for c in day["combinations"]}
+    shown = {(day["day"], c["kind"]): c for day in tips["recorded"] for c in day[listed]}
     need(set(shown) == {(row["day"], row["kind"]) for row in saved}, "the page shows every recorded combination")
     for row in saved:
         first = min(pick["kickoff"] for (day, _), c in shown.items() if day == row["day"] for pick in c["picks"])
@@ -367,6 +390,8 @@ def main():
     check_forecasts(pages, matches, forecasts)
     check_meetings(pages)
     check_tips(page("tips.json"), matches, forecasts)
+    check_tips(page("tips.json"), matches, forecasts, "featured")
+    check_featured(page("tips.json"))
     check_singles(page("tips.json"), matches, forecasts)
     if "--offline" not in sys.argv:
         check_scoring(pages, matches)

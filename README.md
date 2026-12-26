@@ -4,7 +4,7 @@ Football forecasts, shown as knitted half-and-half scarves. Each scarf is 100 st
 
 **[Open the site](https://southernmillz.github.io/Half-and-half/)**
 
-It covers the Premier League, La Liga, the Bundesliga, Serie A, Ligue 1 and the Champions League. Open a match for the chance of each score, the likely line-ups, key players, who may be missing, rest days and, after the match, every player's statistics. The Tips page has several combinations of picks for each match day, fixed before kick-off and marked won or lost after the matches.
+It covers the Premier League, La Liga, the Bundesliga, Serie A, Ligue 1 and the Champions League. Open a match for the chance of each score, the likely line-ups, key players, who may be missing, rest days and, after the match, every player's statistics. The Tips page has three featured combinations and several others for each match day, fixed before kick-off and marked won or lost after the matches.
 
 It costs nothing to run. GitHub works out new predictions every two hours and hosts the site. There is no server, database or API key.
 
@@ -57,7 +57,7 @@ Each time the job saves new predictions, Cloudflare should publish them within a
 | Scarves and bobbles | `site/knit.js` |
 | Team news, line-ups and the clubs section | `site/players.js` |
 | The Tips page | `site/tips.js` |
-| What goes into each combination | `make_day` in `predictor/tips.py` |
+| What goes into each combination | `make_day` in `predictor/tips.py`, and `make_featured` for the featured three |
 | The kinds of single predictions | `SINGLES` in `predictor/tips.py`, and their wording in `site/tips.js` |
 | How the model learns | `Settings` in `predictor/model.py` |
 | How key player scores are weighted | `KEY_WEIGHTS` in `predictor/players.py` |
@@ -116,6 +116,26 @@ The tests cover 298 match days from August 2025 to 21 December 2026. The recipes
 - **Changing the recipes** only affects days that haven't been fixed yet.
 
 Fair odds are 1 divided by the chance. Bookmakers usually pay less than that, so betting on these is likely to lose money over time.
+
+### The featured three
+
+At the top of the Tips page are three featured combinations for each match day, as tables. Each one is a mix:
+
+- **Different picks.** They take turns between a winner, over 1.5 or under 3.5 goals, a bolder pick on goals (over or under 2.5, both teams to score or not), win or draw, and a team to score. From each match comes the likeliest pick of that kind.
+- **Different competitions.** The next pick comes from the competition with the fewest picks so far, so every competition playing that day is normally in each combination. On some days only one of them plays, such as between Christmas and New Year.
+- **More matches on bigger days.** Up to five matches: all of them. From 6 to 11: five. After that it is half the day's matches, up to ten.
+
+A match can be in more than one of the three, but never with the same pick. A day with a single match has none.
+
+| Combination | Won in tests | Expected |
+|---|---|---|
+| Featured 1 | 65 of 274 (24%) | 23% |
+| Featured 2 | 50 of 274 (18%) | 18% |
+| Featured 3 | 41 of 274 (15%) | 14% |
+
+The tests cover the same period as above, on the 274 days with at least two matches. Every match added makes a combination less likely to win. The page shows the chance of each one: with five matches it was 23% on average this season, and with ten it was 5%.
+
+They are fixed and marked by the same rules as the others, but stored in `data/featured.csv` and counted in a record of their own.
 
 ### Single predictions
 
