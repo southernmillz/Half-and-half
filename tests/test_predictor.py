@@ -1,9 +1,11 @@
 """Run with: python -m unittest. GitHub also runs them whenever the code changes."""
 
+import io
 import json
 import re
 import tempfile
 import unittest
+import urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
@@ -811,6 +813,54 @@ class DataTests(unittest.TestCase):
         self.assertEqual(data.season_for(when("2027-06-30T12:00Z")), "2026-27")
         self.assertEqual(data.season_for(when("2027-07-01T12:00Z")), "2027-28")
         self.assertEqual(data.season_for(when("2099-08-01T12:00Z")), "2099-00")
+
+
+class DownloadTests(unittest.TestCase):
+    URL = "https://raw.githubusercontent.com/someone/results/master/data/ESP%201/x.csv"
+
+    def read(self, *answers, key=None, started=0):
+        """Download with these answers from the web, in this order: a text or the number of an error."""
+        answers, self.asked, self.waited = iter(answers), [], []
+
+        def urlopen(request, timeout):
+            self.asked.append((request.full_url, request.get_header("Authorization")))
+            answer = next(answers)
+            if isinstance(answer, int):
+                raise urllib.error.HTTPError(request.full_url, answer, "No", {}, None)
+            if isinstance(answer, Exception):
+                raise answer
+            return io.BytesIO(answer.encode("utf-8"))
+
+        with mock.patch("urllib.request.urlopen", urlopen), mock.patch.object(data, "sleep", self.waited.append), \
+                mock.patch.object(data, "STARTED", data.monotonic() - started), \
+                mock.patch.dict("os.environ", {"READ_KEY": key} if key else {}):
+            if not key:
+                data.os.environ.pop("READ_KEY", None)
+            return data.download(self.URL)
+
+    def test_a_busy_server_gets_more_time(self):
+        self.assertEqual(self.read(503, ConnectionResetError(), "\ufeffa,b"), "a,b")
+        self.assertEqual(self.waited, [0, 2, 8])
+
+    def test_a_job_with_a_key_asks_the_api_first(self):
+        self.assertEqual(self.read("a,b", key="k"), "a,b")
+        self.assertEqual(self.asked, [("https://api.github.com/repos/someone/results/contents/data/ESP%201/x.csv?ref=master", "Bearer k")])
+
+    def test_the_file_server_steps_in_for_the_api_and_never_sees_the_key(self):
+        self.assertEqual(self.read(403, "a,b", key="k"), "a,b")
+        self.assertEqual((self.asked[1], self.waited), ((self.URL, None), [0]))
+
+    def test_only_the_file_server_can_say_that_a_file_is_missing(self):
+        with self.assertRaises(data.NotPublished):
+            self.read(404, 404, key="k")
+        self.assertEqual(self.read(404, 503, "a,b", key="k"), "a,b")
+
+    def test_giving_up(self):
+        with self.assertRaisesRegex(data.SourceUnavailable, "503"):
+            self.read(503, 503, 503, 503)
+        with self.assertRaises(data.SourceUnavailable):
+            self.read(503, started=data.PATIENCE + 1)  # too late to wait
+        self.assertEqual(self.waited, [0])
 
 
 if __name__ == "__main__":

@@ -170,7 +170,7 @@ It has not been compared with bookmakers' odds. Expect bookmakers to be better, 
 
 ## If something goes wrong
 
-If one competition can't be downloaded, it keeps its saved matches and the others carry on. The run's log has a warning that says why.
+If one competition can't be downloaded, it keeps its saved matches and the others carry on. The run's log has a warning that says why. "503" there means that GitHub's file server was too busy. The next run usually puts that right.
 
 - **The address shows "404" or a page with only this text.** In the repository, check that **Settings > Pages** has **GitHub Actions** as its source. Then start the job again from the **Actions** tab.
 - **The forecasts have stopped updating.** GitHub switches off scheduled jobs in public repositories after 60 days without activity. The job's own saves should prevent that. If it does happen, the **Actions** tab has a button to switch it on again.

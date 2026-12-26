@@ -9,12 +9,15 @@ has had and who has been playing. Player data is in data/players. See players.py
 """
 
 import csv
+import http.client
 import io
 import json
+import os
 import urllib.error
 import urllib.request
 from datetime import datetime, time, timezone
 from pathlib import Path
+from time import monotonic, sleep
 
 from .leagues import LEAGUES, is_knockout
 
@@ -27,6 +30,12 @@ PLAIN_COLOURS = {"base": "#0f6b66", "stripe": "#ffffff"}  # until a new club has
 COLUMNS = ["season", "gameweek", "kickoff", "home", "away",
            "home_goals", "away_goals", "home_xg", "away_xg"]
 CUP_COLUMNS = ["kickoff", "competition", "club", "played"]  # `played` is a list of player numbers, if known
+
+FILE_SERVER = "https://raw.githubusercontent.com/"
+API = "https://api.github.com/repos/%s/%s/contents/%s?ref=%s"
+WAITS = (0, 2, 8, 20)  # seconds to wait before each try
+PATIENCE = 240         # a run that is this old, in seconds, doesn't wait any more, because the job's time is limited
+STARTED = monotonic()
 
 
 class SourceUnavailable(Exception):
@@ -165,15 +174,29 @@ def write_time(m):
 # ---------------------------------------------------------------- downloading
 
 def download(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "half-and-half-predictor"})
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                return response.read().decode("utf-8-sig")
-        except urllib.error.HTTPError as error:
-            if error.code == 404:
-                raise NotPublished("Not found: " + url)
-            problem = error
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
-            problem = error
+    """Read a file from the web, with a few tries.
+
+    All sources are on GitHub, whose file server is too busy now and then. The daily job asks GitHub's API
+    first, with the key that GitHub gives to every job (READ_KEY). Without a key only the file server is left.
+    """
+    routes = [urllib.request.Request(url, headers={"User-Agent": "half-and-half-predictor"})]
+    key = os.environ.get("READ_KEY")
+    if key and url.startswith(FILE_SERVER):
+        owner, repository, branch, path = url[len(FILE_SERVER):].split("/", 3)
+        routes.insert(0, urllib.request.Request(API % (owner, repository, path, branch), headers={
+            "User-Agent": "half-and-half-predictor", "Accept": "application/vnd.github.raw+json", "Authorization": "Bearer " + key}))
+    for wait in WAITS:
+        if wait and monotonic() > STARTED + PATIENCE:
+            break
+        sleep(wait)
+        for request in routes:
+            try:
+                with urllib.request.urlopen(request, timeout=20) as response:
+                    return response.read().decode("utf-8-sig")
+            except urllib.error.HTTPError as error:
+                if error.code == 404 and request is routes[-1]:  # the API also says this when it won't answer
+                    raise NotPublished("Not found: " + url)
+                problem = error
+            except (urllib.error.URLError, http.client.HTTPException, TimeoutError, ConnectionError) as error:
+                problem = error
     raise SourceUnavailable("Could not download %s (%s)" % (url, problem))

@@ -23,6 +23,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 ## Rules
 
 - **The record is never tidied up.** Don't change or delete a row in `data/combinations.csv`, or a forecast in `data/ledger.csv` whose match has kicked off. The site promises this. If one turns out to be wrong, say so on the site instead.
+- **Only the job on GitHub adds to the record.** Pull before you start, and leave `data/` and `site/data/` out of your commits (`git restore data site/data` after trying something). Otherwise two runs could fix different tips for the same day.
 - Practice days (tips worked out afterwards) and replayed forecasts are shown apart and never count towards the real record.
 - Nothing may stop the forecasts. Whatever they can do without, such as team news and tips, goes through `extra()` in `update.py` or catches its own errors, and prints a `::warning::`.
 - Team news doesn't change the percentages. In a test on 440 matches it improved the RPS from 0.2086 to 0.2073, which could be luck. Changing that needs a better test first.
@@ -57,6 +58,8 @@ After any change, run the tests and the audit. After a change to the site, also 
 - One result in 2025/26 was wrong, so scores are compared with two other sources.
 - A few line-ups are missing one starter. The site says so.
 - Injuries are the fantasy game's notes. English clubs keep them in the Champions League, where players are matched by club and name.
+
+**GitHub's file server**, where both come from, is too busy now and then ("503 Backend.max_conn reached"). `download` in `data.py` waits and tries again. The daily job reads through GitHub's API first, with the key that GitHub gives every job. If a competition still can't be read, it keeps its saved matches, and the run's log says so.
 
 **All of them** spell clubs in their own way. A new spelling looks like a new club, and its match is left out if the club already plays that day. The fix is an alias in `clubs.json`.
 
