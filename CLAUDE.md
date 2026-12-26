@@ -40,7 +40,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 - `predictor/premier_league.py` and `predictor/open_matchday.py`: the two sources. `predictor/data.py`: reading, writing and downloading.
 - `predictor/model.py`: Dixon-Coles with recent matches counting more. The Champions League is fitted on all six competitions together.
 - `predictor/players.py` and `predictor/absences.py`: line-ups, key scores, squads, and who may be missing.
-- `predictor/tips.py`: the combinations. `predictor/update.py`: the daily job, which ties it all together.
+- `predictor/tips.py`: the combinations and the single predictions. `predictor/update.py`: the daily job, which ties it all together.
 - `site/`: plain HTML, CSS and JavaScript, with no build step and no libraries. `knit.js` draws scarves and bobbles, `players.js` team news and clubs, `tips.js` the Tips page, `app.js` the rest.
 - `site/data/<competition>.json` has the matches, `site/data/clubs/<competition>/<club>.json` a club's players, and `site/data/tips.json` the tips. The job writes them all, so don't edit them by hand.
 - `.github/workflows/update.yml`: runs every two hours, at 17 minutes past the even hours in UTC, saves the results in the repository, then publishes to GitHub Pages if that is switched on. Cloudflare Pages can follow the repository instead.
@@ -68,6 +68,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 ## Easy to get wrong
 
 - A match day for the tips is a date in England. Combinations are fixed at the first run within three days of the first kick-off, never after it.
+- Combinations keep the figures from when they were fixed. The single predictions below them follow the ledger until kick-off, so the two can differ a little for the same match.
 - Two clubs can meet twice at the same ground in the Champions League, so `data.key` tells the league phase and the knockout rounds apart.
 - At the start of a season some clubs have no matches or players yet, and some files don't exist. A change has to work then too.
 - The last five results are worked out in `app.js` from the competition's own matches this season, up to the match they are shown with. Cups can't count, because `data/cups` has no scores.

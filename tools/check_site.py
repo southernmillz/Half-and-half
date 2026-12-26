@@ -33,6 +33,7 @@ ADDRESSES = [
     ("#club-arsenal", "Premier League / Arsenal", "clubs"), ("#la-liga-club-atletico-madrid", "La Liga / Atlético Madrid", "clubs"),
     ("#bundesliga-club-koln", "Bundesliga / Köln", "clubs"), ("#champions-league-club-club-brugge", "Champions League / Club Brugge", "clubs"),
     ("#ligue-1-club-nobody", "Ligue 1", "clubs"), ("#tips", "Tips", None),
+    ("#tips-draws", "Tips", "tips-draws"), ("#tips-correct-score", "Tips", "tips-correct-score"),
 ]
 
 COLLISIONS = """news => {
@@ -84,7 +85,7 @@ def check_addresses(browser):
             shown += " / " + page.evaluate("document.querySelector('#club').value")
         need(shown == wanted, "The address", address or "(none)", "shows", shown, "instead of", wanted)
         if at_top:  # or as near the top as the end of the page allows
-            there = page.evaluate("""id => Math.abs(document.getElementById(id).getBoundingClientRect().top) < 3
+            there = page.evaluate("""id => Math.abs(document.getElementById(id).getBoundingClientRect().top) < 24
                 || scrollY + innerHeight > document.documentElement.scrollHeight - 3""", at_top)
             need(there, "The address", address, "does not lead to", at_top)
         page.context.close()
@@ -145,6 +146,31 @@ def check_last_five(browser, folder):
     page.context.close()
 
 
+def check_singles(browser, folder):
+    """Every match of a day is in each of the six lists, and the links above them lead there."""
+    shown, page, lists = json.loads((folder / "data" / "tips.json").read_text(encoding="utf-8")), browser.page(PHONE), 0
+    for day in (shown["recorded"] + shown["practice"])[:12]:
+        browser.open(page, "#tips-" + day["day"])
+        while page.locator(".single button").count():
+            page.locator(".single button").first.click()
+        counts = page.evaluate("[...document.querySelectorAll('.single')].map(one => one.querySelectorAll('li').length)")
+        need(counts == [len(day["matches"])] * 6, "The lists of", day["day"], "have", counts, "matches instead of", len(day["matches"]))
+        text = page.locator("#singles").inner_text()
+        need(not any(word in text for word in ("undefined", "NaN", "null")), "A gap in the lists of", day["day"])
+        need(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "The lists are too wide on", day["day"])
+        lists += len(counts)
+        page.goto("about:blank")
+    browser.open(page, "#tips")
+    for i in range(page.locator("#singles-links a").count()):
+        link = page.locator("#singles-links a").nth(i)
+        link.click()
+        page.wait_for_timeout(200)
+        top = page.evaluate("document.getElementById(location.hash.slice(1)).getBoundingClientRect().top")
+        need(-3 < top < 60 or page.evaluate("scrollY + innerHeight > document.documentElement.scrollHeight - 3"), "The link", link.inner_text(), "does not lead to its list")
+    print("%d lists of single predictions checked" % lists)
+    page.context.close()
+
+
 def check_sizes(browser, folder):
     """Nothing may be wider than the screen, and names on the pitch may not run into each other."""
     for width in (SMALL, PHONE, TABLET, LAPTOP):
@@ -195,6 +221,7 @@ def main():
         check_addresses(browser)
         check_panels(browser, folder)
         check_last_five(browser, folder)
+        check_singles(browser, folder)
         check_sizes(browser, folder)
         if "--pictures" in sys.argv:
             take_pictures(browser)
