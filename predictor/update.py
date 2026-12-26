@@ -34,6 +34,7 @@ def run(now=None, offline=False, get=None):
         for name, code in refresh_all(now, get).items():
             clubs[name] = dict(data.PLAIN_COLOURS, code=code)
             print("New club: %s. Add its colours to predictor/clubs.json." % name)
+        print("Downloaded: %s." % (", ".join("%d files from %s" % (n, server) for server, n in data.downloads.items()) or "nothing"))
 
     everything = data.load_everything()
     ledger, current, last_season, fitted = load_ledger(), {}, {}, {}

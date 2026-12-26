@@ -15,6 +15,7 @@ import json
 import os
 import urllib.error
 import urllib.request
+from collections import Counter
 from datetime import datetime, time, timezone
 from pathlib import Path
 from time import monotonic, sleep
@@ -36,6 +37,7 @@ API = "https://api.github.com/repos/%s/%s/contents/%s?ref=%s"
 WAITS = (0, 2, 8, 20)  # seconds to wait before each try
 PATIENCE = 240         # a run that is this old, in seconds, doesn't wait any more, because the job's time is limited
 STARTED = monotonic()
+downloads = Counter()  # which server the files came from, for the run's log
 
 
 class SourceUnavailable(Exception):
@@ -192,7 +194,9 @@ def download(url):
         for request in routes:
             try:
                 with urllib.request.urlopen(request, timeout=20) as response:
-                    return response.read().decode("utf-8-sig")
+                    text = response.read().decode("utf-8-sig")
+                downloads[request.host] += 1
+                return text
             except urllib.error.HTTPError as error:
                 if error.code == 404 and request is routes[-1]:  # the API also says this when it won't answer
                     raise NotPublished("Not found: " + url)
