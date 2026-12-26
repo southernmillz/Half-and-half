@@ -47,7 +47,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 49,Iling Jr,Samuel Iling-Junior,Aston Villa,Midfielder,u,0,Has joined Bolton Wanderers on loan for the rest of the season,0,0,5.0
 50,Burrowes,Bradley Burrowes,Aston Villa,Midfielder,a,,,0,0,4.3
 51,George Hemmings,George Hemmings,Aston Villa,Midfielder,a,100,,0,0,4.2
-52,Alysson,Alysson Edward Franco da Rocha dos Santos,Aston Villa,Midfielder,a,100,,4,0,5.1
+52,Alysson,Alysson Edward Franco da Rocha dos Santos,Aston Villa,Midfielder,d,75,Unspecified injury - 75% chance of playing,4,0,5.1
 53,Manzambi,Johan Manzambi,Aston Villa,Midfielder,a,100,,2,0,6.2
 54,Gomes,Joao Gomes,Aston Villa,Midfielder,s,0,Suspended until 2 Jan,3,2,5.5
 55,Watkins,Ollie Watkins,Aston Villa,Forward,u,0,Has joined Al Hilal permanently,0,0,7.8
@@ -415,7 +415,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 333,Bornauw,Sebastiaan Bornauw,Leeds United,Defender,u,0,Has joined Hamburg SV on loan for the rest of the season,0,0,4.5
 334,Muharemović,Tarik Muharemović,Leeds United,Defender,a,,,1,0,5.5
 335,Stach,Anton Stach,Leeds United,Midfielder,d,50,Knock - 50% chance of playing,0,0,5.9
-336,Okafor,Noah Okafor,Leeds United,Midfielder,d,50,Thigh injury - 50% chance of playing,1,0,5.6
+336,Okafor,Noah Okafor,Leeds United,Midfielder,a,100,,1,0,5.6
 337,Aaronson,Brenden Aaronson,Leeds United,Midfielder,i,0,Foot injury - Unknown return date,0,0,5.1
 338,Ampadu,Ethan Ampadu,Leeds United,Midfielder,s,0,Suspended until 29 Dec,5,0,5.3
 339,Longstaff,Sean Longstaff,Leeds United,Midfielder,a,,,4,0,4.8
@@ -435,7 +435,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 625,Cairns,Alex Cairns,Leeds United,Goalkeeper,a,,,0,0,3.9
 629,Zetterer,Michael Zetterer,Leeds United,Goalkeeper,a,,,0,0,4.0
 641,Bard,Melvin Bard,Leeds United,Defender,a,,,0,0,4.5
-648,Bahoya,Jean-Mattéo Bahoya,Leeds United,Midfielder,d,75,Groin injury - 75% chance of playing,0,0,4.8
+648,Bahoya,Jean-Mattéo Bahoya,Leeds United,Midfielder,a,100,,0,0,4.8
 350,A.Becker,Alisson Becker,Liverpool,Goalkeeper,a,,,2,0,5.5
 351,Mamardashvili,Giorgi Mamardashvili,Liverpool,Goalkeeper,a,,,0,0,4.8
 352,Woodman,Freddie Woodman,Liverpool,Goalkeeper,a,,,0,0,3.9
