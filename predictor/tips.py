@@ -6,6 +6,10 @@ forecasts for every competition together, by the recipes below.
 They are stored in data/combinations.csv, one row for each pick. Once a match
 day has been written there it is never changed, so nothing can be tidied up
 after the results. Whether each one won is worked out from the scores.
+
+The singles are simpler: one prediction of each kind for every match of the day,
+straight from the forecasts. They need no file of their own, because the forecasts
+in data/ledger.csv freeze at kick-off, and because no match is ever left out.
 """
 
 import csv
@@ -49,6 +53,17 @@ PICKS = {
 WINNERS = ("home", "away")
 DOUBLE_CHANCE = ("home_or_draw", "away_or_draw")
 OPPOSITES = [("home", "away"), ("over_2", "under_2"), ("both_score", "not_both")]
+# The singles: for each kind, the picks to choose the likelier one from. The correct
+# score is chosen from every score instead.
+SINGLES = {
+    "win": WINNERS,
+    "over_1": ("over_1", "under_1"),
+    "over_2": ("over_2", "under_2"),
+    "both_score": ("both_score", "not_both"),
+    "draw": ("draw",),
+    "score": None,
+}
+SINGLE_PICKS = {name: scores for name, (_, scores) in PICKS.items()} | {"under_1": HOME + AWAY < 2, "draw": HOME == AWAY}
 TOO_EASY = 0.85    # a cautious pick likelier than this says next to nothing
 LONG_SHOT = 0.08   # a long shot takes more favourites until its chance is this low...
 MOST_PICKS = 7     # ...or it has this many
@@ -143,6 +158,20 @@ def _sensible(chosen):
     return len(set(groups)) == len(groups)
 
 
+def singles(grid):
+    """One prediction of each kind for a match: kind -> (pick, chance). A score is written like "2-1"."""
+    made = {}
+    for kind, names in SINGLES.items():
+        if names:
+            chance = {name: float(grid[SINGLE_PICKS[name]].sum()) for name in names}
+            pick = max(names, key=chance.get)
+            made[kind] = pick, chance[pick]
+        else:
+            home, away = np.unravel_index(int(np.argmax(grid)), grid.shape)
+            made[kind] = "%d-%d" % (home, away), float(grid[home, away])
+    return made
+
+
 # ---------------------------------------------------------------- the permanent record
 
 def load():
@@ -221,6 +250,21 @@ def mark(one, results, now=None):
     return dict(one, picks=picks, status=status)
 
 
+def mark_singles(m, grid, now=None):
+    """A match with its singles, each right, wrong, waiting, or void if it was called off."""
+    score = None if m["home_goals"] is None else [m["home_goals"], m["away_goals"]]
+    made = {}
+    for kind, (pick, chance) in singles(grid).items():
+        if score is None:
+            status = "void" if now and now - m["kickoff"] > MOVED else "waiting"
+        elif kind == "score":
+            status = "right" if pick == "%d-%d" % tuple(score) else "wrong"
+        else:
+            status = "right" if SINGLE_PICKS[pick][tuple(min(g, model.MAX_GOALS) for g in score)] else "wrong"
+        made[kind] = {"pick": pick, "chance": chance, "status": status}
+    return dict({k: m[k] for k in ("league", "home", "away", "kickoff")}, score=score, singles=made)
+
+
 def practice(matches, forecast):
     """What the same recipes would have picked on days already played.
 
@@ -252,26 +296,36 @@ def write_site(days, current, ledger, last_season, clubs, now):
     grids = {data.key(m): fitted.score_grid(m["home"], m["away"]) for m, _, fitted in replayed}
     before = practice([m for m, _, _ in replayed], lambda m: dict(m, grid=grids[data.key(m)]))
 
+    # The singles of every match on the days shown. On a recorded day, a match the job only
+    # learned about after its kick-off is left out, because its forecast was not made in time.
+    by_day = _by_day(matches)
+    alone = {day: [mark_singles(m, _forecast(m, ledger)["grid"], now) for m in by_day.get(day, [])
+                   if day in earlier or ledger[data.key(m)]["kind"] == "live"] for day in [*recorded, *earlier]}
+    replayed_alone = [mark_singles(m, grids[data.key(m)]) for m, _, _ in replayed if m["home_goals"] is not None]
+
     coming = [day for day, ms in _by_day(matches).items() if min(m["kickoff"] for m in ms) > now and day not in days]
     shown = [p for some in (recorded, earlier) for kinds in some.values() for one in kinds for p in one["picks"]]
+    shown += [m for ms in alone.values() for m in ms]
     page = {
         "updated": now.strftime("%Y-%m-%dT%H:%MZ"),
         "days_ahead": DAYS_AHEAD,
         "leagues": {league: about["name"] for league, about in LEAGUES.items()},
         "clubs": {name: data.club_colours(name, clubs) for name in sorted({p[side] for p in shown for side in ("home", "away")})},
         "next": coming[0] if coming else None,
-        "recorded": [_day(day, recorded[day]) for day in sorted(recorded, reverse=True)],
-        "practice": [_day(day, earlier[day]) for day in sorted(earlier, reverse=True)],
+        "recorded": [_day(day, recorded[day], alone[day]) for day in sorted(recorded, reverse=True)],
+        "practice": [_day(day, earlier[day], alone[day]) for day in sorted(earlier, reverse=True)],
         "record": _tally([one for day in recorded.values() for one in day]),
         "tested": dict(_tally([one for some in (before, earlier) for day in some.values() for one in day]),
                        days=len(before) + len(earlier), since=min([*before, *earlier], default=None)),
+        "singles_record": _tally_singles([m for day in recorded for m in alone[day]]),
+        "singles_tested": _tally_singles(replayed_alone + [m for day in earlier for m in alone[day]]),
     }
     SITE_TIPS.parent.mkdir(parents=True, exist_ok=True)
     SITE_TIPS.write_text(json.dumps(page, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return page
 
 
-def _day(day, kinds):
+def _day(day, kinds, alone):
     stamp = "%Y-%m-%dT%H:%MZ"
     made = [one["made_at"] for one in kinds if "made_at" in one]
     return {"day": day, "made": min(made).strftime(stamp) if made else None, "combinations": [
@@ -279,7 +333,10 @@ def _day(day, kinds):
             {"league": p["league"], "home": p["home"], "away": p["away"], "kickoff": p["kickoff"].strftime(stamp),
              "pick": p["pick"], "chance": round(p["chance"], 3), "status": p["status"], "score": p["score"]}
             for p in one["picks"]]}
-        for one in kinds]}
+        for one in kinds], "matches": [
+        {"league": m["league"], "home": m["home"], "away": m["away"], "kickoff": m["kickoff"].strftime(stamp), "score": m["score"],
+         "singles": {kind: [p["pick"], round(p["chance"], 3), p["status"]] for kind, p in m["singles"].items()}}
+        for m in alone]}
 
 
 def _tally(every):
@@ -293,3 +350,13 @@ def _tally(every):
     for one in every:
         kinds.setdefault(one["kind"], []).append(one)
     return {"all": count(every), "kinds": {kind: count(some) for kind, some in kinds.items()}}
+
+
+def _tally_singles(matches):
+    """For each kind: how many singles were right, and how many should have been."""
+    kinds = {}
+    for kind in SINGLES:
+        settled = [m["singles"][kind] for m in matches if m["singles"][kind]["status"] in ("right", "wrong")]
+        kinds[kind] = {"right": sum(p["status"] == "right" for p in settled), "settled": len(settled),
+                       "expected": round(sum(p["chance"] for p in settled) / len(settled), 4) if settled else None}
+    return kinds

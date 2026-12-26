@@ -104,7 +104,7 @@
 <main id="tips" hidden>
   <section class="intro">
     <h1>Every pick you add <br>shortens the scarf</h1>
-    <p>Daily combinations made from the forecasts for all six competitions, fixed before the first kick-off and marked afterwards. The coloured stitches are the chance that every pick is right.</p>
+    <p>Daily combinations made from the forecasts for all six competitions, fixed before the first kick-off and marked afterwards. The coloured stitches are the chance that every pick is right. Below them are single predictions for every match.</p>
   </section>
 
   <section class="fixtures" id="tips-day" aria-label="Combinations">
@@ -114,7 +114,14 @@
       <button type="button" id="day-after" aria-label="Later match day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
       <p id="day-note" aria-live="polite"></p>
     </div>
+    <nav class="switch" id="singles-links" aria-label="Predictions for every match" hidden></nav>
     <div id="combinations"><p class="wait">Loading the combinations…</p></div>
+  </section>
+
+  <section class="fixtures" id="singles" aria-labelledby="singles-title" hidden>
+    <h2 id="singles-title">Every match, one prediction at a time</h2>
+    <p class="quiet">All the day’s matches in the six competitions, likeliest first. Unlike the combinations, these follow the forecasts until kick-off and then freeze.</p>
+    <div id="singles-lists" class="tips"></div>
   </section>
 
   <section class="how days">

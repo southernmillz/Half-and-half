@@ -21,6 +21,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site" / "data"
@@ -37,6 +38,13 @@ PICKS = {  # what each kind of tip says about a score
     "under_2": lambda h, a: h + a < 3, "under_3": lambda h, a: h + a < 4,
     "both_score": lambda h, a: h > 0 and a > 0, "not_both": lambda h, a: h == 0 or a == 0,
     "home_scores": lambda h, a: h > 0, "away_scores": lambda h, a: a > 0,
+}
+
+SINGLES = {  # the picks that each kind of single prediction chooses from
+    "win": {"home": PICKS["home"], "away": PICKS["away"]}, "draw": {"draw": lambda h, a: h == a},
+    "over_1": {"over_1": PICKS["over_1"], "under_1": lambda h, a: h + a < 2}, "over_2": {"over_2": PICKS["over_2"], "under_2": PICKS["under_2"]},
+    "both_score": {"both_score": PICKS["both_score"], "not_both": PICKS["not_both"]},
+    "score": {"%d-%d" % (h, a): lambda x, y, h=h, a=a: (x, y) == (h, a) for h in range(8) for a in range(8)},
 }
 
 checked, problems = Counter(), []
@@ -152,6 +160,37 @@ def check_tips(tips, matches, forecasts):
         need(row["made_at"] < first, "tips were fixed before the first kick-off", row["day"], row["kind"])
     if moved:
         print("Forecasts that moved after the tips were fixed. That is normal, and the tips keep the old figure: %s." % ", ".join(sorted(set(moved))))
+
+
+def check_singles(tips, matches, forecasts):
+    """Every match of the day has one prediction of each kind: the likeliest, with the stored forecast's chance."""
+    for part in ("recorded", "practice"):
+        right, settled = Counter(), Counter()
+        for day in tips[part]:
+            for m in day["matches"]:
+                key = match_key(m["league"], m)
+                row, grid = matches[key], score_grid(forecasts[key])
+                score = [int(row["home_goals"]), int(row["away_goals"])] if row["home_goals"] else None
+                need(m["score"] == score, "scores beside single predictions", day["day"], m["home"])
+                need(set(m["singles"]) == set(SINGLES), "one single prediction of each kind", day["day"], m["home"])
+                for kind, (pick, said, status) in m["singles"].items():
+                    chances = {name: chance_of(grid, test) for name, test in SINGLES[kind].items()}
+                    need(chances[pick] > max(chances.values()) - 0.002, "single predictions pick the likeliest", day["day"], m["home"], kind, pick)
+                    need(abs(chances[pick] - said) < 0.002, "chances of single predictions", day["day"], m["home"], kind)
+                    if score:
+                        need(status == ("right" if SINGLES[kind][pick](*score) else "wrong"), "single predictions are marked correctly", day["day"], m["home"], kind)
+                        settled[kind] += 1
+                        right[kind] += status == "right"
+                    else:
+                        need(status in ("waiting", "void"), "single predictions are marked correctly", day["day"], m["home"], kind)
+        for kind, record in tips["singles_record"].items() if part == "recorded" else ():
+            need((record["right"], record["settled"]) == (right[kind], settled[kind]), "the record of single predictions", kind)
+    shown = [match_key(m["league"], m) for part in ("recorded", "practice") for day in tips[part] for m in day["matches"]]
+    need(len(shown) == len(set(shown)), "no match is shown twice")
+    days = {day["day"] for part in ("recorded", "practice") for day in tips[part]}  # a day the job missed has nothing
+    on_show = lambda m: "T" in m["kickoff"] and moment(m["kickoff"]).astimezone(ZoneInfo("Europe/London")).date().isoformat() in days
+    missing = [key for key, m in matches.items() if m["home_goals"] and on_show(m) and key not in set(shown) and forecasts[key]["kind"] == "live"]
+    need(not missing, "every match played has single predictions", missing[:3])
 
 
 def moment(text):
@@ -271,6 +310,7 @@ def main():
     matches, forecasts = load_season(pages)
     check_forecasts(pages, matches, forecasts)
     check_tips(page("tips.json"), matches, forecasts)
+    check_singles(page("tips.json"), matches, forecasts)
     if "--offline" not in sys.argv:
         check_team_news(pages)
     for what, count in checked.items():

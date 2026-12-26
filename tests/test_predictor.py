@@ -452,6 +452,10 @@ class UpdateTests(unittest.TestCase):
         self.assertTrue(all(d["made"] is None for d in page["practice"]))
         self.assertEqual([d["day"] for d in page["recorded"]], ["2027-08-28"])
         self.assertEqual(page["record"]["all"]["settled"], 0)
+        # The single predictions too: marked on practice days, but not in the record.
+        self.assertTrue(all(p[2] in ("right", "wrong") for d in page["practice"] for m in d["matches"] for p in m["singles"].values()))
+        self.assertTrue(all(kind["settled"] == 0 for kind in page["singles_record"].values()))
+        self.assertGreaterEqual(page["singles_tested"]["win"]["settled"], 2)
 
     def test_a_day_mixes_every_competition(self):
         self.results = {0: (1, 0)}
@@ -676,6 +680,26 @@ class TipsTests(unittest.TestCase):
             self.assertEqual(self.marked(("home", (2, 1), 0), ("away", None, 0), now=self.kickoff + timedelta(hours=hours)), expected)
         # The same day at a new time still counts.
         self.assertEqual(self.marked(("home", (3, 0), 0.2), ("not_both", (3, 0), 0)), ("won", ["right", "right"]))
+
+    def test_singles(self):
+        grid = self.day((1.0, 1.6))[0]["grid"]
+        made = tips.singles(grid)
+        self.assertEqual(list(made), list(tips.SINGLES))
+        self.assertEqual(made["win"][0], "away")
+        self.assertAlmostEqual(made["draw"][1], np.trace(grid))
+        self.assertAlmostEqual(made["score"][1], grid.max())
+        for kind in ("over_1", "over_2", "both_score"):  # a choice of two is never the unlikely one
+            self.assertGreaterEqual(made[kind][1], 0.5)
+        self.assertEqual(tips.singles(self.day((0.4, 0.4))[0]["grid"])["over_1"][0], "under_1")
+
+        def marks(home, away, now=None):
+            m = {"league": "la-liga", "home": "H", "away": "A", "kickoff": self.kickoff, "home_goals": home, "away_goals": away}
+            return {kind: p["status"] for kind, p in tips.mark_singles(m, grid, now)["singles"].items()}
+        self.assertEqual(set(marks(None, None).values()), {"waiting"})
+        self.assertEqual(set(marks(None, None, self.kickoff + timedelta(days=3)).values()), {"void"})
+        level = marks(1, 1)
+        self.assertEqual((level["win"], level["draw"], level["over_1"], level["both_score"]), ("wrong", "right", "right", "right"))
+        self.assertEqual(marks(0, 14)["win"], "right")  # more goals than the grid has
 
     def test_every_pick_matches_its_meaning(self):
         right = {name: {(h, a) for h in range(6) for a in range(6) if scores[h, a]} for name, (_, scores) in tips.PICKS.items()}

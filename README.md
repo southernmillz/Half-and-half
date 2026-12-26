@@ -58,6 +58,7 @@ Each time the job saves new predictions, Cloudflare should publish them within a
 | Team news, line-ups and the clubs section | `site/players.js` |
 | The Tips page | `site/tips.js` |
 | What goes into each combination | `make_day` in `predictor/tips.py` |
+| The kinds of single predictions | `SINGLES` in `predictor/tips.py`, and their wording in `site/tips.js` |
 | How the model learns | `Settings` in `predictor/model.py` |
 | How key player scores are weighted | `KEY_WEIGHTS` in `predictor/players.py` |
 | Who counts as missing without an injury list | `predictor/absences.py` |
@@ -115,6 +116,23 @@ The tests cover 298 match days from August 2025 to 21 December 2026. The recipes
 - **Changing the recipes** only affects days that haven't been fixed yet.
 
 Fair odds are 1 divided by the chance. Bookmakers usually pay less than that, so betting on these is likely to lose money over time.
+
+### Single predictions
+
+Below the combinations, the Tips page has six lists with one prediction for every match of the day: the winner, over or under 1.5 goals, over or under 2.5 goals, both teams to score, a draw and the correct score. Each one is the likelier side of the forecast, or the likeliest score. The draw list shows the chance of a draw in every match.
+
+| Prediction | Right in tests | Expected |
+|---|---|---|
+| Winner | 1,493 of 2,792 (53%) | 52% |
+| 1.5 goals | 2,192 (79%) | 77% |
+| 2.5 goals | 1,636 (59%) | 58% |
+| Both teams to score | 1,591 (57%) | 56% |
+| Draw | 671 (24%) | 24% |
+| Correct score | 326 (12%) | 12% |
+
+The tests cover every match from August 2025 to 21 December 2026 in the six competitions. The site works these figures out again on every run.
+
+These lists are not written to a file of their own. They come from `data/ledger.csv`, where forecasts can move until kick-off and never after it, and no match is left out, so nothing can be picked with hindsight. A match whose forecast was made late is not shown on a recorded day.
 
 ## Team news and players
 

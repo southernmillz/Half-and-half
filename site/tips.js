@@ -18,14 +18,29 @@ const PICKS = {
   home_scores: p => `${p.home} to score`, away_scores: p => `${p.away} to score`,
 };
 const KNITTED = { over_1: 'Over', over_2: 'Over', under_2: 'Under', under_3: 'Under', both_score: 'Both', not_both: 'Not' };
+/* One prediction of each kind for every match. `id` is also the address, such as #tips-draws. */
+const SINGLES = {
+  win: { id: 'tips-wins', link: 'Wins', title: 'win', about: 'The likelier winner of each match. The rest of the chance is a draw or the other side.' },
+  over_1: { id: 'tips-1-5-goals', link: '1.5 goals', title: '1.5', about: 'Over means two or more goals in the match, under means one or none.' },
+  over_2: { id: 'tips-2-5-goals', link: '2.5 goals', title: '2.5', about: 'Over means three or more goals in the match, under means two or fewer.' },
+  both_score: { id: 'tips-both-score', link: 'Both teams to score', title: 'both teams to score', about: 'Yes means each side gets at least one goal.' },
+  draw: { id: 'tips-draws', link: 'Draws', title: 'draw', about: 'How likely each match is to end level. It’s rarely the likeliest result, so expect most of these to be wrong.' },
+  score: { id: 'tips-correct-score', link: 'Correct score', title: 'correct score', about: 'The likeliest score of each match. There are so many possible scores that most of these will be wrong.' },
+};
+const SINGLE_PICKS = {
+  home: m => shortName(m.home), away: m => shortName(m.away), draw: () => 'Draw',
+  over_1: () => 'Over 1.5', under_1: () => 'Under 1.5', over_2: () => 'Over 2.5', under_2: () => 'Under 2.5',
+  both_score: () => 'Yes', not_both: () => 'No',
+};
 const TICK = 'M5 12.5l4.6 4.6L19 7.5', CROSS = 'M6.5 6.5l11 11M17.5 6.5l-11 11';
 const DYED = { base: '#0a5a31', stripe: '#ffc93c', ink: '#ffffff' };
-const FIRST_DAYS = 8;
+const FIRST_DAYS = 8, FIRST_MATCHES = 5;
 
 let tips = null, tipScarves = [];
 
 const allDays = () => [...tips.practice].reverse().concat([...tips.recorded].reverse()); // oldest first
 const isPractice = one => !one.made;
+const shortName = club => tips.clubs[club].short || club;
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 /* A chance in everyday words, like "2 in 3". */
@@ -40,8 +55,9 @@ function inWords(p) {
 
 function openTips(arriving) {
   if (tips) {
-    showDay(dayFromAddress() || tips.shown || startDay());
-    if (arriving) scrollTo(0, 0);
+    const wanted = dayFromAddress() || tips.shown || startDay();
+    if (wanted !== tips.shown) showDay(wanted);
+    goToPlace(arriving);
     return;
   }
   fetch('data/tips.json', { cache: 'no-cache' })
@@ -62,7 +78,7 @@ function openTips(arriving) {
       drawCalendars();
       drawTipsRecord();
       showDay(dayFromAddress() || startDay());
-      if (arriving) scrollTo(0, 0);
+      goToPlace(arriving);
       let last = 0;
       new ResizeObserver(([entry]) => {
         const width = Math.round(entry.contentRect.width);
@@ -73,6 +89,13 @@ function openTips(arriving) {
       console.error(problem);
       $('combinations').replaceChildren(make('p', { className: 'wait', textContent: 'The combinations didn’t load. Check your connection and reload the page.' }));
     });
+}
+
+/* An address like #tips-draws leads to that list, any other one to the top of the page. */
+function goToPlace(arriving) {
+  const list = Object.values(SINGLES).find(kind => '#' + kind.id === location.hash);
+  if (list && $(list.id)) $(list.id).scrollIntoView();
+  else if (arriving) scrollTo(0, 0);
 }
 
 const dayFromAddress = () => {
@@ -103,10 +126,12 @@ function showDay(iso) {
   const one = allDays().find(d => d.day === iso);
   $('day').closest('.week').hidden = !one;
   if (!one) {
+    drawSingles(null);
     $('combinations').replaceChildren(make('p', { className: 'wait', textContent: `The first combinations appear ${tips.days_ahead} days before the next match day.` }));
     return;
   }
   tips.shown = iso;
+  drawSingles(one);
   $('day').value = iso;
   const at = allDays().indexOf(one);
   $('day-before').disabled = at === 0;
@@ -170,6 +195,57 @@ function drawPick(p, several) {
   return make('li', { className: p.status }, mark,
     make('p', {}, make('b', {}, make('span', { className: 'unseen', textContent: said }), PICKS[p.pick](p)), make('span', { textContent: match })),
     make('em', { textContent: percent(p.chance) }));
+}
+
+/* ------------------------------------------------------------- single predictions */
+
+function drawSingles(one) {
+  const matches = one?.matches || [];
+  $('singles').hidden = $('singles-links').hidden = !matches.length;
+  if (!matches.length) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const whose = one.day === today ? 'Today’s' : when(one.day, { weekday: 'long' }) + '’s';
+  $('singles-links').replaceChildren(...Object.values(SINGLES).map(({ id, link }) => make('a', { href: '#' + id, textContent: link })));
+  $('singles-lists').replaceChildren(...Object.keys(SINGLES).map(kind => drawSingle(kind, matches, whose, isPractice(one))));
+}
+
+function drawSingle(kind, matches, whose, practice) {
+  const { id, title, about } = SINGLES[kind], of = m => m.singles[kind];
+  const sorted = [...matches].sort((a, b) => of(b)[1] - of(a)[1] || a.kickoff.localeCompare(b.kickoff) || a.home.localeCompare(b.home));
+  const right = matches.filter(m => of(m)[2] === 'right').length, settled = right + matches.filter(m => of(m)[2] === 'wrong').length;
+  const list = make('ul', { className: 'picks' }, ...sorted.slice(0, FIRST_MATCHES).map(m => drawSinglePick(m, of(m))));
+  const box = make('article', { className: 'tip single', id },
+    make('header', {}, make('div', {}, make('h3', { textContent: `${whose} ${title} predictions` }), make('p', { textContent: about }))),
+    ...(settled ? [make('p', { className: 'verdict', textContent: `${right} of ${settled} right${settled < matches.length ? ' so far' : ''}${practice ? ' on this practice day' : ''}` })] : []),
+    list);
+  if (sorted.length > FIRST_MATCHES) {
+    const all = make('button', { type: 'button', textContent: `Show all ${sorted.length} matches` });
+    all.addEventListener('click', () => {
+      list.append(...sorted.slice(FIRST_MATCHES).map(m => drawSinglePick(m, of(m))));
+      list.children[FIRST_MATCHES].tabIndex = -1;
+      list.children[FIRST_MATCHES].focus();
+      all.parentElement.remove();
+    });
+    box.append(make('div', { className: 'switch' }, all));
+  }
+  const { singles_tested: { [kind]: tested }, singles_record: { [kind]: record } } = tips;
+  const words = [];
+  if (tested.settled) words.push(`In tests on ${tested.settled.toLocaleString('en-GB')} matches, ${percent(tested.right / tested.settled)} were right. We expected ${percent(tested.expected)}.`);
+  if (record.settled) words.push(`Since ${shortDay(tips.recorded.at(-1).day)}, ${record.right} of ${record.settled} were right.`);
+  if (words.length) box.append(make('p', { className: 'quiet', textContent: words.join(' ') }));
+  return box;
+}
+
+function drawSinglePick(m, [pick, chance, status]) {
+  const mark = make('span', { className: 'mark' });
+  if (status === 'right') mark.append(icon(TICK));
+  if (status === 'wrong') mark.append(icon(CROSS));
+  const said = { right: 'Right. ', wrong: 'Wrong. ', waiting: '', void: 'Didn’t count. ' }[status];
+  const name = m.score ? `${m.home} ${scoreline(m.score)} ${m.away}` : `${m.home} v ${m.away}`;
+  const about = (m.score ? '' : (status === 'void' ? 'Moved or called off' : kickoff(m)) + ', ') + tips.leagues[m.league];
+  return make('li', { className: status }, mark,
+    make('p', {}, make('b', {}, make('span', { className: 'unseen', textContent: said }), name), make('span', { textContent: about })),
+    make('p', { className: 'call' }, make('b', { textContent: SINGLE_PICKS[pick] ? SINGLE_PICKS[pick](m) : scoreline(pick.split('-')) }), make('em', { textContent: percent(chance) })));
 }
 
 /* ------------------------------------------------------------- the scarves */
