@@ -119,24 +119,23 @@ Fair odds are 1 divided by the chance. Bookmakers usually pay less than that, so
 
 ### The featured three
 
-At the top of the Tips page are three featured combinations for each match day, as tables. Every row has the main forecast for a match (the likelier winner, over or under 2.5 goals, or both teams to score) and a safer tip that is right whenever that forecast is. Only the safer tip counts.
+At the top of the Tips page are three featured combinations for each match day, as tables. Each one is a mix:
 
-| Main forecast | Safer tip |
-|---|---|
-| A club to win | That club to win or draw |
-| Over 2.5 goals | Over 1.5 goals |
-| Under 2.5 goals | Under 3.5 goals |
-| Both teams to score | The likelier of the two to score |
+- **Different picks.** They take turns between a winner, over 1.5 or under 3.5 goals, a bolder pick on goals (over or under 2.5, both teams to score or not), win or draw, and a team to score. From each match comes the likeliest pick of that kind.
+- **Different competitions.** The next pick comes from the competition with the fewest picks so far, so every competition playing that day is normally in each combination. On some days only one of them plays, such as between Christmas and New Year.
+- **More matches on bigger days.** Up to five matches: all of them. From 6 to 11: five. After that it is half the day's matches, up to ten.
 
-They have two picks each, three when the day has 9 to 11 matches and four when it has 12 or more. The first is the safest. On a day with six or more matches, no match is in two of them. A day with a single match has none. They often share picks with the other combinations, but are never the same as one of them when they are made.
+A match can be in more than one of the three, but never with the same pick. A day with a single match has none.
 
 | Combination | Won in tests | Expected |
 |---|---|---|
-| Featured 1 | 166 of 274 (61%) | 61% |
-| Featured 2 | 144 of 274 (53%) | 56% |
-| Featured 3 | 142 of 274 (52%) | 51% |
+| Featured 1 | 65 of 274 (24%) | 23% |
+| Featured 2 | 50 of 274 (18%) | 18% |
+| Featured 3 | 41 of 274 (15%) | 14% |
 
-The tests cover the same period as above, on the 274 days with at least two matches. They are fixed and marked by the same rules as the others, but stored in `data/featured.csv` and counted in a record of their own.
+The tests cover the same period as above, on the 274 days with at least two matches. Every match added makes a combination less likely to win. The page shows the chance of each one: with five matches it was 23% on average this season, and with ten it was 5%.
+
+They are fixed and marked by the same rules as the others, but stored in `data/featured.csv` and counted in a record of their own.
 
 ### Single predictions
 

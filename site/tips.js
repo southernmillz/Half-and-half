@@ -18,11 +18,11 @@ const PICKS = {
   home_scores: p => `${p.home} to score`, away_scores: p => `${p.away} to score`,
 };
 const KNITTED = { over_1: 'Over', over_2: 'Over', under_2: 'Under', under_3: 'Under', both_score: 'Both', not_both: 'Not' };
-/* The three featured combinations: a main forecast for each match, and a safer tip that decides. */
+/* The three featured combinations: every kind of pick, from as many competitions as the day has. */
 const FEATURED = {
-  featured_1: { name: 'Featured 1', about: 'The safest of the three' },
-  featured_2: { name: 'Featured 2', about: 'The next safest' },
-  featured_3: { name: 'Featured 3', about: 'The boldest of the three' },
+  featured_1: { name: 'Featured 1', about: 'the likeliest of the three' },
+  featured_2: { name: 'Featured 2', about: 'the next likeliest' },
+  featured_3: { name: 'Featured 3', about: 'the boldest of the three' },
 };
 const STATES = { right: 'Right', wrong: 'Wrong', waiting: 'Waiting', void: 'Didn’t count' };
 /* One prediction of each kind for every match. `id` is also the address, such as #tips-draws. */
@@ -212,9 +212,9 @@ function drawFeatured(one) {
   $('featured').hidden = $('more').hidden = !one;
   if (!one) return;
   const some = one.featured, made = one.featured_made, since = tips.featured_since;
-  const matches = some.flatMap(c => c.picks.map(p => [p.league, p.home, p.away].join())), shared = new Set(matches).size < matches.length;
+  const playing = [...new Set(one.matches.map(m => m.league))];
   $('featured-about').textContent = some.length
-    ? `Each match has our main forecast and a safer tip. Only the safer tip counts. ${shared ? 'With so few matches on this day, some are in more than one combination.' : 'No match is in more than one of them.'}${made ? ` Fixed on ${shortDay(made)} at ${clock(made)}.` : ''}`
+    ? `Each one mixes winners, win or draw, goals and teams to score, and every pick has to be right. A match can be in more than one, but never with the same pick.${playing.length === 1 ? ' The other competitions have no matches on this day.' : ''}${made ? ` Fixed on ${shortDay(made)} at ${clock(made)}.` : ''}`
     : one.matches.length < 2 ? 'There are none on this day, because they need at least two matches.'
     : since && one.day < since ? `There are none on this day. The first were fixed for ${day(since)}, and they are never added late.`
     : 'There are none on this day, because they are never added after the first kick-off.';
@@ -227,7 +227,7 @@ function drawFeatured(one) {
 }
 
 function drawFeaturedOne(combination) {
-  const { kind, chance, status, picks } = combination;
+  const { kind, chance, status, picks } = combination, leagues = new Set(picks.map(p => p.league)).size;
   /* On a phone the rows are laid out as blocks, and the roles keep them a table for screen readers. */
   const cell = (tag, role, className, ...children) => {
     const one = make(tag, { className }, ...children);
@@ -235,17 +235,15 @@ function drawFeaturedOne(combination) {
     return one;
   };
   const row = (className, ...cells) => cell('tr', 'row', className, ...cells);
-  const call = (pick, p, chance) => [make('b', { textContent: PICKS[pick](p) }), ' ', make('em', { textContent: percent(chance) })];
-  const label = text => { const one = make('span', { className: 'label', textContent: text }); one.setAttribute('aria-hidden', 'true'); return one; };
-  const head = cell('thead', 'rowgroup', '', row('', ...['Match', 'Main forecast', 'Safer tip', 'Score', 'Result'].map(text => cell('th', 'columnheader', '', text))));
+  const head = cell('thead', 'rowgroup', '', row('', ...['Match', 'Tip', 'Chance', 'Score', 'Result'].map(text => cell('th', 'columnheader', '', text))));
   const body = cell('tbody', 'rowgroup', '', ...picks.map(p => {
     const mark = make('span', { className: 'mark' });
     if (p.status === 'right') mark.append(icon(TICK));
     if (p.status === 'wrong') mark.append(icon(CROSS));
     return row(p.status,
       cell('th', 'rowheader', 'match-name', make('b', { textContent: `${p.home} v ${p.away}` }), make('span', { textContent: `${p.status === 'void' ? 'Moved or called off' : kickoff(p)}, ${tips.leagues[p.league]}` })),
-      cell('td', 'cell', 'main', label('Main forecast'), ...call(p.main, p, p.main_chance)),
-      cell('td', 'cell', 'safer', label('Safer tip'), ...call(p.pick, p, p.chance)),
+      cell('td', 'cell', 'call', make('b', { textContent: PICKS[p.pick](p) })),
+      cell('td', 'cell', 'chance', percent(p.chance)),
       cell('td', 'cell', 'score', p.score ? scoreline(p.score) : '–'),
       cell('td', 'cell', 'outcome', mark, make('span', { textContent: STATES[p.status] })));
   }));
@@ -254,7 +252,7 @@ function drawFeaturedOne(combination) {
   table.setAttribute('aria-label', FEATURED[kind].name);
   return make('article', { className: `tip featured ${status}` },
     make('header', {},
-      make('div', {}, make('h3', { textContent: FEATURED[kind].name }), make('p', { textContent: FEATURED[kind].about })),
+      make('div', {}, make('h3', { textContent: FEATURED[kind].name }), make('p', { textContent: `${leagues > 1 ? `${picks.length} matches from ${leagues} competitions` : `${picks.length} ${tips.leagues[picks[0].league]} matches`}, ${FEATURED[kind].about}` })),
       make('strong', { textContent: percent(chance) })),
     drawVerdict(combination), table);
 }

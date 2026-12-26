@@ -69,7 +69,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 
 - A match day for the tips is a date in England. Combinations are fixed at the first run within three days of the first kick-off, never after it.
 - Combinations keep the figures from when they were fixed. The single predictions below them follow the ledger until kick-off, so the two can differ a little for the same match.
-- The featured three are stored in `data/featured.csv` with a record of their own, because they started later than the other combinations. In each pick, `main` is only shown and `pick` (the safer tip) is what gets marked.
+- The featured three are stored in `data/featured.csv` with a record of their own, because they started later than the other combinations. The owner wants them mixed, both in kinds of picks and in competitions, with five to ten matches when the day has enough.
 - Two clubs can meet twice at the same ground in the Champions League, so `data.key` tells the league phase and the knockout rounds apart.
 - At the start of a season some clubs have no matches or players yet, and some files don't exist. A change has to work then too.
 - The last five results are worked out in `app.js` from the competition's own matches this season, up to the match they are shown with. Cups can't count, because `data/cups` has no scores.

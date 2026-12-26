@@ -8,8 +8,8 @@ day has been written there it is never changed, so nothing can be tidied up
 after the results. Whether each one won is worked out from the scores.
 
 The three featured combinations are made and marked the same way, but are stored in a
-file of their own, data/featured.csv. Each of their picks pairs the main forecast for a
-match with a safer tip that follows from it, and the safer tip is what counts.
+file of their own, data/featured.csv. Each mixes every kind of pick and as many
+competitions as the day has.
 
 The singles are simpler: one prediction of each kind for every match of the day,
 straight from the forecasts. They need no file of their own, because the forecasts
@@ -19,9 +19,9 @@ in data/ledger.csv freeze at kick-off, and because no match is ever left out.
 import csv
 import json
 import math
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import timedelta
-from itertools import combinations, product
+from itertools import product
 from zoneinfo import ZoneInfo
 
 import numpy as np
@@ -33,7 +33,6 @@ COMBINATIONS = data.ROOT / "data" / "combinations.csv"
 FEATURED = data.ROOT / "data" / "featured.csv"
 SITE_TIPS = data.ROOT / "site" / "data" / "tips.json"
 COLUMNS = ["day", "kind", "chance", "made_at", "league", "home", "away", "kickoff", "pick", "pick_chance"]
-FEATURED_COLUMNS = COLUMNS + ["main", "main_chance"]
 
 UK = ZoneInfo("Europe/London")  # a match day is a date in England
 DAYS_AHEAD = 3                  # how early a match day's combinations are fixed
@@ -74,6 +73,10 @@ TOO_EASY = 0.85    # a cautious pick likelier than this says next to nothing
 LONG_SHOT = 0.08   # a long shot takes more favourites until its chance is this low...
 MOST_PICKS = 7     # ...or it has this many
 FEATURED_KINDS = ("featured_1", "featured_2", "featured_3")
+FEWEST_FEATURED, MOST_FEATURED = 5, 10  # picks in each, if the day has enough matches
+# The kinds of pick in a featured combination, in turn. From each match comes the likelier of the names.
+MIX = [WINNERS, ("over_1", "under_3"), ("over_2", "under_2", "both_score", "not_both"), DOUBLE_CHANCE, ("home_scores", "away_scores")]
+BOLD = (0, 2)  # the kinds in it that are often not much more likely than not
 NO_LONG_SHOT = 0.2 # on a quiet day even that can be too likely, and then there is none
 
 
@@ -166,60 +169,54 @@ def _sensible(chosen):
 
 
 def make_featured(forecasts):
-    """The three featured combinations for one match day, the safest first.
+    """The three featured combinations for one match day, the likeliest first.
 
-    Each has two to four picks from different matches and of different kinds. No match is
-    in two of them on a day with six or more, so one surprise can't spoil them all. None is
-    the same as one of the other combinations. A day with a single match has none.
+    Each is a mix: different matches, every kind of pick in MIX in turn, and as many of the
+    day's competitions as possible. A day with up to five matches has them all in each. Then
+    it is half the matches, from five up to ten. No pick is in two of them. A day with a
+    single match has none.
     """
     forecasts = sorted(forecasts, key=lambda f: (f["kickoff"], f["home"]))
-    n, pairs = len(forecasts), []
-    for i, f in enumerate(forecasts):
-        chance = {name: float(f["grid"][scores].sum()) for name, (_, scores) in PICKS.items()}
-        pairs += [(i, tip, chance[tip], main, chance[main]) for main, tip in _safer(chance)]
+    n = len(forecasts)
     if n < 2:
         return []
-    size = min(4, max(2, n // 3))
-    made, matches, picks = [], set(), set()
-    place = {(f["league"], f["home"], f["away"], f["kickoff"]): i for i, f in enumerate(forecasts)}
-    taken = [{(place[p["league"], p["home"], p["away"], p["kickoff"]], p["pick"]) for p in one["picks"]} for one in make_day(forecasts)]
-    for kind in FEATURED_KINDS:
-        # The first way that works. Matches not used yet come before everything else.
-        for some in ([o for o in pairs if o[0] not in matches], [o for o in pairs if (o[0], o[1]) not in picks], pairs):
-            sensible = [o for o in some if o[2] <= TOO_EASY]
-            chosen = (_varied(sensible, size, taken) or _varied(some, size, taken)
-                      or _varied(sensible, size, taken, alike=size) or _varied(some, size, taken, alike=size))
-            if chosen:
-                break
-        if not chosen:
-            break
-        taken.append({(o[0], o[1]) for o in chosen})
-        matches.update(o[0] for o in chosen)
-        picks.update((o[0], o[1]) for o in chosen)
-        made.append({"kind": kind, "chance": math.prod(o[2] for o in chosen), "picks": [
-            dict({k: forecasts[i][k] for k in ("league", "home", "away", "kickoff")}, pick=tip, chance=p, main=main, main_chance=q)
-            for i, tip, p, main, q in sorted(chosen)]})
+    size = min(n, max(FEWEST_FEATURED, min(MOST_FEATURED, n // 2)))
+    often = math.ceil(len(FEATURED_KINDS) * size / n)  # how many of the three a match can be in
+    options = []  # (match, pick, chance, its place in MIX)
+    for i, f in enumerate(forecasts):
+        chance = {name: float(f["grid"][scores].sum()) for name, (_, scores) in PICKS.items()}
+        options += [(i, name, chance[name], k) for k, names in enumerate(MIX) for name in [max(names, key=chance.get)]]
+    place = {(f["league"], f["home"], f["away"]): i for i, f in enumerate(forecasts)}
+    others = [{(place[p["league"], p["home"], p["away"]], p["pick"]) for p in one["picks"]} for one in make_day(forecasts)]
+    made, used = [], set()
+    for _ in FEATURED_KINDS:
+        chosen = _mixed(forecasts, [o for o in options if (o[0], o[1]) not in used], size, others,
+                        busy={i for i in range(n) if sum(i == j for j, _ in used) >= often})
+        used.update((o[0], o[1]) for o in chosen)
+        made.append({"chance": math.prod(o[2] for o in chosen), "picks": [
+            dict({k: forecasts[i][k] for k in ("league", "home", "away", "kickoff")}, pick=name, chance=p)
+            for i, name, p, _ in sorted(chosen)]})
     return _safest_first(made)
 
 
-def _safer(chance):
-    """The main forecasts for a match, each with the safer tip that must be right whenever it is."""
-    yield ("home", "home_or_draw") if chance["home"] >= chance["away"] else ("away", "away_or_draw")
-    yield ("over_2", "over_1") if chance["over_2"] >= chance["under_2"] else ("under_2", "under_3")
-    if chance["both_score"] > 0.5:
-        yield "both_score", max(("home_scores", "away_scores"), key=chance.get)
-
-
-def _varied(pairs, size, taken, alike=None):
-    """The likeliest choice of `size` picks from different matches, with no more than `alike` of a kind."""
-    alike, groups = alike or math.ceil(size / 3), defaultdict(list)
-    for o in sorted(pairs, key=lambda o: -o[2]):
-        groups[PICKS[o[1]][0]].append(o)
-    # The best few of each kind are enough, since every pick needs a different match.
-    few = [o for some in groups.values() for o in some[:6]]
-    choices = [c for c in combinations(few, size) if len({o[0] for o in c}) == size and {(o[0], o[1]) for o in c} not in taken
-               and max(sum(PICKS[o[1]][0] == PICKS[p[1]][0] for p in c) for o in c) <= alike]
-    return max(choices, key=lambda c: math.prod(o[2] for o in c), default=None)
+def _mixed(forecasts, options, size, others, busy):
+    """`size` picks from different matches: each kind in turn, each from the competition with the fewest so far."""
+    chosen, league = [], lambda o: forecasts[o[0]]["league"]
+    # The boldest kinds choose first, because their chances differ most between matches.
+    for k in sorted((i % len(MIX) for i in range(size)), key=lambda k: k not in BOLD):
+        matches, picks = {o[0] for o in chosen}, {(o[0], o[1]) for o in chosen}
+        free = [o for o in options if o[0] not in matches]
+        if len(chosen) == size - 1:
+            free = [o for o in free if picks | {(o[0], o[1])} not in others]
+        # The first of these that leaves anything. The later ones are for days with few matches.
+        so_far = Counter(league(o) for o in chosen)
+        rested = [o for o in free if o[0] not in busy or league(o) not in so_far]
+        for some in ([o for o in rested if o[3] == k and (k in BOLD or o[2] <= TOO_EASY)], [o for o in rested if o[3] == k],
+                     [o for o in free if o[3] == k], free):
+            if some:
+                break
+        chosen.append(min(some, key=lambda o: (so_far[league(o)], -o[2])))
+    return chosen
 
 
 def _safest_first(made):
@@ -252,20 +249,18 @@ def load(path=None):
             for row in csv.DictReader(f):
                 one = days[row["day"]].setdefault(row["kind"], {
                     "kind": row["kind"], "chance": float(row["chance"]), "made_at": data.parse_time(row["made_at"]), "picks": []})
-                main = {"main": row["main"], "main_chance": float(row["main_chance"])} if "main" in row else {}
                 one["picks"].append({"league": row["league"], "home": row["home"], "away": row["away"],
                                      "kickoff": data.parse_time(row["kickoff"]), "pick": row["pick"],
-                                     "chance": float(row["pick_chance"]), **main})
+                                     "chance": float(row["pick_chance"])})
     return {day: list(kinds.values()) for day, kinds in days.items()}
 
 
 def save(days, path=None):
     stamp = "%Y-%m-%dT%H:%MZ"
-    data.write_rows(path or COMBINATIONS, FEATURED_COLUMNS if path == FEATURED else COLUMNS, [
+    data.write_rows(path or COMBINATIONS, COLUMNS, [
         {"day": day, "kind": one["kind"], "chance": round(one["chance"], 4), "made_at": one["made_at"].strftime(stamp),
          "league": p["league"], "home": p["home"], "away": p["away"], "kickoff": p["kickoff"].strftime(stamp),
-         "pick": p["pick"], "pick_chance": round(p["chance"], 4),
-         **({"main": p["main"], "main_chance": round(p["main_chance"], 4)} if "main" in p else {})}
+         "pick": p["pick"], "pick_chance": round(p["chance"], 4)}
         for day in sorted(days) for one in days[day] for p in one["picks"]])
 
 
@@ -440,8 +435,7 @@ def _day(day, kinds, alone, featured):
     def written(one):
         return {"kind": one["kind"], "chance": round(one["chance"], 4), "status": one["status"], "picks": [
             {"league": p["league"], "home": p["home"], "away": p["away"], "kickoff": p["kickoff"].strftime(stamp),
-             "pick": p["pick"], "chance": round(p["chance"], 3), "status": p["status"], "score": p["score"],
-             **({"main": p["main"], "main_chance": round(p["main_chance"], 3)} if "main" in p else {})}
+             "pick": p["pick"], "chance": round(p["chance"], 3), "status": p["status"], "score": p["score"]}
             for p in one["picks"]]}
 
     return {"day": day, "made": made(kinds), "combinations": [written(one) for one in kinds],

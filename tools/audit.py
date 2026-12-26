@@ -122,26 +122,26 @@ def check_forecasts(pages, matches, forecasts):
 
 # ---------------------------------------------------------------- tips
 
-SAFER = {"home": ["home_or_draw"], "away": ["away_or_draw"], "over_2": ["over_1"], "under_2": ["under_3"],
-         "both_score": ["home_scores", "away_scores"]}  # the tips that are right whenever a main forecast is
+KINDS_OF_PICK = {"home": 0, "away": 0, "over_1": 1, "under_3": 1, "over_2": 2, "under_2": 2, "both_score": 2, "not_both": 2,
+                 "home_or_draw": 3, "away_or_draw": 3, "home_scores": 4, "away_scores": 4}
 
 
-def check_featured(tips, forecasts):
-    """The three featured combinations: three a day, different matches, and a safer tip that follows from the forecast."""
+def check_featured(tips):
+    """The three featured combinations: three a day, different matches, mixed picks and more than one competition."""
     for part in ("recorded", "practice"):
         for day in tips[part]:
+            n, playing = len(day["matches"]), {m["league"] for m in day["matches"]}
             if part == "practice":
-                need(len(day["featured"]) == (3 if len(day["matches"]) > 1 else 0), "three featured combinations a day", day["day"])
-            used = Counter(match_key(p["league"], p) for one in day["featured"] for p in one["picks"])
-            need(len(day["matches"]) < 6 or max(used.values(), default=1) == 1, "no match is in two featured combinations", day["day"])
-            need(len({str(one["picks"]) for one in day["featured"]}) == len(day["featured"]), "featured combinations differ", day["day"])
+                need(len(day["featured"]) == (3 if n > 1 else 0), "three featured combinations a day", day["day"])
+                size = n if n < 5 else min(10, max(5, n // 2))
+                need(all(len(one["picks"]) == size for one in day["featured"]), "featured combinations grow with the day", day["day"], n)
+            every = [(match_key(p["league"], p), p["pick"]) for one in day["featured"] for p in one["picks"]]
+            need(len(every) == len(set(every)), "no pick is in two featured combinations", day["day"])
             for one in day["featured"]:
-                need(len({match_key(p["league"], p) for p in one["picks"]}) == len(one["picks"]) >= 2, "featured picks are from different matches", day["day"])
-                for p in one["picks"]:
-                    need(p["pick"] in SAFER[p["main"]] and p["chance"] >= p["main_chance"], "featured tips follow from the forecast", day["day"], p["home"])
-                    if part == "practice":
-                        said = chance_of(score_grid(forecasts[match_key(p["league"], p)]), PICKS[p["main"]])
-                        need(abs(said - p["main_chance"]) < 0.002, "chances of main forecasts", day["day"], p["home"])
+                picks = one["picks"]
+                need(len({match_key(p["league"], p) for p in picks}) == len(picks) >= 2, "featured picks are from different matches", day["day"])
+                need(len({KINDS_OF_PICK[p["pick"]] for p in picks}) >= min(4, len(picks)) - (len(picks) < 5), "featured picks are mixed", day["day"], one["kind"])
+                need(part == "recorded" or len(playing) == 1 or len({p["league"] for p in picks}) > 1, "featured picks are from several competitions", day["day"], one["kind"])
 
 
 def check_tips(tips, matches, forecasts, listed="combinations"):
@@ -334,7 +334,7 @@ def main():
     check_forecasts(pages, matches, forecasts)
     check_tips(page("tips.json"), matches, forecasts)
     check_tips(page("tips.json"), matches, forecasts, "featured")
-    check_featured(page("tips.json"), forecasts)
+    check_featured(page("tips.json"))
     check_singles(page("tips.json"), matches, forecasts)
     if "--offline" not in sys.argv:
         check_team_news(pages)

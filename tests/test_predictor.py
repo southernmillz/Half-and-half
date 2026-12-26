@@ -702,23 +702,25 @@ class TipsTests(unittest.TestCase):
 
     def test_featured(self):
         some = [(2.4, 0.7), (1.2, 1.9), (1.4, 1.3), (1.0, 1.0), (1.8, 1.1), (0.9, 2.2)]
-        for n, size in ((0, 0), (1, 0), (2, 2), (3, 2), (5, 2), (6, 2), (9, 3), (12, 4), (24, 4)):
-            made = tips.make_featured(self.day(*(some * 4)[:n]))
+        for n, size in ((0, 0), (1, 0), (2, 2), (3, 3), (5, 5), (6, 5), (11, 5), (12, 6), (17, 8), (20, 10), (30, 10)):
+            day = self.day(*(some * 5)[:n])
+            for i, f in enumerate(day):  # one competition has a single match
+                f["league"] = "serie-a" if i == 1 else ("la-liga", "ligue-1", "bundesliga")[i % 3]
+            made, playing = tips.make_featured(day), {f["league"] for f in day}
             self.assertEqual([len(c["picks"]) for c in made], [size] * 3 if size else [], n)
             self.assertEqual([c["kind"] for c in made], list(tips.FEATURED_KINDS) if size else [])
             self.assertEqual([c["chance"] for c in made], sorted((c["chance"] for c in made), reverse=True))
-            homes = [p["home"] for c in made for p in c["picks"]]
-            sets = [{(p["home"], p["pick"]) for p in c["picks"]} for c in made + tips.make_day(self.day(*(some * 4)[:n]))]
-            self.assertTrue(all(one not in sets[:i] + sets[3:] for i, one in enumerate(sets[:len(made)])))
-            if n >= 6:  # one surprise can't spoil two of them
-                self.assertEqual(len(homes), len(set(homes)))
+            every = [(p["home"], p["pick"]) for c in made for p in c["picks"]]
+            self.assertEqual(len(every), len(set(every)))
+            others = [{(p["home"], p["pick"]) for p in c["picks"]} for c in tips.make_day(day)]
             for c in made:
+                self.assertNotIn({(p["home"], p["pick"]) for p in c["picks"]}, others)
                 self.assertEqual(len({p["home"] for p in c["picks"]}), size)
+                self.assertEqual({p["league"] for p in c["picks"]}, playing, (n, c["kind"]))
                 self.assertAlmostEqual(c["chance"], np.prod([p["chance"] for p in c["picks"]]))
-                for p in c["picks"]:  # the safer tip is right whenever the main forecast is
-                    main, safer = tips.PICKS[p["main"]][1], tips.PICKS[p["pick"]][1]
-                    self.assertTrue((safer | ~main).all())
-                    self.assertGreater(p["chance"], p["main_chance"])
+                kinds = [next(k for k, names in enumerate(tips.MIX) if p["pick"] in names) for p in c["picks"]]
+                self.assertGreaterEqual(len(set(kinds)), min(4, size))
+                self.assertLessEqual(max(kinds.count(k) for k in kinds), 2)
 
     def test_singles(self):
         grid = self.day((1.0, 1.6))[0]["grid"]
