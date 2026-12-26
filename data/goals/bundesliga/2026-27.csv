@@ -1,0 +1,127 @@
+kickoff,home,away,half_home,half_away,home_minutes,away_minutes
+2026-08-28T18:30Z,Bayern Munich,Stuttgart,1,0,21 55 57 82 92,52
+2026-08-29T13:30Z,Elversberg,Leverkusen,2,0,8 9 46,77 91
+2026-08-29T13:30Z,Köln,Hoffenheim,0,1,51 72 82,27 67
+2026-08-29T13:30Z,Leipzig,Mönchengladbach,1,0,26 49 66,
+2026-08-29T13:30Z,Mainz,Paderborn,0,0,,
+2026-08-29T13:30Z,Union Berlin,Frankfurt,1,2,3 79 92,10 11 67
+2026-08-29T16:30Z,Dortmund,Hamburg,2,0,9 46,
+2026-08-30T13:30Z,Freiburg,Werder Bremen,2,0,29 45 48 55,76
+2026-08-30T15:30Z,Augsburg,Schalke,1,0,18 79 92,
+2026-09-04T18:30Z,Stuttgart,Köln,1,0,39 60 76 91,81
+2026-09-05T13:30Z,Hoffenheim,Dortmund,1,0,45 54,61 66 87
+2026-09-05T13:30Z,Leverkusen,Union Berlin,2,0,1 28 48 66,
+2026-09-05T13:30Z,Mönchengladbach,Elversberg,2,1,12 44 56,29 66 80 92
+2026-09-05T13:30Z,Paderborn,Freiburg,0,1,,26
+2026-09-05T13:30Z,Werder Bremen,Leipzig,1,0,4 68 80,95
+2026-09-05T16:30Z,Schalke,Bayern Munich,0,0,,
+2026-09-06T13:30Z,Hamburg,Mainz,0,2,,20 41 48 83 92
+2026-09-06T15:30Z,Frankfurt,Augsburg,1,0,6,46 47 65 89
+2026-09-11T18:30Z,Union Berlin,Schalke,0,1,96,25 46 103
+2026-09-12T13:30Z,Augsburg,Leverkusen,0,1,50 55,18 89
+2026-09-12T13:30Z,Dortmund,Paderborn,1,0,5 80 89,
+2026-09-12T13:30Z,Freiburg,Mönchengladbach,2,0,23 29 77 79 86,
+2026-09-12T13:30Z,Hoffenheim,Stuttgart,1,0,13 67,48
+2026-09-12T13:30Z,Mainz,Frankfurt,0,2,89,9 46 60
+2026-09-12T16:30Z,Köln,Werder Bremen,1,0,11,70
+2026-09-13T13:30Z,Leipzig,Hamburg,2,0,17 28 72 74 77,
+2026-09-13T15:30Z,Elversberg,Bayern Munich,0,1,61,26 72
+2026-09-18T18:30Z,Bayern Munich,Union Berlin,3,0,18 39 43 54 70 73 76,
+2026-09-19T13:30Z,Frankfurt,Freiburg,2,1,10 36,34 48
+2026-09-19T13:30Z,Hamburg,Köln,1,0,44 49,90
+2026-09-19T13:30Z,Mönchengladbach,Mainz,1,2,11 59 95,18 46 78 89
+2026-09-19T13:30Z,Werder Bremen,Augsburg,0,1,66 86 93,18 58
+2026-09-19T16:30Z,Stuttgart,Dortmund,0,0,,70
+2026-09-20T13:30Z,Leverkusen,Leipzig,1,0,44 58,
+2026-09-20T15:30Z,Schalke,Elversberg,0,0,,
+2026-09-20T17:30Z,Paderborn,Hoffenheim,2,0,29 42 69,50
+2026-10-09T18:30Z,Dortmund,Werder Bremen,0,0,80 85,88 92
+2026-10-10T13:30Z,Augsburg,Bayern Munich,1,0,1 64,55 81
+2026-10-10T13:30Z,Hoffenheim,Hamburg,1,1,51 53,12 83 94
+2026-10-10T13:30Z,Mainz,Leverkusen,2,2,33 42 92,5 9 55 65
+2026-10-10T13:30Z,Paderborn,Stuttgart,0,1,,25 84
+2026-10-10T13:30Z,Union Berlin,Elversberg,0,0,81,
+2026-10-10T16:30Z,Leipzig,Frankfurt,4,0,1 5 41 44 54 89,
+2026-10-11T13:30Z,Köln,Mönchengladbach,1,1,26 66,39
+2026-10-11T15:30Z,Freiburg,Schalke,1,1,10 85,30
+2026-10-16T18:30Z,Frankfurt,Köln,0,0,77,
+2026-10-17T13:30Z,Elversberg,Augsburg,3,1,4 7 28 89,54 76 90
+2026-10-17T13:30Z,Hamburg,Stuttgart,0,0,88,
+2026-10-17T13:30Z,Schalke,Mainz,0,1,,24
+2026-10-17T13:30Z,Union Berlin,Dortmund,0,0,,
+2026-10-17T13:30Z,Werder Bremen,Paderborn,0,2,59 65,18 30
+2026-10-17T16:30Z,Bayern Munich,Leipzig,3,0,12 26 34 47 53 69,91
+2026-10-18T13:30Z,Leverkusen,Freiburg,1,1,19 76,14
+2026-10-18T15:30Z,Mönchengladbach,Hoffenheim,0,1,49,11 54
+2026-10-23T18:30Z,Stuttgart,Mönchengladbach,1,1,5 83,38 51 66
+2026-10-24T13:30Z,Augsburg,Union Berlin,0,0,71,74
+2026-10-24T13:30Z,Köln,Schalke,0,0,,
+2026-10-24T13:30Z,Leipzig,Elversberg,0,0,48 66 84 94,
+2026-10-24T13:30Z,Mainz,Werder Bremen,1,2,33 64,6 24 61
+2026-10-24T13:30Z,Paderborn,Hamburg,0,0,88,
+2026-10-24T16:30Z,Dortmund,Frankfurt,0,0,80,
+2026-10-25T14:30Z,Hoffenheim,Leverkusen,0,0,78 90 95,
+2026-10-25T16:30Z,Freiburg,Bayern Munich,0,2,82,16 42 95
+2026-10-30T19:30Z,Elversberg,Mainz,3,0,7 26 46 91,92
+2026-10-31T14:30Z,Augsburg,Freiburg,1,0,18,66 86
+2026-10-31T14:30Z,Leverkusen,Stuttgart,1,2,29 79,14 22 51 66
+2026-10-31T14:30Z,Mönchengladbach,Paderborn,0,0,,
+2026-10-31T14:30Z,Schalke,Leipzig,0,1,,35 78
+2026-10-31T14:30Z,Werder Bremen,Hoffenheim,0,0,57 82,
+2026-10-31T17:30Z,Bayern Munich,Dortmund,1,0,38 66,60 89
+2026-11-01T14:30Z,Union Berlin,Köln,1,0,10,79
+2026-11-01T16:30Z,Frankfurt,Hamburg,1,1,10 47 69,14
+2026-11-06T19:30Z,Hamburg,Mönchengladbach,1,1,11 60 70,44
+2026-11-07T14:30Z,Dortmund,Elversberg,0,0,55 71,81
+2026-11-07T14:30Z,Leipzig,Augsburg,3,1,34 35 46 60 66,1 93
+2026-11-07T14:30Z,Mainz,Bayern Munich,0,1,93,14 57
+2026-11-07T14:30Z,Paderborn,Frankfurt,1,1,45 73,23 93
+2026-11-07T17:30Z,Stuttgart,Werder Bremen,1,0,7,
+2026-11-08T14:30Z,Köln,Leverkusen,0,1,92,7 85
+2026-11-08T16:30Z,Freiburg,Union Berlin,0,0,55 67,
+2026-11-08T18:30Z,Hoffenheim,Schalke,2,0,10 26,81
+2026-11-20T19:30Z,Bayern Munich,Köln,1,1,37,12
+2026-11-21T14:30Z,Elversberg,Freiburg,0,0,,68
+2026-11-21T14:30Z,Frankfurt,Hoffenheim,1,0,25,
+2026-11-21T14:30Z,Leverkusen,Paderborn,1,0,14 47 51 59,
+2026-11-21T14:30Z,Mönchengladbach,Dortmund,0,0,,80
+2026-11-21T14:30Z,Union Berlin,Leipzig,1,1,41,18 50 72 76 89
+2026-11-21T17:30Z,Schalke,Stuttgart,0,0,,
+2026-11-22T14:30Z,Augsburg,Mainz,2,0,19 35 48,51
+2026-11-22T16:30Z,Werder Bremen,Hamburg,0,0,55 66 70 92,
+2026-11-27T19:30Z,Werder Bremen,Mönchengladbach,1,1,38 85 92,27 46 78
+2026-11-28T14:30Z,Hamburg,Bayern Munich,0,0,,
+2026-11-28T14:30Z,Köln,Elversberg,3,0,8 16 39 63 68,
+2026-11-28T14:30Z,Mainz,Union Berlin,0,1,85 92,37
+2026-11-28T14:30Z,Paderborn,Schalke,3,0,21 39 49 55 57 73 85 96,59
+2026-11-28T17:30Z,Stuttgart,Frankfurt,1,1,42 54,47 62
+2026-11-29T14:30Z,Freiburg,Leipzig,2,0,11 43,53 93
+2026-11-29T16:30Z,Hoffenheim,Augsburg,0,4,,12 23 34 45
+2026-11-29T18:30Z,Dortmund,Leverkusen,1,0,8,69 80
+2026-12-04T19:30Z,Bayern Munich,Paderborn,1,0,11,
+2026-12-05T14:30Z,Augsburg,Köln,0,0,75 91,
+2026-12-05T14:30Z,Freiburg,Hoffenheim,1,1,26,37
+2026-12-05T14:30Z,Leipzig,Mainz,1,1,10,2 82 85
+2026-12-05T14:30Z,Leverkusen,Mönchengladbach,0,1,80 89 96,4
+2026-12-05T14:30Z,Union Berlin,Hamburg,1,1,20,17 92
+2026-12-05T17:30Z,Frankfurt,Werder Bremen,1,1,29 64,20
+2026-12-06T14:30Z,Schalke,Dortmund,0,1,,19
+2026-12-06T16:30Z,Elversberg,Stuttgart,3,0,13 19 41 72 79,74 76
+2026-12-11T19:30Z,Hamburg,Schalke,0,3,83,10 11 49
+2026-12-12T14:30Z,Dortmund,Augsburg,4,0,17 27 36 41,46 69
+2026-12-12T14:30Z,Köln,Leipzig,3,1,5 32 36 73,46
+2026-12-12T14:30Z,Paderborn,Elversberg,0,2,81,43 46 49 51
+2026-12-12T14:30Z,Stuttgart,Union Berlin,1,0,37 65,75
+2026-12-12T17:30Z,Mönchengladbach,Frankfurt,1,1,6 67,36 79
+2026-12-13T14:30Z,Mainz,Freiburg,1,2,1,8 35 79 86
+2026-12-13T16:30Z,Hoffenheim,Bayern Munich,1,1,19 65 85,29
+2026-12-13T18:30Z,Werder Bremen,Leverkusen,0,1,,26 51 88
+2026-12-18T19:30Z,Bayern Munich,Werder Bremen,1,0,13 66,
+2026-12-19T14:30Z,Augsburg,Paderborn,0,1,62 71 75,20 82
+2026-12-19T14:30Z,Elversberg,Hamburg,0,0,52,49
+2026-12-19T14:30Z,Leverkusen,Frankfurt,1,0,11 82 88 93,90
+2026-12-19T14:30Z,Mainz,Köln,2,1,4 11,21 65
+2026-12-19T17:30Z,Leipzig,Dortmund,1,0,10 81,
+2026-12-20T14:30Z,Freiburg,Stuttgart,1,0,16 94,48
+2026-12-20T16:30Z,Union Berlin,Hoffenheim,0,3,79,6 14 43 64 90
+2026-12-20T18:30Z,Schalke,Mönchengladbach,1,0,30 94,50
