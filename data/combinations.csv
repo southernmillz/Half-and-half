@@ -28,3 +28,16 @@ day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
 2026-12-27,long,0.1302,2026-12-25T02:20Z,premier-league,Coventry City,Chelsea,2026-12-27T14:00Z,away,0.5321
 2026-12-27,long,0.1302,2026-12-25T02:20Z,premier-league,Man United,Nottingham Forest,2026-12-27T16:30Z,home,0.4587
 2026-12-27,long,0.1302,2026-12-25T02:20Z,premier-league,Crystal Palace,Arsenal,2026-12-27T19:00Z,away,0.5335
+2026-12-29,steady,0.6312,2026-12-26T21:44Z,premier-league,Tottenham,Brighton,2026-12-29T19:30Z,over_1,0.7639
+2026-12-29,steady,0.6312,2026-12-26T21:44Z,premier-league,Everton,Man City,2026-12-29T20:15Z,away_scores,0.8264
+2026-12-29,winners,0.2094,2026-12-26T21:44Z,premier-league,Hull City,Leeds United,2026-12-29T19:30Z,away,0.409
+2026-12-29,winners,0.2094,2026-12-26T21:44Z,premier-league,Everton,Man City,2026-12-29T20:15Z,away,0.5121
+2026-12-29,goals,0.1694,2026-12-26T21:44Z,premier-league,Hull City,Leeds United,2026-12-29T19:30Z,under_2,0.5355
+2026-12-29,goals,0.1694,2026-12-26T21:44Z,premier-league,Tottenham,Brighton,2026-12-29T19:30Z,both_score,0.5592
+2026-12-29,goals,0.1694,2026-12-26T21:44Z,premier-league,Everton,Man City,2026-12-29T20:15Z,both_score,0.5658
+2026-12-29,mixed,0.2367,2026-12-26T21:44Z,premier-league,Hull City,Leeds United,2026-12-29T19:30Z,away_scores,0.7489
+2026-12-29,mixed,0.2367,2026-12-26T21:44Z,premier-league,Tottenham,Brighton,2026-12-29T19:30Z,away,0.3997
+2026-12-29,mixed,0.2367,2026-12-26T21:44Z,premier-league,Everton,Man City,2026-12-29T20:15Z,over_1,0.7906
+2026-12-29,long,0.0837,2026-12-26T21:44Z,premier-league,Hull City,Leeds United,2026-12-29T19:30Z,away,0.409
+2026-12-29,long,0.0837,2026-12-26T21:44Z,premier-league,Tottenham,Brighton,2026-12-29T19:30Z,away,0.3997
+2026-12-29,long,0.0837,2026-12-26T21:44Z,premier-league,Everton,Man City,2026-12-29T20:15Z,away,0.5121
