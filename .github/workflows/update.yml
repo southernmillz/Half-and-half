@@ -2,9 +2,9 @@ name: Update predictions
 
 on:
   schedule:
-    # 08:17 and 18:17 UTC. Premier League data is refreshed at 07:30 and 17:30,
-    # the other competitions once a day, usually in the morning.
-    - cron: "17 8,18 * * *"
+    # Every two hours. The sources refresh at varying times: the Premier League about three
+    # times a day, the other competitions about once. This picks each refresh up soon after.
+    - cron: "17 */2 * * *"
   workflow_dispatch: # the "Run workflow" button
   push:
     branches: [main]

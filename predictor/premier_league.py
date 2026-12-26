@@ -1,6 +1,6 @@
 """The Premier League: fixtures, results, expected goals, players and injuries from FPL Core Insights.
 
-It is updated twice a day and needs no API key. Scores are checked against
+It is updated about three times a day and needs no API key. Scores are checked against
 open-matchday and openfootball, wherever they have the match too.
 """
 

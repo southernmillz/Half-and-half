@@ -6,7 +6,7 @@ Football forecasts, shown as knitted half-and-half scarves. Each scarf is 100 st
 
 It covers the Premier League, La Liga, the Bundesliga, Serie A, Ligue 1 and the Champions League. Open a match for the chance of each score, the likely line-ups, key players, who may be missing, rest days and, after the match, every player's statistics. The Tips page has several combinations of picks for each match day, fixed before kick-off and marked won or lost after the matches.
 
-It costs nothing to run. GitHub works out new predictions twice a day and hosts the site. There is no server, database or API key.
+It costs nothing to run. GitHub works out new predictions every two hours and hosts the site. There is no server, database or API key.
 
 **Keep it free to use.** The results and players of every league except the Premier League come from [open-matchday](https://github.com/oladeeayo/open-matchday), which allows non-commercial sites that link back to it. The link is in the site's footer. If you want to charge for the site or run it as a business, get permission or switch to a paid source first.
 
@@ -31,7 +31,7 @@ You need a free [GitHub](https://github.com) account and about 10 minutes.
 2. Open **Update predictions** and select **Run workflow**.
 3. After two or three minutes, `update` and `publish` should both have a green tick. The site is now at `your-name.github.io/repository-name`, and anyone with that address can open it.
 
-From then on the job runs by itself at 08:17 and 18:17 UTC, and publishes the site each time.
+From then on the job runs by itself every two hours, at 17 minutes past the even hours in UTC, and publishes the site each time. GitHub sometimes starts it late.
 
 GitHub's free hosting is not meant for businesses, and it allows about 100 GB of traffic a month. A visit usually takes less than 1 MB, so that is enough for about 100,000 visits.
 
@@ -85,7 +85,7 @@ python tools/check_site.py      try the whole site in a browser (needs playwrigh
 
 ## How the predictions work
 
-1. **Download.** Premier League fixtures, scores and expected goals (xG) come from FPL Core Insights, at 07:30 and 17:30 UTC. The other competitions come from open-matchday, once a day. That is usually in the morning, but sometimes only in the afternoon or evening.
+1. **Download.** Premier League fixtures, scores and expected goals (xG) come from FPL Core Insights, which is updated about three times a day. The other competitions come from open-matchday, about once a day. That is usually in the morning, but sometimes only in the afternoon or evening. The job looks for new results every two hours, so they reach the site soon after a source has them, not every two hours.
 2. **Learn.** A Dixon-Coles model gives each club an attack and a defence rating. Newer matches count for more: one from 240 days ago counts half as much as one today. Promoted clubs start below average. In the Premier League since 2024/25, ratings learn from 70% xG and 30% goals, because xG is less affected by luck. The other leagues only have xG for a handful of matches so far, so they learn from goals.
 3. **Predict.** The two ratings and home advantage give a chance for every scoreline. Added up, those give home win, draw and away win. The total number of goals is pulled a quarter of the way back to the usual total, because in tests the ratings alone were too sure of high-scoring matches.
 4. **Freeze.** Each forecast is stored in `data/ledger.csv` and refreshed until kick-off. After that it never changes. Rows marked `replay` are matches from before the project went live. They were predicted afterwards, using only results from before that day.
@@ -142,6 +142,8 @@ Every competition has team news. It is shown beside the forecasts and never chan
 **Key player scores** add up a player's share of three things, over the matches he was available for: the club's chances (60%), its defending, or saves for a keeper (25%), and its minutes (15%). The most relied-on player in the competition scores 100. The weights are a judgement, not something the data proves. For the Premier League, chances are xG plus expected assists, and defending is tackles, interceptions, blocks and clearances. The other leagues have no such figures, so chances are estimated from shots, goals and assists, and defending from the player's position. Scores made that way for the Premier League came close to its real ones, with a correlation of 0.96.
 
 **Rest days** count the league, national cups and Europe. Super cups are not in the data, except for Italy's. Champions League clubs from countries outside the five leagues have no rest days, because their league matches are not here.
+
+**Last five results** are shown above each scarf, oldest first: W for a win, D for a draw and L for a loss. They count this season's matches in the same competition only, so there are fewer than five early on. A match that has been played shows the results from before it. In Champions League knockout matches the source may add goals from extra time, so a draw after 90 minutes can show as a win or a loss.
 
 **Line-ups and statistics** appear after each match. Outside the Premier League they include the formation. In the Premier League the source gives positions only, and 11 of this season's first 320 line-ups are missing one starter. The site says so when that happens.
 

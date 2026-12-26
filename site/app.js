@@ -35,6 +35,7 @@
         make('div', { className: 'side' }, make('b', { textContent: match.home }), make('span', { textContent: widths[0] + '%' })),
         middle,
         make('div', { className: 'side away' }, make('b', { textContent: match.away }), make('span', { textContent: widths[2] + '%' }))),
+      ...drawForms(match),
       make('div', { className: 'scarf' }, canvas),
       make('div', { className: 'more' }, make('span', { textContent: footnote(match, widths, came) }), icon('M6 9l6 6 6-6')));
 
@@ -44,6 +45,32 @@
       knit(scarf.canvas, scarf.options); // an open match takes the full width
     });
     return box;
+  }
+
+  /* A club's last five results in this competition and season before a match, oldest first. */
+  function lastFive(club, before) {
+    return page.matches.filter(m => m.score && m.kickoff < before && (m.home === club || m.away === club))
+      .sort((a, b) => a.kickoff.localeCompare(b.kickoff)).slice(-5)
+      .map(m => {
+        const home = m.home === club, [own, theirs] = home ? m.score : [...m.score].reverse();
+        const [letter, how] = own > theirs ? ['W', 'Won'] : own < theirs ? ['L', 'Lost'] : ['D', 'Drew'];
+        return { letter, text: `${how} ${own}–${theirs} ${home ? 'v ' + m.away : 'at ' + m.home}` };
+      });
+  }
+
+  function drawForms(match) {
+    const forms = [match.home, match.away].map(club => {
+      const results = lastFive(club, match.kickoff);
+      const badges = results.map(({ letter, text }) => {
+        const badge = make('span', { className: 'result ' + letter, title: text, textContent: letter });
+        badge.setAttribute('aria-hidden', 'true'); // read out in full below
+        return badge;
+      });
+      return make('div', { className: 'form' }, ...badges,
+        ...(results.length ? [make('span', { className: 'unseen', textContent: `${club}, latest results, oldest first: ${results.map(r => r.text).join(', ')}.` })] : []));
+    });
+    if (!forms.some(form => form.children.length)) return []; // the first round of a season
+    return [make('div', { className: 'forms' }, forms[0], make('span', { className: 'forms-name', textContent: 'Last five results' }), forms[1])];
   }
 
   function footnote(match, widths, came) {
@@ -201,7 +228,7 @@
 
     const first = page.matches.filter(m => m.kind === 'live').sort((a, b) => a.kickoff.localeCompare(b.kickoff))[0];
     const start = first ? shortDay(first.kickoff) : null;
-    $('live-note').textContent = 'Forecasts refresh twice a day, then freeze when the match starts. '
+    $('live-note').textContent = 'Forecasts refresh every two hours, then freeze when the match starts. '
       + (live.matches ? `Live since ${start}, the favourite has won ${live.favourite_won} of ${live.matches}. ` : start ? `The first live ones are for ${start}. ` : '')
       + 'Earlier matches were forecast afterwards, with the model shown only results from before each match day.';
     if (page.lineups) $('lineup-note').textContent = `On average, ${page.lineups.right} of the 11 starters were right across ${page.lineups.lineups} line-ups this season.`;

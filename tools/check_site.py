@@ -119,6 +119,32 @@ def check_panels(browser, folder):
     page.context.close()
 
 
+def check_last_five(browser, folder):
+    """Work out every club's last five results again, for every match of the season."""
+    page, forms = browser.page(LAPTOP), 0
+    for league in LEAGUES:
+        shown = json.loads((folder / "data" / (league + ".json")).read_text(encoding="utf-8"))
+        for number, _ in shown["rounds"]:
+            page.goto("%s#%s-%d" % (browser.address, league, number))
+            page.wait_for_function("([league, n]) => document.querySelector('#leagues [aria-current]').hash === '#' + league && document.querySelector('#round').value == n", arg=[league, str(number)])
+            drawn = page.evaluate("""() => [...document.querySelectorAll('.match')].map(match => [
+                ...[...match.querySelectorAll('.side b')].map(b => b.textContent),
+                ...(match.querySelector('.forms') ? [...match.querySelectorAll('.form')].map(form => [...form.querySelectorAll('.result')].map(r => r.textContent).join('')) : ['', ''])])""")
+            matches = {(m["home"], m["away"]): m for m in shown["matches"] if m["gw"] == number}
+            need(len(drawn) == len(matches), league, number, "shows", len(drawn), "matches instead of", len(matches))
+            for home, away, *letters in drawn:
+                for club, found in zip((home, away), letters):
+                    results = []
+                    for m in sorted(shown["matches"], key=lambda m: m["kickoff"]):
+                        if m["score"] and club in (m["home"], m["away"]) and m["kickoff"] < matches[home, away]["kickoff"]:
+                            margin = (m["score"][0] - m["score"][1]) * (1 if club == m["home"] else -1)
+                            results.append("W" if margin > 0 else "L" if margin < 0 else "D")
+                    need(found == "".join(results[-5:]), league, number, club, "shows the results", found, "instead of", "".join(results[-5:]))
+                    forms += 1
+    print("%d sets of last five results checked" % forms)
+    page.context.close()
+
+
 def check_sizes(browser, folder):
     """Nothing may be wider than the screen, and names on the pitch may not run into each other."""
     for width in (SMALL, PHONE, TABLET, LAPTOP):
@@ -168,6 +194,7 @@ def main():
         browser = Browser(playwright, folder)
         check_addresses(browser)
         check_panels(browser, folder)
+        check_last_five(browser, folder)
         check_sizes(browser, folder)
         if "--pictures" in sys.argv:
             take_pictures(browser)

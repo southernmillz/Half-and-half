@@ -43,11 +43,11 @@ After any change, run the tests and the audit. After a change to the site, also 
 - `predictor/tips.py`: the combinations. `predictor/update.py`: the daily job, which ties it all together.
 - `site/`: plain HTML, CSS and JavaScript, with no build step and no libraries. `knit.js` draws scarves and bobbles, `players.js` team news and clubs, `tips.js` the Tips page, `app.js` the rest.
 - `site/data/<competition>.json` has the matches, `site/data/clubs/<competition>/<club>.json` a club's players, and `site/data/tips.json` the tips. The job writes them all, so don't edit them by hand.
-- `.github/workflows/update.yml`: runs at 08:17 and 18:17 UTC, saves the results in the repository, then publishes to GitHub Pages if that is switched on. Cloudflare Pages can follow the repository instead.
+- `.github/workflows/update.yml`: runs every two hours, at 17 minutes past the even hours in UTC, saves the results in the repository, then publishes to GitHub Pages if that is switched on. Cloudflare Pages can follow the repository instead.
 
 ## What the sources get wrong
 
-**open-matchday** (all competitions except the Premier League, rebuilt once a day at varying times)
+**open-matchday** (all competitions except the Premier League, rebuilt about once a day at varying times)
 
 - Fixtures are in UTC+1 all year, but league results are in London time. 23:00, 00:00 and 01:00 mean that the kick-off is undecided.
 - A starter who scored, assisted or was booked and then went off has the wrong minutes. `_mend_minutes` works them out from the substitutions and marks the unsure ones with `about`, shown as ~.
@@ -55,7 +55,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 - It has no injuries, almost no xG, and a `shots_faced` column that is always 0.
 - In Champions League knockout matches the score may include extra time.
 
-**FPL Core Insights** (Premier League, 07:30 and 17:30 UTC)
+**FPL Core Insights** (Premier League, about three times a day at varying times)
 
 - One result in 2025/26 was wrong, so scores are compared with two other sources.
 - A few line-ups are missing one starter. The site says so.
@@ -70,11 +70,12 @@ After any change, run the tests and the audit. After a change to the site, also 
 - A match day for the tips is a date in England. Combinations are fixed at the first run within three days of the first kick-off, never after it.
 - Two clubs can meet twice at the same ground in the Champions League, so `data.key` tells the league phase and the knockout rounds apart.
 - At the start of a season some clubs have no matches or players yet, and some files don't exist. A change has to work then too.
+- The last five results are worked out in `app.js` from the competition's own matches this season, up to the match they are shown with. Cups can't count, because `data/cups` has no scores.
 - Addresses use plain letters, such as `#la-liga-club-atletico-madrid`. All paths are relative, so the site also works in a subfolder like `name.github.io/half-and-half/`.
 
 ## Style of the site
 
-- White page (black in dark mode), pitch green for the record, and colour only from the clubs. Besley for headings and numbers, Libre Franklin for the rest.
+- White page (black in dark mode), pitch green for the record, and colour only from the clubs. The one exception, asked for by the owner, is a club's last five results: green W, orange D and red L. Besley for headings and numbers, Libre Franklin for the rest.
 - Sentence case everywhere. No labels in capitals, no middle dots between facts, no arrows after links.
 - Plain words. Say what is known and what isn't, and put a warning where the number is.
 - Never show a state by colour alone. Things to tap are at least 44 pixels high. Respect reduced motion.

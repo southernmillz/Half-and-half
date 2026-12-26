@@ -29,8 +29,8 @@ CHANGES = {
         ('<p id="updated"></p>', '<p><span id="updated"></span> This is a preview, so it does not update by itself.</p>'),
     ],
     "app.js": [
-        ("'Forecasts refresh twice a day, then freeze when the match starts. '",
-         "'On the live site, forecasts refresh twice a day, then freeze when the match starts. '"),
+        ("'Forecasts refresh every two hours, then freeze when the match starts. '",
+         "'On the live site, forecasts refresh every two hours, then freeze when the match starts. '"),
     ],
 }
 

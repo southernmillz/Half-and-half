@@ -1,6 +1,6 @@
 """Fixtures, results and players for every competition except the Premier League.
 
-They come from open-matchday, which is rebuilt once a day and needs no API key. It
+They come from open-matchday, which is rebuilt about once a day and needs no API key. It
 is free for non-commercial sites that link back to it:
 https://github.com/oladeeayo/open-matchday
 """
