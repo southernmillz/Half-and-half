@@ -14,6 +14,7 @@ import io
 import json
 import os
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import Counter
 from datetime import datetime, time, timezone
@@ -195,7 +196,7 @@ def download(url):
             try:
                 with urllib.request.urlopen(request, timeout=20) as response:
                     text = response.read().decode("utf-8-sig")
-                downloads[request.host] += 1
+                downloads[urllib.parse.urlsplit(request.full_url).hostname] += 1
                 return text
             except urllib.error.HTTPError as error:
                 if error.code == 404 and request is routes[-1]:  # the API also says this when it won't answer

@@ -8,13 +8,13 @@ README.md explains everything for people, including how each number was tested. 
 
 ```
 pip install -r predictor/requirements.txt
-python -m predictor.update              download, predict, fix and mark the tips, write site/data (15 seconds)
+python -m predictor.update              download, predict, fix and mark the tips, write site/data (20 seconds)
 python -m predictor.update --offline    the same with the saved files
 python -m predictor.backtest            how good the model is
 python -m unittest                      the tests (15 seconds)
 python tools/audit.py                   does the sums on the site again from the source's own files
 python tools/check_site.py              opens the whole site in a browser (2 minutes, needs playwright)
-python tools/refresh.py                 update, tests, audit, how the tips did, and a new copy in preview/
+python tools/refresh.py                 after a git pull: tests, audit, how the tips did, and a copy in preview/
 python -m http.server --directory site  look at it on http://localhost:8000
 ```
 

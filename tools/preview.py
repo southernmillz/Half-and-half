@@ -1,6 +1,7 @@
 """Make a copy of the site to show around, in the folder `preview`.
 
-The copy says on the page that it does not update by itself. Claude keeps one as an artifact.
+The copy says on the page that it does not update by itself. Claude keeps one as an artifact. Which
+version that is, is noted in preview_sent.json. That file stays on this computer.
 
     python tools/preview.py                 make it, and list what changed since the last one sent
     python tools/preview.py --sent VERSION  remember that this copy is now the one on show

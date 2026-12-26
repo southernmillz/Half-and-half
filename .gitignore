@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 preview/
 preview-pictures/
+tools/preview_sent.json
