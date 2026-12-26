@@ -1,4 +1,19 @@
 day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
+2026-12-26,featured_1,0.158,2026-12-26T13:44Z,premier-league,Fulham,Brighton,2026-12-26T15:00Z,away_scores,0.777
+2026-12-26,featured_1,0.158,2026-12-26T13:44Z,premier-league,Ipswich Town,Brentford,2026-12-26T15:00Z,away,0.5623
+2026-12-26,featured_1,0.158,2026-12-26T13:44Z,premier-league,Tottenham,Bournemouth,2026-12-26T15:00Z,over_1,0.7794
+2026-12-26,featured_1,0.158,2026-12-26T13:44Z,premier-league,Hull City,Liverpool,2026-12-26T17:30Z,away_or_draw,0.758
+2026-12-26,featured_1,0.158,2026-12-26T13:44Z,premier-league,Newcastle,Man City,2026-12-26T20:00Z,both_score,0.6121
+2026-12-26,featured_2,0.1299,2026-12-26T13:44Z,premier-league,Everton,Sunderland,2026-12-26T15:00Z,home_or_draw,0.7123
+2026-12-26,featured_2,0.1299,2026-12-26T13:44Z,premier-league,Ipswich Town,Brentford,2026-12-26T15:00Z,over_2,0.6053
+2026-12-26,featured_2,0.1299,2026-12-26T13:44Z,premier-league,Tottenham,Bournemouth,2026-12-26T15:00Z,home_scores,0.7591
+2026-12-26,featured_2,0.1299,2026-12-26T13:44Z,premier-league,Hull City,Liverpool,2026-12-26T17:30Z,away,0.4876
+2026-12-26,featured_2,0.1299,2026-12-26T13:44Z,premier-league,Newcastle,Man City,2026-12-26T20:00Z,over_1,0.8139
+2026-12-26,featured_3,0.1151,2026-12-26T13:44Z,premier-league,Fulham,Brighton,2026-12-26T15:00Z,away_or_draw,0.6906
+2026-12-26,featured_3,0.1151,2026-12-26T13:44Z,premier-league,Ipswich Town,Brentford,2026-12-26T15:00Z,over_1,0.8295
+2026-12-26,featured_3,0.1151,2026-12-26T13:44Z,premier-league,Tottenham,Bournemouth,2026-12-26T15:00Z,both_score,0.5777
+2026-12-26,featured_3,0.1151,2026-12-26T13:44Z,premier-league,Hull City,Liverpool,2026-12-26T17:30Z,away_scores,0.8034
+2026-12-26,featured_3,0.1151,2026-12-26T13:44Z,premier-league,Newcastle,Man City,2026-12-26T20:00Z,away,0.433
 2026-12-27,featured_1,0.269,2026-12-26T13:01Z,premier-league,Coventry City,Chelsea,2026-12-27T14:00Z,over_1,0.823
 2026-12-27,featured_1,0.269,2026-12-26T13:01Z,premier-league,Man United,Nottingham Forest,2026-12-27T16:30Z,both_score,0.6128
 2026-12-27,featured_1,0.269,2026-12-26T13:01Z,premier-league,Crystal Palace,Arsenal,2026-12-27T19:00Z,away,0.5334
