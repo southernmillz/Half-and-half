@@ -1,0 +1,182 @@
+"""Open the site in a real browser and try it out.
+
+    pip install playwright
+    python -m playwright install chromium
+
+    python tools/check_site.py                  the site folder
+    python tools/check_site.py preview          another copy of it
+    python tools/check_site.py site --pictures  also save pictures, in preview-pictures
+
+It follows every kind of address, opens the panels of four rounds in each competition, looks for
+names that collide on the pitch and for pages that are wider than the screen, and collects errors.
+"""
+
+import functools
+import http.server
+import json
+import sys
+import threading
+from collections import Counter
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parent.parent
+LEAGUES = ["premier-league", "la-liga", "bundesliga", "serie-a", "ligue-1", "champions-league"]
+PHONE, SMALL, TABLET, LAPTOP = 390, 320, 820, 1280
+
+# An address, what has to be on show and what has to be at the top of the window.
+ADDRESSES = [
+    ("", "Premier League", None), ("#la-liga", "La Liga", None), ("#serie-a-3", "Serie A", None), ("#serie-a-99", "Serie A", None),
+    ("#champions-league", "Champions League", None), ("#gameweek-5", "Premier League", None), ("#record", "Premier League", "record"),
+    ("#how", "Premier League", "how"), ("#clubs", "Premier League", "clubs"), ("#nonsense", "Premier League", None),
+    ("#club-arsenal", "Premier League / Arsenal", "clubs"), ("#la-liga-club-atletico-madrid", "La Liga / Atlético Madrid", "clubs"),
+    ("#bundesliga-club-koln", "Bundesliga / Köln", "clubs"), ("#champions-league-club-club-brugge", "Champions League / Club Brugge", "clubs"),
+    ("#ligue-1-club-nobody", "Ligue 1", "clubs"), ("#tips", "Tips", None),
+]
+
+COLLISIONS = """news => {
+  const box = e => { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect(); };
+  const hit = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 1 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1;
+  const names = [...news.querySelectorAll('.pitch li')].map(li => ({ name: li.children[1].textContent, box: box(li.children[1]) })), found = [];
+  names.forEach((a, i) => names.slice(i + 1).forEach(b => { if (hit(a.box, b.box)) found.push(a.name + ' and ' + b.name); }));
+  return found;
+}"""
+
+problems = []
+
+
+def need(true, *what):
+    if not true:
+        problems.append(" ".join(map(str, what)))
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *_):
+        pass
+
+
+class Browser:
+    def __init__(self, playwright, folder):
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(folder)))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.address, self.chromium = "http://127.0.0.1:%d/" % server.server_port, playwright.chromium.launch()
+
+    def page(self, width, dark=False):
+        page = self.chromium.new_context(viewport={"width": width, "height": 900}, color_scheme="dark" if dark else "light",
+                                         reduced_motion="reduce", timezone_id="Africa/Lagos").new_page()
+        page.on("pageerror", lambda error: problems.append("An error at %s: %s" % (page.url, error)))
+        page.on("console", lambda message: message.type == "error" and problems.append("An error at %s: %s" % (page.url, message.text)))
+        return page
+
+    def open(self, page, address):
+        page.goto(self.address + address)
+        page.wait_for_selector(".match, .tip", state="attached")
+        page.wait_for_timeout(600)
+
+
+def check_addresses(browser):
+    for address, wanted, at_top in ADDRESSES:
+        page = browser.page(LAPTOP)
+        browser.open(page, address)
+        shown = page.evaluate("""() => document.querySelector('#home').hidden ? 'Tips' : document.querySelector('#leagues [aria-current]').textContent.trim()""")
+        if "/" in wanted:
+            shown += " / " + page.evaluate("document.querySelector('#club').value")
+        need(shown == wanted, "The address", address or "(none)", "shows", shown, "instead of", wanted)
+        if at_top:  # or as near the top as the end of the page allows
+            there = page.evaluate("""id => Math.abs(document.getElementById(id).getBoundingClientRect().top) < 3
+                || scrollY + innerHeight > document.documentElement.scrollHeight - 3""", at_top)
+            need(there, "The address", address, "does not lead to", at_top)
+        page.context.close()
+    print("%d addresses tried" % len(ADDRESSES))
+
+
+def check_panels(browser, folder):
+    """Open every match of four rounds in each competition."""
+    page = browser.page(LAPTOP)
+    for league in LEAGUES:
+        shown = json.loads((folder / "data" / (league + ".json")).read_text(encoding="utf-8"))
+        current, last = shown["gameweek"], shown["rounds"][-1][0]
+        counts = Counter()
+        for number in sorted({1, max(1, current - 1), current, min(last, current + 1)}):
+            page.goto("%s#%s-%d" % (browser.address, league, number))
+            page.wait_for_function("n => document.querySelector('#round').value == n", arg=str(number))
+            page.wait_for_timeout(250)
+            for i in range(page.locator(".match").count()):
+                match = page.locator(".match").nth(i)
+                match.locator("summary").first.click()
+                news = match.locator(".news")
+                if not shown.get("team_news"):
+                    continue
+                page.wait_for_function("e => e.querySelector('.pitch li, .quiet') && !e.textContent.includes('Loading')", arg=news.element_handle())
+                men, text = news.locator(".pitch li").count(), news.inner_text()
+                counts["panels"] += 1
+                counts["with both elevens"] += men == 22
+                name = "%s %d, match %d" % (league, number, i + 1)
+                need(not any(word in text for word in ("undefined", "NaN", "null")), "A gap in the text of", name)
+                need(men in (0, 11, 22) or "missing from the source" in text, name, "has", men, "players on the pitch")
+        print("%-17s %s" % (league, ", ".join("%d %s" % (n, what) for what, n in counts.items()) or "no team news yet"))
+    page.context.close()
+
+
+def check_sizes(browser, folder):
+    """Nothing may be wider than the screen, and names on the pitch may not run into each other."""
+    for width in (SMALL, PHONE, TABLET, LAPTOP):
+        page, pitches = browser.page(width), 0
+        for league in LEAGUES:
+            current = json.loads((folder / "data" / (league + ".json")).read_text(encoding="utf-8"))["gameweek"]
+            for number in (max(1, current - 1), current):
+                page.goto("%s#%s-%d" % (browser.address, league, number))
+                page.wait_for_function("n => document.querySelector('#round').value == n", arg=str(number))
+                page.wait_for_timeout(200)
+                for i in range(min(6, page.locator(".match").count())):
+                    match = page.locator(".match").nth(i)
+                    match.locator("summary").first.click()
+                    try:
+                        match.locator(".pitch li").first.wait_for(timeout=2500, state="attached")
+                    except Exception:
+                        continue  # not this club's next match, or no team news
+                    pitches += 1
+                    for pair in match.locator(".news").evaluate(COLLISIONS):
+                        need(False, "Names collide at %d pixels in %s: %s" % (width, league, pair))
+                need(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "The page is wider than a screen of", width, "pixels in", league)
+        browser.open(page, "#tips")
+        need(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "The Tips page is wider than a screen of", width, "pixels")
+        print("%4d pixels: %d pitches looked at" % (width, pitches))
+        page.context.close()
+
+
+def take_pictures(browser):
+    where = ROOT / "preview-pictures"
+    where.mkdir(exist_ok=True)
+    for name, width, dark, address in (("laptop", LAPTOP, False, ""), ("laptop-dark", LAPTOP, True, "#la-liga"), ("phone", PHONE, False, "#la-liga"),
+                                       ("clubs", LAPTOP, False, "#la-liga-club-barcelona"), ("tips", LAPTOP, False, "#tips"), ("tips-phone", PHONE, True, "#tips")):
+        page = browser.page(width, dark)
+        browser.open(page, address)
+        if name.startswith(("laptop", "phone")):
+            page.locator(".match summary").first.click()
+            page.wait_for_timeout(700)
+        page.screenshot(path=where / (name + ".png"), full_page=name != "clubs")
+        page.context.close()
+    print("Pictures are in %s" % where)
+
+
+def main():
+    named = [a for a in sys.argv[1:] if not a.startswith("--")]
+    folder = Path(named[0]).resolve() if named else ROOT / "site"
+    with sync_playwright() as playwright:
+        browser = Browser(playwright, folder)
+        check_addresses(browser)
+        check_panels(browser, folder)
+        check_sizes(browser, folder)
+        if "--pictures" in sys.argv:
+            take_pictures(browser)
+        browser.chromium.close()
+    print("%d problems%s" % (len(problems), ":" if problems else ". Everything works."))
+    for problem in problems[:40]:
+        print("  " + problem)
+    sys.exit(bool(problems))
+
+
+if __name__ == "__main__":
+    main()

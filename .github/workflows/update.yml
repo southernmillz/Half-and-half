@@ -1,0 +1,85 @@
+name: Update predictions
+
+on:
+  schedule:
+    # 08:17 and 18:17 UTC. Premier League data is refreshed at 07:30 and 17:30,
+    # the other competitions once a day, usually in the morning.
+    - cron: "17 8,18 * * *"
+  workflow_dispatch: # the "Run workflow" button
+  push:
+    branches: [main]
+    paths: ["predictor/**", "site/**", "tests/**"]
+
+permissions:
+  contents: write
+  pages: read
+
+concurrency:
+  group: update-predictions
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      pages: ${{ steps.pages.outputs.on }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r predictor/requirements.txt
+
+      - name: Test the code
+        if: github.event_name != 'schedule'
+        run: python -m unittest
+
+      - name: Download results and predict
+        run: python -m predictor.update
+
+      - name: Save the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Update predictions"
+          git pull --rebase
+          git push
+
+      - name: See if GitHub Pages is on
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          source=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null) || source=off
+          case "$source" in
+            workflow) echo "on=true" >> "$GITHUB_OUTPUT" ;;
+            off) echo "GitHub Pages is off, so the site is not published there." ;;
+            *) echo "::warning::GitHub Pages is on, but it can't show the site yet. In Settings > Pages, set the source to GitHub Actions." ;;
+          esac
+
+      - name: Pack the site
+        if: steps.pages.outputs.on == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Check that results are still arriving
+        run: python -m predictor.update --check
+
+  publish:
+    needs: update
+    # Goes ahead even if the last check failed, because the forecasts are still good.
+    if: ${{ !cancelled() && needs.update.outputs.pages == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publish the site
+        id: deploy
+        uses: actions/deploy-pages@v5

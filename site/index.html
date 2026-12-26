@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Half and Half</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Football forecasts as knitted half-and-half scarves, for the Premier League, La Liga, the Bundesliga, Serie A, Ligue 1 and the Champions League.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top">Half and Half</a>
+  <nav aria-label="Main">
+    <a href="#fixtures">Fixtures</a>
+    <a href="#tips">Tips</a>
+    <a href="#clubs">Clubs</a>
+    <a href="#record">Record</a>
+    <a href="#how">How it works</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="intro">
+    <h1>The bigger the half, <br>the likelier the win</h1>
+    <p>Forecasts for six competitions, knitted as half-and-half scarves. Every scarf is 100 stitches long, one for each percentage point.</p>
+  </section>
+
+  <section class="fixtures" id="fixtures" aria-label="Fixtures">
+    <nav class="switch" id="leagues" aria-label="Competitions">
+      <a href="#premier-league">Premier League</a>
+      <a href="#la-liga">La Liga</a>
+      <a href="#bundesliga">Bundesliga</a>
+      <a href="#serie-a">Serie A</a>
+      <a href="#ligue-1">Ligue 1</a>
+      <a href="#champions-league">Champions League</a>
+    </nav>
+    <div class="week">
+      <button type="button" id="earlier" aria-label="Previous round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <label class="picker"><span class="unseen">Choose a round</span><select id="round"></select></label>
+      <button type="button" id="later" aria-label="Next round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <p id="round-note" aria-live="polite"></p>
+    </div>
+    <div id="matches"><p class="wait">Loading the forecasts…</p></div>
+    <noscript><p class="wait">The scarves are drawn with JavaScript. Turn it on to see the forecasts.</p></noscript>
+  </section>
+
+  <section class="clubs" id="clubs">
+    <h2>The bigger the bobble, the more they rely on him</h2>
+    <p class="lead" id="clubs-lead"></p>
+    <div class="week">
+      <button type="button" id="club-before" aria-label="Previous club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <label class="picker"><span class="unseen">Choose a club</span><select id="club"></select></label>
+      <button type="button" id="club-after" aria-label="Next club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <p id="club-note"></p>
+    </div>
+    <div class="scarf club-scarf"><canvas id="club-scarf" aria-hidden="true"></canvas></div>
+    <div id="squad" aria-live="polite"></div>
+  </section>
+
+  <section class="record" id="record">
+    <div class="inside">
+      <h2 id="record-title">Record</h2>
+      <p id="record-note"></p>
+      <div class="columns">
+        <figure>
+          <figcaption>What we said, and how often it happened</figcaption>
+          <div id="bands"></div>
+        </figure>
+        <div class="promise">
+          <h3>Locked at kick-off</h3>
+          <p id="live-note"></p>
+          <div id="lineup-block" hidden>
+            <h3>Likely line-ups</h3>
+            <p id="lineup-note"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <h2>How it works</h2>
+    <div class="columns">
+      <div>
+        <h3>What it knows</h3>
+        <p>Every club has an attack and a defence rating, learned from matches since 2020, with recent ones counting for more. Two ratings and home advantage give a probability for each scoreline, and the scarf adds those up. For the Champions League, clubs from all five leagues are rated together.</p>
+      </div>
+      <div>
+        <h3>What the scarf leaves out</h3>
+        <p>Injuries, line-ups, rest and new managers. Open a club’s next match to see its likely line-up, who may be missing and how long it has rested. None of that changes the percentages. In a test on 440 Premier League matches, allowing for missing players made too little difference to be sure it helped.</p>
+      </div>
+      <div>
+        <h3>How to read it</h3>
+        <p>A 60% favourite still fails to win four times in ten. These are estimates for enjoying the football, not betting advice.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="tips" hidden>
+  <section class="intro">
+    <h1>Every pick you add <br>shortens the scarf</h1>
+    <p>Daily combinations made from the forecasts for all six competitions, fixed before the first kick-off and marked afterwards. The coloured stitches are the chance that every pick is right.</p>
+  </section>
+
+  <section class="fixtures" id="tips-day" aria-label="Combinations">
+    <div class="week">
+      <button type="button" id="day-before" aria-label="Earlier match day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <label class="picker"><span class="unseen">Choose a match day</span><select id="day"></select></label>
+      <button type="button" id="day-after" aria-label="Later match day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <p id="day-note" aria-live="polite"></p>
+    </div>
+    <div id="combinations"><p class="wait">Loading the combinations…</p></div>
+  </section>
+
+  <section class="how days">
+    <h2>Every day</h2>
+    <div id="recorded-days"></div>
+    <div id="practice-days"></div>
+  </section>
+
+  <section class="record">
+    <div class="inside">
+      <h2 id="tips-title">Record</h2>
+      <p id="tips-lead" class="record-lead"></p>
+      <div class="columns">
+        <figure>
+          <figcaption>How often each kind won, and how often it should</figcaption>
+          <div id="tips-bands"></div>
+        </figure>
+        <div class="promise">
+          <h3>The real record</h3>
+          <p id="tips-real"></p>
+          <dl id="tips-tally"></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>How tips work</h2>
+    <div class="columns">
+      <div>
+        <h3>How they’re made</h3>
+        <p>Each kind takes the likeliest picks from that day’s forecasts, in any of the six competitions. Apart from match winners, every pick is more likely than not. They’re fixed up to three days ahead and never changed, even if the forecasts move.</p>
+      </div>
+      <div>
+        <h3>How they’re marked</h3>
+        <p>The full-time score decides. One wrong pick loses the whole combination, and that pick loses its colour on the scarf. If a match is called off or moved by more than a day, its pick is ignored and the others still count.</p>
+      </div>
+      <div>
+        <h3>Before you bet</h3>
+        <p>Fair odds are 1 divided by the chance. Bookmakers usually pay less than that, so combinations like these tend to lose money over time. If you bet, only use money you can afford to lose. 18 and over only.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p id="updated"></p>
+  <p>Premier League data from <a href="https://github.com/olbauday/FPL-Core-Insights">FPL Core Insights</a>. The other competitions from <a href="https://github.com/oladeeayo/open-matchday">open-matchday</a>, which builds on <a href="https://fixturedownload.com">fixturedownload.com</a>, <a href="https://www.openligadb.de">OpenLigaDB</a>, <a href="https://www.football-data.co.uk">football-data.co.uk</a> and ESPN. Not connected with any league or club.</p>
+</footer>
+
+<script src="helpers.js"></script>
+<script src="knit.js"></script>
+<script src="players.js"></script>
+<script src="tips.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
