@@ -40,6 +40,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 - `predictor/premier_league.py` and `predictor/open_matchday.py`: the two sources. `predictor/data.py`: reading, writing and downloading.
 - `predictor/model.py`: Dixon-Coles with recent matches counting more. The Champions League is fitted on all six competitions together.
 - `predictor/players.py` and `predictor/absences.py`: line-ups, key scores, squads, and who may be missing.
+- `predictor/scoring.py`: when clubs score, by half and in ten bands. The files are in `data/goals`.
 - `predictor/tips.py`: the combinations and the single predictions. `predictor/update.py`: the daily job, which ties it all together.
 - `site/`: plain HTML, CSS and JavaScript, with no build step and no libraries. `knit.js` draws scarves and bobbles, `players.js` team news and clubs, `tips.js` the Tips page, `app.js` the rest.
 - `site/data/<competition>.json` has the matches, `site/data/clubs/<competition>/<club>.json` a club's players, and `site/data/tips.json` the tips. The job writes them all, so don't edit them by hand.
@@ -52,6 +53,8 @@ After any change, run the tests and the audit. After a change to the site, also 
 - Fixtures are in UTC+1 all year, but league results are in London time. 23:00, 00:00 and 01:00 mean that the kick-off is undecided.
 - A starter who scored, assisted or was booked and then went off has the wrong minutes. `_mend_minutes` works them out from the substitutions and marks the unsure ones with `about`, shown as ~.
 - Position codes depend on the formation. LM is a wing-back beside a back three and a wide midfielder in a 4-4-2. `_spots` sorts that out.
+- `goals_*.csv` leaves out about one goal in five, except in Germany, and its running score skips them too. The side is blank in Germany, so `fetch_goals` works it out from that score. Added time before the break is written as 46 and up, like the start of the second half.
+- Half-time scores are blank in the Champions League, and some of its results are listed twice under two spellings.
 - It has no injuries, almost no xG, and a `shots_faced` column that is always 0.
 - In Champions League knockout matches the score may include extra time.
 

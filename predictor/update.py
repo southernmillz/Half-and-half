@@ -17,7 +17,7 @@ from datetime import datetime, timedelta, timezone
 
 import numpy as np
 
-from . import backtest, data, model, open_matchday, players, premier_league, tips
+from . import backtest, data, model, open_matchday, players, premier_league, scoring, tips
 from .leagues import CHAMPIONS_LEAGUE, CUPS, LEAGUES, PREMIER_LEAGUE, round_name
 
 LEDGER = data.ROOT / "data" / "ledger.csv"
@@ -61,6 +61,7 @@ def run(now=None, offline=False, get=None):
         page = build_page(league, matches, clubs, fitted[league], ledger, last_season[league], now)
         if not extra("%s team news" % page["name"], players.add_to_page, page, news.get(league), matches, schedule, now, england=news.get(PREMIER_LEAGUE)):
             page.pop("team_news", None)  # the site then leaves it out
+        extra("%s scoring times" % page["name"], lambda: scoring.add_to_page(page, matches, scoring.load(league, page["season"])))
         page["meetings"] = extra("%s past meetings" % page["name"], past_meetings, league, matches, everything)
         (SITE_DATA / (league + ".json")).write_text(
             json.dumps(page, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -137,6 +138,11 @@ def refresh(league, now, get=None):
         # a season's first match there are no player files yet, which is no problem at all.
         if not isinstance(problem, data.NotPublished) or players.folder(league, season).exists():
             print("::warning::%s team news was not updated and stays as it was. %r" % (LEAGUES[league]["name"], problem))
+    try:
+        scoring.refresh(league, season, matches, get)
+    except (data.SourceUnavailable, KeyError, ValueError) as problem:
+        if results and not isinstance(problem, data.NotPublished):
+            print("::warning::%s goal minutes were not updated and stay as they were. %r" % (LEAGUES[league]["name"], problem))
     return download["new_clubs"]
 
 

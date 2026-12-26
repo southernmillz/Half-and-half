@@ -200,9 +200,56 @@
     fact('Three or more goals', percent(match.over));
     fact('Both teams score', percent(match.both));
 
-    const side = make('div', {}, versus, facts);
-    if (match.score) side.append(make('p', { className: 'quiet', textContent: `The places${page.team_news ? ' and sprints' : ''} are from today, not from the day of the match.` }));
+    const timed = about.every(club => club.scoring);
+    const side = make('div', {}, versus, facts, ...(timed ? [drawScoring(clubs, tints)] : []));
+    if (match.score) {
+      const today = ['places', ...(page.team_news ? ['sprints'] : []), ...(timed ? ['scoring times'] : [])];
+      side.append(make('p', { className: 'quiet', textContent: `The ${listed(today)} are from today, not from the day of the match.` }));
+    }
     return make('div', { className: 'detail' }, make('div', {}, table, ...(page.meetings ? [drawMeetings(match)] : [])), side);
+  }
+
+  /* When the two clubs score: their best half, their best ten minutes and all their goals in ten bands. */
+  const BANDS = ['1–10', '11–20', '21–30', '31–40', '41–50', '51–60', '61–70', '71–80', '81–90', 'After 90'];
+
+  function drawScoring(clubs, tints) {
+    const about = clubs.map(club => page.clubs[club].scoring);
+    const goals = n => `${n} goal${n === 1 ? '' : 's'}`;
+    const table = make('table', { className: 'times' }, make('thead', {}, make('tr', {},
+      make('th', { scope: 'col', textContent: clubs[0] }), make('td'), make('th', { scope: 'col', textContent: clubs[1] }))));
+    const best = (name, answers) => make('tr', { className: 'best' }, ...[answers[0], null, answers[1]].map(answer => answer
+      ? make('td', {}, make('b', { textContent: answer[0] }), make('span', { textContent: answer[1] }))
+      : make('th', { scope: 'row', textContent: name })));
+
+    const half = ({ halves: [first, second] }) => !(first + second) ? ['None yet', 'no goals'] : first === second ? ['Level', `${first} in each half`]
+      : [first > second ? 'First' : 'Second', `${Math.max(first, second)} of ${goals(first + second)}`];
+    const ten = ({ bands }) => {
+      const most = Math.max(...bands), tied = BANDS.filter((_, i) => bands[i] === most);
+      if (!most) return ['None yet', 'no known minutes'];
+      return tied.length > 2 ? ['No clear one', `${goals(most)} each in ${tied.length} of them`] : [listed(tied), goals(most) + (tied.length > 1 ? ' each' : '')];
+    };
+    table.append(make('tbody', {}, best('Best half', about.map(half)), best('Best ten minutes', about.map(ten))));
+
+    const longest = Math.max(1, ...about.flatMap(club => club.bands));
+    table.append(make('tbody', { className: 'bands' }, ...BANDS.map((name, i) => {
+      const cells = about.map(({ bands }, k) => {
+        const bar = make('i');
+        bar.style.setProperty('--long', bands[i] / longest);
+        bar.style.background = css(tints[k ? 2 : 0]);
+        const top = bands[i] && bands[i] === Math.max(...bands);
+        return make('td', { title: `${clubs[k]}, ${name === 'After 90' ? 'after 90 minutes' : 'minutes ' + name}: ${goals(bands[i])}` },
+          make('div', {}, bar, make(top ? 'b' : 'span', { textContent: bands[i] })));
+      });
+      return make('tr', {}, cells[0], make('th', { scope: 'row', textContent: name }), cells[1]);
+    })));
+
+    // The source doesn't have the minute of every goal.
+    const missing = about.map(({ goals, bands }) => goals - bands.reduce((a, b) => a + b));
+    const gaps = clubs.map((club, k) => missing[k] && `${missing[k]} of the ${goals(about[k].goals)} by ${club}`).filter(Boolean);
+    const halves = about.every(club => club.halves[0] + club.halves[1] === club.goals);
+    return make('div', { className: 'scoring' }, make('h3', { textContent: 'When they score' }), table,
+      make('p', { className: 'quiet', textContent: `Goals in ${inText()} this season. Added time at the end of the first half counts in 41–50.`
+        + (gaps.length ? ` Our source has no minute for ${listed(gaps)}, so ${halves ? 'those are missing from the bars' : 'those are left out'}.` : '') }));
   }
 
   /* ----------------------------------------------------------- a round */

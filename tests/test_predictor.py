@@ -12,7 +12,7 @@ from unittest import mock
 
 import numpy as np
 
-from predictor import absences, backtest, data, model, open_matchday, players, premier_league, tips, update
+from predictor import absences, backtest, data, model, open_matchday, players, premier_league, scoring, tips, update
 from predictor.leagues import CHAMPIONS_LEAGUE, LEAGUES, PREMIER_LEAGUE, round_name
 
 UTC = timezone.utc
@@ -125,6 +125,7 @@ class UpdateTests(unittest.TestCase):
         for module, name, value in [(data, "MATCH_DIR", root / "matches"),
                                     (data, "CUP_DIR", root / "cups"),
                                     (players, "PLAYER_DIR", root / "players"),
+                                    (scoring, "GOAL_DIR", root / "goals"),
                                     (players, "SITE_CLUBS", root / "site" / "clubs"),
                                     (tips, "COMBINATIONS", root / "combinations.csv"),
                                     (tips, "SITE_TIPS", root / "site" / "tips.json"),
@@ -395,6 +396,31 @@ class UpdateTests(unittest.TestCase):
                       CHAMPIONS_LEAGUE: [played(CHAMPIONS_LEAGUE, "2026-04-08", "Chelsea", "Arsenal", 1, 4)]}
         self.assertEqual(update.past_meetings(PREMIER_LEAGUE, current, everything), {"since": "2025", "pairs": {"Arsenal|Chelsea": [
             ["2027-08-14", 1, 0, 0], ["2026-04-08", 1, 1, 4, "Champions League"], ["2025-09-01", 0, 2, 1]]}})
+
+    def test_when_clubs_score(self):
+        self.assertEqual([scoring.band(minute) for minute in (1, 10, 11, 45, 47, 50, 51, 90, 91, 120)], [0, 0, 1, 4, 4, 4, 5, 8, 9, 9])
+        first = {"league": PREMIER_LEAGUE, "kickoff": when("2027-08-14T14:00Z"), "home": "Arsenal", "away": "Chelsea", "home_goals": 3, "away_goals": 1}
+        second = dict(first, home="Chelsea", away="Arsenal", home_goals=2, away_goals=0)
+        later = dict(first, home="Everton", away="Arsenal", home_goals=None, away_goals=None)
+        page = {"clubs": {club: {} for club in ("Arsenal", "Chelsea", "Everton")}}
+        found = {data.key(first): ([1, 1], [[47, 88], [3]]), data.key(second): (None, [[45, 46], []])}
+        scoring.add_to_page(page, [first, second, later], found)
+        self.assertEqual(page["clubs"], {
+            "Arsenal": {"scoring": {"goals": 3, "halves": [1, 2], "bands": [0, 0, 0, 0, 1, 0, 0, 0, 1, 0]}},
+            "Chelsea": {"scoring": {"goals": 3, "halves": [2, 1], "bands": [1, 0, 0, 0, 2, 0, 0, 0, 0, 0]}},
+            "Everton": {}})
+
+    def test_forecasts_go_on_without_goal_minutes(self):
+        self.results = {0: (1, 0)}
+        self.unavailable = ("/goals_",)
+        page = self.run_job(self.fixtures()[1][3] - timedelta(hours=1))
+        self.assertIn("goal minutes were not updated", self.printed)
+        self.assertEqual(len(page["matches"]), 12)
+        self.assertNotIn("scoring", page["clubs"]["Arsenal"])
+        self.unavailable = ()
+        with mock.patch.object(scoring, "add_to_page", side_effect=RuntimeError("something new")):
+            self.assertEqual(len(self.run_job(self.fixtures()[1][3] - timedelta(hours=1))["matches"]), 12)
+        self.assertIn("left out", self.printed)
 
     def test_a_fault_in_past_meetings_never_stops_the_forecasts(self):
         with mock.patch.object(update, "past_meetings", side_effect=RuntimeError("something new")):
@@ -800,6 +826,25 @@ class OpenMatchdayTests(unittest.TestCase):
         saved = self.fetch("la-liga", results=["1,2026-08-22,20:00,Real Madrid,Getafe CF,2,0"])
         found = open_matchday.fetch_appearances("la-liga", "2026-27", saved.values(), lambda url: SHEET_HEAD + "".join(row + "\n" for row in rows))
         return {row["player"]: row for row in found}
+
+    def goals(self, results, goals):
+        match = {"league": "la-liga", "kickoff": when("2026-08-16T19:00Z"), "home": "Barcelona", "away": "Getafe", "home_goals": 2, "away_goals": 2}
+        def get(url):
+            if "/goals_" in url:
+                return "gw,date,home,away,minute,score_home,score_away,side\n" + "".join("1,2026-08-16,%s\n" % row for row in goals)
+            return "gw,date,home,away,ft_home,ft_away,ht_home,ht_away\n" + "".join("1,2026-08-16,%s\n" % row for row in results)
+        rows = open_matchday.fetch_goals("la-liga", "2026-27", [match], get)
+        self.assertLessEqual(len(rows), 1)
+        return rows and (rows[0]["half_home"], rows[0]["half_away"], rows[0]["home_minutes"], rows[0]["away_minutes"])
+
+    def test_goals_and_who_scored_them(self):
+        listed = ["Barcelona,Getafe,12,1,0,", "Barcelona,Getafe,47,1,1,", "Barcelona,Getafe,93,1,2,"]
+        self.assertEqual(self.goals(["Barcelona,Getafe,2,2,1,1"], listed), (1, 1, [12], [47, 93]))  # one of them has no minute
+        # The same match under two spellings, of which one has the half-time score.
+        self.assertEqual(self.goals(["Barcelona,Getafe,2,2,1,1", "FC Barcelona,Getafe CF,2,2,,"], listed), (1, 1, [12], [47, 93]))
+        self.assertEqual(self.goals(["Barcelona,Getafe,2,2,,"], listed), (None, None, [12], [47, 93]))
+        self.assertEqual(self.goals(["Barcelona,Getafe,2,2,1,1"], listed + listed), (1, 1, [], []))  # listed twice
+        self.assertEqual(self.goals(["Barcelona,Getafe,3,2,1,1"], listed), [])  # the sources disagree
 
     def test_minutes_that_stop_at_a_goal_are_mended(self):
         # Number 9 scored in the 12th minute, 11 set it up, and both were taken off later. Substitute 13 is a

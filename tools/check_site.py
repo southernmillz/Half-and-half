@@ -108,8 +108,8 @@ def check_panels(browser, folder):
                 match = page.locator(".match").nth(i)
                 match.locator("summary").first.click()
                 news = match.locator(".news")
-                if not shown.get("team_news"):
-                    continue
+                if not shown.get("team_news") or match.locator(".more").inner_text().startswith("Forecast locked"):
+                    continue  # a match that is being played has no team news until its result is in
                 page.wait_for_function("e => e.querySelector('.pitch li, .quiet') && !e.textContent.includes('Loading')", arg=news.element_handle())
                 men, text = news.locator(".pitch li").count(), news.inner_text()
                 counts["panels"] += 1
@@ -177,6 +177,36 @@ def check_meetings(browser, folder):
                 need(listed == ["%(home)s %(home_goals)s–%(away_goals)s %(away)s" % r for r in past], league, number, home, away, "lists", listed)
                 tallies += 1
     print("%d sets of past meetings checked" % tallies)
+    page.context.close()
+
+
+def check_scoring(browser, folder):
+    """The table of when clubs score, on every match of the current round, against the site's data."""
+    page, tables = browser.page(PHONE), 0
+    for league in LEAGUES:
+        shown = json.loads((folder / "data" / (league + ".json")).read_text(encoding="utf-8"))
+        browser.open(page, "#%s-%d" % (league, shown["gameweek"]))
+        page.evaluate("document.querySelectorAll('.match').forEach(match => { match.open = true; })")
+        page.wait_for_function("[...document.querySelectorAll('.match')].every(match => match.querySelector('.detail'))")
+        drawn = page.evaluate("""() => [...document.querySelectorAll('.match')].map(match => ({
+            clubs: [...match.querySelectorAll('.side b')].map(b => b.textContent),
+            rows: [...match.querySelectorAll('.bands tr')].map(row => [...row.querySelectorAll('td')].map(cell => Number(cell.textContent))),
+            best: [...match.querySelectorAll('.best')].map(row => [...row.querySelectorAll('td')].map(cell => cell.textContent)) }))""")
+        for one in drawn:
+            about = [shown["clubs"][club].get("scoring") for club in one["clubs"]]
+            if None in about:
+                need(not one["rows"], league, one["clubs"], "shows goals that are not in the data")
+                continue
+            need(one["rows"] == [list(row) for row in zip(*(club["bands"] for club in about))], league, one["clubs"], "shows the goals", one["rows"])
+            for text, club in zip(one["best"][0], about):
+                first, second = club["halves"]
+                need(text.startswith("None" if not first + second else "Level" if first == second else "First" if first > second else "Second"), league, one["clubs"], "best half", text)
+            for text, club in zip(one["best"][1], about):
+                most = max(club["bands"])
+                need(("%d goal" % most if most else "no known") in text, league, one["clubs"], "best ten minutes", text)
+            tables += 1
+        page.goto("about:blank")
+    print("%d tables of when clubs score checked" % tables)
     page.context.close()
 
 
@@ -256,6 +286,7 @@ def main():
         check_panels(browser, folder)
         check_last_five(browser, folder)
         check_meetings(browser, folder)
+        check_scoring(browser, folder)
         check_singles(browser, folder)
         check_sizes(browser, folder)
         if "--pictures" in sys.argv:
