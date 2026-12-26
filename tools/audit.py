@@ -120,6 +120,24 @@ def check_forecasts(pages, matches, forecasts):
         need((won, played) == (record["favourite_won"], record["matches"]), "the record of favourites", league, won, played)
 
 
+def check_meetings(pages):
+    """Every earlier result between two clubs is there, with the right score, and nothing else."""
+    true = defaultdict(set)
+    for path in (ROOT / "data" / "matches").glob("*/*.csv"):
+        for row in read(path):
+            if row["home_goals"]:
+                true[frozenset((row["home"], row["away"]))].add((row["kickoff"][:10], row["home"], int(row["home_goals"]), int(row["away_goals"]), path.parent.name))
+    names = {shown["name"]: league for league, shown in pages.items()}
+    for league, shown in pages.items():
+        need(shown.get("meetings"), "past meetings are there", league)
+        listed = {frozenset(names.split("|")): (names.split("|"), rows) for names, rows in (shown.get("meetings") or {"pairs": {}})["pairs"].items()}
+        for pair in {frozenset((m["home"], m["away"])) for m in shown["matches"]}:
+            clubs, rows = listed.get(pair, ([], []))
+            found = [(day, clubs[at], home, away, names[other[0]] if other else league) for day, at, home, away, *other in rows]
+            need(len(found) == len(set(found)) and set(found) == true[pair], "past meetings", league, *pair)
+            need(found == sorted(found, key=lambda one: one[0], reverse=True), "past meetings are newest first", league, *pair)
+
+
 # ---------------------------------------------------------------- tips
 
 KINDS_OF_PICK = {"home": 0, "away": 0, "over_1": 1, "under_3": 1, "over_2": 2, "under_2": 2, "both_score": 2, "not_both": 2,
@@ -218,6 +236,44 @@ def check_singles(tips, matches, forecasts):
 
 def moment(text):
     return datetime.fromisoformat(text.replace("Z", "+00:00") if "T" in text else text + "T12:00+00:00")
+
+
+# ---------------------------------------------------------------- when clubs score
+
+def check_scoring(pages, matches):
+    """Every club's goals by half and by ten minutes, from the source's own lists."""
+    names = {spelling: club for clubs in json.loads((ROOT / "predictor" / "clubs.json").read_text(encoding="utf-8")).values()
+             for club, about in clubs.items() for spelling in [club, *about["aliases"]]}
+    folders = dict(FOLDERS, **{ENGLAND: "ENG_1_premier-league"})
+    wanted = [(league, kind) for league in pages for kind in ("results", "goals")]
+    with ThreadPoolExecutor(8) as pool:
+        raw = dict(zip(wanted, pool.map(lambda w: download(folders[w[0]], w[1], pages[w[0]]["season"]), wanted)))
+    for league, shown in pages.items():
+        halftime, minutes, before = {}, defaultdict(list), {}
+        for row in raw[league, "results"]:
+            if row["ht_home"]:
+                halftime[names[row["home"]], names[row["away"]], row["date"]] = int(row["ht_home"]), int(row["ht_away"])
+        for row in raw[league, "goals"]:
+            home, away = names[row["home"]], names[row["away"]]
+            old = before.get((home, away, row["date"]), 0)
+            before[home, away, row["date"]] = int(row["score_home"])
+            minutes[home, away, row["date"], home if int(row["score_home"]) > old else away].append(int(row["minute"]))
+        true = {club: [0, [0, 0], [0] * 10] for club in shown["clubs"]}
+        for (competition, home, away, _), row in matches.items():
+            if competition != league or not row["home_goals"]:
+                continue
+            for club, goals, side in ((home, int(row["home_goals"]), 0), (away, int(row["away_goals"]), 1)):
+                known, half = minutes[home, away, row["kickoff"][:10], club], halftime.get((home, away, row["kickoff"][:10]))
+                first = half[side] if half else len([n for n in known if n < 46])
+                true[club][0] += goals
+                true[club][1][0] += first
+                true[club][1][1] += (goals if half else len(known)) - first
+                for n in known:
+                    true[club][2][next((i for i in range(9) if n <= 10 * (i + 1)), 9)] += 1
+        for club, about in shown["clubs"].items():
+            found = about.get("scoring")
+            need(found is None and not true[club][0] or found and [found["goals"], found["halves"], found["bands"]] == true[club], "when a club scores", league, club, found, true[club])
+            need(not found or sum(found["bands"]) <= found["goals"], "no more minutes than goals", league, club)
 
 
 # ---------------------------------------------------------------- team news
@@ -332,11 +388,13 @@ def main():
     pages = {path.stem: page(path.name) for path in SITE.glob("*.json") if path.stem != "tips"}
     matches, forecasts = load_season(pages)
     check_forecasts(pages, matches, forecasts)
+    check_meetings(pages)
     check_tips(page("tips.json"), matches, forecasts)
     check_tips(page("tips.json"), matches, forecasts, "featured")
     check_featured(page("tips.json"))
     check_singles(page("tips.json"), matches, forecasts)
     if "--offline" not in sys.argv:
+        check_scoring(pages, matches)
         check_team_news(pages)
     for what, count in checked.items():
         print("%6d  %s" % (count, what))

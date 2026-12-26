@@ -183,6 +183,15 @@ Every competition has team news. It is shown beside the forecasts and never chan
 
 **Last five results** are shown above each scarf, oldest first: W for a win, D for a draw and L for a loss. They count this season's matches in the same competition only, so there are fewer than five early on. A match that has been played shows the results from before it. In Champions League knockout matches the source may add goals from extra time, so a draw after 90 minutes can show as a win or a loss.
 
+**Past meetings** are under the last five results: how often each club won and how often they drew. Open a match for the dates and scores. They count every league and Champions League match between the two clubs in `data/matches`, which starts in 2020/21, and a match that has been played shows only the meetings before it. Domestic cups and other European matches are missing, because the free sources used here have no past scores for them. The caution about extra time applies here too.
+
+**When they score** is in the details of each match: every club's goals in that competition this season by half and in ten bands, nine of ten minutes and one for everything after 90. It comes from open-matchday for all six competitions.
+
+- The best half uses half-time scores, which cover every league match but one so far. The Champions League has none, so there the half comes from the goals with a known minute.
+- The source has the minute of every goal in Germany. Elsewhere it lists 82% of them so far this season, and the site says how many are missing for each club.
+- Time added on before half-time is written as 46, 47 and so on, which is why it counts in 41 to 50.
+- Most league clubs have 20 to 25 goals by Christmas, and only about four of them in their best ten minutes. In the Champions League it is about two. Go by them loosely. They don't change the percentages.
+
 **Line-ups and statistics** appear after each match. Outside the Premier League they include the formation. In the Premier League the source gives positions only, and 11 of this season's first 320 line-ups are missing one starter. The site says so when that happens.
 
 **Minutes marked with ~** are worked out. open-matchday gives the wrong minutes for starters who scored, set up a goal or were booked before they went off, so the job takes them from the substitutions instead. On 1,264 team sheets, a team's minutes added up correctly in 25% before this and in 99% after it. The ~ means that more than one player could have been the one who went off at that time.
@@ -191,7 +200,7 @@ Confirmed line-ups are not shown before kick-off. They come out 75 minutes befor
 
 Why doesn't team news change the percentages? In a test on 440 Premier League matches from last season and this one, allowing for missing players improved the RPS from 0.2086 to 0.2073, which is too small a gain to rule out luck.
 
-The files are in `data/players` and `data/cups`. If the Premier League's statistics ever look wrong, delete that season's `appearances.csv` and the next run downloads every match again. The others are downloaded in full on every run.
+The files are in `data/players`, `data/cups` and `data/goals`. If the Premier League's statistics ever look wrong, delete that season's `appearances.csv` and the next run downloads every match again. The others are downloaded in full on every run.
 
 ## How good is it?
 

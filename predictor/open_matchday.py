@@ -86,6 +86,46 @@ def fetch_appearances(league, season, matches, get=None):
     return rows
 
 
+def fetch_goals(league, season, matches, get=None):
+    """The half-time score and the minutes of the goals, one row for each finished match.
+
+    The file of goals is not complete, but never has too many. Its running score only counts the goals
+    that it lists, and shows which side scored, also for own goals and where the side is left blank.
+    """
+    names = data.club_lookup()
+    def find(row):
+        home, away = names.get(row["home"], row["home"]), names.get(row["away"], row["away"])
+        return data.key({"league": league, "kickoff": _day(row), "home": home, "away": away})
+
+    minutes, reached, odd = defaultdict(lambda: ([], [])), defaultdict(lambda: (0, 0)), set()
+    try:
+        for row in _read(league, season, "goals", get):
+            match, score = find(row), (int(row["score_home"]), int(row["score_away"]))
+            before, reached[match] = reached[match], score
+            if score not in ((before[0] + 1, before[1]), (before[0], before[1] + 1)):
+                odd.add(match)  # out of order or listed twice, so nobody can say who scored
+            minutes[match][score[0] == before[0]].append(int(row["minute"]))
+    except data.NotPublished:
+        pass  # nobody has scored yet
+
+    finished, rows = {data.key(m): m for m in matches if m["home_goals"] is not None}, {}
+    for row in _read(league, season, "results", get):
+        match, score = find(row), (int(row["ft_home"]), int(row["ft_away"]))
+        m, half = finished.get(match), (_whole(row.get("ht_home")), _whole(row.get("ht_away")))
+        if m is None or score != (m["home_goals"], m["away_goals"]):
+            continue  # one of the two sources is wrong or behind
+        if None in half or half[0] > score[0] or half[1] > score[1]:
+            half = None, None
+        if half[0] is None and match in rows:
+            continue  # the same match under another spelling
+        listed = minutes[match]
+        if match in odd or len(listed[0]) > score[0] or len(listed[1]) > score[1]:
+            listed = [], []
+        rows[match] = {"kickoff": m["kickoff"], "home": m["home"], "away": m["away"], "half_home": half[0], "half_away": half[1],
+                       "home_minutes": sorted(listed[0]), "away_minutes": sorted(listed[1])}
+    return sorted(rows.values(), key=lambda row: (row["kickoff"], row["home"]))
+
+
 def fetch_cup(cup, season, clubs, get=None):
     """The matches that `clubs` play in a competition without forecasts, one row for each club in it."""
     names, rows, get = data.club_lookup(), {}, get or data.download

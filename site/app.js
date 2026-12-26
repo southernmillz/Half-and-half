@@ -36,6 +36,7 @@
         middle,
         make('div', { className: 'side away' }, make('b', { textContent: match.away }), make('span', { textContent: widths[2] + '%' }))),
       ...drawForms(match),
+      ...drawTally(match),
       make('div', { className: 'scarf' }, canvas),
       make('div', { className: 'more' }, make('span', { textContent: footnote(match, widths, came) }), icon('M6 9l6 6 6-6')));
 
@@ -71,6 +72,54 @@
     });
     if (!forms.some(form => form.children.length)) return []; // the first round of a season
     return [make('div', { className: 'forms' }, forms[0], make('span', { className: 'forms-name', textContent: 'Last five results' }), forms[1])];
+  }
+
+  /* The earlier matches between the same two clubs, in every competition we have, newest first. */
+  function meetings(match) {
+    const clubs = [match.home, match.away].sort();
+    return (page.meetings.pairs[clubs.join('|')] || []).filter(([date]) => date < match.kickoff.slice(0, 10))
+      .map(([date, at, home, away, competition]) => ({ date, home: clubs[at], away: clubs[1 - at], score: [home, away], competition }));
+  }
+
+  const winner = ({ home, away, score }) => [home, null, away][outcome(score)];
+
+  function drawTally(match) {
+    if (!page.meetings) return []; // the job couldn't work them out
+    const past = meetings(match);
+    if (!past.length) return [make('div', { className: 'tally none' }, make('span', { textContent: `No meetings since ${page.meetings.since}` }))];
+    const count = club => past.filter(m => winner(m) === club).length;
+    const many = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+    const wins = club => make('b', {}, make('span', { className: 'unseen', textContent: club + ' ' }), many(count(club), 'win'));
+    return [make('div', { className: 'tally' }, wins(match.home), make('span', { textContent: `Past meetings, ${many(count(null), 'draw')}` }), wins(match.away))];
+  }
+
+  function drawMeetings(match) {
+    const past = meetings(match), since = page.meetings.since;
+    const box = make('div', { className: 'meetings' }, make('h3', { textContent: 'Past meetings' }));
+    const show = number => past.slice(0, number).map(m => {
+      const name = club => make(winner(m) === club ? 'b' : 'span', { textContent: club });
+      return make('li', {},
+        make('p', {}, name(m.home), ` ${scoreline(m.score)} `, name(m.away)),
+        make('span', { textContent: when(m.date, { day: 'numeric', month: 'long', year: 'numeric' }) + (m.competition ? ', ' + m.competition : '') }));
+    });
+    if (past.length) {
+      const list = make('ul', {}, ...show(5));
+      box.append(list);
+      if (past.length > 5) {
+        const all = make('button', { type: 'button', textContent: `Show all ${past.length} meetings` });
+        const holder = make('div', { className: 'switch' }, all);
+        all.addEventListener('click', () => {
+          list.replaceChildren(...show(past.length));
+          holder.remove();
+          list.tabIndex = -1; // so that the keyboard carries on from here
+          list.focus({ preventScroll: true });
+        });
+        box.append(holder);
+      }
+    }
+    box.append(make('p', { className: 'quiet', textContent: (past.length ? 'League and Champions League matches' : 'They have not met in a league or Champions League match')
+      + ` since ${since}. Domestic cups and other European matches aren’t in our data.` }));
+    return box;
   }
 
   function footnote(match, widths, came) {
@@ -151,9 +200,56 @@
     fact('Three or more goals', percent(match.over));
     fact('Both teams score', percent(match.both));
 
-    const side = make('div', {}, versus, facts);
-    if (match.score) side.append(make('p', { className: 'quiet', textContent: `The places${page.team_news ? ' and sprints' : ''} are from today, not from the day of the match.` }));
-    return make('div', { className: 'detail' }, table, side);
+    const timed = about.every(club => club.scoring);
+    const side = make('div', {}, versus, facts, ...(timed ? [drawScoring(clubs, tints)] : []));
+    if (match.score) {
+      const today = ['places', ...(page.team_news ? ['sprints'] : []), ...(timed ? ['scoring times'] : [])];
+      side.append(make('p', { className: 'quiet', textContent: `The ${listed(today)} are from today, not from the day of the match.` }));
+    }
+    return make('div', { className: 'detail' }, make('div', {}, table, ...(page.meetings ? [drawMeetings(match)] : [])), side);
+  }
+
+  /* When the two clubs score: their best half, their best ten minutes and all their goals in ten bands. */
+  const BANDS = ['1–10', '11–20', '21–30', '31–40', '41–50', '51–60', '61–70', '71–80', '81–90', 'After 90'];
+
+  function drawScoring(clubs, tints) {
+    const about = clubs.map(club => page.clubs[club].scoring);
+    const goals = n => `${n} goal${n === 1 ? '' : 's'}`;
+    const table = make('table', { className: 'times' }, make('thead', {}, make('tr', {},
+      make('th', { scope: 'col', textContent: clubs[0] }), make('td'), make('th', { scope: 'col', textContent: clubs[1] }))));
+    const best = (name, answers) => make('tr', { className: 'best' }, ...[answers[0], null, answers[1]].map(answer => answer
+      ? make('td', {}, make('b', { textContent: answer[0] }), make('span', { textContent: answer[1] }))
+      : make('th', { scope: 'row', textContent: name })));
+
+    const half = ({ halves: [first, second] }) => !(first + second) ? ['None yet', 'no goals'] : first === second ? ['Level', `${first} in each half`]
+      : [first > second ? 'First' : 'Second', `${Math.max(first, second)} of ${goals(first + second)}`];
+    const ten = ({ bands }) => {
+      const most = Math.max(...bands), tied = BANDS.filter((_, i) => bands[i] === most);
+      if (!most) return ['None yet', 'no known minutes'];
+      return tied.length > 2 ? ['No clear one', `${goals(most)} each in ${tied.length} of them`] : [listed(tied), goals(most) + (tied.length > 1 ? ' each' : '')];
+    };
+    table.append(make('tbody', {}, best('Best half', about.map(half)), best('Best ten minutes', about.map(ten))));
+
+    const longest = Math.max(1, ...about.flatMap(club => club.bands));
+    table.append(make('tbody', { className: 'bands' }, ...BANDS.map((name, i) => {
+      const cells = about.map(({ bands }, k) => {
+        const bar = make('i');
+        bar.style.setProperty('--long', bands[i] / longest);
+        bar.style.background = css(tints[k ? 2 : 0]);
+        const top = bands[i] && bands[i] === Math.max(...bands);
+        return make('td', { title: `${clubs[k]}, ${name === 'After 90' ? 'after 90 minutes' : 'minutes ' + name}: ${goals(bands[i])}` },
+          make('div', {}, bar, make(top ? 'b' : 'span', { textContent: bands[i] })));
+      });
+      return make('tr', {}, cells[0], make('th', { scope: 'row', textContent: name }), cells[1]);
+    })));
+
+    // The source doesn't have the minute of every goal.
+    const missing = about.map(({ goals, bands }) => goals - bands.reduce((a, b) => a + b));
+    const gaps = clubs.map((club, k) => missing[k] && `${missing[k]} of the ${goals(about[k].goals)} by ${club}`).filter(Boolean);
+    const halves = about.every(club => club.halves[0] + club.halves[1] === club.goals);
+    return make('div', { className: 'scoring' }, make('h3', { textContent: 'When they score' }), table,
+      make('p', { className: 'quiet', textContent: `Goals in ${inText()} this season. Added time at the end of the first half counts in 41–50.`
+        + (gaps.length ? ` Our source has no minute for ${listed(gaps)}, so ${halves ? 'those are missing from the bars' : 'those are left out'}.` : '') }));
   }
 
   /* ----------------------------------------------------------- a round */
