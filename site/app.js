@@ -36,6 +36,7 @@
         middle,
         make('div', { className: 'side away' }, make('b', { textContent: match.away }), make('span', { textContent: widths[2] + '%' }))),
       ...drawForms(match),
+      ...drawTally(match),
       make('div', { className: 'scarf' }, canvas),
       make('div', { className: 'more' }, make('span', { textContent: footnote(match, widths, came) }), icon('M6 9l6 6 6-6')));
 
@@ -71,6 +72,54 @@
     });
     if (!forms.some(form => form.children.length)) return []; // the first round of a season
     return [make('div', { className: 'forms' }, forms[0], make('span', { className: 'forms-name', textContent: 'Last five results' }), forms[1])];
+  }
+
+  /* The earlier matches between the same two clubs, in every competition we have, newest first. */
+  function meetings(match) {
+    const clubs = [match.home, match.away].sort();
+    return (page.meetings.pairs[clubs.join('|')] || []).filter(([date]) => date < match.kickoff.slice(0, 10))
+      .map(([date, at, home, away, competition]) => ({ date, home: clubs[at], away: clubs[1 - at], score: [home, away], competition }));
+  }
+
+  const winner = ({ home, away, score }) => [home, null, away][outcome(score)];
+
+  function drawTally(match) {
+    if (!page.meetings) return []; // the job couldn't work them out
+    const past = meetings(match);
+    if (!past.length) return [make('div', { className: 'tally none' }, make('span', { textContent: `No meetings since ${page.meetings.since}` }))];
+    const count = club => past.filter(m => winner(m) === club).length;
+    const many = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+    const wins = club => make('b', {}, make('span', { className: 'unseen', textContent: club + ' ' }), many(count(club), 'win'));
+    return [make('div', { className: 'tally' }, wins(match.home), make('span', { textContent: `Past meetings, ${many(count(null), 'draw')}` }), wins(match.away))];
+  }
+
+  function drawMeetings(match) {
+    const past = meetings(match), since = page.meetings.since;
+    const box = make('div', { className: 'meetings' }, make('h3', { textContent: 'Past meetings' }));
+    const show = number => past.slice(0, number).map(m => {
+      const name = club => make(winner(m) === club ? 'b' : 'span', { textContent: club });
+      return make('li', {},
+        make('p', {}, name(m.home), ` ${scoreline(m.score)} `, name(m.away)),
+        make('span', { textContent: when(m.date, { day: 'numeric', month: 'long', year: 'numeric' }) + (m.competition ? ', ' + m.competition : '') }));
+    });
+    if (past.length) {
+      const list = make('ul', {}, ...show(5));
+      box.append(list);
+      if (past.length > 5) {
+        const all = make('button', { type: 'button', textContent: `Show all ${past.length} meetings` });
+        const holder = make('div', { className: 'switch' }, all);
+        all.addEventListener('click', () => {
+          list.replaceChildren(...show(past.length));
+          holder.remove();
+          list.tabIndex = -1; // so that the keyboard carries on from here
+          list.focus({ preventScroll: true });
+        });
+        box.append(holder);
+      }
+    }
+    box.append(make('p', { className: 'quiet', textContent: (past.length ? 'League and Champions League matches' : 'They have not met in a league or Champions League match')
+      + ` since ${since}. Domestic cups and other European matches aren’t in our data.` }));
+    return box;
   }
 
   function footnote(match, widths, came) {
@@ -153,7 +202,7 @@
 
     const side = make('div', {}, versus, facts);
     if (match.score) side.append(make('p', { className: 'quiet', textContent: `The places${page.team_news ? ' and sprints' : ''} are from today, not from the day of the match.` }));
-    return make('div', { className: 'detail' }, table, side);
+    return make('div', { className: 'detail' }, make('div', {}, table, ...(page.meetings ? [drawMeetings(match)] : [])), side);
   }
 
   /* ----------------------------------------------------------- a round */

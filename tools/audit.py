@@ -120,6 +120,24 @@ def check_forecasts(pages, matches, forecasts):
         need((won, played) == (record["favourite_won"], record["matches"]), "the record of favourites", league, won, played)
 
 
+def check_meetings(pages):
+    """Every earlier result between two clubs is there, with the right score, and nothing else."""
+    true = defaultdict(set)
+    for path in (ROOT / "data" / "matches").glob("*/*.csv"):
+        for row in read(path):
+            if row["home_goals"]:
+                true[frozenset((row["home"], row["away"]))].add((row["kickoff"][:10], row["home"], int(row["home_goals"]), int(row["away_goals"]), path.parent.name))
+    names = {shown["name"]: league for league, shown in pages.items()}
+    for league, shown in pages.items():
+        need(shown.get("meetings"), "past meetings are there", league)
+        listed = {frozenset(names.split("|")): (names.split("|"), rows) for names, rows in (shown.get("meetings") or {"pairs": {}})["pairs"].items()}
+        for pair in {frozenset((m["home"], m["away"])) for m in shown["matches"]}:
+            clubs, rows = listed.get(pair, ([], []))
+            found = [(day, clubs[at], home, away, names[other[0]] if other else league) for day, at, home, away, *other in rows]
+            need(len(found) == len(set(found)) and set(found) == true[pair], "past meetings", league, *pair)
+            need(found == sorted(found, key=lambda one: one[0], reverse=True), "past meetings are newest first", league, *pair)
+
+
 # ---------------------------------------------------------------- tips
 
 def check_tips(tips, matches, forecasts):
@@ -309,6 +327,7 @@ def main():
     pages = {path.stem: page(path.name) for path in SITE.glob("*.json") if path.stem != "tips"}
     matches, forecasts = load_season(pages)
     check_forecasts(pages, matches, forecasts)
+    check_meetings(pages)
     check_tips(page("tips.json"), matches, forecasts)
     check_singles(page("tips.json"), matches, forecasts)
     if "--offline" not in sys.argv:

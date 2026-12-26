@@ -72,6 +72,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 - Two clubs can meet twice at the same ground in the Champions League, so `data.key` tells the league phase and the knockout rounds apart.
 - At the start of a season some clubs have no matches or players yet, and some files don't exist. A change has to work then too.
 - The last five results are worked out in `app.js` from the competition's own matches this season, up to the match they are shown with. Cups can't count, because `data/cups` has no scores.
+- Past meetings come from `past_meetings` in `update.py`, for each pair of clubs and from every competition. `app.js` leaves out those that came after the match on show.
 - Addresses use plain letters, such as `#la-liga-club-atletico-madrid`. All paths are relative, so the site also works in a subfolder like `name.github.io/half-and-half/`.
 
 ## Style of the site

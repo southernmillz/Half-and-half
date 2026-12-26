@@ -118,6 +118,12 @@ h1 { font-weight: 800; font-size: clamp(29px, 8.3vw, 60px); letter-spacing: -.02
 .forms-name { color: var(--quiet); font-size: 14px; }
 @container (max-width: 400px) { .forms-name { display: none; } }
 
+/* What happened when the two clubs met before. */
+.tally { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 9px; font-size: 14px; line-height: 1.35; }
+.tally b { white-space: nowrap; position: relative; }
+.tally > span { color: var(--quiet); text-align: center; }
+.tally.none { justify-content: center; }
+
 .scarf canvas { display: block; width: 100%; height: auto; }
 
 /* Each scarf is knitted once, one stitch at a time, when a gameweek opens. */
@@ -142,6 +148,12 @@ h1 { font-weight: 800; font-size: clamp(29px, 8.3vw, 60px); letter-spacing: -.02
 .grid .slim { width: 24px; }
 .grid tbody td { height: 42px; text-align: center; font-size: 14px; padding: 0; border-radius: 4px; }
 .grid td.happened { outline: 3px solid var(--ink); outline-offset: 0; font-weight: 800; }
+.meetings { padding-top: 26px; }
+.meetings h3 { font: 700 16px/1.55 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif; padding-bottom: 6px; }
+.meetings ul { list-style: none; margin: 0; padding: 0; }
+.meetings li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding-block: 9px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.meetings li > span { color: var(--quiet); font-size: 15px; }
+.meetings .switch { padding-top: 8px; }
 .facts { align-self: start; display: grid; gap: 0; margin: 0; }
 .facts div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-block: 11px; border-top: 1px solid var(--line); }
 .facts div:first-child { border-top: 0; padding-top: 0; }

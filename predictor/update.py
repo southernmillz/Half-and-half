@@ -61,6 +61,7 @@ def run(now=None, offline=False, get=None):
         page = build_page(league, matches, clubs, fitted[league], ledger, last_season[league], now)
         if not extra("%s team news" % page["name"], players.add_to_page, page, news.get(league), matches, schedule, now, england=news.get(PREMIER_LEAGUE)):
             page.pop("team_news", None)  # the site then leaves it out
+        page["meetings"] = extra("%s past meetings" % page["name"], past_meetings, league, matches, everything)
         (SITE_DATA / (league + ".json")).write_text(
             json.dumps(page, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         played = sum(m["home_goals"] is not None for m in matches)
@@ -237,6 +238,27 @@ def _fixture(m, entry):
         "score": None if m["home_goals"] is None else [m["home_goals"], m["away_goals"]],
         "kind": entry["kind"],
     }
+
+
+def past_meetings(league, current, everything):
+    """The results between clubs that meet this season, in every competition and season we have, newest first.
+
+    Each one is the date, which of the pair was at home (0 or 1), the home and away goals, and the
+    competition if it was another one. This season's are included, so the site has to leave out those
+    that came after the match it shows.
+    """
+    pairs = {_pair(m): [] for m in current}
+    for where, matches in everything.items():
+        for m in matches:
+            if m["home_goals"] is not None and _pair(m) in pairs:
+                pairs[_pair(m)].append([m["kickoff"].strftime("%Y-%m-%d"), _pair(m).index(m["home"]), m["home_goals"], m["away_goals"]]
+                                       + ([LEAGUES[where]["name"]] if where != league else []))
+    return {"since": min(m["season"] for matches in everything.values() for m in matches)[:4],
+            "pairs": {"|".join(pair): sorted(found, reverse=True) for pair, found in pairs.items() if found}}
+
+
+def _pair(m):
+    return tuple(sorted((m["home"], m["away"])))
 
 
 def _small_grid(grid):

@@ -383,6 +383,26 @@ class UpdateTests(unittest.TestCase):
         self.assertIn("team_news", self.run_job(now))
         self.assertNotIn("::warning::", self.printed)
 
+    def test_past_meetings(self):
+        def played(league, day, home, away, *score):
+            goals = score or (None, None)
+            return {"league": league, "season": data.season_for(when(day)), "kickoff": when(day), "home": home, "away": away,
+                    "home_goals": goals[0], "away_goals": goals[1]}
+        current = [played(PREMIER_LEAGUE, "2027-08-14", "Chelsea", "Arsenal", 0, 0), played(PREMIER_LEAGUE, "2027-12-14", "Arsenal", "Chelsea"),
+                   played(PREMIER_LEAGUE, "2027-08-21", "Everton", "Arsenal")]
+        everything = {PREMIER_LEAGUE: [played(PREMIER_LEAGUE, "2025-09-01", "Arsenal", "Chelsea", 2, 1),
+                                       played(PREMIER_LEAGUE, "2025-09-08", "Fulham", "Chelsea", 3, 3)] + current,
+                      CHAMPIONS_LEAGUE: [played(CHAMPIONS_LEAGUE, "2026-04-08", "Chelsea", "Arsenal", 1, 4)]}
+        self.assertEqual(update.past_meetings(PREMIER_LEAGUE, current, everything), {"since": "2025", "pairs": {"Arsenal|Chelsea": [
+            ["2027-08-14", 1, 0, 0], ["2026-04-08", 1, 1, 4, "Champions League"], ["2025-09-01", 0, 2, 1]]}})
+
+    def test_a_fault_in_past_meetings_never_stops_the_forecasts(self):
+        with mock.patch.object(update, "past_meetings", side_effect=RuntimeError("something new")):
+            page = self.run_job(self.fixtures()[0][3] - timedelta(hours=1))
+        self.assertEqual(len(page["matches"]), 12)
+        self.assertIsNone(page["meetings"])
+        self.assertIn("left out", self.printed)
+
     def test_a_wrong_score_is_corrected(self):
         self.results = {0: (0, 1)}
         real = self.site

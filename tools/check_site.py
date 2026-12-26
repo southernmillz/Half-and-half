@@ -11,6 +11,7 @@ It follows every kind of address, opens the panels of four rounds in each compet
 names that collide on the pitch and for pages that are wider than the screen, and collects errors.
 """
 
+import csv
 import functools
 import http.server
 import json
@@ -146,6 +147,39 @@ def check_last_five(browser, folder):
     page.context.close()
 
 
+def check_meetings(browser, folder):
+    """The past meetings on every match of the season, counted again from the saved results."""
+    page, tallies, results = browser.page(LAPTOP), 0, []
+    for path in (ROOT / "data" / "matches").glob("*/*.csv"):
+        with open(path, newline="", encoding="utf-8") as f:
+            results += [row for row in csv.DictReader(f) if row["home_goals"]]
+    for league in LEAGUES:
+        shown = json.loads((folder / "data" / (league + ".json")).read_text(encoding="utf-8"))
+        for number, _ in shown["rounds"]:
+            page.goto("%s#%s-%d" % (browser.address, league, number))
+            page.wait_for_function("([league, n]) => document.querySelector('#leagues [aria-current]').hash === '#' + league && document.querySelector('#round').value == n", arg=[league, str(number)])
+            drawn = page.evaluate("""() => [...document.querySelectorAll('.match')].map(match => {
+                match.open = true;
+                const names = [...match.querySelectorAll('.side b')].map(b => b.textContent);
+                return [...names, match.querySelector('.tally').textContent];
+            })""")
+            page.wait_for_function("[...document.querySelectorAll('.match')].every(match => match.querySelector('.meetings'))")
+            page.evaluate("document.querySelectorAll('.meetings button').forEach(button => button.click())")
+            lists = page.evaluate("[...document.querySelectorAll('.match')].map(match => [...match.querySelectorAll('.meetings li p')].map(p => p.textContent))")
+            matches = {(m["home"], m["away"]): m for m in shown["matches"] if m["gw"] == number}
+            for (home, away, tally), listed in zip(drawn, lists):
+                past = sorted((r for r in results if {r["home"], r["away"]} == {home, away} and r["kickoff"][:10] < matches[home, away]["kickoff"][:10]),
+                              key=lambda r: r["kickoff"], reverse=True)
+                won = Counter(r["home"] if int(r["home_goals"]) > int(r["away_goals"]) else r["away"] if int(r["home_goals"]) < int(r["away_goals"]) else None for r in past)
+                many = lambda n, word: "%d %s%s" % (n, word, "" if n == 1 else "s")
+                wanted = "%s %sPast meetings, %s%s %s" % (home, many(won[home], "win"), many(won[None], "draw"), away, many(won[away], "win")) if past else "No meetings since 2020"
+                need(tally == wanted, league, number, "shows", tally, "instead of", wanted)
+                need(listed == ["%(home)s %(home_goals)s–%(away_goals)s %(away)s" % r for r in past], league, number, home, away, "lists", listed)
+                tallies += 1
+    print("%d sets of past meetings checked" % tallies)
+    page.context.close()
+
+
 def check_singles(browser, folder):
     """Every match of a day is in each of the six lists, and the links above them lead there."""
     shown, page, lists = json.loads((folder / "data" / "tips.json").read_text(encoding="utf-8")), browser.page(PHONE), 0
@@ -221,6 +255,7 @@ def main():
         check_addresses(browser)
         check_panels(browser, folder)
         check_last_five(browser, folder)
+        check_meetings(browser, folder)
         check_singles(browser, folder)
         check_sizes(browser, folder)
         if "--pictures" in sys.argv:
