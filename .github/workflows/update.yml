@@ -45,7 +45,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data site/data
           git diff --cached --quiet || git commit -m "Update predictions"
-          git pull --rebase
+          git pull --rebase -X ours # a tip from line-ups that was saved in the meantime stays
           git push
 
       - name: See if GitHub Pages is on

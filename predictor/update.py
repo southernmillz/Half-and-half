@@ -17,7 +17,7 @@ from datetime import datetime, timedelta, timezone
 
 import numpy as np
 
-from . import backtest, data, model, open_matchday, players, premier_league, tips
+from . import backtest, data, lineups, model, open_matchday, players, premier_league, tips
 from .leagues import CHAMPIONS_LEAGUE, CUPS, LEAGUES, PREMIER_LEAGUE, round_name
 
 LEDGER = data.ROOT / "data" / "ledger.csv"
@@ -53,6 +53,7 @@ def run(now=None, offline=False, get=None):
     combinations = tips.fix_coming_days(tips.load(), current, ledger, now)
     tips.save(combinations)
     tips.write_site(combinations, current, ledger, last_season, clubs, now)
+    extra("The tips from line-ups", lineups.write_site, current, now)
 
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     cups = [c for season in {matches[0]["season"] for matches in current.values()} for c in data.load_cups(season)]

@@ -24,7 +24,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 
 ## Rules
 
-- **The record is never tidied up.** Don't change or delete a row in `data/combinations.csv`, or a forecast in `data/ledger.csv` whose match has kicked off. The site promises this. If one turns out to be wrong, say so on the site instead.
+- **The record is never tidied up.** Don't change or delete a row in `data/combinations.csv` or `data/lineup_tips.csv`, or a forecast in `data/ledger.csv` whose match has kicked off. The site promises this. If one turns out to be wrong, say so on the site instead.
 - **Only the job on GitHub adds to the record.** Pull before you start, and leave `data/` and `site/data/` out of your commits (`git restore data site/data` after trying something). Otherwise two runs could fix different tips for the same day.
 - Practice days (tips worked out afterwards) and replayed forecasts are shown apart and never count towards the real record.
 - Nothing may stop the forecasts. Whatever they can do without, such as team news and tips, goes through `extra()` in `update.py` or catches its own errors, and prints a `::warning::`.
@@ -41,6 +41,7 @@ After any change, run the tests and the audit. After a change to the site, also 
 - `predictor/model.py`: Dixon-Coles with recent matches counting more. The Champions League is fitted on all six competitions together.
 - `predictor/players.py` and `predictor/absences.py`: line-ups, key scores, squads, and who may be missing.
 - `predictor/tips.py`: the combinations. `predictor/update.py`: the daily job, which ties it all together.
+- `predictor/lineups.py`: a second set of tips, one a match, from confirmed line-ups. `fetch` is still empty because no source has been chosen. `.github/workflows/lineups.yml` runs it and starts `publish.yml`.
 - `site/`: plain HTML, CSS and JavaScript, with no build step and no libraries. `knit.js` draws scarves and bobbles, `players.js` team news and clubs, `tips.js` the Tips page, `app.js` the rest.
 - `site/data/<competition>.json` has the matches, `site/data/clubs/<competition>/<club>.json` a club's players, and `site/data/tips.json` the tips. The job writes them all, so don't edit them by hand.
 - `.github/workflows/update.yml`: runs at 08:17 and 18:17 UTC, saves the results in the repository, then publishes to GitHub Pages if that is switched on. Cloudflare Pages can follow the repository instead.

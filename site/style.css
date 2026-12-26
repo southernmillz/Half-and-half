@@ -258,6 +258,12 @@ h1 { font-weight: 800; font-size: clamp(29px, 8.3vw, 60px); letter-spacing: -.02
 .picks .right .mark { background: var(--pitch); color: #fff; }
 .picks .wrong .mark { background: light-dark(#b00d1e, #ff8d8d); color: var(--page); }
 .picks .void .mark { border: 2px dashed var(--line); }
+.tip .why { border-top: 1px solid var(--line); padding-top: 9px; }
+.lineups { padding-bottom: 0; }
+.lineups .lead { padding-top: 14px; }
+.lineups h3 { padding-top: 0; }
+.lineups > div > h3 { padding-top: 34px; }
+.lineups > div > .quiet { padding-top: 26px; }
 .practice-note { margin-top: 26px; padding: 14px 18px; border-radius: 6px; background: light-dark(#fff3cf, #3a2f0c); max-width: 76ch; }
 
 .days { padding-bottom: 0; }

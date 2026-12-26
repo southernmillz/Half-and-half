@@ -116,6 +116,16 @@ The tests cover 298 match days from August 2025 to 21 December 2026. The recipes
 
 Fair odds are 1 divided by the chance. Bookmakers usually pay less than that, so betting on these is likely to lose money over time.
 
+### Tips from the confirmed line-ups
+
+**Not switched on yet:** it needs a source for line-ups. That is one function, `fetch` in `predictor/lineups.py`, and the source's key goes in GitHub's secrets as `LINEUP_KEY`.
+
+Shortly before each kick-off, `predictor/lineups.py` compares both line-ups with the elevens each club has started lately, adjusts the goals each side is expected to score, and gives one tip for the match. These tips have their own record in `data/lineup_tips.csv` and never touch the combinations or the forecasts. Like those, they are never changed once made, and never made after kick-off.
+
+Expect small changes. On 521 matches of 2026/27, with each league's weights learned from the other leagues, the line-ups usually moved a forecast by 1.6 points and changed the favourite in 2.7% of matches. Log loss went from 0.983 to 0.979, but the real gain could be anywhere from slightly below 0 to 0.009, so it may be luck. `python -m predictor.lineups --test` measures it again.
+
+GitHub can start scheduled jobs late, so `.github/workflows/lineups.yml` starts every two hours, waits for the matches of the next five, and looks for line-ups from 30 minutes before each kick-off.
+
 ## Team news and players
 
 Every competition has team news. It is shown beside the forecasts and never changes them.

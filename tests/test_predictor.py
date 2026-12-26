@@ -12,7 +12,7 @@ from unittest import mock
 
 import numpy as np
 
-from predictor import absences, backtest, data, model, open_matchday, players, premier_league, tips, update
+from predictor import absences, backtest, data, lineups, model, open_matchday, players, premier_league, tips, update
 from predictor.leagues import CHAMPIONS_LEAGUE, LEAGUES, PREMIER_LEAGUE, round_name
 
 UTC = timezone.utc
@@ -110,7 +110,7 @@ class ModelTests(unittest.TestCase):
         self.assertEqual(fitted.attack, model.fit(changed, day, league=CHAMPIONS_LEAGUE).attack)
 
 
-class UpdateTests(unittest.TestCase):
+class MadeUpSeason(unittest.TestCase):
     """Runs the daily job in a temporary folder with made-up downloads."""
 
     def setUp(self):
@@ -128,6 +128,8 @@ class UpdateTests(unittest.TestCase):
                                     (players, "SITE_CLUBS", root / "site" / "clubs"),
                                     (tips, "COMBINATIONS", root / "combinations.csv"),
                                     (tips, "SITE_TIPS", root / "site" / "tips.json"),
+                                    (lineups, "RECORD", root / "lineup_tips.csv"),
+                                    (lineups, "SITE_LINEUPS", root / "site" / "lineups" / "tips.json"),
                                     (update, "LEDGER", root / "ledger.csv"),
                                     (update, "SITE_DATA", root / "site")]:
             patch = mock.patch.object(module, name, value)
@@ -227,6 +229,8 @@ class UpdateTests(unittest.TestCase):
         self.printed = "\n".join(" ".join(map(str, call.args)) for call in printed.call_args_list)
         return self.page()
 
+
+class UpdateTests(MadeUpSeason):
     def test_forecasts_freeze_at_kick_off(self):
         self.results = {0: (1, 0)}
         first_kickoff = self.fixtures()[1][3]
@@ -527,6 +531,70 @@ class UpdateTests(unittest.TestCase):
         self.run_job(when("2027-08-01T12:00Z"))
         self.assertEqual(self.page("la-liga")["season"], "2027-28")
         self.assertIn("copa-del-rey was not updated", self.printed)
+
+
+class LineupTests(MadeUpSeason):
+    """Tips from confirmed line-ups, with the same made-up season."""
+
+    def setUp(self):
+        super().setUp()
+        self.results = {i: (2, 1) for i in range(9)}
+        self.match = self.fixtures()[9]  # Fulham v Arsenal
+        self.kickoff = self.match[3]
+        self.run_job(self.kickoff - timedelta(hours=3))
+        few = mock.patch.object(lineups, "ENOUGH", 3)
+        few.start()
+        self.addCleanup(few.stop)
+
+    def tip(self, minutes, out=(), names=None):
+        """Look for line-ups some minutes before kick-off. Everyone in `out` is replaced by the spare defender."""
+        def source(due):
+            self.asked = [(m["home"], m["away"]) for m in due]
+            sides = [[p if p not in out else p // 100 * 100 + 6 for p in self.starters(self.clubs.index(club))] for club in self.match[1:3]]
+            return {data.key(due[0]): names or tuple(["First%d Last%d" % (p, p) for p in side] for side in sides)}
+        self.asked = None
+        with mock.patch("builtins.print"):
+            return lineups.run(now=self.kickoff - timedelta(minutes=minutes), get=source)
+
+    def test_a_usual_eleven_changes_little_and_a_missing_star_more(self):
+        star = self.clubs.index("Arsenal") * 100 + 12
+        usual = self.tip(28)[0]
+        self.assertAlmostEqual(usual["home_win"], usual["home_win_before"], delta=0.002)
+        self.assertEqual(usual["away_without"], [])
+        lineups.RECORD.unlink()
+        weaker = self.tip(28, out=[star])[0]
+        self.assertLess(weaker["away_win"], weaker["away_win_before"] - 0.01)
+        self.assertEqual(weaker["away_without"], ["P%d" % star])
+
+    def test_a_tip_is_made_once_and_only_in_time(self):
+        self.assertEqual(self.tip(45), [])
+        self.assertIsNone(self.asked)  # too early to ask
+        self.assertEqual(self.tip(5), [])
+        self.assertIsNone(self.asked)  # too late
+        self.assertEqual(len(self.tip(28)), 1)
+        fixed = lineups.RECORD.read_text()
+        self.assertEqual(self.tip(20), [])
+        self.assertEqual(lineups.RECORD.read_text(), fixed)
+        self.results[9] = (0, 3)
+        self.run_job(self.kickoff + timedelta(hours=5))
+        self.assertEqual(lineups.RECORD.read_text(), fixed)
+        page = json.loads(lineups.SITE_LINEUPS.read_text(encoding="utf-8"))
+        self.assertIn(page["tips"][0]["status"], ("right", "wrong"))
+        self.assertEqual(page["record"]["settled"], 1)
+
+    def test_no_tip_when_too_few_players_are_recognised(self):
+        self.assertEqual(self.tip(28, names=(["Nobody Known"] * 11, ["Nobody Known"] * 11)), [])
+        self.assertFalse(lineups.RECORD.exists())
+
+    def test_the_job_sleeps_until_it_is_needed(self):
+        current = lineups.this_season(self.kickoff)
+
+        def pause(minutes):
+            return lineups.pause(self.kickoff - timedelta(minutes=minutes), current, [])
+        self.assertEqual(pause(120), timedelta(minutes=90))
+        self.assertEqual(pause(28), lineups.AGAIN)
+        self.assertIsNone(pause(9 * 60))
+        self.assertIsNone(pause(5))  # the next match is a week away
 
 
 class AbsenceTests(unittest.TestCase):

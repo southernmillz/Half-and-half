@@ -23,6 +23,7 @@ const DYED = { base: '#0a5a31', stripe: '#ffc93c', ink: '#ffffff' };
 const FIRST_DAYS = 8;
 
 let tips = null, tipScarves = [];
+let lineupTips = null, lineupScarves = [];
 
 const allDays = () => [...tips.practice].reverse().concat([...tips.recorded].reverse()); // oldest first
 const isPractice = one => !one.made;
@@ -61,6 +62,7 @@ function openTips(arriving) {
       $('day-after').addEventListener('click', () => step(1));
       drawCalendars();
       drawTipsRecord();
+      openLineupTips();
       showDay(dayFromAddress() || startDay());
       if (arriving) scrollTo(0, 0);
       let last = 0;
@@ -94,6 +96,7 @@ function goToDay(iso) {
 function redrawTips() {
   if (!tips) return;
   drawCalendars();
+  drawLineupTips();
   showDay(tips.shown);
 }
 
@@ -147,11 +150,11 @@ function drawTip(combination, order, several) {
 
 function drawVerdict({ status, chance, picks }) {
   const line = make('p', { className: 'verdict' });
-  const count = state => picks.filter(p => p.status === state).length;
+  const count = state => picks.filter(p => p.status === state).length, only = picks.length === 1;
   const badge = (word, path) => { const b = make('b', {}); b.append(icon(path), word); return b; };
-  if (status === 'won') line.append(badge('Won', TICK), count('void') ? `${plural(count('right'), 'pick')} right, and ${count('void')} didn’t count` : `Every pick was right`);
-  else if (status === 'lost') line.append(badge('Lost', CROSS), `${count('wrong')} of ${plural(picks.length, 'pick')} ${count('wrong') === 1 ? 'was' : 'were'} wrong` + (count('waiting') ? `, ${count('waiting')} still to play` : ''));
-  else if (status === 'void') line.append('Doesn’t count, because the matches were moved');
+  if (status === 'won') line.append(badge('Won', TICK), count('void') ? `${plural(count('right'), 'pick')} right, and ${count('void')} didn’t count` : only ? '' : 'Every pick was right');
+  else if (status === 'lost') line.append(badge('Lost', CROSS), only ? '' : `${count('wrong')} of ${plural(picks.length, 'pick')} ${count('wrong') === 1 ? 'was' : 'were'} wrong` + (count('waiting') ? `, ${count('waiting')} still to play` : ''));
+  else if (status === 'void') line.append(`Doesn’t count, because the ${only ? 'match was' : 'matches were'} moved`);
   else if (count('right')) line.append(`${count('right')} right so far, ${count('waiting')} to come`);
   else line.append(`About ${inWords(chance)}, fair odds ${(1 / chance).toFixed(chance < 0.1 ? 0 : 2)}`);
   return line;
@@ -177,11 +180,11 @@ function drawPick(p, several) {
 /* Before the matches, the coloured part is the chance that every pick is right.
    Afterwards each patch is one pick, and wrong ones lose their dye. */
 function sewTips() {
-  tipScarves.forEach(({ canvas, combination: { chance, status, picks } }) => {
+  [...tipScarves, ...lineupScarves].forEach(({ canvas, clubs = tips.clubs, combination: { chance, status, picks } }) => {
     const settled = status === 'won' || status === 'lost' || status === 'void';
     const length = settled ? STITCHES : Math.max(1, Math.round(100 * chance));
     const parts = picks.map((p, i) => {
-      const home = tips.clubs[p.home], away = tips.clubs[p.away], [homeWool, , awayWool] = matchWool(home, away);
+      const home = clubs[p.home], away = clubs[p.away], [homeWool, , awayWool] = matchWool(home, away);
       const width = Math.floor(length * (i + 1) / picks.length) - Math.floor(length * i / picks.length);
       const faded = settled && p.status !== 'right';
       const side = p.pick.startsWith('home') ? home : p.pick.startsWith('away') ? away : null;
@@ -192,6 +195,53 @@ function sewTips() {
     if (!settled) parts.push({ width: STITCHES - length, words: [''], wool: undyed(), bars: null });
     sew(canvas, parts);
   });
+}
+
+/* ------------------------------------------------------------- once the line-ups are out */
+
+/* One tip for each match, made from the confirmed line-ups. Reads data/lineups/tips.json.
+   The rest of the page does without it if it doesn't load. */
+function openLineupTips() {
+  fetch('data/lineups/tips.json', { cache: 'no-cache' })
+    .then(answer => { if (!answer.ok) throw new Error(answer.status); return answer.json(); })
+    .then(data => {
+      lineupTips = data;
+      $('lineup-tips').hidden = false;
+      drawLineupTips();
+      sewTips();
+    })
+    .catch(problem => console.warn('The tips from line-ups are left out.', problem));
+}
+
+function drawLineupTips() {
+  if (!lineupTips) return;
+  const { record, next, tips: every } = lineupTips;
+  const { won, settled, expected } = record;
+  $('lineup-lead').textContent = 'One tip for each match, worked out again from the confirmed line-ups 20 to 30 minutes before kick-off, and never changed after that. '
+    + (settled ? `So far ${won} of ${settled} won, and we expected ${percent(expected)}.` : 'None has been decided yet.');
+  const newest = every.length ? new Date(every[0].kickoff).toDateString() : null;
+  const shown = every.filter(t => new Date(t.kickoff).toDateString() === newest);
+  lineupScarves = [];
+  $('lineup-days').replaceChildren(
+    ...(shown.length ? [make('h3', { textContent: day(shown[0].kickoff) }), make('div', { className: 'tips' }, ...shown.map(drawLineupTip))] : []),
+    ...(next ? [make('p', { className: 'quiet', textContent: `Next kick-off: ${day(next)} at ${clock(next)}. Its tip appears here once both line-ups are out.` })] : []));
+}
+
+function drawLineupTip(t) {
+  const canvas = make('canvas'), combination = { chance: t.chance, status: { right: 'won', wrong: 'lost' }[t.status] || t.status, picks: [t] };
+  canvas.setAttribute('aria-hidden', 'true');
+  lineupScarves.push({ canvas, combination, clubs: lineupTips.clubs });
+  const now = Math.round(100 * t.chance), before = Math.round(100 * t.before);
+  const moved = now === before ? 'The line-ups didn’t change this chance.' : `It was ${before}% before the line-ups.`;
+  const missing = [t.home, t.away].flatMap((club, i) => t.without[i].length ? [`${club} start without ${listed(t.without[i])}.`] : []);
+  return make('article', { className: 'tip ' + combination.status },
+    make('header', {},
+      make('div', {}, make('h3', { textContent: PICKS[t.pick](t) }),
+        make('p', { textContent: `${t.home} ${t.score ? scoreline(t.score) : 'v'} ${t.away}, ${clock(t.kickoff)}, ${lineupTips.leagues[t.league]}` })),
+      make('strong', { textContent: percent(t.chance) })),
+    make('div', { className: 'scarf' }, canvas),
+    drawVerdict(combination),
+    make('p', { className: 'why', textContent: [moved, ...missing].join(' ') }));
 }
 
 /* ------------------------------------------------------------- every day */

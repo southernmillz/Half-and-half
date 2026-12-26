@@ -1,0 +1,46 @@
+name: Tips from line-ups
+
+# Line-ups come out about an hour before kick-off, and a tip should be on the site 20 to 30
+# minutes before it. GitHub can start scheduled jobs late or skip one, so each run starts
+# early, waits for the matches of the next five hours, and looks again if a line-up is late.
+on:
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # to start "Publish the site"
+
+concurrency:
+  group: lineup-tips # one at a time. The next run waits its turn and takes over
+
+jobs:
+  tip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r predictor/requirements.txt
+      - name: Wait for line-ups and make the tips
+        env:
+          LINEUP_KEY: ${{ secrets.LINEUP_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          stop=$((SECONDS + 5 * 3600 + 1200))
+          while [ $SECONDS -lt $stop ] && python -m predictor.lineups --wait; do
+            git pull --rebase --quiet
+            python -m predictor.lineups
+            git add data/lineup_tips.csv site/data/lineups 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit --quiet -m "Add tips from line-ups"
+              git pull --rebase --quiet -X theirs
+              git push --quiet
+              gh workflow run publish.yml --ref main
+            fi
+          done
