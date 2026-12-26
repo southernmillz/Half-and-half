@@ -33,7 +33,7 @@ ADDRESSES = [
     ("#club-arsenal", "Premier League / Arsenal", "clubs"), ("#la-liga-club-atletico-madrid", "La Liga / Atlético Madrid", "clubs"),
     ("#bundesliga-club-koln", "Bundesliga / Köln", "clubs"), ("#champions-league-club-club-brugge", "Champions League / Club Brugge", "clubs"),
     ("#ligue-1-club-nobody", "Ligue 1", "clubs"), ("#tips", "Tips", None),
-    ("#tips-draws", "Tips", "tips-draws"), ("#tips-correct-score", "Tips", "tips-correct-score"),
+    ("#tips-featured", "Tips", "tips-featured"), ("#tips-draws", "Tips", "tips-draws"), ("#tips-correct-score", "Tips", "tips-correct-score"),
 ]
 
 COLLISIONS = """news => {
@@ -171,6 +171,26 @@ def check_singles(browser, folder):
     page.context.close()
 
 
+def check_featured(browser, folder):
+    """The featured combinations are all there, at every width, with a row for each pick."""
+    shown = json.loads((folder / "data" / "tips.json").read_text(encoding="utf-8"))
+    days = (shown["recorded"] + shown["practice"])[:12]
+    for width in (SMALL, PHONE, LAPTOP):
+        page = browser.page(width)
+        for day in days:
+            browser.open(page, "#tips-" + day["day"])
+            counts = page.evaluate("[...document.querySelectorAll('.featured')].map(one => one.querySelectorAll('tbody tr').length)")
+            need(counts == [len(one["picks"]) for one in day["featured"]], "The featured combinations of", day["day"], "have", counts, "rows")
+            text = page.locator("#featured").inner_text()
+            need(not any(word in text for word in ("undefined", "NaN", "null")), "A gap in the featured combinations of", day["day"])
+            wide = page.evaluate("[...document.querySelectorAll('.featured th, .featured td')].filter(c => c.scrollWidth > c.clientWidth + 1 && getComputedStyle(c.closest('thead') || c).position !== 'absolute').map(c => c.textContent)")
+            need(not wide, "Featured text is cut off at", width, "pixels on", day["day"], wide)
+            need(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "The featured combinations are too wide on", day["day"], "at", width)
+            page.goto("about:blank")
+        page.context.close()
+    print("%d days of featured combinations checked" % len(days))
+
+
 def check_sizes(browser, folder):
     """Nothing may be wider than the screen, and names on the pitch may not run into each other."""
     for width in (SMALL, PHONE, TABLET, LAPTOP):
@@ -222,6 +242,7 @@ def main():
         check_panels(browser, folder)
         check_last_five(browser, folder)
         check_singles(browser, folder)
+        check_featured(browser, folder)
         check_sizes(browser, folder)
         if "--pictures" in sys.argv:
             take_pictures(browser)

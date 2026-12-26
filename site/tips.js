@@ -18,6 +18,13 @@ const PICKS = {
   home_scores: p => `${p.home} to score`, away_scores: p => `${p.away} to score`,
 };
 const KNITTED = { over_1: 'Over', over_2: 'Over', under_2: 'Under', under_3: 'Under', both_score: 'Both', not_both: 'Not' };
+/* The three featured combinations: a main forecast for each match, and a safer tip that decides. */
+const FEATURED = {
+  featured_1: { name: 'Featured 1', about: 'The safest of the three' },
+  featured_2: { name: 'Featured 2', about: 'The next safest' },
+  featured_3: { name: 'Featured 3', about: 'The boldest of the three' },
+};
+const STATES = { right: 'Right', wrong: 'Wrong', waiting: 'Waiting', void: 'Didn’t count' };
 /* One prediction of each kind for every match. `id` is also the address, such as #tips-draws. */
 const SINGLES = {
   win: { id: 'tips-wins', link: 'Wins', title: 'win', about: 'The likelier winner of each match. The rest of the chance is a draw or the other side.' },
@@ -95,6 +102,7 @@ function openTips(arriving) {
 function goToPlace(arriving) {
   const list = Object.values(SINGLES).find(kind => '#' + kind.id === location.hash);
   if (list && $(list.id)) $(list.id).scrollIntoView();
+  else if (location.hash === '#tips-featured' && !$('featured').hidden) $('tips-featured').scrollIntoView();
   else if (arriving) scrollTo(0, 0);
 }
 
@@ -126,12 +134,15 @@ function showDay(iso) {
   const one = allDays().find(d => d.day === iso);
   $('day').closest('.week').hidden = !one;
   if (!one) {
+    $('practice-note').hidden = true;
     drawSingles(null);
+    drawFeatured(null);
     $('combinations').replaceChildren(make('p', { className: 'wait', textContent: `The first combinations appear ${tips.days_ahead} days before the next match day.` }));
     return;
   }
   tips.shown = iso;
   drawSingles(one);
+  drawFeatured(one);
   $('day').value = iso;
   const at = allDays().indexOf(one);
   $('day-before').disabled = at === 0;
@@ -142,10 +153,8 @@ function showDay(iso) {
   const several = new Set(one.combinations.flatMap(c => c.picks.map(p => p.league))).size > 1; // then each pick says its competition
   const inOrder = Object.keys(KINDS).flatMap(kind => one.combinations.filter(c => c.kind === kind));
   const box = make('div', { className: 'tips' }, ...inOrder.map((c, i) => drawTip(c, i, several)));
-  $('combinations').replaceChildren(...(isPractice(one) ? [make('p', {
-    className: 'practice-note',
-    textContent: 'Practice day. These were worked out afterwards, using only the forecasts from before that day. They don’t count in the real record.',
-  })] : []), box);
+  $('combinations').replaceChildren(box);
+  $('practice-note').hidden = !isPractice(one);
   sewTips();
 }
 
@@ -197,6 +206,59 @@ function drawPick(p, several) {
     make('em', { textContent: percent(p.chance) }));
 }
 
+/* ------------------------------------------------------------- the featured three */
+
+function drawFeatured(one) {
+  $('featured').hidden = $('more').hidden = !one;
+  if (!one) return;
+  const some = one.featured, made = one.featured_made, since = tips.featured_since;
+  const matches = some.flatMap(c => c.picks.map(p => [p.league, p.home, p.away].join())), shared = new Set(matches).size < matches.length;
+  $('featured-about').textContent = some.length
+    ? `Each match has our main forecast and a safer tip. Only the safer tip counts. ${shared ? 'With so few matches on this day, some are in more than one combination.' : 'No match is in more than one of them.'}${made ? ` Fixed on ${shortDay(made)} at ${clock(made)}.` : ''}`
+    : one.matches.length < 2 ? 'There are none on this day, because they need at least two matches.'
+    : since && one.day < since ? `There are none on this day. The first were fixed for ${day(since)}, and they are never added late.`
+    : 'There are none on this day, because they are never added after the first kick-off.';
+  $('featured-lists').replaceChildren(...some.map(drawFeaturedOne));
+
+  const { featured_record: { all: record }, featured_tested: tested } = tips, words = [];
+  if (tested.all.settled) words.push(`In tests on ${tested.days} match days, ${percent(tested.all.won / tested.all.settled)} of these combinations won. We expected ${percent(tested.all.expected)}.`);
+  if (record.settled) words.push(`Since ${shortDay(since)}, ${record.won} of ${record.settled} won.`);
+  $('featured-record').textContent = some.length ? words.join(' ') : '';
+}
+
+function drawFeaturedOne(combination) {
+  const { kind, chance, status, picks } = combination;
+  /* On a phone the rows are laid out as blocks, and the roles keep them a table for screen readers. */
+  const cell = (tag, role, className, ...children) => {
+    const one = make(tag, { className }, ...children);
+    one.setAttribute('role', role);
+    return one;
+  };
+  const row = (className, ...cells) => cell('tr', 'row', className, ...cells);
+  const call = (pick, p, chance) => [make('b', { textContent: PICKS[pick](p) }), ' ', make('em', { textContent: percent(chance) })];
+  const label = text => { const one = make('span', { className: 'label', textContent: text }); one.setAttribute('aria-hidden', 'true'); return one; };
+  const head = cell('thead', 'rowgroup', '', row('', ...['Match', 'Main forecast', 'Safer tip', 'Score', 'Result'].map(text => cell('th', 'columnheader', '', text))));
+  const body = cell('tbody', 'rowgroup', '', ...picks.map(p => {
+    const mark = make('span', { className: 'mark' });
+    if (p.status === 'right') mark.append(icon(TICK));
+    if (p.status === 'wrong') mark.append(icon(CROSS));
+    return row(p.status,
+      cell('th', 'rowheader', 'match-name', make('b', { textContent: `${p.home} v ${p.away}` }), make('span', { textContent: `${p.status === 'void' ? 'Moved or called off' : kickoff(p)}, ${tips.leagues[p.league]}` })),
+      cell('td', 'cell', 'main', label('Main forecast'), ...call(p.main, p, p.main_chance)),
+      cell('td', 'cell', 'safer', label('Safer tip'), ...call(p.pick, p, p.chance)),
+      cell('td', 'cell', 'score', p.score ? scoreline(p.score) : '–'),
+      cell('td', 'cell', 'outcome', mark, make('span', { textContent: STATES[p.status] })));
+  }));
+  const table = make('table', { className: 'picks' }, head, body);
+  table.setAttribute('role', 'table');
+  table.setAttribute('aria-label', FEATURED[kind].name);
+  return make('article', { className: `tip featured ${status}` },
+    make('header', {},
+      make('div', {}, make('h3', { textContent: FEATURED[kind].name }), make('p', { textContent: FEATURED[kind].about })),
+      make('strong', { textContent: percent(chance) })),
+    drawVerdict(combination), table);
+}
+
 /* ------------------------------------------------------------- single predictions */
 
 function drawSingles(one) {
@@ -205,7 +267,7 @@ function drawSingles(one) {
   if (!matches.length) return;
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   const whose = one.day === today ? 'Today’s' : when(one.day, { weekday: 'long' }) + '’s';
-  $('singles-links').replaceChildren(...Object.values(SINGLES).map(({ id, link }) => make('a', { href: '#' + id, textContent: link })));
+  $('singles-links').replaceChildren(...[{ id: 'tips-featured', link: 'Featured' }, ...Object.values(SINGLES)].map(({ id, link }) => make('a', { href: '#' + id, textContent: link })));
   $('singles-lists').replaceChildren(...Object.keys(SINGLES).map(kind => drawSingle(kind, matches, whose, isPractice(one))));
 }
 

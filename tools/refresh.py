@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TIPS = "data/combinations.csv"
+TIPS = ["data/combinations.csv", "data/featured.csv"]
 SIGNS = {"right": "+", "wrong": "x", "waiting": ".", "void": "o"}
 
 
@@ -29,8 +29,8 @@ def step(*command):
 
 def changed_tips():
     """Rows of fixed tips that a later version changed or removed. There must never be any."""
-    history = subprocess.run(["git", "log", "-p", "--format=", "--", TIPS], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
-    now = subprocess.run(["git", "diff", "HEAD", "--", TIPS], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    history = subprocess.run(["git", "log", "-p", "--format=", "--", *TIPS], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    now = subprocess.run(["git", "diff", "HEAD", "--", *TIPS], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
     if history.returncode:
         return None  # not a git repository
     return [line[1:] for line in (history.stdout + now.stdout).splitlines() if line.startswith("-") and not line.startswith("---")]
@@ -41,11 +41,13 @@ def show_tips():
     print("\nTips (+ right, x wrong, . waiting, o called off)")
     for day in reversed(tips["recorded"]):
         print("  %s  %s" % (day["day"], ", ".join(
-            "%s %s %s" % (one["kind"], "".join(SIGNS[pick["status"]] for pick in one["picks"]), one["status"]) for one in day["combinations"])))
+            "%s %s %s" % (one["kind"], "".join(SIGNS[pick["status"]] for pick in one["picks"]), one["status"]) for one in day["combinations"] + day["featured"])))
     total = tips["record"]["all"]
     if total["settled"]:
         print("  Won %d of %d (%.0f%%). Expected: %.0f%%." % (total["won"], total["settled"], 100 * total["won"] / total["settled"], 100 * total["expected"]))
-    print("  %d combinations are still to come.\n" % total["waiting"])
+    print("  %d combinations are still to come." % total["waiting"])
+    total = tips["featured_record"]["all"]
+    print("  Featured: won %d of %d, and %d still to come.\n" % (total["won"], total["settled"], total["waiting"]))
 
 
 def main():
