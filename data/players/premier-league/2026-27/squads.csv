@@ -517,7 +517,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 413,Bayindir,Altay Bayındır,Man United,Goalkeeper,u,0,Has joined Celta Vigo on loan for the rest of the season,0,0,4.5
 414,Heaton,Tom Heaton,Man United,Goalkeeper,a,100,,0,0,4.0
 415,Dorgu,Patrick Dorgu,Man United,Midfielder,a,100,,2,0,5.7
-416,De Ligt,Matthijs de Ligt,Man United,Defender,d,75,Unspecified injury - 75% chance of playing,1,0,4.9
+416,De Ligt,Matthijs de Ligt,Man United,Defender,d,25,Unspecified injury - 25% chance of playing,1,0,4.9
 417,Dalot,Diogo Dalot Teixeira,Man United,Defender,a,,,2,0,4.6
 418,Maguire,Harry Maguire,Man United,Defender,a,100,,5,0,4.5
 419,Martinez,Lisandro Martínez,Man United,Defender,d,50,Unspecified injury - 50% chance of playing,2,1,4.8
@@ -549,7 +549,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 442,Pope,Nick Pope,Newcastle,Goalkeeper,a,,,0,0,4.8
 443,Gillespie,Mark Gillespie,Newcastle,Goalkeeper,a,,,0,0,4.4
 444,Jaouen,Ewen Jaouen,Newcastle,Goalkeeper,i,0,Hamstring injury - Unknown return date,0,0,4.4
-445,Thiaw,Malick Thiaw,Newcastle,Defender,a,,,1,0,4.9
+445,Thiaw,Malick Thiaw,Newcastle,Defender,d,75,Head injury - 75% chance of playing,1,0,4.9
 446,Schär,Fabian Schär,Newcastle,Defender,a,100,,3,0,4.8
 447,Botman,Sven Botman,Newcastle,Defender,a,100,,2,0,5.0
 448,Burn,Dan Burn,Newcastle,Defender,a,100,,4,0,4.8
