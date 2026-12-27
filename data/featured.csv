@@ -32,3 +32,18 @@ day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
 2026-12-29,featured_3,0.1692,2026-12-26T21:44Z,premier-league,Hull City,Leeds United,2026-12-29T19:30Z,under_2,0.5355
 2026-12-29,featured_3,0.1692,2026-12-26T21:44Z,premier-league,Tottenham,Brighton,2026-12-29T19:30Z,away,0.3997
 2026-12-29,featured_3,0.1692,2026-12-26T21:44Z,premier-league,Everton,Man City,2026-12-29T20:15Z,over_1,0.7906
+2026-12-30,featured_1,0.1911,2026-12-27T22:10Z,premier-league,Coventry City,Brentford,2026-12-30T19:30Z,over_1,0.8221
+2026-12-30,featured_1,0.1911,2026-12-27T22:10Z,premier-league,Crystal Palace,Bournemouth,2026-12-30T19:30Z,both_score,0.628
+2026-12-30,featured_1,0.1911,2026-12-27T22:10Z,premier-league,Fulham,Arsenal,2026-12-30T19:30Z,away_or_draw,0.7937
+2026-12-30,featured_1,0.1911,2026-12-27T22:10Z,premier-league,Man United,Sunderland,2026-12-30T19:30Z,home_scores,0.8318
+2026-12-30,featured_1,0.1911,2026-12-27T22:10Z,premier-league,Ipswich Town,Chelsea,2026-12-30T20:15Z,away,0.5608
+2026-12-30,featured_2,0.1704,2026-12-27T22:10Z,premier-league,Coventry City,Brentford,2026-12-30T19:30Z,away,0.5409
+2026-12-30,featured_2,0.1704,2026-12-27T22:10Z,premier-league,Fulham,Arsenal,2026-12-30T19:30Z,away_scores,0.8136
+2026-12-30,featured_2,0.1704,2026-12-27T22:10Z,premier-league,Man United,Sunderland,2026-12-30T19:30Z,home_or_draw,0.7666
+2026-12-30,featured_2,0.1704,2026-12-27T22:10Z,premier-league,Aston Villa,Liverpool,2026-12-30T20:15Z,both_score,0.6099
+2026-12-30,featured_2,0.1704,2026-12-27T22:10Z,premier-league,Ipswich Town,Chelsea,2026-12-30T20:15Z,over_1,0.8283
+2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Coventry City,Brentford,2026-12-30T19:30Z,away_or_draw,0.7843
+2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Crystal Palace,Bournemouth,2026-12-30T19:30Z,over_1,0.824
+2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Fulham,Arsenal,2026-12-30T19:30Z,away,0.5271
+2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Newcastle,Nottingham Forest,2026-12-30T19:30Z,home_scores,0.802
+2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Ipswich Town,Chelsea,2026-12-30T20:15Z,over_2,0.6027
