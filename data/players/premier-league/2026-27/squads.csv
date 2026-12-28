@@ -336,7 +336,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 277,Egan,John Egan,Hull City,Defender,a,,,4,0,3.9
 278,Hughes,Charlie Hughes,Hull City,Defender,a,100,,0,0,3.9
 279,Ajayi,Semi Ajayi,Hull City,Defender,a,100,,2,0,4.2
-280,Coyle,Lewie Coyle,Hull City,Defender,i,0,Concussion - Expected back 29 Dec,2,0,4.0
+280,Coyle,Lewie Coyle,Hull City,Defender,d,25,Concussion - 25% chance of playing,2,0,4.0
 281,Drameh,Cody Drameh,Hull City,Defender,u,0,Has joined Genoa permanently,0,0,4.0
 282,Giles,Ryan Giles,Hull City,Defender,d,50,Calf injury - 50% chance of playing,2,0,4.0
 283,Jacob,Matty Jacob,Hull City,Defender,u,0,Has joined Newport County on loan until January,0,0,4.0
@@ -591,7 +591,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 471,Milenković,Nikola Milenković,Nottingham Forest,Defender,a,100,,2,0,5.4
 472,Murillo,Murillo Costa dos Santos,Nottingham Forest,Defender,a,100,,5,0,5.5
 473,Aina,Ola Aina,Nottingham Forest,Defender,a,,,3,0,4.0
-474,Jair Cunha,Jair Paula da Cunha Filho,Nottingham Forest,Defender,a,100,,2,0,4.4
+474,Jair Cunha,Jair Paula da Cunha Filho,Nottingham Forest,Defender,d,75,Knee injury - 75% chance of playing,2,0,4.4
 475,Savona,Nicolò Savona,Nottingham Forest,Defender,i,0,Knee injury - Unknown return date,0,0,4.5
 476,O.Richards,Omar Richards,Nottingham Forest,Defender,a,,,0,0,3.9
 477,Abbott,Zach Abbott,Nottingham Forest,Defender,u,0,Has joined Southampton on loan for the rest of the season,0,0,4.0
