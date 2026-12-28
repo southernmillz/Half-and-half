@@ -5130,3 +5130,64 @@ gameweek,home,away,club,player,started,minutes,goals,assists,xg,xa,shots,on_targ
 17,Newcastle,Man City,Man City,237,0,27,0,0,0,0.06,0,0,2,25,14,1,0,0,1,3,3,1,,,,5,3539,28.3
 17,Newcastle,Man City,Man City,387,0,26,0,0,0.76,0.07,1,0,0,15,6,0,0,0,0,1,2,1,,,,6,4042,33.2
 17,Newcastle,Man City,Man City,399,0,9,0,0,0.31,0.03,3,1,0,31,19,1,0,0,0,3,3,1,,,,5,2240,28.7
+17,Coventry City,Chelsea,Coventry City,91,1,90,0,0,0.3,0,1,1,0,37,23,1,2,2,3,5,4,1,,,,11,9655,31.5
+17,Coventry City,Chelsea,Coventry City,110,1,90,,,,,,,,32,14,0,0,,0,7,,0,1,3,-0.79,,5182,20.1
+17,Coventry City,Chelsea,Coventry City,173,1,90,0,0,0.03,0,1,0,0,54,24,1,3,2,3,6,8,2,,,,9,10490,31.2
+17,Coventry City,Chelsea,Coventry City,175,1,90,0,0,0,0.02,0,0,1,54,15,5,5,0,4,4,7,1,,,,20,9008,32.6
+17,Coventry City,Chelsea,Coventry City,185,1,90,0,0,0,0,0,0,1,22,7,0,1,0,0,4,2,0,,,,8,10858,29.6
+17,Coventry City,Chelsea,Coventry City,584,1,90,0,0,0.01,0.25,1,0,4,64,37,2,0,0,1,10,2,2,,,,10,11461,31.1
+17,Coventry City,Chelsea,Coventry City,655,1,75,0,0,0.13,0.26,1,1,0,29,12,1,0,0,0,4,6,2,,,,15,9413,29.9
+17,Coventry City,Chelsea,Coventry City,182,1,74,0,0,0.2,0.01,3,1,1,30,14,2,1,0,1,3,5,3,,,,9,8386,30.5
+17,Coventry City,Chelsea,Coventry City,188,1,74,0,0,0.09,0.04,3,0,0,40,23,1,1,1,0,1,5,0,,,,5,9851,27.8
+17,Coventry City,Chelsea,Coventry City,599,1,57,0,0,0,0,0,0,0,11,1,0,0,0,1,1,0,0,,,,12,6857,32.2
+17,Coventry City,Chelsea,Coventry City,194,0,33,0,1,0,0.12,0,0,1,8,2,0,0,0,0,0,0,2,,,,7,4098,31.7
+17,Coventry City,Chelsea,Coventry City,176,0,16,0,0,0,0.03,0,0,1,8,5,0,0,0,0,0,0,0,,,,2,2200,29.5
+17,Coventry City,Chelsea,Coventry City,575,0,16,0,0,0,0,0,0,0,9,6,1,0,0,0,1,2,1,,,,7,2793,28.6
+17,Coventry City,Chelsea,Coventry City,186,0,15,1,0,0.57,0,1,1,0,3,0,0,0,0,0,0,0,0,,,,5,2353,28.6
+17,Coventry City,Chelsea,Chelsea,28,1,90,,,,,,,,61,35,0,0,,0,10,2,0,4,1,0.6,,5014,24.5
+17,Coventry City,Chelsea,Chelsea,40,1,90,0,1,0.06,0.2,1,0,1,75,45,1,0,0,1,6,5,2,,,,14,11410,32.5
+17,Coventry City,Chelsea,Chelsea,151,1,90,0,0,0,0.01,0,0,0,91,81,2,0,1,2,4,2,0,,,,9,10410,31.6
+17,Coventry City,Chelsea,Chelsea,156,1,90,0,0,0.31,0.06,4,0,1,53,35,1,0,0,0,6,3,0,,,,26,9982,35.9
+17,Coventry City,Chelsea,Chelsea,200,1,90,0,0,0,0.01,0,0,0,109,86,1,1,0,8,2,4,0,,,,16,9980,32.6
+17,Coventry City,Chelsea,Chelsea,583,1,90,0,0,0,0.01,0,0,0,94,69,1,2,0,4,11,3,2,,,,13,11039,31.6
+17,Coventry City,Chelsea,Chelsea,101,1,89,0,0,0,0.15,0,0,3,95,78,2,1,0,0,5,3,1,,,,11,11188,29.7
+17,Coventry City,Chelsea,Chelsea,154,1,89,0,1,0.09,0.27,3,0,2,77,53,1,1,0,0,0,5,0,,,,5,10193,28.2
+17,Coventry City,Chelsea,Chelsea,144,1,75,0,1,0,0.23,0,0,3,54,41,0,0,0,1,4,2,2,,,,25,8572,33.4
+17,Coventry City,Chelsea,Chelsea,159,1,75,0,0,0,0.01,0,0,0,89,72,1,2,0,1,4,3,2,,,,9,8393,30.6
+17,Coventry City,Chelsea,Chelsea,165,1,66,3,0,1.48,0.03,4,3,0,34,15,1,0,0,0,2,5,0,,,,14,7251,31.5
+17,Coventry City,Chelsea,Chelsea,136,0,24,0,0,0.05,0.01,1,1,0,13,9,0,0,1,1,0,0,1,,,,7,3270,32.2
+17,Coventry City,Chelsea,Chelsea,145,0,15,0,0,0,0,0,0,0,12,8,0,0,0,2,0,1,0,,,,2,1893,32.9
+17,Coventry City,Chelsea,Chelsea,161,0,15,0,0,0,0,0,0,0,15,14,0,0,0,0,0,0,1,,,,2,2244,28.4
+17,Coventry City,Chelsea,Chelsea,164,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0,0,1,0,,,,0,545,23.7
+17,Coventry City,Chelsea,Chelsea,568,0,1,0,0,0,0,0,0,0,4,3,0,0,0,0,0,0,0,,,,0,517,24.9
+17,Man United,Nottingham Forest,Man United,412,1,90,,,,,,,,32,17,0,0,,0,7,,0,3,0,0.51,,6202,18.2
+17,Man United,Nottingham Forest,Man United,418,1,90,0,0,0.11,0.02,2,0,0,61,40,1,0,1,5,5,5,0,,,,0,10150,25.6
+17,Man United,Nottingham Forest,Man United,423,1,90,0,0,0,0.01,0,0,0,61,49,1,0,0,4,6,1,1,,,,11,10481,32.6
+17,Man United,Nottingham Forest,Man United,426,1,90,0,1,0.17,0.27,3,0,7,104,53,2,3,0,1,4,6,1,,,,16,11558,31.7
+17,Man United,Nottingham Forest,Man United,430,1,90,0,0,0.14,0.02,3,0,3,42,24,0,1,0,0,4,0,2,,,,6,11599,26.4
+17,Man United,Nottingham Forest,Man United,432,1,90,0,0,0,0.03,0,0,1,97,59,2,3,0,1,7,8,0,,,,4,11350,32.1
+17,Man United,Nottingham Forest,Man United,43,1,88,1,0,0.07,0.03,2,1,0,68,38,1,1,0,0,2,2,3,,,,6,11047,29.9
+17,Man United,Nottingham Forest,Man United,429,1,88,1,0,0.05,0.03,2,2,1,49,29,0,0,0,1,0,3,0,,,,18,9695,34.5
+17,Man United,Nottingham Forest,Man United,427,1,79,0,0,0,0.09,0,0,2,39,17,1,0,0,0,5,7,0,,,,18,9133,33.6
+17,Man United,Nottingham Forest,Man United,422,1,78,0,0,0.03,0.02,2,0,0,71,47,2,0,1,3,5,4,2,,,,11,8631,30.1
+17,Man United,Nottingham Forest,Man United,415,1,69,0,0,0,0.06,0,0,0,73,31,5,1,0,1,7,12,0,,,,10,8142,30.6
+17,Man United,Nottingham Forest,Man United,417,0,21,0,0,0.05,0.02,2,0,1,21,11,0,0,0,3,3,4,0,,,,1,3086,29.6
+17,Man United,Nottingham Forest,Man United,421,0,12,0,0,0,0,0,0,0,12,4,0,0,0,2,2,2,0,,,,6,2127,29.7
+17,Man United,Nottingham Forest,Man United,162,0,11,0,0,0,0,0,0,0,8,3,1,1,0,0,1,1,0,,,,0,2325,24.7
+17,Man United,Nottingham Forest,Man United,435,0,2,0,0,0,0.02,0,0,0,7,4,0,0,0,0,1,0,0,,,,3,1190,30.2
+17,Man United,Nottingham Forest,Man United,440,0,2,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,,,,1,1125,26.8
+17,Man United,Nottingham Forest,Nottingham Forest,167,1,90,0,0,0.2,0,3,1,0,32,11,0,1,0,1,2,5,1,,,,13,10968,33.8
+17,Man United,Nottingham Forest,Nottingham Forest,467,1,90,,,,,,,,36,13,0,0,,5,5,,0,2,2,-1.81,1,4870,26.8
+17,Man United,Nottingham Forest,Nottingham Forest,472,1,90,0,0,0.03,0.02,2,0,0,81,58,1,3,1,2,12,1,2,,,,20,10772,33.1
+17,Man United,Nottingham Forest,Nottingham Forest,478,1,90,0,0,0.04,0.01,1,0,0,67,34,5,2,0,2,4,6,1,,,,10,10892,30.2
+17,Man United,Nottingham Forest,Nottingham Forest,480,1,90,0,0,0.75,0.21,5,1,3,62,30,1,0,1,0,3,4,0,,,,17,10875,31.3
+17,Man United,Nottingham Forest,Nottingham Forest,488,1,90,0,0,0.04,0.02,1,1,0,64,40,4,1,0,1,5,6,2,,,,9,11914,29.9
+17,Man United,Nottingham Forest,Nottingham Forest,581,1,90,0,0,0,0.01,0,0,0,50,30,0,1,1,8,6,0,3,,,,9,9938,34
+17,Man United,Nottingham Forest,Nottingham Forest,474,1,66,0,0,0,0.01,0,0,0,43,24,1,1,1,6,3,1,0,,,,5,7408,30.5
+17,Man United,Nottingham Forest,Nottingham Forest,558,1,66,0,0,0,0.41,0,0,2,45,23,6,0,1,1,3,9,1,,,,1,7936,28.2
+17,Man United,Nottingham Forest,Nottingham Forest,483,1,65,0,0,0.03,0.2,1,1,1,35,18,1,0,0,1,3,3,1,,,,9,7736,32.5
+17,Man United,Nottingham Forest,Nottingham Forest,201,1,45,0,0,0,0.06,0,0,1,35,18,2,1,0,6,1,2,1,,,,2,5720,28.2
+17,Man United,Nottingham Forest,Nottingham Forest,469,0,45,0,0,0,0.04,0,0,1,40,11,2,0,1,0,2,3,1,,,,3,5536,27.8
+17,Man United,Nottingham Forest,Nottingham Forest,491,0,25,0,0,0,0,0,0,0,10,4,0,0,0,0,0,2,1,,,,3,3878,28.5
+17,Man United,Nottingham Forest,Nottingham Forest,471,0,24,0,0,0,0,0,0,0,21,15,0,0,0,1,3,0,0,,,,4,3301,28.2
+17,Man United,Nottingham Forest,Nottingham Forest,486,0,24,0,0,0,0.09,0,0,2,30,19,0,1,0,0,3,0,0,,,,3,3900,27
