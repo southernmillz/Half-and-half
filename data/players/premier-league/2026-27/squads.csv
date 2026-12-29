@@ -175,7 +175,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 149,Colwill,Levi Samuels Colwill,Chelsea,Defender,a,100,,5,0,4.8
 150,M.Sarr,Mamadou Sarr,Chelsea,Defender,u,0,Has joined Real Sociedad on loan for the rest of the season,0,0,4.5
 151,Acheampong,Josh Acheampong,Chelsea,Defender,a,100,,1,0,4.5
-152,Palestra,Marco Palestra,Chelsea,Defender,a,100,,0,0,5.2
+152,Palestra,Marco Palestra,Chelsea,Defender,i,0,Unspecified injury - Unknown return date,0,0,5.2
 154,Palmer,Cole Palmer,Chelsea,Midfielder,a,100,,3,1,9.5
 156,Neto,Pedro Lomba Neto,Chelsea,Midfielder,a,,,4,0,6.6
 157,Estêvão,Estêvão Almeida de Oliveira Gonçalves,Chelsea,Midfielder,a,,,0,0,6.3
@@ -445,7 +445,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 353,Pecsi,Armin Pecsi,Liverpool,Goalkeeper,u,0,Has joined TSV Hartberg on loan for the rest of the season,0,0,4.0
 354,Jaros,Vitezslav Jaros,Liverpool,Goalkeeper,i,0,Knee injury - Unknown return date,0,0,4.0
 355,Davies,Harvey Davies,Liverpool,Goalkeeper,a,,,0,0,3.9
-356,Virgil,Virgil van Dijk,Liverpool,Defender,d,25,Knee injury - 25% chance of playing,3,0,6.4
+356,Virgil,Virgil van Dijk,Liverpool,Defender,d,50,Knee injury - 50% chance of playing,3,0,6.4
 357,Frimpong,Jeremie Frimpong,Liverpool,Defender,a,100,,2,0,5.1
 358,Kerkez,Milos Kerkez,Liverpool,Defender,s,0,Suspended until 2 Jan,5,0,5.2
 359,Gomez,Joe Gomez,Liverpool,Defender,a,100,,1,0,4.9
@@ -633,7 +633,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 545,Sadiki,Noah Sadiki,Sunderland,Midfielder,a,100,,2,0,4.7
 546,Adingra,Simon Adingra,Sunderland,Midfielder,u,0,Has joined Ajax on loan for the rest of the season,0,0,4.9
 547,Mundle,Romaine Mundle,Sunderland,Midfielder,i,0,Knee injury - Expected back 2 Jan,0,0,4.8
-548,Rigg,Chris Rigg,Sunderland,Midfielder,d,75,Unspecified injury - 75% chance of playing,1,0,4.7
+548,Rigg,Chris Rigg,Sunderland,Midfielder,d,50,Unspecified injury - 50% chance of playing,1,0,4.7
 549,Talbi,Chemsdine Talbi,Sunderland,Midfielder,i,0,Hamstring injury - Expected back 16 Jan,0,0,5.2
 550,Jocelin.T,Djiamgone Jocelin Ta Bi,Sunderland,Midfielder,a,,,0,0,4.9
 551,N.Angulo,Nilson Angulo,Sunderland,Midfielder,s,0,Suspended until 2 Jan,5,0,4.9
@@ -656,7 +656,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 494,Vicario,Guglielmo Vicario,Tottenham,Goalkeeper,u,0,Has joined Juventus on loan for the rest of the season,0,0,4.5
 495,Austin,Brandon Austin,Tottenham,Goalkeeper,a,,,0,0,4.0
 496,Kinsky,Antonín Kinský,Tottenham,Goalkeeper,a,,,0,0,4.5
-497,Dubravka,Martin Dubravka,Tottenham,Goalkeeper,i,0,Unspecified injury - Expected back 3 Jan,0,0,3.8
+497,Dubravka,Martin Dubravka,Tottenham,Goalkeeper,i,0,Knee injury - Expected back 3 Jan,0,0,3.8
 498,Senesi,Marcos Senesi Barón,Tottenham,Defender,a,,,1,0,5.6
 499,Pedro Porro,Pedro Porro Sauceda,Tottenham,Defender,a,100,,3,0,5.3
 500,Romero,Cristian Romero,Tottenham,Defender,u,0,Has joined Atletico Madrid permanently,0,0,5.0

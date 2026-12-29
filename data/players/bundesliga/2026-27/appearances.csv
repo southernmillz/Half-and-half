@@ -37,11 +37,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Elversberg,Leverkusen,Elversberg,326499,Lukasz Poreba,1,CM-L,0,90,0,0,0,0,2,2,0,0,0,0,2
 1,Elversberg,Leverkusen,Elversberg,340739,Felix Keidel,1,CM-R,0,90,0,0,1,0,3,0,0,0,0,0,2
 1,Elversberg,Leverkusen,Elversberg,341826,Lukas Finn Pinckert,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,2
-1,Elversberg,Leverkusen,Elversberg,398004,David Mokwa,1,F,1,82,1,0,2,1,0,0,0,0,0,0,0
+1,Elversberg,Leverkusen,Elversberg,190167,Maximilian Rohr,1,CD-L,0,82,0,0,1,0,2,1,1,0,0,0,1
 1,Elversberg,Leverkusen,Elversberg,188031,Jan Gyamerah,1,RB,0,75,0,0,0,0,2,2,0,0,0,0,0
-1,Elversberg,Leverkusen,Elversberg,190167,Maximilian Rohr,1,CD-L,1,75,0,0,1,0,2,1,1,0,0,0,1
-1,Elversberg,Leverkusen,Elversberg,379024,Cole Campbell,1,AM-L,1,65,1,0,3,3,2,2,1,0,0,0,0
-1,Elversberg,Leverkusen,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,1,65,0,1,1,1,1,1,0,0,0,0,0
+1,Elversberg,Leverkusen,Elversberg,398004,David Mokwa,1,F,0,75,1,0,2,1,0,0,0,0,0,0,0
+1,Elversberg,Leverkusen,Elversberg,379024,Cole Campbell,1,AM-L,0,65,1,0,3,3,2,2,1,0,0,0,0
+1,Elversberg,Leverkusen,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,0,65,0,1,1,1,1,1,0,0,0,0,0
 1,Elversberg,Leverkusen,Elversberg,358496,Maurice Krattenmacher,0,,0,25,0,0,1,0,1,1,0,0,0,0,2
 1,Elversberg,Leverkusen,Elversberg,372032,Noah Darvich,0,,0,25,0,0,0,0,0,0,0,0,0,0,2
 1,Elversberg,Leverkusen,Elversberg,207335,Luca Schnellbacher,0,,0,15,0,0,0,0,1,0,0,0,0,0,2
@@ -101,11 +101,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Leipzig,Mönchengladbach,Leipzig,305956,Nicolas Seiwald,1,CM,0,90,0,0,0,0,1,0,0,0,0,0,0
 1,Leipzig,Mönchengladbach,Leipzig,319100,Castello Lukeba,1,CD-L,0,90,0,0,1,0,0,1,0,0,0,0,0
 1,Leipzig,Mönchengladbach,Leipzig,319368,Antonio Nusa,1,LF,0,90,1,0,4,3,1,2,1,0,0,0,0
-1,Leipzig,Mönchengladbach,Leipzig,258963,Ridle Baku,1,RB,1,83,1,0,2,1,0,1,0,0,0,0,0
+1,Leipzig,Mönchengladbach,Leipzig,307364,Rocco Reitz,1,CM-R,0,83,1,0,2,1,1,2,0,0,0,0,0
 1,Leipzig,Mönchengladbach,Leipzig,330233,Ezechiel Banzuzi,1,CM-L,0,83,0,0,4,1,2,2,0,0,0,0,0
-1,Leipzig,Mönchengladbach,Leipzig,307364,Rocco Reitz,1,CM-R,1,73,1,0,2,1,1,2,0,0,0,0,0
+1,Leipzig,Mönchengladbach,Leipzig,258963,Ridle Baku,1,RB,0,73,1,0,2,1,0,1,0,0,0,0,0
 1,Leipzig,Mönchengladbach,Leipzig,357683,Brajan Gruda,1,RF,0,73,0,0,2,2,0,2,0,0,0,0,0
-1,Leipzig,Mönchengladbach,Leipzig,366911,Tidiam Gomis,1,F,1,64,0,2,4,0,0,0,0,0,0,0,0
+1,Leipzig,Mönchengladbach,Leipzig,366911,Tidiam Gomis,1,F,0,64,0,2,4,0,0,0,0,0,0,0,0
 1,Leipzig,Mönchengladbach,Leipzig,222176,Christopher Nkunku,0,,0,26,0,1,0,0,1,0,0,0,0,0,0
 1,Leipzig,Mönchengladbach,Leipzig,220711,Benjamin Henrichs,0,,0,17,0,0,0,0,0,1,0,0,0,0,0
 1,Leipzig,Mönchengladbach,Leipzig,310131,Johan Bakayoko,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
@@ -194,16 +194,16 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Dortmund,Hamburg,Dortmund,310709,Daniel Svensson,1,CD-L,0,90,0,0,0,0,2,2,1,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,324820,Jobe Bellingham,1,CM-R,0,90,0,0,1,0,2,1,0,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,371500,Kouakou Gadou,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,0
+1,Dortmund,Hamburg,Dortmund,357801,Konstantinos Karetsas,1,CF-R,0,87,0,1,6,3,0,2,0,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,290639,Maximilian Beier,1,LWB,0,84,0,0,5,0,0,3,0,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,222991,Julian Ryerson,1,RWB,0,74,0,0,0,0,2,3,1,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,281122,Felix Nmecha,1,CM-L,0,74,0,0,2,1,1,0,0,0,0,0,0
-1,Dortmund,Hamburg,Dortmund,357801,Konstantinos Karetsas,1,CF-R,0,74,0,1,6,3,0,2,0,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,311428,Giannis Konstantelias,1,CF-L,0,54,0,0,2,0,1,1,0,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,173907,Marcel Sabitzer,0,,0,36,0,0,0,0,0,1,0,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,240912,Joey Veerman,0,,0,16,0,0,1,0,0,0,0,0,0,0,0
 1,Dortmund,Hamburg,Dortmund,387437,Filippo Mané,0,,0,16,0,0,0,0,1,1,0,0,0,0,0
-1,Dortmund,Hamburg,Dortmund,403833,Samuele Inácio,0,,0,16,0,0,0,0,1,0,0,1,0,0,0
 1,Dortmund,Hamburg,Dortmund,399455,Kauã Prates,0,,0,6,0,0,1,0,0,0,0,0,0,0,0
+1,Dortmund,Hamburg,Dortmund,403833,Samuele Inácio,0,,0,3,0,0,0,0,1,0,0,1,0,0,0
 1,Dortmund,Hamburg,Hamburg,180162,Daniel Heuer Fernandes,1,G,0,90,0,0,0,0,0,0,0,0,0,5,2
 1,Dortmund,Hamburg,Hamburg,268239,Albert Sambi Lokonga,1,CM-R,0,90,0,0,1,0,2,3,1,0,0,0,2
 1,Dortmund,Hamburg,Hamburg,271130,Sebastiaan Bornauw,1,CD,0,90,0,0,0,0,3,0,0,0,1,0,2
@@ -226,11 +226,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Freiburg,Werder Bremen,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,0,0,0,0,2,1
 1,Freiburg,Werder Bremen,Freiburg,346619,Derry Scherhant,1,AM-L,0,90,0,0,2,1,4,1,0,0,0,0,1
 1,Freiburg,Werder Bremen,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,0,0,0,1,1,0,0,0,0,1
-1,Freiburg,Werder Bremen,Freiburg,303031,Yuito Suzuki,1,AM,1,80,3,0,3,3,0,0,0,0,0,0,1
-1,Freiburg,Werder Bremen,Freiburg,231190,Niklas Beste,1,AM-R,1,73,0,1,2,0,1,0,0,0,0,0,0
+1,Freiburg,Werder Bremen,Freiburg,303031,Yuito Suzuki,1,AM,0,80,3,0,3,3,0,0,0,0,0,0,1
+1,Freiburg,Werder Bremen,Freiburg,310883,Igor Matanovic,1,F,0,73,1,1,5,1,0,3,0,0,0,0,0
 1,Freiburg,Werder Bremen,Freiburg,171701,Lukas Kübler,1,RB,0,69,0,0,1,0,1,4,0,0,0,0,0
 1,Freiburg,Werder Bremen,Freiburg,219316,Philipp Lienhart,1,CD-L,0,69,0,0,0,0,1,2,0,0,0,0,0
-1,Freiburg,Werder Bremen,Freiburg,310883,Igor Matanovic,1,F,0,45,1,1,5,1,0,3,0,0,0,0,0
+1,Freiburg,Werder Bremen,Freiburg,231190,Niklas Beste,1,AM-R,0,45,0,1,2,0,1,0,0,0,0,0,0
 1,Freiburg,Werder Bremen,Freiburg,390031,Cyriaque Irié,0,,0,45,0,0,1,0,1,0,0,0,0,0,1
 1,Freiburg,Werder Bremen,Freiburg,364596,Philipp Treu,0,,0,21,0,0,0,0,1,0,0,0,0,0,1
 1,Freiburg,Werder Bremen,Freiburg,367557,Max Rosenfelder,0,,0,21,0,0,0,0,0,0,0,0,0,0,1
@@ -271,12 +271,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Augsburg,Schalke,Schalke,40791,Moussa Sylla,1,F,0,90,0,0,4,2,0,1,0,0,0,0,3
 1,Augsburg,Schalke,Schalke,165764,Loris Karius,1,G,0,90,0,0,0,0,0,0,0,0,0,10,3
 1,Augsburg,Schalke,Schalke,169481,Timo Becker,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,3
-1,Augsburg,Schalke,Schalke,253816,Ron Schallenberg,1,CM-L,0,90,0,0,1,1,2,1,0,1,0,0,1
 1,Augsburg,Schalke,Schalke,262862,Dejan Ljubicic,1,RWB,0,90,0,0,1,1,0,0,0,0,0,0,3
 1,Augsburg,Schalke,Schalke,318343,Soufian El-Faouzi,1,CM-R,0,90,0,0,0,0,1,1,0,0,0,0,3
 1,Augsburg,Schalke,Schalke,290166,Adil Aouchiche,1,CF-L,0,86,0,0,2,1,0,0,0,0,0,0,2
 1,Augsburg,Schalke,Schalke,220538,Nikola Katic,1,CD,0,76,0,0,0,0,1,0,0,0,0,0,1
 1,Augsburg,Schalke,Schalke,246560,Hasan Kurucay,1,CD-L,0,62,0,0,0,0,1,0,0,0,0,0,1
+1,Augsburg,Schalke,Schalke,253816,Ron Schallenberg,1,CM-L,0,62,0,0,1,1,2,1,0,1,0,0,1
 1,Augsburg,Schalke,Schalke,305957,Junior Adamu,1,CF-R,0,62,0,0,2,0,0,0,0,0,0,0,1
 1,Augsburg,Schalke,Schalke,386465,Vitalie Becker,1,LWB,0,62,0,0,0,0,0,0,0,0,0,0,1
 1,Augsburg,Schalke,Schalke,198087,Robin Gosens,0,,0,28,0,0,1,0,0,0,0,0,0,0,2
@@ -304,9 +304,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Stuttgart,Köln,Köln,222477,Luka Lochoshvili,1,CD-L,0,90,0,0,1,0,0,0,0,0,0,0,4
 2,Stuttgart,Köln,Köln,236136,Alessio Castro-Montes,1,RB,0,90,0,0,0,0,1,0,1,0,0,0,4
 2,Stuttgart,Köln,Köln,264484,Gideon Mensah,1,LB,0,90,0,0,2,0,1,0,0,0,0,0,4
+2,Stuttgart,Köln,Köln,283683,Tom Krauss,1,CM,0,90,0,0,2,0,1,0,1,0,0,0,3
 2,Stuttgart,Köln,Köln,286815,Ísak Jóhannesson,1,CM-R,0,90,0,0,1,0,0,2,0,0,0,0,4
 2,Stuttgart,Köln,Köln,357337,Jahmai Simpson-Pusey,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,4
-2,Stuttgart,Köln,Köln,283683,Tom Krauss,1,CM,0,89,0,0,2,0,1,0,1,0,0,0,3
 2,Stuttgart,Köln,Köln,231173,Linton Maina,1,LF,0,75,0,0,1,0,0,1,0,0,0,0,2
 2,Stuttgart,Köln,Köln,255355,Ragnar Ache,1,F,0,75,0,0,2,0,0,0,0,0,0,0,2
 2,Stuttgart,Köln,Köln,300444,Jan Thielmann,1,RF,0,45,0,0,1,0,0,0,0,0,0,0,1
@@ -322,9 +322,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Hoffenheim,Dortmund,Hoffenheim,338854,Adam Daghim,1,LM,0,90,0,1,3,2,2,0,0,0,0,0,3
 2,Hoffenheim,Dortmund,Hoffenheim,359744,Mats Rots,1,LB,0,90,0,0,1,0,1,0,0,0,0,0,3
 2,Hoffenheim,Dortmund,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,90,1,0,1,1,0,0,0,0,0,0,3
-2,Hoffenheim,Dortmund,Hoffenheim,303792,Tim Lemperle,1,CF-L,1,84,1,0,4,2,0,0,0,0,0,0,2
-2,Hoffenheim,Dortmund,Hoffenheim,266565,Ozan Kabak,1,CD-R,1,79,0,0,3,0,2,0,1,0,0,0,2
-2,Hoffenheim,Dortmund,Hoffenheim,274860,Wouter Burger,1,CM-L,1,79,0,0,1,0,2,1,1,0,0,0,2
+2,Hoffenheim,Dortmund,Hoffenheim,303792,Tim Lemperle,1,CF-L,0,84,1,0,4,2,0,0,0,0,0,0,2
+2,Hoffenheim,Dortmund,Hoffenheim,266565,Ozan Kabak,1,CD-R,0,79,0,0,3,0,2,0,1,0,0,0,2
+2,Hoffenheim,Dortmund,Hoffenheim,274860,Wouter Burger,1,CM-L,0,79,0,0,1,0,2,1,1,0,0,0,2
 2,Hoffenheim,Dortmund,Hoffenheim,292169,Adam Hlozek,1,CF-R,0,73,0,0,2,1,0,1,0,0,0,0,2
 2,Hoffenheim,Dortmund,Hoffenheim,300095,Patrick Wimmer,1,RM,0,73,0,0,1,0,3,0,0,0,0,0,2
 2,Hoffenheim,Dortmund,Hoffenheim,139520,Andrej Kramaric,0,,0,17,0,0,0,0,1,0,1,0,0,0,1
@@ -354,10 +354,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Leverkusen,Union Berlin,Leverkusen,298524,Jarell Quansah,1,RB,0,90,0,1,1,0,1,1,0,0,0,0,0
 2,Leverkusen,Union Berlin,Leverkusen,361212,Ibrahim Maza,1,AM-L,0,90,1,0,5,2,1,0,1,0,0,0,0
 2,Leverkusen,Union Berlin,Leverkusen,361258,Afonso Moreira,1,AM-R,0,90,0,0,3,2,1,0,0,0,0,0,0
-2,Leverkusen,Union Berlin,Leverkusen,290044,Miguel Gutiérrez,1,LB,1,83,0,2,0,0,1,1,1,0,0,0,0
-2,Leverkusen,Union Berlin,Leverkusen,249663,Facundo Medina,1,CD-L,1,71,1,0,1,1,3,1,0,0,0,0,0
-2,Leverkusen,Union Berlin,Leverkusen,364080,Ezequiel Fernández,1,CM-L,1,71,1,0,2,1,0,3,0,0,0,0,0
-2,Leverkusen,Union Berlin,Leverkusen,212330,Patrik Schick,1,F,1,67,1,1,4,2,0,1,0,0,0,0,0
+2,Leverkusen,Union Berlin,Leverkusen,290044,Miguel Gutiérrez,1,LB,0,83,0,2,0,0,1,1,1,0,0,0,0
+2,Leverkusen,Union Berlin,Leverkusen,249663,Facundo Medina,1,CD-L,0,71,1,0,1,1,3,1,0,0,0,0,0
+2,Leverkusen,Union Berlin,Leverkusen,364080,Ezequiel Fernández,1,CM-L,0,71,1,0,2,1,0,3,0,0,0,0,0
+2,Leverkusen,Union Berlin,Leverkusen,212330,Patrik Schick,1,F,0,67,1,1,4,2,0,1,0,0,0,0,0
 2,Leverkusen,Union Berlin,Leverkusen,301416,Malik Tillman,1,AM,0,67,0,0,1,0,1,0,0,0,0,0,0
 2,Leverkusen,Union Berlin,Leverkusen,270670,Moussa Diaby,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
 2,Leverkusen,Union Berlin,Leverkusen,398709,Christian Kofane,0,,0,23,0,0,2,0,1,1,0,0,0,0,0
@@ -388,8 +388,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Mönchengladbach,Elversberg,Mönchengladbach,403898,Mathieu Nguefack,1,CM-L,0,90,0,0,2,0,3,0,1,0,0,0,4
 2,Mönchengladbach,Elversberg,Mönchengladbach,346617,Lukas Ullrich,1,LB,0,81,0,0,1,0,1,3,0,0,0,0,3
 2,Mönchengladbach,Elversberg,Mönchengladbach,185906,Tim Kleindienst,1,F,0,77,0,0,5,1,2,1,0,0,0,0,2
-2,Mönchengladbach,Elversberg,Mönchengladbach,196029,Franck Honorat,1,AM-R,1,77,0,2,1,0,2,0,0,0,0,0,2
-2,Mönchengladbach,Elversberg,Mönchengladbach,272135,Joe Scally,1,RB,1,69,1,0,1,1,0,1,0,0,0,0,2
+2,Mönchengladbach,Elversberg,Mönchengladbach,272135,Joe Scally,1,RB,0,77,1,0,1,1,0,1,0,0,0,0,2
+2,Mönchengladbach,Elversberg,Mönchengladbach,196029,Franck Honorat,1,AM-R,0,69,0,2,1,0,2,0,0,0,0,0,2
 2,Mönchengladbach,Elversberg,Mönchengladbach,408539,Wael Mohya,1,AM-L,0,69,0,0,3,1,1,0,0,0,0,0,2
 2,Mönchengladbach,Elversberg,Mönchengladbach,258876,Robin Hack,0,,0,21,0,0,0,0,1,0,0,0,0,0,2
 2,Mönchengladbach,Elversberg,Mönchengladbach,260262,Nicolas Kühn,0,,0,21,0,0,1,0,0,0,0,0,0,0,2
@@ -450,9 +450,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Werder Bremen,Leipzig,Werder Bremen,282646,Karl Hein,1,G,0,90,0,0,0,0,0,0,0,0,0,3,1
 2,Werder Bremen,Leipzig,Werder Bremen,305853,Marco Grüll,1,AM-L,0,90,1,1,5,2,1,0,0,0,0,0,1
 2,Werder Bremen,Leipzig,Werder Bremen,297292,Youri Regeer,1,CM-L,0,83,0,0,1,1,0,1,0,0,0,0,0
-2,Werder Bremen,Leipzig,Werder Bremen,312112,Eren Dinkci,1,AM-R,1,83,1,0,1,1,0,0,0,0,0,0,0
-2,Werder Bremen,Leipzig,Werder Bremen,371689,Chuki,1,AM,1,74,0,1,1,0,2,0,1,0,0,0,0
-2,Werder Bremen,Leipzig,Werder Bremen,170257,Niclas Füllkrug,1,F,0,68,1,0,1,1,3,1,0,0,0,0,0
+2,Werder Bremen,Leipzig,Werder Bremen,371689,Chuki,1,AM,0,83,0,1,1,0,2,0,1,0,0,0,0
+2,Werder Bremen,Leipzig,Werder Bremen,170257,Niclas Füllkrug,1,F,0,74,1,0,1,1,3,1,0,0,0,0,0
+2,Werder Bremen,Leipzig,Werder Bremen,312112,Eren Dinkci,1,AM-R,0,67,1,0,1,1,0,0,0,0,0,0,0
 2,Werder Bremen,Leipzig,Werder Bremen,334374,Arthur,1,RB,0,67,0,0,0,0,0,0,0,0,0,0,0
 2,Werder Bremen,Leipzig,Werder Bremen,399865,Mick Schmetgens,0,,0,23,0,0,0,0,2,1,0,0,0,0,1
 2,Werder Bremen,Leipzig,Werder Bremen,3106924,Paul Bright Max Erevbenagie,0,,0,23,0,0,1,1,1,0,0,0,0,0,1
@@ -527,11 +527,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Hamburg,Mainz,Mainz,239574,Phillipp Mwene,1,LWB,0,90,1,1,1,1,2,5,1,0,0,0,0
 2,Hamburg,Mainz,Mainz,375371,Kacper Potulski,1,CD-L,0,90,0,0,1,0,2,1,0,0,0,0,0
 2,Hamburg,Mainz,Mainz,399746,Fabio Gruber,1,CD,0,90,0,0,1,0,0,0,0,0,0,0,0
-2,Hamburg,Mainz,Mainz,134103,Lee Jae-Sung,1,CM-L,1,88,0,1,0,0,1,1,0,0,0,0,0
+2,Hamburg,Mainz,Mainz,134103,Lee Jae-Sung,1,CM-L,0,88,0,1,0,0,1,1,0,0,0,0,0
 2,Hamburg,Mainz,Mainz,238906,Stefan Posch,1,CD-R,0,88,0,0,1,0,2,1,0,0,0,0,0
-2,Hamburg,Mainz,Mainz,357030,Kaishu Sano,1,CM,1,88,0,1,0,0,2,2,0,0,0,0,0
-2,Hamburg,Mainz,Mainz,241297,Anthony Caci,1,RWB,1,81,0,0,0,0,1,0,1,0,0,0,0
-2,Hamburg,Mainz,Mainz,195027,Sheraldo Becker,1,CF-R,1,68,1,2,4,3,2,1,1,0,0,0,0
+2,Hamburg,Mainz,Mainz,357030,Kaishu Sano,1,CM,0,88,0,1,0,0,2,2,0,0,0,0,0
+2,Hamburg,Mainz,Mainz,241297,Anthony Caci,1,RWB,0,81,0,0,0,0,1,0,1,0,0,0,0
+2,Hamburg,Mainz,Mainz,195027,Sheraldo Becker,1,CF-R,0,68,1,2,4,3,2,1,1,0,0,0,0
 2,Hamburg,Mainz,Mainz,300961,Ransford-Yeboah Königsdörffer,0,,0,22,1,0,2,1,2,0,0,0,0,0,0
 2,Hamburg,Mainz,Mainz,154603,Danny da Costa,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
 2,Hamburg,Mainz,Mainz,267798,Lennard Maloney,0,,0,2,0,0,0,0,0,0,0,0,0,0,0
@@ -588,12 +588,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Union Berlin,Schalke,Schalke,169481,Timo Becker,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,1
 3,Union Berlin,Schalke,Schalke,220538,Nikola Katic,1,CD,0,90,0,0,0,0,0,1,0,0,0,0,1
 3,Union Berlin,Schalke,Schalke,246560,Hasan Kurucay,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,1
+3,Union Berlin,Schalke,Schalke,290166,Adil Aouchiche,1,CF-L,0,90,1,0,5,3,1,1,0,0,0,0,0
 3,Union Berlin,Schalke,Schalke,297565,Satoshi Tanaka,1,CM-L,0,90,0,0,0,0,1,2,0,0,0,0,1
 3,Union Berlin,Schalke,Schalke,318343,Soufian El-Faouzi,1,CM-R,0,90,0,0,4,3,1,1,0,0,0,0,1
-3,Union Berlin,Schalke,Schalke,198087,Robin Gosens,1,LWB,1,89,1,0,2,1,1,0,0,0,0,0,0
 3,Union Berlin,Schalke,Schalke,188057,Kenan Karaman,1,CF-R,0,80,0,0,2,0,0,1,0,0,0,0,0
-3,Union Berlin,Schalke,Schalke,290166,Adil Aouchiche,1,CF-L,1,80,1,0,5,3,1,1,0,0,0,0,0
-3,Union Berlin,Schalke,Schalke,305957,Junior Adamu,1,F,1,80,0,1,3,2,3,1,0,0,0,0,0
+3,Union Berlin,Schalke,Schalke,198087,Robin Gosens,1,LWB,0,80,1,0,2,1,1,0,0,0,0,0,0
+3,Union Berlin,Schalke,Schalke,305957,Junior Adamu,1,F,0,80,0,1,3,2,3,1,0,0,0,0,0
 3,Union Berlin,Schalke,Schalke,262862,Dejan Ljubicic,1,RWB,0,21,0,0,1,0,0,0,0,0,0,0,0
 3,Union Berlin,Schalke,Schalke,287645,Junior Dina Ebimbe,0,,0,69,0,0,1,0,1,0,0,0,0,0,1
 3,Union Berlin,Schalke,Schalke,102337,Edin Dzeko,0,,0,10,0,0,0,0,1,1,0,0,0,0,1
@@ -673,14 +673,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Freiburg,Mönchengladbach,Freiburg,231190,Niklas Beste,1,AM-R,0,82,0,0,0,0,0,2,0,0,0,0,0
 3,Freiburg,Mönchengladbach,Freiburg,364596,Philipp Treu,1,RB,0,82,0,0,1,1,0,0,0,0,0,0,0
 3,Freiburg,Mönchengladbach,Freiburg,303031,Yuito Suzuki,1,AM,0,78,0,0,1,1,1,2,0,0,0,0,0
-3,Freiburg,Mönchengladbach,Freiburg,310883,Igor Matanovic,1,F,1,78,2,0,3,2,0,1,0,0,0,0,0
-3,Freiburg,Mönchengladbach,Freiburg,346619,Derry Scherhant,1,AM-L,1,67,0,1,2,0,1,0,0,0,0,0,0
+3,Freiburg,Mönchengladbach,Freiburg,310883,Igor Matanovic,1,F,0,78,2,0,3,2,0,1,0,0,0,0,0
+3,Freiburg,Mönchengladbach,Freiburg,346619,Derry Scherhant,1,AM-L,0,67,0,1,2,0,1,0,0,0,0,0,0
 3,Freiburg,Mönchengladbach,Freiburg,179571,Vincenzo Grifo,0,,0,23,0,0,1,0,0,0,0,0,0,0,0
 3,Freiburg,Mönchengladbach,Freiburg,238525,Lucas Höler,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
 3,Freiburg,Mönchengladbach,Freiburg,346208,Keisuke Goto,0,,0,12,0,0,0,0,1,0,0,0,0,0,0
 3,Freiburg,Mönchengladbach,Freiburg,171701,Lukas Kübler,0,,0,8,0,0,0,0,0,0,0,0,0,0,0
 3,Freiburg,Mönchengladbach,Freiburg,390031,Cyriaque Irié,0,,0,8,0,0,1,0,1,0,1,0,0,0,0
-3,Freiburg,Mönchengladbach,Mönchengladbach,185906,Tim Kleindienst,1,CF-L,0,90,0,0,0,0,4,0,0,1,0,0,2
 3,Freiburg,Mönchengladbach,Mönchengladbach,206863,Kevin Diks,1,CD-L,0,90,0,0,0,0,2,0,1,0,0,0,5
 3,Freiburg,Mönchengladbach,Mönchengladbach,238033,Kou Itakura,1,CD-R,0,90,0,0,2,0,0,1,0,0,0,0,5
 3,Freiburg,Mönchengladbach,Mönchengladbach,238536,Moritz Nicolas,1,G,0,90,0,0,0,0,0,0,0,0,0,4,5
@@ -690,6 +689,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Freiburg,Mönchengladbach,Mönchengladbach,175006,Kevin Stöger,1,CM-L,0,83,0,0,0,0,0,0,0,0,0,0,4
 3,Freiburg,Mönchengladbach,Mönchengladbach,196029,Franck Honorat,1,RM,0,67,0,0,1,0,0,0,0,0,0,0,2
 3,Freiburg,Mönchengladbach,Mönchengladbach,258876,Robin Hack,1,LM,0,67,0,0,1,0,1,0,0,0,0,0,2
+3,Freiburg,Mönchengladbach,Mönchengladbach,185906,Tim Kleindienst,1,CF-L,0,52,0,0,0,0,4,0,0,1,0,0,2
 3,Freiburg,Mönchengladbach,Mönchengladbach,330239,Hugo Bolin,1,CF-R,0,45,0,0,0,0,2,1,0,0,0,0,2
 3,Freiburg,Mönchengladbach,Mönchengladbach,271352,Shuto Machino,0,,0,45,0,0,1,0,0,1,0,0,0,0,3
 3,Freiburg,Mönchengladbach,Mönchengladbach,221690,Isac Lidberg,0,,0,23,0,0,0,0,0,0,0,0,0,0,3
@@ -701,11 +701,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Hoffenheim,Stuttgart,Hoffenheim,307567,Albian Hajdari,1,CD-L,0,90,0,0,0,0,1,1,0,0,0,0,1
 3,Hoffenheim,Stuttgart,Hoffenheim,338854,Adam Daghim,1,AM-L,0,90,0,1,1,0,2,0,0,0,0,0,1
 3,Hoffenheim,Stuttgart,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,90,0,0,0,0,0,0,0,0,0,0,1
+3,Hoffenheim,Stuttgart,Hoffenheim,292169,Adam Hlozek,1,AM,0,82,2,0,7,3,3,0,0,0,0,0,1
 3,Hoffenheim,Stuttgart,Hoffenheim,303792,Tim Lemperle,1,F,0,82,0,0,3,1,3,0,0,0,0,0,1
-3,Hoffenheim,Stuttgart,Hoffenheim,336355,Bambasé Conté,1,AM-R,1,82,0,1,0,0,1,1,0,0,0,0,1
 3,Hoffenheim,Stuttgart,Hoffenheim,191209,Vladimír Coufal,1,RB,0,69,0,0,0,0,0,1,0,0,0,0,1
 3,Hoffenheim,Stuttgart,Hoffenheim,359744,Mats Rots,1,LB,0,69,0,0,2,0,2,0,0,0,0,0,1
-3,Hoffenheim,Stuttgart,Hoffenheim,292169,Adam Hlozek,1,AM,1,55,2,0,7,3,3,0,0,0,0,0,1
+3,Hoffenheim,Stuttgart,Hoffenheim,336355,Bambasé Conté,1,AM-R,0,55,0,1,0,0,1,1,0,0,0,0,1
 3,Hoffenheim,Stuttgart,Hoffenheim,300095,Patrick Wimmer,0,,0,35,0,0,3,1,0,2,0,0,0,0,0
 3,Hoffenheim,Stuttgart,Hoffenheim,238025,Koki Machida,0,,0,21,0,0,0,0,0,0,0,0,0,0,0
 3,Hoffenheim,Stuttgart,Hoffenheim,277301,Valentin Gendrey,0,,0,21,0,0,0,0,0,0,0,0,0,0,0
@@ -750,9 +750,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Mainz,Frankfurt,Frankfurt,321064,Noah Atubolu,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
 3,Mainz,Frankfurt,Frankfurt,371596,Keita Kosugi,1,LWB,0,90,0,0,1,1,2,3,0,0,0,0,1
 3,Mainz,Frankfurt,Frankfurt,406374,Jeremiaha Maluze,1,CD-R,0,90,0,1,0,0,0,0,0,0,0,0,1
-3,Mainz,Frankfurt,Frankfurt,355369,Can Uzun,1,CF-L,1,87,2,0,2,2,1,1,0,0,0,0,0
+3,Mainz,Frankfurt,Frankfurt,355369,Can Uzun,1,CF-L,0,87,2,0,2,2,1,1,0,0,0,0,0
 3,Mainz,Frankfurt,Frankfurt,372788,Elias Baum,1,RWB,0,87,0,0,1,1,1,2,0,0,0,0,0
-3,Mainz,Frankfurt,Frankfurt,274887,Jonathan Burkardt,1,F,1,74,1,1,3,1,0,3,0,0,0,0,0
+3,Mainz,Frankfurt,Frankfurt,274887,Jonathan Burkardt,1,F,0,74,1,1,3,1,0,3,0,0,0,0,0
 3,Mainz,Frankfurt,Frankfurt,352179,Noël Aséko,1,CM-R,0,59,0,0,0,0,0,1,0,0,0,0,0
 3,Mainz,Frankfurt,Frankfurt,143020,Mario Götze,0,,0,31,0,1,0,0,2,0,1,0,0,0,1
 3,Mainz,Frankfurt,Frankfurt,359793,Younes Ebnoutalib,0,,0,16,0,0,0,0,1,0,0,0,0,0,1
@@ -766,9 +766,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Köln,Werder Bremen,Köln,283683,Tom Krauss,1,CM-L,0,90,0,0,1,1,1,1,0,0,0,0,1
 3,Köln,Werder Bremen,Köln,357337,Jahmai Simpson-Pusey,1,CD-R,0,90,0,0,0,0,0,3,0,0,0,0,1
 3,Köln,Werder Bremen,Köln,365332,Mikey Moore,1,AM,0,74,0,0,3,1,0,1,0,0,0,0,1
-3,Köln,Werder Bremen,Köln,231173,Linton Maina,1,AM-R,1,65,1,0,1,1,0,2,0,0,0,0,0
+3,Köln,Werder Bremen,Köln,231173,Linton Maina,1,AM-R,0,65,1,0,1,1,0,2,0,0,0,0,0
 3,Köln,Werder Bremen,Köln,236136,Alessio Castro-Montes,1,RB,0,65,0,0,0,0,1,0,0,0,0,0,0
-3,Köln,Werder Bremen,Köln,266280,Thijs Dallinga,1,F,1,64,0,0,3,1,1,1,0,0,0,0,0
+3,Köln,Werder Bremen,Köln,266280,Thijs Dallinga,1,F,0,64,0,0,3,1,1,1,0,0,0,0,0
 3,Köln,Werder Bremen,Köln,255355,Ragnar Ache,0,,0,26,0,0,2,0,0,1,0,0,0,0,1
 3,Köln,Werder Bremen,Köln,286815,Ísak Jóhannesson,0,,0,25,0,0,1,1,0,0,0,0,0,0,1
 3,Köln,Werder Bremen,Köln,302981,Sebastian Sebulonsen,0,,0,25,0,0,0,0,1,0,0,0,0,0,1
@@ -796,10 +796,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Leipzig,Hamburg,Leipzig,323807,Neil El Aynaoui,1,CM,0,90,0,0,2,0,0,1,0,0,0,0,0
 3,Leipzig,Hamburg,Leipzig,330233,Ezechiel Banzuzi,1,CM-R,0,90,0,1,0,0,3,2,0,0,0,0,0
 3,Leipzig,Hamburg,Leipzig,357683,Brajan Gruda,1,RF,0,90,0,0,2,0,2,2,0,0,0,0,0
-3,Leipzig,Hamburg,Leipzig,319368,Antonio Nusa,1,LF,1,78,1,2,2,1,0,2,0,0,0,0,0
+3,Leipzig,Hamburg,Leipzig,319368,Antonio Nusa,1,LF,0,78,1,2,2,1,0,2,0,0,0,0,0
 3,Leipzig,Hamburg,Leipzig,220711,Benjamin Henrichs,1,RB,0,74,0,0,2,0,1,1,0,0,0,0,0
-3,Leipzig,Hamburg,Leipzig,319100,Castello Lukeba,1,CD-L,1,74,0,0,0,0,2,0,1,0,0,0,0
-3,Leipzig,Hamburg,Leipzig,366911,Tidiam Gomis,1,F,1,74,1,0,1,1,0,2,0,0,0,0,0
+3,Leipzig,Hamburg,Leipzig,319100,Castello Lukeba,1,CD-L,0,74,0,0,0,0,2,0,1,0,0,0,0
+3,Leipzig,Hamburg,Leipzig,366911,Tidiam Gomis,1,F,0,74,1,0,1,1,0,2,0,0,0,0,0
 3,Leipzig,Hamburg,Leipzig,364897,Assan Ouédraogo,1,CM-L,0,35,0,0,1,0,0,1,0,0,0,0,0
 3,Leipzig,Hamburg,Leipzig,222176,Christopher Nkunku,0,,0,55,1,0,4,2,0,1,0,0,0,0,0
 3,Leipzig,Hamburg,Leipzig,258963,Ridle Baku,0,,0,16,0,0,0,0,0,0,0,0,0,0,0
@@ -829,10 +829,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Elversberg,Bayern Munich,Elversberg,326499,Lukasz Poreba,1,CM-L,0,90,0,0,0,0,1,0,0,0,0,0,2
 3,Elversberg,Bayern Munich,Elversberg,341826,Lukas Finn Pinckert,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,2
 3,Elversberg,Bayern Munich,Elversberg,310692,Lukas Petkov,1,AM-R,0,83,0,0,0,0,0,1,0,0,0,0,2
-3,Elversberg,Bayern Munich,Elversberg,340739,Felix Keidel,1,CM-R,1,73,0,0,0,0,1,2,1,0,0,0,2
+3,Elversberg,Bayern Munich,Elversberg,340739,Felix Keidel,1,CM-R,0,73,0,0,0,0,1,2,1,0,0,0,2
 3,Elversberg,Bayern Munich,Elversberg,398004,David Mokwa,1,F,0,73,0,0,1,0,1,1,0,0,0,0,2
 3,Elversberg,Bayern Munich,Elversberg,379024,Cole Campbell,1,AM-L,0,45,0,0,1,0,0,1,0,0,0,0,1
-3,Elversberg,Bayern Munich,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,1,11,0,0,0,0,2,0,1,0,0,0,0
+3,Elversberg,Bayern Munich,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,0,11,0,0,0,0,2,0,1,0,0,0,0
 3,Elversberg,Bayern Munich,Elversberg,372032,Noah Darvich,0,,0,79,0,1,1,0,0,1,0,0,0,0,2
 3,Elversberg,Bayern Munich,Elversberg,358496,Maurice Krattenmacher,0,,0,45,1,0,1,1,0,0,0,0,0,0,1
 3,Elversberg,Bayern Munich,Elversberg,222614,Amara Conde,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
@@ -859,8 +859,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Bayern Munich,Union Berlin,Bayern Munich,276329,Josip Stanisic,1,RB,0,90,0,0,1,1,2,0,0,0,0,0,0
 4,Bayern Munich,Union Berlin,Bayern Munich,286831,Michael Olise,1,AM-R,0,90,3,1,6,5,1,3,0,0,0,0,0
 4,Bayern Munich,Union Berlin,Bayern Munich,303821,Jamal Musiala,1,AM,0,90,1,1,2,1,1,4,0,0,0,0,0
-4,Bayern Munich,Union Berlin,Bayern Munich,236721,Alphonso Davies,1,LB,1,83,0,2,0,0,0,0,0,0,0,0,0
-4,Bayern Munich,Union Berlin,Bayern Munich,142200,Harry Kane,1,F,1,77,2,0,5,3,1,0,0,0,0,0,0
+4,Bayern Munich,Union Berlin,Bayern Munich,236721,Alphonso Davies,1,LB,0,83,0,2,0,0,0,0,0,0,0,0,0
+4,Bayern Munich,Union Berlin,Bayern Munich,142200,Harry Kane,1,F,0,77,2,0,5,3,1,0,0,0,0,0,0
 4,Bayern Munich,Union Berlin,Bayern Munich,257390,Luis Díaz,1,AM-L,0,63,0,0,2,1,2,0,0,0,0,0,0
 4,Bayern Munich,Union Berlin,Bayern Munich,359370,Aleksandar Pavlovic,1,CM-L,0,63,0,0,0,0,0,0,0,0,0,0,0
 4,Bayern Munich,Union Berlin,Bayern Munich,222793,Dayot Upamecano,1,CD-R,0,45,0,0,0,0,1,0,1,0,0,0,0
@@ -891,9 +891,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Frankfurt,Freiburg,Frankfurt,321064,Noah Atubolu,1,G,0,90,0,0,0,0,0,0,0,0,0,5,2
 4,Frankfurt,Freiburg,Frankfurt,359793,Younes Ebnoutalib,1,CF-R,0,90,1,0,3,1,1,2,0,0,0,0,2
 4,Frankfurt,Freiburg,Frankfurt,371596,Keita Kosugi,1,LB,0,90,0,0,0,0,3,1,0,0,0,0,2
-4,Frankfurt,Freiburg,Frankfurt,274887,Jonathan Burkardt,1,CF-L,1,89,1,0,3,2,0,0,0,0,0,0,2
+4,Frankfurt,Freiburg,Frankfurt,274887,Jonathan Burkardt,1,CF-L,0,89,1,0,3,2,0,0,0,0,0,0,2
 4,Frankfurt,Freiburg,Frankfurt,355369,Can Uzun,1,LM,0,89,0,0,2,0,0,2,0,0,0,0,2
-4,Frankfurt,Freiburg,Frankfurt,219627,Ritsu Doan,1,RM,1,61,0,1,1,0,1,2,0,0,0,0,2
+4,Frankfurt,Freiburg,Frankfurt,219627,Ritsu Doan,1,RM,0,61,0,1,1,0,1,2,0,0,0,0,2
 4,Frankfurt,Freiburg,Frankfurt,372788,Elias Baum,1,RB,0,61,0,0,0,0,1,0,0,0,0,0,2
 4,Frankfurt,Freiburg,Frankfurt,352179,Noël Aséko,1,CM-R,0,45,0,0,0,0,1,0,0,0,0,0,1
 4,Frankfurt,Freiburg,Frankfurt,365997,Oscar Højlund,0,,0,45,0,0,0,0,1,0,1,0,0,0,1
@@ -909,9 +909,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Frankfurt,Freiburg,Freiburg,364596,Philipp Treu,1,RB,0,90,0,0,0,0,2,1,0,0,0,0,2
 4,Frankfurt,Freiburg,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,1,1,0,0,2,0,0,0,0,2
 4,Frankfurt,Freiburg,Freiburg,310883,Igor Matanovic,1,F,0,84,0,0,2,2,2,2,0,0,0,0,2
-4,Frankfurt,Freiburg,Freiburg,303031,Yuito Suzuki,1,AM,1,83,1,0,2,1,1,0,0,0,0,0,2
+4,Frankfurt,Freiburg,Freiburg,303031,Yuito Suzuki,1,AM,0,83,1,0,2,1,1,0,0,0,0,0,2
 4,Frankfurt,Freiburg,Freiburg,231190,Niklas Beste,1,AM-R,0,71,0,0,1,1,0,2,0,0,0,0,2
-4,Frankfurt,Freiburg,Freiburg,346619,Derry Scherhant,1,AM-L,1,71,1,1,5,2,2,1,0,0,0,0,2
+4,Frankfurt,Freiburg,Freiburg,346619,Derry Scherhant,1,AM-L,0,71,1,1,5,2,2,1,0,0,0,0,2
 4,Frankfurt,Freiburg,Freiburg,171701,Lukas Kübler,0,,0,19,0,0,1,0,1,0,0,0,0,0,0
 4,Frankfurt,Freiburg,Freiburg,179571,Vincenzo Grifo,0,,0,19,0,0,1,0,0,1,0,0,0,0,0
 4,Frankfurt,Freiburg,Freiburg,238525,Lucas Höler,0,,0,7,0,0,1,0,0,0,1,0,0,0,0
@@ -972,9 +972,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Mönchengladbach,Mainz,Mainz,357030,Kaishu Sano,1,CM,0,90,0,1,1,0,0,0,0,0,0,0,3
 4,Mönchengladbach,Mainz,Mainz,375371,Kacper Potulski,1,CD-L,0,90,0,0,2,0,4,0,1,0,0,0,3
 4,Mönchengladbach,Mainz,Mainz,399746,Fabio Gruber,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,3
-4,Mönchengladbach,Mainz,Mainz,195027,Sheraldo Becker,1,CF-L,1,76,1,1,5,3,0,1,0,0,0,0,2
+4,Mönchengladbach,Mainz,Mainz,195027,Sheraldo Becker,1,CF-L,0,76,1,1,5,3,0,1,0,0,0,0,2
 4,Mönchengladbach,Mainz,Mainz,134103,Lee Jae-Sung,1,CM-L,0,65,0,0,0,0,1,0,0,0,0,0,2
-4,Mönchengladbach,Mainz,Mainz,241297,Anthony Caci,1,RWB,1,65,0,1,2,0,0,1,0,0,0,0,2
+4,Mönchengladbach,Mainz,Mainz,241297,Anthony Caci,1,RWB,0,65,0,1,2,0,0,1,0,0,0,0,2
 4,Mönchengladbach,Mainz,Mainz,154603,Danny da Costa,0,,0,25,1,0,1,1,0,0,0,0,0,0,1
 4,Mönchengladbach,Mainz,Mainz,290398,Eric Martel,0,,0,25,1,0,1,1,2,1,0,0,0,0,1
 4,Mönchengladbach,Mainz,Mainz,300961,Ransford-Yeboah Königsdörffer,0,,0,14,0,0,0,0,1,0,1,0,0,0,1
@@ -985,8 +985,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Werder Bremen,Augsburg,Werder Bremen,282646,Karl Hein,1,G,0,90,0,0,0,0,0,0,0,0,0,2,2
 4,Werder Bremen,Augsburg,Werder Bremen,297292,Youri Regeer,1,CM-L,0,90,0,0,0,0,1,1,0,0,0,0,2
 4,Werder Bremen,Augsburg,Werder Bremen,305853,Marco Grüll,1,LWB,0,90,1,1,2,1,2,2,1,0,0,0,2
+4,Werder Bremen,Augsburg,Werder Bremen,334374,Arthur,1,RWB,0,90,0,0,0,0,1,2,1,0,0,0,2
 4,Werder Bremen,Augsburg,Werder Bremen,371689,Chuki,1,CF-L,0,90,0,1,3,3,0,0,0,0,0,0,2
-4,Werder Bremen,Augsburg,Werder Bremen,334374,Arthur,1,RWB,0,89,0,0,0,0,1,2,1,0,0,0,2
 4,Werder Bremen,Augsburg,Werder Bremen,275844,Amos Pieper,1,CD-R,0,79,0,0,0,0,1,0,0,0,0,0,2
 4,Werder Bremen,Augsburg,Werder Bremen,261363,Ludovit Reis,1,CM-R,0,78,0,0,4,2,1,2,0,0,0,0,2
 4,Werder Bremen,Augsburg,Werder Bremen,312112,Eren Dinkci,1,CF-R,0,68,0,0,2,0,0,0,0,0,0,0,2
@@ -1000,11 +1000,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Werder Bremen,Augsburg,Augsburg,308908,Fabian Rieder,1,CM-L,0,90,0,1,1,0,1,0,0,0,0,0,3
 4,Werder Bremen,Augsburg,Augsburg,376514,Noahkai Banks,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,3
 4,Werder Bremen,Augsburg,Augsburg,399214,Hennes Behrens,1,LWB,0,90,0,0,0,0,1,3,1,0,0,0,3
-4,Werder Bremen,Augsburg,Augsburg,345106,Calvin Brackelmann,1,CD-L,1,83,1,0,1,1,1,1,0,0,0,0,1
+4,Werder Bremen,Augsburg,Augsburg,345106,Calvin Brackelmann,1,CD-L,0,83,1,0,1,1,1,1,0,0,0,0,1
 4,Werder Bremen,Augsburg,Augsburg,207623,Marius Wolf,1,RWB,0,74,0,0,0,0,0,2,0,0,0,0,1
 4,Werder Bremen,Augsburg,Augsburg,146804,Michael Gregoritsch,1,F,0,53,0,0,1,1,0,0,0,0,0,0,0
 4,Werder Bremen,Augsburg,Augsburg,359207,Mert Kömür,1,CF-L,0,53,0,0,0,0,2,2,0,0,0,0,0
-4,Werder Bremen,Augsburg,Augsburg,282885,Han-Noah Massengo,1,CM-R,1,52,0,0,0,0,1,1,1,0,0,0,0
+4,Werder Bremen,Augsburg,Augsburg,282885,Han-Noah Massengo,1,CM-R,0,52,0,0,0,0,1,1,1,0,0,0,0
 4,Werder Bremen,Augsburg,Augsburg,266657,Yannik Keitel,0,,0,38,0,0,0,0,0,0,0,0,0,0,3
 4,Werder Bremen,Augsburg,Augsburg,228503,Alexis Claude-Maurice,0,,0,37,0,1,1,1,2,1,0,0,0,0,3
 4,Werder Bremen,Augsburg,Augsburg,332689,Rodrigo Ribeiro,0,,0,37,0,0,2,0,0,0,0,0,0,0,3
@@ -1032,9 +1032,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Stuttgart,Dortmund,Dortmund,310709,Daniel Svensson,1,LWB,0,90,0,0,0,0,1,0,0,0,0,0,0
 4,Stuttgart,Dortmund,Dortmund,371500,Kouakou Gadou,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,0
 4,Stuttgart,Dortmund,Dortmund,222991,Julian Ryerson,1,RWB,0,82,0,0,0,0,2,0,1,0,0,0,0
-4,Stuttgart,Dortmund,Dortmund,290639,Maximilian Beier,1,CF-L,1,82,1,0,3,1,0,2,0,0,0,0,0
+4,Stuttgart,Dortmund,Dortmund,290639,Maximilian Beier,1,CF-L,0,82,1,0,3,1,0,2,0,0,0,0,0
 4,Stuttgart,Dortmund,Dortmund,186381,Serhou Guirassy,1,F,0,74,0,0,3,0,2,1,0,0,0,0,0
-4,Stuttgart,Dortmund,Dortmund,240912,Joey Veerman,1,CM-R,1,62,0,0,1,0,2,1,1,0,0,0,0
+4,Stuttgart,Dortmund,Dortmund,240912,Joey Veerman,1,CM-R,0,62,0,0,1,0,2,1,1,0,0,0,0
 4,Stuttgart,Dortmund,Dortmund,349733,Ethan Nwaneri,1,CF-R,0,62,0,0,1,0,0,0,0,0,0,0,0
 4,Stuttgart,Dortmund,Dortmund,324820,Jobe Bellingham,0,,0,28,0,1,0,0,1,0,1,0,0,0,0
 4,Stuttgart,Dortmund,Dortmund,357801,Konstantinos Karetsas,0,,0,28,0,0,2,1,1,0,0,0,0,0,0
@@ -1125,10 +1125,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Paderborn,Hoffenheim,Hoffenheim,266565,Ozan Kabak,1,CD-R,0,90,0,0,0,0,3,0,0,0,0,0,3
 4,Paderborn,Hoffenheim,Hoffenheim,274860,Wouter Burger,1,CM-L,0,90,0,0,2,0,1,0,1,0,0,0,3
 4,Paderborn,Hoffenheim,Hoffenheim,336355,Bambasé Conté,1,RM,0,90,0,0,7,1,3,1,0,0,0,0,3
+4,Paderborn,Hoffenheim,Hoffenheim,338854,Adam Daghim,1,LM,0,80,1,0,1,1,0,0,0,0,0,0,3
 4,Paderborn,Hoffenheim,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,80,0,0,0,0,0,2,0,0,0,0,3
-4,Paderborn,Hoffenheim,Hoffenheim,372035,Max Moerstedt,1,CF-L,1,80,0,1,0,0,0,1,0,0,0,0,2
 4,Paderborn,Hoffenheim,Hoffenheim,292169,Adam Hlozek,1,CF-R,0,62,0,0,2,0,2,0,0,0,0,0,2
-4,Paderborn,Hoffenheim,Hoffenheim,338854,Adam Daghim,1,LM,1,62,1,0,1,1,0,0,0,0,0,0,3
+4,Paderborn,Hoffenheim,Hoffenheim,372035,Max Moerstedt,1,CF-L,0,62,0,1,0,0,0,1,0,0,0,0,2
 4,Paderborn,Hoffenheim,Hoffenheim,359744,Mats Rots,1,LB,0,45,0,0,0,0,1,0,0,0,0,0,2
 4,Paderborn,Hoffenheim,Hoffenheim,307567,Albian Hajdari,0,,0,45,0,0,2,0,1,0,0,0,0,0,1
 4,Paderborn,Hoffenheim,Hoffenheim,300095,Patrick Wimmer,0,,0,28,0,0,3,0,0,0,0,0,0,0,1
@@ -1197,15 +1197,15 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Augsburg,Bayern Munich,Bayern Munich,402841,Lennart Karl,0,,0,3,0,0,1,0,0,0,0,0,0,0,0
 5,Hoffenheim,Hamburg,Hoffenheim,138213,Oliver Baumann,1,G,0,90,0,0,0,0,0,0,0,0,0,1,3
 5,Hoffenheim,Hamburg,Hoffenheim,191209,Vladimír Coufal,1,RB,0,90,0,0,1,0,0,2,0,0,0,0,3
-5,Hoffenheim,Hamburg,Hoffenheim,218980,Bernardo,1,LB,0,90,0,0,0,0,3,0,0,1,0,0,1
 5,Hoffenheim,Hamburg,Hoffenheim,266565,Ozan Kabak,1,CD-R,0,90,0,0,2,0,1,2,0,0,0,0,3
 5,Hoffenheim,Hamburg,Hoffenheim,274860,Wouter Burger,1,CM-L,0,90,0,0,2,1,0,2,0,0,0,0,3
 5,Hoffenheim,Hamburg,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,90,0,0,0,0,1,0,1,0,0,0,3
-5,Hoffenheim,Hamburg,Hoffenheim,336355,Bambasé Conté,1,AM-R,1,87,1,0,2,1,0,3,0,0,0,0,2
+5,Hoffenheim,Hamburg,Hoffenheim,336355,Bambasé Conté,1,AM-R,0,87,1,0,2,1,0,3,0,0,0,0,2
 5,Hoffenheim,Hamburg,Hoffenheim,238025,Koki Machida,1,CD-L,0,74,0,0,1,0,3,0,0,0,0,0,1
 5,Hoffenheim,Hamburg,Hoffenheim,338854,Adam Daghim,1,AM-L,0,74,0,0,0,0,1,1,0,0,0,0,1
+5,Hoffenheim,Hamburg,Hoffenheim,218980,Bernardo,1,LB,0,65,0,0,0,0,3,0,0,1,0,0,1
 5,Hoffenheim,Hamburg,Hoffenheim,303792,Tim Lemperle,1,F,0,63,0,0,5,1,1,0,0,0,0,0,1
-5,Hoffenheim,Hamburg,Hoffenheim,331057,Fisnik Asllani,1,AM,1,63,0,1,3,1,1,2,0,0,0,0,1
+5,Hoffenheim,Hamburg,Hoffenheim,331057,Fisnik Asllani,1,AM,0,63,0,1,3,1,1,2,0,0,0,0,1
 5,Hoffenheim,Hamburg,Hoffenheim,139520,Andrej Kramaric,0,,0,27,0,0,1,0,0,0,0,0,0,0,2
 5,Hoffenheim,Hamburg,Hoffenheim,292169,Adam Hlozek,0,,0,27,0,0,0,0,0,1,0,0,0,0,2
 5,Hoffenheim,Hamburg,Hoffenheim,320939,Alexander Prass,0,,0,16,0,0,0,0,0,0,0,0,0,0,2
@@ -1234,8 +1234,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Mainz,Leverkusen,Mainz,239574,Phillipp Mwene,1,LWB,0,90,0,0,3,0,0,1,0,0,0,0,4
 5,Mainz,Leverkusen,Mainz,399746,Fabio Gruber,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,4
 5,Mainz,Leverkusen,Mainz,357030,Kaishu Sano,1,CM,0,81,0,0,1,0,0,2,0,0,0,0,4
-5,Mainz,Leverkusen,Mainz,195027,Sheraldo Becker,1,CF-L,1,77,0,0,0,0,1,0,1,0,0,0,4
-5,Mainz,Leverkusen,Mainz,241297,Anthony Caci,1,RWB,1,70,2,0,3,2,1,1,0,0,0,0,4
+5,Mainz,Leverkusen,Mainz,195027,Sheraldo Becker,1,CF-L,0,77,0,0,0,0,1,0,1,0,0,0,4
+5,Mainz,Leverkusen,Mainz,241297,Anthony Caci,1,RWB,0,70,2,0,3,2,1,1,0,0,0,0,4
 5,Mainz,Leverkusen,Mainz,290398,Eric Martel,1,CM-R,0,70,0,0,4,1,1,1,0,0,0,0,4
 5,Mainz,Leverkusen,Mainz,375371,Kacper Potulski,1,CD-L,0,70,0,0,1,0,0,1,0,0,0,0,4
 5,Mainz,Leverkusen,Mainz,134103,Lee Jae-Sung,0,,0,20,0,0,0,0,2,0,1,0,0,0,0
@@ -1249,10 +1249,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Mainz,Leverkusen,Leverkusen,257287,Edmond Tapsoba,1,CD-R,0,90,0,0,2,1,0,2,0,0,0,0,3
 5,Mainz,Leverkusen,Leverkusen,290044,Miguel Gutiérrez,1,LB,0,90,0,0,3,0,1,2,0,0,0,0,3
 5,Mainz,Leverkusen,Leverkusen,298524,Jarell Quansah,1,RB,0,90,1,0,2,2,2,1,1,0,0,0,3
-5,Mainz,Leverkusen,Leverkusen,219294,Aleix García,1,CM-L,1,84,0,1,0,0,0,0,0,0,0,0,2
-5,Mainz,Leverkusen,Leverkusen,212330,Patrik Schick,1,F,1,83,1,0,1,1,1,1,0,0,0,0,2
-5,Mainz,Leverkusen,Leverkusen,270670,Moussa Diaby,1,AM-R,1,75,1,0,2,1,0,0,0,0,0,0,2
-5,Mainz,Leverkusen,Leverkusen,361258,Afonso Moreira,1,AM-L,1,75,0,1,0,0,0,1,0,0,0,0,2
+5,Mainz,Leverkusen,Leverkusen,219294,Aleix García,1,CM-L,0,84,0,1,0,0,0,0,0,0,0,0,2
+5,Mainz,Leverkusen,Leverkusen,212330,Patrik Schick,1,F,0,83,1,0,1,1,1,1,0,0,0,0,2
+5,Mainz,Leverkusen,Leverkusen,270670,Moussa Diaby,1,AM-R,0,75,1,0,2,1,0,0,0,0,0,0,2
+5,Mainz,Leverkusen,Leverkusen,361258,Afonso Moreira,1,AM-L,0,75,0,1,0,0,0,1,0,0,0,0,2
 5,Mainz,Leverkusen,Leverkusen,361212,Ibrahim Maza,1,AM,0,66,0,0,1,0,1,2,0,0,0,0,2
 5,Mainz,Leverkusen,Leverkusen,241662,Martin Terrier,0,,0,24,0,0,2,0,1,0,0,0,0,0,1
 5,Mainz,Leverkusen,Leverkusen,263134,Nathan Tella,0,,0,15,0,0,1,1,0,0,0,0,0,0,1
@@ -1281,11 +1281,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Paderborn,Stuttgart,Stuttgart,289322,Ramon Hendriks,1,CD-R,0,90,0,0,0,0,0,2,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,290232,Angelo Stiller,1,CM-L,0,90,0,2,0,0,0,0,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,362585,Dennis Seimen,1,G,0,90,0,0,0,0,0,0,0,0,0,4,0
-5,Paderborn,Stuttgart,Stuttgart,268951,Chris Führich,1,LWB,1,85,1,0,3,2,0,3,0,0,0,0,0
+5,Paderborn,Stuttgart,Stuttgart,268951,Chris Führich,1,LWB,0,85,1,0,3,2,0,3,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,273300,Deniz Undav,1,CF-L,0,85,0,0,3,1,3,0,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,269136,Ermedin Demirovic,1,F,0,77,0,0,5,3,1,1,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,290811,Jamie Leweling,1,CF-R,0,77,0,0,2,1,0,1,0,0,0,0,0
-5,Paderborn,Stuttgart,Stuttgart,258909,Jeff Chabot,1,CD,1,72,1,0,2,1,1,2,0,0,0,0,0
+5,Paderborn,Stuttgart,Stuttgart,258909,Jeff Chabot,1,CD,0,72,1,0,2,1,1,2,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,372026,Finn Jeltsch,0,,0,18,0,0,0,0,0,0,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,336595,Bilal El Khannouss,0,,0,13,0,0,0,0,0,0,0,0,0,0,0
 5,Paderborn,Stuttgart,Stuttgart,345905,Dzenan Pejcinovic,0,,0,13,0,0,1,0,2,0,0,0,0,0,0
@@ -1329,11 +1329,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Leipzig,Frankfurt,Leipzig,319100,Castello Lukeba,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,0
 5,Leipzig,Frankfurt,Leipzig,324766,Rômulo,1,F,0,90,0,0,2,2,0,3,0,0,0,0,0
 5,Leipzig,Frankfurt,Leipzig,372232,Andrija Maksimovic,1,AM-R,0,90,0,0,1,0,2,0,0,0,0,0,0
-5,Leipzig,Frankfurt,Leipzig,330233,Ezechiel Banzuzi,1,CM-R,1,73,1,1,4,2,1,0,0,0,0,0,0
-5,Leipzig,Frankfurt,Leipzig,319368,Antonio Nusa,1,AM-L,1,64,1,1,2,1,2,0,0,0,0,0,0
-5,Leipzig,Frankfurt,Leipzig,323807,Neil El Aynaoui,1,CM-L,1,64,0,1,0,0,2,1,1,0,0,0,0
-5,Leipzig,Frankfurt,Leipzig,222176,Christopher Nkunku,1,AM,1,58,3,0,6,3,1,3,0,0,0,0,0
+5,Leipzig,Frankfurt,Leipzig,330233,Ezechiel Banzuzi,1,CM-R,0,73,1,1,4,2,1,0,0,0,0,0,0
+5,Leipzig,Frankfurt,Leipzig,222176,Christopher Nkunku,1,AM,0,64,3,0,6,3,1,3,0,0,0,0,0
+5,Leipzig,Frankfurt,Leipzig,319368,Antonio Nusa,1,AM-L,0,64,1,1,2,1,2,0,0,0,0,0,0
 5,Leipzig,Frankfurt,Leipzig,258963,Ridle Baku,1,RB,0,58,0,0,0,0,2,3,0,0,0,0,0
+5,Leipzig,Frankfurt,Leipzig,323807,Neil El Aynaoui,1,CM-L,0,58,0,1,0,0,2,1,1,0,0,0,0
 5,Leipzig,Frankfurt,Leipzig,220711,Benjamin Henrichs,0,,0,32,0,1,0,0,1,0,0,0,0,0,0
 5,Leipzig,Frankfurt,Leipzig,305956,Nicolas Seiwald,0,,0,32,0,0,0,0,1,0,0,0,0,0,0
 5,Leipzig,Frankfurt,Leipzig,366911,Tidiam Gomis,0,,0,26,1,0,4,2,0,0,0,0,0,0,0
@@ -1356,14 +1356,14 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Leipzig,Frankfurt,Frankfurt,399423,Love Arrhov,0,,0,17,0,0,0,0,0,1,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,205751,Marvin Schwäbe,1,G,0,90,0,0,0,0,0,0,0,0,0,6,1
 5,Köln,Mönchengladbach,Köln,228319,Borna Sosa,1,LB,0,90,0,0,1,1,0,1,0,0,0,0,1
+5,Köln,Mönchengladbach,Köln,231173,Linton Maina,1,CM-L,0,90,0,1,2,2,1,3,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,275797,Marius Bulter,1,CF-R,0,90,0,0,0,0,2,3,1,0,0,0,1
 5,Köln,Mönchengladbach,Köln,286815,Ísak Jóhannesson,1,CM-R,0,90,1,0,1,1,1,0,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,302981,Sebastian Sebulonsen,1,RB,0,90,0,0,3,1,0,1,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,357337,Jahmai Simpson-Pusey,1,CD-R,0,90,0,0,2,1,1,2,0,0,0,0,1
-5,Köln,Mönchengladbach,Köln,231173,Linton Maina,1,CM-L,1,89,0,1,2,2,1,3,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,365332,Mikey Moore,1,AM,0,85,0,0,1,0,0,3,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,222477,Luka Lochoshvili,1,CD-L,0,78,0,0,1,0,2,1,0,0,0,0,1
-5,Köln,Mönchengladbach,Köln,380795,Said El Mala,1,CF-L,1,78,1,0,8,1,0,0,0,0,0,0,1
+5,Köln,Mönchengladbach,Köln,380795,Said El Mala,1,CF-L,0,78,1,0,8,1,0,0,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,209595,Ellyes Skhiri,1,DM,0,45,0,0,0,0,0,1,0,0,0,0,1
 5,Köln,Mönchengladbach,Köln,283683,Tom Krauss,0,,0,45,0,0,0,0,0,0,0,0,0,0,0
 5,Köln,Mönchengladbach,Köln,300444,Jan Thielmann,0,,0,12,0,0,0,0,0,1,0,0,0,0,0
@@ -1389,7 +1389,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Freiburg,Schalke,Freiburg,170209,Matthias Ginter,1,CD-R,0,90,0,0,2,1,1,2,1,0,0,0,1
 5,Freiburg,Schalke,Freiburg,214203,Maximilian Eggestein,1,CM-R,0,90,1,0,2,1,0,0,0,0,0,0,1
 5,Freiburg,Schalke,Freiburg,219316,Philipp Lienhart,1,CD-L,0,90,0,0,0,0,2,1,0,0,0,0,1
-5,Freiburg,Schalke,Freiburg,303031,Yuito Suzuki,1,AM,0,90,0,0,0,0,1,1,0,1,0,0,1
 5,Freiburg,Schalke,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,0,0,0,0,0,1
 5,Freiburg,Schalke,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,0,0,0,1,3,0,0,0,0,1
 5,Freiburg,Schalke,Freiburg,346619,Derry Scherhant,1,AM-L,0,83,0,0,1,0,2,0,0,0,0,0,1
@@ -1397,6 +1396,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Freiburg,Schalke,Freiburg,231190,Niklas Beste,1,AM-R,0,69,0,0,0,0,1,1,0,0,0,0,1
 5,Freiburg,Schalke,Freiburg,337079,Yannick Engelhardt,1,CM-L,0,69,0,0,0,0,0,1,0,0,0,0,1
 5,Freiburg,Schalke,Freiburg,310883,Igor Matanovic,1,F,0,65,0,0,2,1,1,1,0,0,0,0,1
+5,Freiburg,Schalke,Freiburg,303031,Yuito Suzuki,1,AM,0,64,0,0,0,0,1,1,0,1,0,0,1
 5,Freiburg,Schalke,Freiburg,238525,Lucas Höler,0,,0,25,0,0,0,0,1,0,0,0,0,0,0
 5,Freiburg,Schalke,Freiburg,346208,Keisuke Goto,0,,0,21,1,0,1,1,0,0,0,0,0,0,0
 5,Freiburg,Schalke,Freiburg,390031,Cyriaque Irié,0,,0,21,0,0,1,0,1,0,0,0,0,0,0
@@ -1453,9 +1453,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Elversberg,Augsburg,Elversberg,321061,Lasse Günther,1,LB,0,90,1,0,2,1,0,2,0,0,0,0,3
 6,Elversberg,Augsburg,Elversberg,324021,Nicolas Kristof,1,G,0,90,0,0,0,0,0,0,1,0,0,5,3
 6,Elversberg,Augsburg,Elversberg,326499,Lukasz Poreba,1,CM-L,0,90,0,0,1,1,1,1,0,0,0,0,3
+6,Elversberg,Augsburg,Elversberg,340739,Felix Keidel,1,CM-R,0,90,0,1,0,0,1,0,1,0,0,0,3
 6,Elversberg,Augsburg,Elversberg,341826,Lukas Finn Pinckert,1,CD-R,0,90,0,0,0,0,1,1,1,0,0,0,3
-6,Elversberg,Augsburg,Elversberg,358496,Maurice Krattenmacher,1,AM-L,1,89,0,1,3,1,3,4,0,0,0,0,2
-6,Elversberg,Augsburg,Elversberg,340739,Felix Keidel,1,CM-R,1,78,0,1,0,0,1,0,1,0,0,0,3
+6,Elversberg,Augsburg,Elversberg,358496,Maurice Krattenmacher,1,AM-L,0,78,0,1,3,1,3,4,0,0,0,0,2
 6,Elversberg,Augsburg,Elversberg,398004,David Mokwa,1,F,0,77,0,0,2,0,0,0,0,0,0,0,2
 6,Elversberg,Augsburg,Elversberg,188031,Jan Gyamerah,1,RB,0,40,0,0,0,0,1,0,0,0,0,0,0
 6,Elversberg,Augsburg,Elversberg,372032,Noah Darvich,1,AM,0,40,0,0,2,0,1,0,0,0,0,0,0
@@ -1530,13 +1530,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Schalke,Mainz,Schalke,386465,Vitalie Becker,0,,0,11,0,0,0,0,0,0,0,0,0,0,0
 6,Schalke,Mainz,Mainz,154603,Danny da Costa,1,CD-R,0,90,0,0,0,0,3,0,0,0,0,0,0
 6,Schalke,Mainz,Mainz,156416,Alexander Schwolow,1,G,0,90,0,0,0,0,0,0,0,0,0,3,0
+6,Schalke,Mainz,Mainz,234376,Phillip Tietz,1,CF-L,0,90,1,0,3,2,2,1,0,0,0,0,0
 6,Schalke,Mainz,Mainz,238906,Stefan Posch,1,CD,0,90,0,0,0,0,3,0,0,0,0,0,0
 6,Schalke,Mainz,Mainz,239574,Phillipp Mwene,1,LWB,0,90,0,0,0,0,0,0,0,0,0,0,0
+6,Schalke,Mainz,Mainz,241297,Anthony Caci,1,RWB,0,90,0,1,0,0,3,0,0,0,0,0,0
 6,Schalke,Mainz,Mainz,357030,Kaishu Sano,1,CM,0,90,0,0,0,0,1,3,1,0,0,0,0
 6,Schalke,Mainz,Mainz,375371,Kacper Potulski,1,CD-L,0,90,0,0,0,0,4,1,0,0,0,0,0
-6,Schalke,Mainz,Mainz,234376,Phillip Tietz,1,CF-L,1,89,1,0,3,2,2,1,0,0,0,0,0
-6,Schalke,Mainz,Mainz,241297,Anthony Caci,1,RWB,1,89,0,1,0,0,3,0,0,0,0,0,0
-6,Schalke,Mainz,Mainz,210818,Nadiem Amiri,1,CM-R,1,86,0,0,1,0,1,1,1,0,0,0,0
+6,Schalke,Mainz,Mainz,210818,Nadiem Amiri,1,CM-R,0,86,0,0,1,0,1,1,1,0,0,0,0
 6,Schalke,Mainz,Mainz,134103,Lee Jae-Sung,1,CM-L,0,76,0,0,2,1,0,4,0,0,0,0,0
 6,Schalke,Mainz,Mainz,195027,Sheraldo Becker,1,CF-R,0,76,0,0,4,3,2,1,0,0,0,0,0
 6,Schalke,Mainz,Mainz,300961,Ransford-Yeboah Königsdörffer,0,,0,14,0,0,0,0,0,0,0,0,0,0,0
@@ -1551,9 +1551,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Union Berlin,Dortmund,Union Berlin,276323,Jeong Woo-Yeong,1,AM-R,0,90,0,0,2,0,1,0,0,0,0,0,0
 6,Union Berlin,Dortmund,Union Berlin,314184,Zeno Van Den Bosch,1,CD-R,0,90,0,0,1,0,1,0,0,0,0,0,0
 6,Union Berlin,Dortmund,Union Berlin,324269,Tom Rothe,1,LB,0,90,0,0,0,0,2,2,1,0,0,0,0
-6,Union Berlin,Dortmund,Union Berlin,170604,Janik Haberer,1,RB,1,76,0,0,1,0,1,2,1,0,0,0,0
+6,Union Berlin,Dortmund,Union Berlin,170604,Janik Haberer,1,RB,0,76,0,0,1,0,1,2,1,0,0,0,0
 6,Union Berlin,Dortmund,Union Berlin,284702,András Schäfer,1,CM-R,0,76,0,0,1,0,0,4,0,0,0,0,0
-6,Union Berlin,Dortmund,Union Berlin,220796,Tim Skarke,1,F,1,70,0,0,2,0,2,1,1,0,0,0,0
+6,Union Berlin,Dortmund,Union Berlin,220796,Tim Skarke,1,F,0,70,0,0,2,0,2,1,1,0,0,0,0
 6,Union Berlin,Dortmund,Union Berlin,289527,Kastriot Imeri,1,AM-L,0,45,0,0,1,0,0,1,0,0,0,0,0
 6,Union Berlin,Dortmund,Union Berlin,242439,Emmanuel Latte Lath,0,,0,45,0,0,0,0,0,0,0,0,0,0,0
 6,Union Berlin,Dortmund,Union Berlin,3113344,Mekhi Anthony Gray,0,,0,20,0,0,0,0,0,0,0,0,0,0,0
@@ -1570,7 +1570,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Union Berlin,Dortmund,Dortmund,324820,Jobe Bellingham,1,CM-R,0,90,0,0,0,0,1,0,0,0,0,0,0
 6,Union Berlin,Dortmund,Dortmund,371500,Kouakou Gadou,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,0
 6,Union Berlin,Dortmund,Dortmund,290639,Maximilian Beier,1,CF-L,0,62,0,0,3,0,1,0,0,0,0,0,0
-6,Union Berlin,Dortmund,Dortmund,349733,Ethan Nwaneri,1,CF-R,0,1,0,0,2,1,2,0,1,0,0,0,0
+6,Union Berlin,Dortmund,Dortmund,349733,Ethan Nwaneri,1,CF-R,0,62,0,0,2,1,2,0,1,0,0,0,0
 6,Union Berlin,Dortmund,Dortmund,291629,Fábio Silva,0,,0,28,0,0,0,0,2,2,0,0,0,0,0
 6,Union Berlin,Dortmund,Dortmund,403781,Mathis Albert,0,,0,20,0,0,1,0,0,1,0,0,0,0,0
 6,Union Berlin,Dortmund,Dortmund,357801,Konstantinos Karetsas,0,,0,8,0,0,0,0,0,1,0,0,0,0,0
@@ -1581,9 +1581,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Werder Bremen,Paderborn,Werder Bremen,282646,Karl Hein,1,G,0,90,0,0,0,0,0,1,0,0,0,2,2
 6,Werder Bremen,Paderborn,Werder Bremen,305853,Marco Grüll,1,AM-L,0,90,0,0,2,1,1,2,0,0,0,0,2
 6,Werder Bremen,Paderborn,Werder Bremen,334374,Arthur,1,RB,0,90,0,0,1,1,0,2,0,0,0,0,2
-6,Werder Bremen,Paderborn,Werder Bremen,297292,Youri Regeer,1,CM-L,1,88,0,0,1,1,2,2,1,0,0,0,2
+6,Werder Bremen,Paderborn,Werder Bremen,297292,Youri Regeer,1,CM-L,0,88,0,0,1,1,2,2,1,0,0,0,2
 6,Werder Bremen,Paderborn,Werder Bremen,261363,Ludovit Reis,1,CM-R,0,79,0,0,0,0,1,1,0,0,0,0,2
-6,Werder Bremen,Paderborn,Werder Bremen,312112,Eren Dinkci,1,AM-R,1,63,0,1,1,0,0,0,0,0,0,0,2
+6,Werder Bremen,Paderborn,Werder Bremen,312112,Eren Dinkci,1,AM-R,0,63,0,1,1,0,0,0,0,0,0,0,2
 6,Werder Bremen,Paderborn,Werder Bremen,371689,Chuki,1,AM,0,45,0,0,2,1,2,1,0,0,0,0,2
 6,Werder Bremen,Paderborn,Werder Bremen,159139,Mitchell Weiser,0,,0,45,0,0,4,2,0,1,0,0,0,0,0
 6,Werder Bremen,Paderborn,Werder Bremen,234153,Cedric Itten,0,,0,27,0,0,0,0,0,0,0,0,0,0,0
@@ -1596,9 +1596,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Werder Bremen,Paderborn,Paderborn,366370,Jano Ter Horst,1,CD-R,0,90,0,0,0,0,3,2,0,0,0,0,2
 6,Werder Bremen,Paderborn,Paderborn,371806,Tjark Scheller,1,CD,0,90,0,0,0,0,0,1,0,0,0,0,2
 6,Werder Bremen,Paderborn,Paderborn,364892,Mattes Hansen,1,CD-L,0,88,0,0,0,0,0,1,0,0,0,0,2
+6,Werder Bremen,Paderborn,Paderborn,231764,Steffen Tigges,1,CF-L,0,75,1,1,3,2,1,2,0,0,0,0,2
 6,Werder Bremen,Paderborn,Paderborn,323936,Gabriel Vidovic,1,CM-L,0,75,0,0,1,0,1,1,0,0,0,0,2
-6,Werder Bremen,Paderborn,Paderborn,332543,Stefano Marino,1,CF-R,1,75,1,0,3,2,3,0,1,0,0,0,2
-6,Werder Bremen,Paderborn,Paderborn,231764,Steffen Tigges,1,CF-L,1,66,1,1,3,2,1,2,0,0,0,0,2
+6,Werder Bremen,Paderborn,Paderborn,332543,Stefano Marino,1,CF-R,0,66,1,0,3,2,3,0,1,0,0,0,2
 6,Werder Bremen,Paderborn,Paderborn,345394,Laurin Ulrich,1,CM-R,0,66,0,0,0,0,0,1,0,0,0,0,2
 6,Werder Bremen,Paderborn,Paderborn,220823,Tom Baack,0,,0,24,0,0,0,0,0,1,0,0,0,0,0
 6,Werder Bremen,Paderborn,Paderborn,291849,Rayan Philippe,0,,0,24,0,0,1,0,0,0,0,0,0,0,0
@@ -1657,11 +1657,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Leverkusen,Freiburg,Freiburg,310883,Igor Matanovic,1,F,0,90,0,0,3,0,0,2,0,0,0,0,2
 6,Leverkusen,Freiburg,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,0,0,0,0,3,2
 6,Leverkusen,Freiburg,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,0,0,0,0,1,0,0,0,0,2
-6,Leverkusen,Freiburg,Freiburg,346619,Derry Scherhant,1,AM-L,1,89,1,0,1,1,1,2,0,0,0,0,2
+6,Leverkusen,Freiburg,Freiburg,346619,Derry Scherhant,1,AM-L,0,89,1,0,1,1,1,2,0,0,0,0,2
 6,Leverkusen,Freiburg,Freiburg,231190,Niklas Beste,1,AM-R,0,77,0,0,1,0,0,2,0,0,0,0,2
 6,Leverkusen,Freiburg,Freiburg,337079,Yannick Engelhardt,1,CM-L,0,77,0,0,0,0,1,1,0,0,0,0,2
 6,Leverkusen,Freiburg,Freiburg,346208,Keisuke Goto,1,AM,0,65,0,0,1,0,1,0,0,0,0,0,1
-6,Leverkusen,Freiburg,Freiburg,364596,Philipp Treu,1,RB,1,64,0,1,0,0,1,1,1,0,0,0,1
+6,Leverkusen,Freiburg,Freiburg,364596,Philipp Treu,1,RB,0,64,0,1,0,0,1,1,1,0,0,0,1
 6,Leverkusen,Freiburg,Freiburg,171701,Lukas Kübler,0,,0,26,0,0,0,0,0,1,0,0,0,0,1
 6,Leverkusen,Freiburg,Freiburg,238525,Lucas Höler,0,,0,25,0,0,1,0,1,0,0,0,0,0,1
 6,Leverkusen,Freiburg,Freiburg,291203,Patrick Osterhage,0,,0,13,0,0,1,0,0,0,0,0,0,0,0
@@ -1691,9 +1691,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Mönchengladbach,Hoffenheim,Hoffenheim,336355,Bambasé Conté,1,AM-R,0,90,1,0,2,1,1,3,0,0,0,0,1
 6,Mönchengladbach,Hoffenheim,Hoffenheim,359744,Mats Rots,1,LB,0,90,0,0,1,1,1,0,0,0,0,0,1
 6,Mönchengladbach,Hoffenheim,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,90,0,0,0,0,0,0,0,0,0,0,1
+6,Mönchengladbach,Hoffenheim,Hoffenheim,292169,Adam Hlozek,1,AM-L,0,78,0,1,3,3,1,1,0,0,0,0,1
 6,Mönchengladbach,Hoffenheim,Hoffenheim,303792,Tim Lemperle,1,F,0,78,0,0,0,0,1,0,0,0,0,0,1
-6,Mönchengladbach,Hoffenheim,Hoffenheim,331057,Fisnik Asllani,1,AM,1,78,0,0,3,0,1,3,1,0,0,0,1
-6,Mönchengladbach,Hoffenheim,Hoffenheim,292169,Adam Hlozek,1,AM-L,1,69,0,1,3,3,1,1,0,0,0,0,1
+6,Mönchengladbach,Hoffenheim,Hoffenheim,331057,Fisnik Asllani,1,AM,0,69,0,0,3,0,1,3,1,0,0,0,1
 6,Mönchengladbach,Hoffenheim,Hoffenheim,338854,Adam Daghim,0,,0,21,0,0,0,0,2,0,0,0,0,0,0
 6,Mönchengladbach,Hoffenheim,Hoffenheim,139520,Andrej Kramaric,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
 6,Mönchengladbach,Hoffenheim,Hoffenheim,266565,Ozan Kabak,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
@@ -1704,10 +1704,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Stuttgart,Mönchengladbach,Stuttgart,290232,Angelo Stiller,1,CM-L,0,90,0,0,1,1,2,3,0,0,0,0,3
 7,Stuttgart,Mönchengladbach,Stuttgart,362585,Dennis Seimen,1,G,0,90,0,0,0,0,0,0,0,0,0,2,3
 7,Stuttgart,Mönchengladbach,Stuttgart,372026,Finn Jeltsch,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,3
-7,Stuttgart,Mönchengladbach,Stuttgart,241742,Atakan Karazor,1,CM-R,1,64,0,0,0,0,2,0,1,0,0,0,2
+7,Stuttgart,Mönchengladbach,Stuttgart,241742,Atakan Karazor,1,CM-R,0,64,0,0,0,0,2,0,1,0,0,0,2
 7,Stuttgart,Mönchengladbach,Stuttgart,308461,Lorenz Assignon,1,RB,0,55,0,0,2,1,0,0,0,0,0,0,2
-7,Stuttgart,Mönchengladbach,Stuttgart,345905,Dzenan Pejcinovic,1,F,1,55,0,1,2,0,0,1,0,0,0,0,2
-7,Stuttgart,Mönchengladbach,Stuttgart,355487,Leo Sauer,1,AM-R,1,55,0,0,1,0,2,1,1,0,0,0,2
+7,Stuttgart,Mönchengladbach,Stuttgart,345905,Dzenan Pejcinovic,1,F,0,55,0,1,2,0,0,1,0,0,0,0,2
+7,Stuttgart,Mönchengladbach,Stuttgart,355487,Leo Sauer,1,AM-R,0,55,0,0,1,0,2,1,1,0,0,0,2
 7,Stuttgart,Mönchengladbach,Stuttgart,273300,Deniz Undav,0,,0,35,0,0,1,0,0,0,0,0,0,0,1
 7,Stuttgart,Mönchengladbach,Stuttgart,290811,Jamie Leweling,0,,0,35,0,1,0,0,1,0,0,0,0,0,1
 7,Stuttgart,Mönchengladbach,Stuttgart,336595,Bilal El Khannouss,0,,0,35,0,0,1,1,0,0,0,0,0,0,1
@@ -1719,11 +1719,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Stuttgart,Mönchengladbach,Mönchengladbach,275805,Philipp Sander,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,2
 7,Stuttgart,Mönchengladbach,Mönchengladbach,341707,Zento Uno,1,CM-R,0,90,0,1,1,0,3,0,1,0,0,0,2
 7,Stuttgart,Mönchengladbach,Mönchengladbach,346617,Lukas Ullrich,1,LWB,0,90,0,0,0,0,1,3,1,0,0,0,2
-7,Stuttgart,Mönchengladbach,Mönchengladbach,272135,Joe Scally,1,RWB,1,84,1,1,1,1,3,1,1,0,0,0,1
+7,Stuttgart,Mönchengladbach,Mönchengladbach,271352,Shuto Machino,1,F,0,84,1,0,3,1,0,0,0,0,0,0,2
 7,Stuttgart,Mönchengladbach,Mönchengladbach,330239,Hugo Bolin,1,CF-R,0,84,0,0,2,0,1,4,0,0,0,0,2
 7,Stuttgart,Mönchengladbach,Mönchengladbach,323061,Fabio Chiarodia,1,CD-L,0,76,0,0,1,1,0,0,0,0,0,0,1
-7,Stuttgart,Mönchengladbach,Mönchengladbach,271352,Shuto Machino,1,F,1,70,1,0,3,1,0,0,0,0,0,0,2
-7,Stuttgart,Mönchengladbach,Mönchengladbach,408539,Wael Mohya,1,CF-L,1,70,1,1,4,2,0,1,0,0,0,0,1
+7,Stuttgart,Mönchengladbach,Mönchengladbach,272135,Joe Scally,1,RWB,0,70,1,1,1,1,3,1,1,0,0,0,1
+7,Stuttgart,Mönchengladbach,Mönchengladbach,408539,Wael Mohya,1,CF-L,0,70,1,1,4,2,0,1,0,0,0,0,1
 7,Stuttgart,Mönchengladbach,Mönchengladbach,258876,Robin Hack,0,,0,20,0,0,1,0,2,0,0,0,0,0,1
 7,Stuttgart,Mönchengladbach,Mönchengladbach,276082,Yukhym Konoplia,0,,0,20,0,0,0,0,0,0,0,0,0,0,1
 7,Stuttgart,Mönchengladbach,Mönchengladbach,345873,David Herold,0,,0,14,0,0,0,0,0,0,0,0,0,0,1
@@ -1733,12 +1733,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Augsburg,Union Berlin,Augsburg,228507,Finn Dahmen,1,G,0,90,0,0,0,0,0,0,0,0,0,0,1
 7,Augsburg,Union Berlin,Augsburg,297165,Chrislain Matsima,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,1
 7,Augsburg,Union Berlin,Augsburg,308908,Fabian Rieder,1,CM-L,0,90,0,1,4,1,3,1,0,0,0,0,1
-7,Augsburg,Union Berlin,Augsburg,370703,Juma Bah,1,CD-R,0,90,0,0,2,0,1,0,0,1,0,0,0
 7,Augsburg,Union Berlin,Augsburg,399214,Hennes Behrens,1,LWB,0,90,0,0,0,0,1,1,0,0,0,0,1
 7,Augsburg,Union Berlin,Augsburg,282885,Han-Noah Massengo,1,CM-R,0,89,1,0,1,1,0,1,0,0,0,0,1
 7,Augsburg,Union Berlin,Augsburg,333837,Anton Kade,1,CF-R,0,89,0,0,4,0,2,1,0,0,0,0,1
 7,Augsburg,Union Berlin,Augsburg,207623,Marius Wolf,1,RWB,0,72,0,0,1,0,1,1,0,0,0,0,0
 7,Augsburg,Union Berlin,Augsburg,333400,Arijon Ibrahimovic,1,CF-L,0,72,0,0,4,1,0,1,0,0,0,0,0
+7,Augsburg,Union Berlin,Augsburg,370703,Juma Bah,1,CD-R,0,63,0,0,2,0,1,0,0,1,0,0,0
 7,Augsburg,Union Berlin,Augsburg,345106,Calvin Brackelmann,1,CD-L,0,12,0,0,0,0,0,0,0,0,0,0,0
 7,Augsburg,Union Berlin,Augsburg,140624,Jeffrey Gouweleeuw,0,,0,78,0,0,1,0,1,1,0,0,0,0,1
 7,Augsburg,Union Berlin,Augsburg,306928,Robin Fellhauer,0,,0,18,0,0,0,0,1,1,0,0,0,0,1
@@ -1748,7 +1748,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Augsburg,Union Berlin,Union Berlin,159152,Rani Khedira,1,CM-L,0,90,0,0,0,0,2,0,0,0,0,0,1
 7,Augsburg,Union Berlin,Union Berlin,165424,Frederik Ronnow,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
 7,Augsburg,Union Berlin,Union Berlin,170604,Janik Haberer,1,RB,0,90,1,0,1,1,0,1,1,0,0,0,1
-7,Augsburg,Union Berlin,Union Berlin,233499,Felix Uduokhai,1,CD-L,0,90,0,0,0,0,1,0,0,1,0,0,0
 7,Augsburg,Union Berlin,Union Berlin,245623,Michel Aebischer,1,AM,0,90,0,0,0,0,2,1,0,0,0,0,1
 7,Augsburg,Union Berlin,Union Berlin,284702,András Schäfer,1,CM-R,0,90,0,0,1,0,0,2,0,0,0,0,1
 7,Augsburg,Union Berlin,Union Berlin,314184,Zeno Van Den Bosch,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,1
@@ -1756,19 +1755,20 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Augsburg,Union Berlin,Union Berlin,276323,Jeong Woo-Yeong,1,AM-R,0,76,0,0,1,0,0,3,0,0,0,0,1
 7,Augsburg,Union Berlin,Union Berlin,220796,Tim Skarke,1,F,0,45,0,0,1,0,0,1,0,0,0,0,0
 7,Augsburg,Union Berlin,Union Berlin,366823,Livan Burcu,1,AM-L,0,25,0,0,0,0,0,1,0,0,0,0,0
+7,Augsburg,Union Berlin,Union Berlin,233499,Felix Uduokhai,1,CD-L,0,19,0,0,0,0,1,0,0,1,0,0,0
 7,Augsburg,Union Berlin,Union Berlin,330455,Leopold Querfeld,0,,0,65,0,0,0,0,1,0,1,0,0,0,1
 7,Augsburg,Union Berlin,Union Berlin,3113344,Mekhi Anthony Gray,0,,0,45,0,0,1,0,2,0,1,0,0,0,1
 7,Augsburg,Union Berlin,Union Berlin,212478,Oliver Burke,0,,0,14,0,0,1,0,0,0,0,0,0,0,0
 7,Augsburg,Union Berlin,Union Berlin,349922,Aljoscha Kemlein,0,,0,1,0,0,0,0,0,0,0,0,0,0,0
 7,Köln,Schalke,Köln,205751,Marvin Schwäbe,1,G,0,90,0,0,0,0,0,1,0,0,0,1,0
+7,Köln,Schalke,Köln,222477,Luka Lochoshvili,1,CD-L,0,90,0,0,0,0,0,1,1,0,0,0,0
 7,Köln,Schalke,Köln,228319,Borna Sosa,1,LB,0,90,0,0,1,0,1,0,0,0,0,0,0
 7,Köln,Schalke,Köln,231173,Linton Maina,1,AM-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 7,Köln,Schalke,Köln,275797,Marius Bulter,1,F,0,90,0,0,2,2,1,5,0,0,0,0,0
 7,Köln,Schalke,Köln,286815,Ísak Jóhannesson,1,CM-R,0,90,0,0,1,1,0,0,0,0,0,0,0
 7,Köln,Schalke,Köln,302981,Sebastian Sebulonsen,1,RB,0,90,0,0,1,0,1,0,0,0,0,0,0
 7,Köln,Schalke,Köln,357337,Jahmai Simpson-Pusey,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,0
-7,Köln,Schalke,Köln,283683,Tom Krauss,1,CM-L,0,89,0,0,0,0,1,2,1,0,0,0,0
-7,Köln,Schalke,Köln,222477,Luka Lochoshvili,1,CD-L,0,81,0,0,0,0,0,1,1,0,0,0,0
+7,Köln,Schalke,Köln,283683,Tom Krauss,1,CM-L,0,80,0,0,0,0,1,2,1,0,0,0,0
 7,Köln,Schalke,Köln,380795,Said El Mala,1,AM-L,0,80,0,0,5,1,2,0,0,0,0,0,0
 7,Köln,Schalke,Köln,365332,Mikey Moore,1,AM,0,68,0,0,3,0,0,1,0,0,0,0,0
 7,Köln,Schalke,Köln,191352,Luca Waldschmidt,0,,0,22,0,0,1,1,1,0,0,0,0,0,0
@@ -1795,10 +1795,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Leipzig,Elversberg,Leipzig,318316,Maxime Estève,1,CD-L,0,90,0,0,1,0,0,1,0,0,0,0,0
 7,Leipzig,Elversberg,Leipzig,323807,Neil El Aynaoui,1,AM,0,90,0,0,2,0,0,0,0,0,0,0,0
 7,Leipzig,Elversberg,Leipzig,368003,Max Finkgrafe,1,LB,0,90,0,0,0,0,1,3,0,0,0,0,0
-7,Leipzig,Elversberg,Leipzig,307364,Rocco Reitz,1,CM-R,1,87,0,0,0,0,1,3,1,0,0,0,0
-7,Leipzig,Elversberg,Leipzig,319368,Antonio Nusa,1,LM,1,72,0,2,1,0,0,0,0,0,0,0,0
+7,Leipzig,Elversberg,Leipzig,366911,Tidiam Gomis,1,F,0,87,1,0,3,2,2,1,0,0,0,0,0
+7,Leipzig,Elversberg,Leipzig,319368,Antonio Nusa,1,LM,0,72,0,2,1,0,0,0,0,0,0,0,0
 7,Leipzig,Elversberg,Leipzig,330233,Ezechiel Banzuzi,1,CM-L,0,72,0,0,0,0,2,2,0,0,0,0,0
-7,Leipzig,Elversberg,Leipzig,366911,Tidiam Gomis,1,F,1,62,1,0,3,2,2,1,0,0,0,0,0
+7,Leipzig,Elversberg,Leipzig,307364,Rocco Reitz,1,CM-R,0,62,0,0,0,0,1,3,1,0,0,0,0
 7,Leipzig,Elversberg,Leipzig,372232,Andrija Maksimovic,1,RM,0,45,0,0,0,0,0,0,0,0,0,0,0
 7,Leipzig,Elversberg,Leipzig,324766,Rômulo,0,,0,45,2,0,3,3,1,0,0,0,0,0,0
 7,Leipzig,Elversberg,Leipzig,357683,Brajan Gruda,0,,0,28,0,1,0,0,0,2,0,0,0,0,0
@@ -1829,9 +1829,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Mainz,Werder Bremen,Mainz,357030,Kaishu Sano,1,CM,0,90,0,0,0,0,1,2,0,0,0,0,3
 7,Mainz,Werder Bremen,Mainz,375371,Kacper Potulski,1,CD-L,0,90,0,0,2,1,1,0,0,0,0,0,3
 7,Mainz,Werder Bremen,Mainz,154603,Danny da Costa,1,CD-R,0,85,0,0,1,0,1,1,0,0,0,0,3
-7,Mainz,Werder Bremen,Mainz,241297,Anthony Caci,1,RWB,1,85,1,1,1,1,0,0,0,0,0,0,3
-7,Mainz,Werder Bremen,Mainz,134103,Lee Jae-Sung,1,CM-R,1,75,1,0,3,2,0,1,0,0,0,0,3
-7,Mainz,Werder Bremen,Mainz,195027,Sheraldo Becker,1,CF-R,1,75,0,1,2,1,1,0,0,0,0,0,3
+7,Mainz,Werder Bremen,Mainz,195027,Sheraldo Becker,1,CF-R,0,85,0,1,2,1,1,0,0,0,0,0,3
+7,Mainz,Werder Bremen,Mainz,134103,Lee Jae-Sung,1,CM-R,0,75,1,0,3,2,0,1,0,0,0,0,3
+7,Mainz,Werder Bremen,Mainz,241297,Anthony Caci,1,RWB,0,75,1,1,1,1,0,0,0,0,0,0,3
 7,Mainz,Werder Bremen,Mainz,175905,Silvan Widmer,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
 7,Mainz,Werder Bremen,Mainz,300961,Ransford-Yeboah Königsdörffer,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
 7,Mainz,Werder Bremen,Mainz,307282,Paul Nebel,0,,0,5,0,0,0,0,0,0,0,0,0,0,0
@@ -1937,10 +1937,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Hoffenheim,Leverkusen,Leverkusen,257287,Edmond Tapsoba,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,3
 7,Hoffenheim,Leverkusen,Leverkusen,290044,Miguel Gutiérrez,1,LB,0,90,0,0,1,0,0,0,0,0,0,0,3
 7,Hoffenheim,Leverkusen,Leverkusen,361212,Ibrahim Maza,1,AM,0,90,0,0,2,0,1,4,0,0,0,0,3
-7,Hoffenheim,Leverkusen,Leverkusen,249663,Facundo Medina,1,CD-L,1,84,0,0,1,0,2,0,1,0,0,0,1
+7,Hoffenheim,Leverkusen,Leverkusen,249663,Facundo Medina,1,CD-L,0,84,0,0,1,0,2,0,1,0,0,0,1
 7,Hoffenheim,Leverkusen,Leverkusen,263134,Nathan Tella,1,AM-L,0,64,0,0,2,0,0,2,0,0,0,0,0
 7,Hoffenheim,Leverkusen,Leverkusen,298524,Jarell Quansah,1,RB,0,64,0,0,0,0,0,1,0,0,0,0,0
-7,Hoffenheim,Leverkusen,Leverkusen,364080,Ezequiel Fernández,1,CM-R,1,64,0,0,0,0,1,2,1,0,0,0,0
+7,Hoffenheim,Leverkusen,Leverkusen,364080,Ezequiel Fernández,1,CM-R,0,64,0,0,0,0,1,2,1,0,0,0,0
 7,Hoffenheim,Leverkusen,Leverkusen,270670,Moussa Diaby,1,AM-R,0,41,0,0,0,0,0,0,0,0,0,0,0
 7,Hoffenheim,Leverkusen,Leverkusen,301416,Malik Tillman,0,,0,49,0,0,0,0,0,2,0,0,0,0,3
 7,Hoffenheim,Leverkusen,Leverkusen,180998,Robert Andrich,0,,0,26,0,0,1,1,0,0,0,0,0,0,3
@@ -1955,9 +1955,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Freiburg,Bayern Munich,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,0,0,0,1,1,0,0,0,0,3
 7,Freiburg,Bayern Munich,Freiburg,219316,Philipp Lienhart,1,CD-L,0,77,0,0,0,0,1,0,0,0,0,0,2
 7,Freiburg,Bayern Munich,Freiburg,346619,Derry Scherhant,1,AM-L,0,77,0,0,1,1,0,0,0,0,0,0,2
-7,Freiburg,Bayern Munich,Freiburg,231190,Niklas Beste,1,AM-R,1,64,0,0,2,0,1,2,1,0,0,0,2
+7,Freiburg,Bayern Munich,Freiburg,231190,Niklas Beste,1,AM-R,0,64,0,0,2,0,1,2,1,0,0,0,2
 7,Freiburg,Bayern Munich,Freiburg,291203,Patrick Osterhage,1,CM-L,0,58,0,0,1,0,1,1,0,0,0,0,2
-7,Freiburg,Bayern Munich,Freiburg,238525,Lucas Höler,1,F,1,57,0,0,3,0,1,1,1,0,0,0,2
+7,Freiburg,Bayern Munich,Freiburg,238525,Lucas Höler,1,F,0,57,0,0,3,0,1,1,1,0,0,0,2
 7,Freiburg,Bayern Munich,Freiburg,310883,Igor Matanovic,0,,0,33,0,0,4,2,0,2,0,0,0,0,1
 7,Freiburg,Bayern Munich,Freiburg,347980,Rihito Yamamoto,0,,0,32,0,0,0,0,2,0,0,0,0,0,1
 7,Freiburg,Bayern Munich,Freiburg,390031,Cyriaque Irié,0,,0,26,0,0,1,0,1,0,0,0,0,0,1
@@ -1971,8 +1971,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Freiburg,Bayern Munich,Bayern Munich,323790,Jonas Urbig,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
 7,Freiburg,Bayern Munich,Bayern Munich,324660,Tom Bischof,1,CM-L,0,90,0,0,0,0,1,2,0,0,1,0,1
 7,Freiburg,Bayern Munich,Bayern Munich,402841,Lennart Karl,1,AM,0,86,0,0,1,0,0,0,0,0,0,0,1
-7,Freiburg,Bayern Munich,Bayern Munich,120829,Nathaniel Brown,1,LB,1,73,0,1,2,2,1,2,0,0,0,0,0
-7,Freiburg,Bayern Munich,Bayern Munich,178980,Serge Gnabry,1,AM-L,1,61,1,0,3,1,1,0,0,0,0,0,0
+7,Freiburg,Bayern Munich,Bayern Munich,120829,Nathaniel Brown,1,LB,0,73,0,1,2,2,1,2,0,0,0,0,0
+7,Freiburg,Bayern Munich,Bayern Munich,178980,Serge Gnabry,1,AM-L,0,61,1,0,3,1,1,0,0,0,0,0,0
 7,Freiburg,Bayern Munich,Bayern Munich,276329,Josip Stanisic,1,RB,0,61,0,0,0,0,0,0,0,0,0,0,0
 7,Freiburg,Bayern Munich,Bayern Munich,287225,Sacha Boey,0,,0,29,0,0,0,0,0,0,0,0,0,0,1
 7,Freiburg,Bayern Munich,Bayern Munich,304572,Ismael Saibari,0,,0,29,0,0,4,2,0,0,0,0,0,0,1
@@ -1985,9 +1985,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Elversberg,Mainz,Elversberg,340739,Felix Keidel,1,CM-R,0,90,1,0,3,1,1,0,0,0,0,0,1
 8,Elversberg,Mainz,Elversberg,341826,Lukas Finn Pinckert,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,1
 8,Elversberg,Mainz,Elversberg,310692,Lukas Petkov,1,AM-R,0,88,0,0,2,0,2,2,0,0,0,0,0
-8,Elversberg,Mainz,Elversberg,398004,David Mokwa,1,F,1,88,0,1,2,1,1,0,0,0,0,0,0
-8,Elversberg,Mainz,Elversberg,358496,Maurice Krattenmacher,1,AM-L,1,77,1,0,1,1,2,7,0,0,0,0,0
-8,Elversberg,Mainz,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,1,77,1,0,1,1,0,3,0,0,0,0,0
+8,Elversberg,Mainz,Elversberg,398004,David Mokwa,1,F,0,88,0,1,2,1,1,0,0,0,0,0,0
+8,Elversberg,Mainz,Elversberg,358496,Maurice Krattenmacher,1,AM-L,0,77,1,0,1,1,2,7,0,0,0,0,0
+8,Elversberg,Mainz,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,0,77,1,0,1,1,0,3,0,0,0,0,0
 8,Elversberg,Mainz,Elversberg,321061,Lasse Günther,1,LB,0,68,0,0,0,0,0,0,0,0,0,0,0
 8,Elversberg,Mainz,Elversberg,275987,Nicholas Mickelson,0,,0,22,0,1,1,0,0,0,0,0,0,0,1
 8,Elversberg,Mainz,Elversberg,379024,Cole Campbell,0,,0,13,1,0,2,2,0,2,0,0,0,0,1
@@ -2017,9 +2017,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Augsburg,Freiburg,Augsburg,308908,Fabian Rieder,1,CM-L,0,90,0,0,1,0,1,0,0,0,0,0,2
 8,Augsburg,Freiburg,Augsburg,399214,Hennes Behrens,1,LWB,0,90,0,0,0,0,0,1,0,0,0,0,2
 8,Augsburg,Freiburg,Augsburg,266657,Yannik Keitel,1,CD-R,0,88,0,0,1,0,2,0,0,0,0,0,2
-8,Augsburg,Freiburg,Augsburg,146804,Michael Gregoritsch,1,F,1,83,1,0,4,3,0,2,0,0,0,0,1
 8,Augsburg,Freiburg,Augsburg,282885,Han-Noah Massengo,1,CM-R,0,83,0,0,0,0,2,1,0,0,0,0,1
-8,Augsburg,Freiburg,Augsburg,333400,Arijon Ibrahimovic,1,CF-L,1,76,0,1,4,2,0,2,0,0,0,0,1
+8,Augsburg,Freiburg,Augsburg,333400,Arijon Ibrahimovic,1,CF-L,0,83,0,1,4,2,0,2,0,0,0,0,1
+8,Augsburg,Freiburg,Augsburg,146804,Michael Gregoritsch,1,F,0,76,1,0,4,3,0,2,0,0,0,0,1
 8,Augsburg,Freiburg,Augsburg,333837,Anton Kade,1,CF-R,0,76,0,0,3,0,0,1,0,0,0,0,1
 8,Augsburg,Freiburg,Augsburg,332689,Rodrigo Ribeiro,0,,0,14,0,0,0,0,0,0,0,0,0,0,1
 8,Augsburg,Freiburg,Augsburg,359207,Mert Kömür,0,,0,14,0,0,0,0,0,0,0,0,0,0,1
@@ -2049,8 +2049,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Leverkusen,Stuttgart,Leverkusen,290044,Miguel Gutiérrez,1,LB,0,90,0,1,1,0,1,0,0,0,0,0,4
 8,Leverkusen,Stuttgart,Leverkusen,298524,Jarell Quansah,1,RB,0,90,0,0,2,0,0,0,0,0,0,0,4
 8,Leverkusen,Stuttgart,Leverkusen,361212,Ibrahim Maza,1,AM,0,90,1,0,4,2,3,5,1,0,0,0,4
-8,Leverkusen,Stuttgart,Leverkusen,219294,Aleix García,1,CM-L,1,83,0,1,1,0,1,0,1,0,0,0,4
-8,Leverkusen,Stuttgart,Leverkusen,364080,Ezequiel Fernández,1,CM-R,1,76,0,0,0,0,1,2,1,0,0,0,4
+8,Leverkusen,Stuttgart,Leverkusen,219294,Aleix García,1,CM-L,0,83,0,1,1,0,1,0,1,0,0,0,4
+8,Leverkusen,Stuttgart,Leverkusen,364080,Ezequiel Fernández,1,CM-R,0,76,0,0,0,0,1,2,1,0,0,0,4
 8,Leverkusen,Stuttgart,Leverkusen,361258,Afonso Moreira,1,AM-L,0,75,0,0,6,3,0,2,0,0,0,0,4
 8,Leverkusen,Stuttgart,Leverkusen,174967,Lucas Vázquez,1,AM-R,0,62,0,0,1,0,0,1,0,0,0,0,3
 8,Leverkusen,Stuttgart,Leverkusen,174617,Jonas Hofmann,0,,0,28,0,0,0,0,0,0,0,0,0,0,1
@@ -2063,11 +2063,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Leverkusen,Stuttgart,Stuttgart,269136,Ermedin Demirovic,1,F,0,90,2,0,3,3,2,1,1,0,0,0,2
 8,Leverkusen,Stuttgart,Stuttgart,289322,Ramon Hendriks,1,LB,0,90,0,0,0,0,1,0,0,0,0,0,2
 8,Leverkusen,Stuttgart,Stuttgart,362585,Dennis Seimen,1,G,0,90,0,0,0,0,0,0,0,0,0,6,2
-8,Leverkusen,Stuttgart,Stuttgart,290811,Jamie Leweling,1,RB,1,85,1,0,3,1,0,0,0,0,0,0,2
-8,Leverkusen,Stuttgart,Stuttgart,336595,Bilal El Khannouss,1,AM-R,1,85,1,0,2,2,0,3,0,0,0,0,2
-8,Leverkusen,Stuttgart,Stuttgart,268951,Chris Führich,1,AM-L,1,72,0,1,0,0,0,0,0,0,0,0,1
-8,Leverkusen,Stuttgart,Stuttgart,273300,Deniz Undav,1,AM,0,65,0,1,3,0,2,0,0,0,0,0,1
-8,Leverkusen,Stuttgart,Stuttgart,332574,Luca Jaquez,1,CD-R,1,65,0,0,1,0,2,0,1,0,0,0,1
+8,Leverkusen,Stuttgart,Stuttgart,290811,Jamie Leweling,1,RB,0,85,1,0,3,1,0,0,0,0,0,0,2
+8,Leverkusen,Stuttgart,Stuttgart,336595,Bilal El Khannouss,1,AM-R,0,85,1,0,2,2,0,3,0,0,0,0,2
+8,Leverkusen,Stuttgart,Stuttgart,273300,Deniz Undav,1,AM,0,72,0,1,3,0,2,0,0,0,0,0,1
+8,Leverkusen,Stuttgart,Stuttgart,268951,Chris Führich,1,AM-L,0,65,0,1,0,0,0,0,0,0,0,0,1
+8,Leverkusen,Stuttgart,Stuttgart,332574,Luca Jaquez,1,CD-R,0,65,0,0,1,0,2,0,1,0,0,0,1
 8,Leverkusen,Stuttgart,Stuttgart,216225,Maximilian Mittelstädt,0,,0,25,0,0,0,0,0,0,0,0,0,0,1
 8,Leverkusen,Stuttgart,Stuttgart,372026,Finn Jeltsch,0,,0,25,0,0,0,0,1,0,0,0,0,0,1
 8,Leverkusen,Stuttgart,Stuttgart,259878,Nikolas Nartey,0,,0,18,0,0,0,0,0,2,0,0,0,0,1
@@ -2134,6 +2134,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Schalke,Leipzig,Leipzig,366911,Tidiam Gomis,0,,0,14,0,0,2,2,0,0,0,0,0,0,0
 8,Schalke,Leipzig,Leipzig,305956,Nicolas Seiwald,0,,0,5,0,0,0,0,0,0,0,0,0,0,0
 8,Schalke,Leipzig,Leipzig,310131,Johan Bakayoko,0,,0,5,0,0,1,0,1,0,0,0,0,0,0
+8,Werder Bremen,Hoffenheim,Werder Bremen,170257,Niclas Füllkrug,1,F,0,90,1,0,5,2,3,0,0,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,232477,Marco Friedl,1,CD-L,0,90,0,0,1,0,1,2,1,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,261363,Ludovit Reis,1,CM-R,0,90,0,0,3,0,0,0,0,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,275844,Amos Pieper,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,0
@@ -2141,7 +2142,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Werder Bremen,Hoffenheim,Werder Bremen,297292,Youri Regeer,1,CM-L,0,90,0,0,0,0,1,1,1,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,305853,Marco Grüll,1,AM-L,0,90,0,1,3,0,3,1,0,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,334374,Arthur,1,RB,0,90,0,0,0,0,1,1,1,0,0,0,0
-8,Werder Bremen,Hoffenheim,Werder Bremen,170257,Niclas Füllkrug,1,F,0,89,1,0,5,2,3,0,0,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,282388,Olivier Deman,1,LB,0,73,0,0,0,0,1,1,0,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,371689,Chuki,1,AM,0,73,0,0,2,0,1,2,0,0,0,0,0
 8,Werder Bremen,Hoffenheim,Werder Bremen,159139,Mitchell Weiser,1,AM-R,0,16,0,0,0,0,0,0,0,0,0,0,0
@@ -2186,11 +2186,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Bayern Munich,Dortmund,Dortmund,240912,Joey Veerman,1,CM-R,0,90,0,0,0,0,0,1,0,0,0,0,2
 8,Bayern Munich,Dortmund,Dortmund,286828,Nico Schlotterbeck,1,CD-L,0,90,0,0,0,0,0,2,0,0,0,0,2
 8,Bayern Munich,Dortmund,Dortmund,310709,Daniel Svensson,1,LWB,0,90,0,0,0,0,0,1,0,0,0,0,2
-8,Bayern Munich,Dortmund,Dortmund,324820,Jobe Bellingham,1,CF-R,1,87,0,0,3,2,2,1,1,0,0,0,2
+8,Bayern Munich,Dortmund,Dortmund,324820,Jobe Bellingham,1,CF-R,0,87,0,0,3,2,2,1,1,0,0,0,2
 8,Bayern Munich,Dortmund,Dortmund,371500,Kouakou Gadou,1,CD-R,0,87,0,0,0,0,2,0,0,0,0,0,2
 8,Bayern Munich,Dortmund,Dortmund,281122,Felix Nmecha,1,CM-L,0,76,0,0,2,1,1,2,0,0,0,0,2
 8,Bayern Munich,Dortmund,Dortmund,290639,Maximilian Beier,1,RWB,0,67,0,0,1,0,0,1,0,0,0,0,2
-8,Bayern Munich,Dortmund,Dortmund,294317,Carney Chukwuemeka,1,CF-L,1,67,0,1,2,0,1,1,0,0,0,0,2
+8,Bayern Munich,Dortmund,Dortmund,294317,Carney Chukwuemeka,1,CF-L,0,67,0,1,2,0,1,1,0,0,0,0,2
 8,Bayern Munich,Dortmund,Dortmund,173907,Marcel Sabitzer,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
 8,Bayern Munich,Dortmund,Dortmund,357801,Konstantinos Karetsas,0,,0,23,0,1,0,0,0,0,0,0,0,0,0
 8,Bayern Munich,Dortmund,Dortmund,291629,Fábio Silva,0,,0,14,1,0,3,2,0,0,0,0,0,0,0
@@ -2203,10 +2203,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Union Berlin,Köln,Union Berlin,284702,András Schäfer,1,CM-R,0,90,0,0,0,0,1,0,0,0,0,0,1
 8,Union Berlin,Köln,Union Berlin,314184,Zeno Van Den Bosch,1,CD-R,0,90,0,0,0,0,4,2,1,0,0,0,1
 8,Union Berlin,Köln,Union Berlin,245623,Michel Aebischer,1,CM-L,0,84,0,0,1,0,0,0,0,0,0,0,1
-8,Union Berlin,Köln,Union Berlin,170604,Janik Haberer,1,RWB,1,74,1,0,2,1,0,2,0,0,0,0,0
+8,Union Berlin,Köln,Union Berlin,170604,Janik Haberer,1,RWB,0,74,1,0,2,1,0,2,0,0,0,0,0
 8,Union Berlin,Köln,Union Berlin,366823,Livan Burcu,1,CF-L,0,74,0,0,1,1,2,1,0,0,0,0,0
-8,Union Berlin,Köln,Union Berlin,220796,Tim Skarke,1,CF-R,1,61,0,1,0,0,0,2,0,0,0,0,0
-8,Union Berlin,Köln,Union Berlin,289527,Kastriot Imeri,1,CM,1,61,0,0,1,0,1,0,1,0,0,0,0
+8,Union Berlin,Köln,Union Berlin,220796,Tim Skarke,1,CF-R,0,61,0,1,0,0,0,2,0,0,0,0,0
+8,Union Berlin,Köln,Union Berlin,289527,Kastriot Imeri,1,CM,0,61,0,0,1,0,1,0,1,0,0,0,0
 8,Union Berlin,Köln,Union Berlin,212478,Oliver Burke,0,,0,29,0,0,0,0,0,0,0,0,0,0,1
 8,Union Berlin,Köln,Union Berlin,349922,Aljoscha Kemlein,0,,0,29,0,0,0,0,1,0,1,0,0,0,1
 8,Union Berlin,Köln,Union Berlin,146485,Christopher Trimmel,0,,0,16,0,0,0,0,0,0,0,0,0,0,1
@@ -2233,9 +2233,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Frankfurt,Hamburg,Frankfurt,321064,Noah Atubolu,1,G,0,90,0,0,0,0,0,0,0,0,0,3,1
 8,Frankfurt,Hamburg,Frankfurt,337306,Farès Chaïbi,1,AM-L,0,90,0,0,3,1,0,1,0,0,0,0,1
 8,Frankfurt,Hamburg,Frankfurt,352179,Noël Aséko,1,CM-L,0,90,0,0,0,0,0,0,0,0,0,0,1
+8,Frankfurt,Hamburg,Frankfurt,355369,Can Uzun,1,AM,0,90,0,1,3,1,0,2,0,0,0,0,1
 8,Frankfurt,Hamburg,Frankfurt,372788,Elias Baum,1,RB,0,90,0,0,0,0,2,1,1,0,0,0,1
-8,Frankfurt,Hamburg,Frankfurt,355369,Can Uzun,1,AM,1,89,0,1,3,1,0,2,0,0,0,0,1
-8,Frankfurt,Hamburg,Frankfurt,359793,Younes Ebnoutalib,1,F,1,74,1,0,2,2,1,1,0,0,0,0,1
+8,Frankfurt,Hamburg,Frankfurt,359793,Younes Ebnoutalib,1,F,0,74,1,0,2,2,1,1,0,0,0,0,1
 8,Frankfurt,Hamburg,Frankfurt,371596,Keita Kosugi,1,LB,0,45,0,0,0,0,0,0,0,0,0,0,1
 8,Frankfurt,Hamburg,Frankfurt,305555,Ansgar Knauff,0,,0,45,0,0,0,0,2,0,0,0,0,0,0
 8,Frankfurt,Hamburg,Frankfurt,274887,Jonathan Burkardt,0,,0,16,0,0,0,0,0,0,0,0,0,0,0
@@ -2247,10 +2247,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Frankfurt,Hamburg,Hamburg,309840,Warmed Omari,1,CD-L,0,90,0,0,1,0,1,2,1,0,1,0,3
 8,Frankfurt,Hamburg,Hamburg,313361,David Møller Wolfe,1,RWB,0,90,0,0,0,0,0,2,0,0,0,0,3
 8,Frankfurt,Hamburg,Hamburg,415376,Shafiq Nandja,1,CD-R,0,90,0,0,3,0,0,0,1,0,0,0,3
-8,Frankfurt,Hamburg,Hamburg,297750,Albert Grønbaek,1,CF-L,1,88,0,1,1,0,1,1,0,0,0,0,3
+8,Frankfurt,Hamburg,Hamburg,297750,Albert Grønbaek,1,CF-L,0,88,0,1,1,0,1,1,0,0,0,0,3
 8,Frankfurt,Hamburg,Hamburg,268239,Albert Sambi Lokonga,1,CM-R,0,80,0,0,1,0,1,0,0,0,0,0,3
-8,Frankfurt,Hamburg,Hamburg,332878,Martin Adeline,1,CF-R,1,80,0,0,0,0,2,0,1,0,0,0,3
-8,Frankfurt,Hamburg,Hamburg,289769,Terem Moffi,1,F,1,63,1,0,1,1,1,0,0,0,0,0,2
+8,Frankfurt,Hamburg,Hamburg,332878,Martin Adeline,1,CF-R,0,80,0,0,0,0,2,0,1,0,0,0,3
+8,Frankfurt,Hamburg,Hamburg,289769,Terem Moffi,1,F,0,63,1,0,1,1,1,0,0,0,0,0,2
 8,Frankfurt,Hamburg,Hamburg,410645,Louis Lemke,1,LWB,0,63,0,0,0,0,1,1,0,0,0,0,2
 8,Frankfurt,Hamburg,Hamburg,232662,Patson Daka,0,,0,27,0,0,0,0,1,0,0,0,0,0,1
 8,Frankfurt,Hamburg,Hamburg,325024,Zakaria El Ouahdi,0,,0,27,0,0,0,0,0,0,0,0,0,0,1
@@ -2264,17 +2264,16 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Hamburg,Mönchengladbach,Hamburg,313361,David Møller Wolfe,1,LWB,0,90,0,0,2,2,1,1,0,0,0,0,1
 9,Hamburg,Mönchengladbach,Hamburg,325024,Zakaria El Ouahdi,1,RWB,0,90,0,0,3,1,0,0,0,0,0,0,1
 9,Hamburg,Mönchengladbach,Hamburg,271130,Sebastiaan Bornauw,1,CD,0,89,0,0,0,0,0,0,0,0,0,0,1
-9,Hamburg,Mönchengladbach,Hamburg,297750,Albert Grønbaek,1,CF-L,1,80,1,1,2,1,0,3,0,0,0,0,1
-9,Hamburg,Mönchengladbach,Hamburg,415376,Shafiq Nandja,1,CD-R,1,80,1,0,1,1,0,0,0,0,0,0,1
-9,Hamburg,Mönchengladbach,Hamburg,268239,Albert Sambi Lokonga,1,CM,1,63,0,1,0,0,1,4,0,0,0,0,1
+9,Hamburg,Mönchengladbach,Hamburg,268239,Albert Sambi Lokonga,1,CM,0,80,0,1,0,0,1,4,0,0,0,0,1
+9,Hamburg,Mönchengladbach,Hamburg,297750,Albert Grønbaek,1,CF-L,0,80,1,1,2,1,0,3,0,0,0,0,1
 9,Hamburg,Mönchengladbach,Hamburg,332878,Martin Adeline,1,CM-R,0,63,0,0,0,0,1,0,0,0,0,0,1
+9,Hamburg,Mönchengladbach,Hamburg,415376,Shafiq Nandja,1,CD-R,0,63,1,0,1,1,0,0,0,0,0,0,1
 9,Hamburg,Mönchengladbach,Hamburg,289769,Terem Moffi,0,,0,27,0,0,0,0,0,0,0,0,0,0,0
 9,Hamburg,Mönchengladbach,Hamburg,384471,Alexander Røssing-Lelesiit,0,,0,27,0,0,1,1,1,1,0,0,0,0,0
 9,Hamburg,Mönchengladbach,Hamburg,182245,Yussuf Poulsen,0,,0,10,0,0,0,0,0,1,0,0,0,0,0
 9,Hamburg,Mönchengladbach,Hamburg,377704,Kofi Amoako,0,,0,10,0,0,1,0,0,0,0,0,0,0,0
 9,Hamburg,Mönchengladbach,Hamburg,3115345,Jason-Dean Bissi Mouelle,0,,0,1,0,0,0,0,0,0,0,0,0,0,0
 9,Hamburg,Mönchengladbach,Mönchengladbach,149297,Daniel Batz,1,G,0,90,0,0,0,0,0,0,0,0,0,6,3
-9,Hamburg,Mönchengladbach,Mönchengladbach,238033,Kou Itakura,1,CD-R,0,90,0,0,1,0,4,0,0,1,0,0,1
 9,Hamburg,Mönchengladbach,Mönchengladbach,238527,Florian Neuhaus,1,CM-L,0,90,0,0,5,2,0,1,0,0,0,0,3
 9,Hamburg,Mönchengladbach,Mönchengladbach,272135,Joe Scally,1,RWB,0,90,0,1,3,1,1,1,0,0,0,0,3
 9,Hamburg,Mönchengladbach,Mönchengladbach,275805,Philipp Sander,1,CD,0,90,0,0,0,0,2,1,0,0,0,0,3
@@ -2284,6 +2283,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Hamburg,Mönchengladbach,Mönchengladbach,341707,Zento Uno,1,CM-R,0,81,0,0,2,1,3,0,0,0,0,0,3
 9,Hamburg,Mönchengladbach,Mönchengladbach,346617,Lukas Ullrich,1,LWB,0,81,0,0,1,0,1,0,0,0,0,0,3
 9,Hamburg,Mönchengladbach,Mönchengladbach,258876,Robin Hack,1,CF-R,0,56,1,0,3,2,0,2,0,0,0,0,1
+9,Hamburg,Mönchengladbach,Mönchengladbach,238033,Kou Itakura,1,CD-R,0,49,0,0,1,0,4,0,0,1,0,0,1
 9,Hamburg,Mönchengladbach,Mönchengladbach,206863,Kevin Diks,0,,0,34,0,0,0,0,1,0,0,0,0,0,2
 9,Hamburg,Mönchengladbach,Mönchengladbach,196029,Franck Honorat,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
 9,Hamburg,Mönchengladbach,Mönchengladbach,221690,Isac Lidberg,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
@@ -2373,10 +2373,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Mainz,Bayern Munich,Bayern Munich,222793,Dayot Upamecano,1,CD-R,0,90,0,0,2,1,2,0,0,0,0,0,1
 9,Mainz,Bayern Munich,Bayern Munich,286831,Michael Olise,1,AM-R,0,90,0,0,5,1,2,0,0,0,0,0,1
 9,Mainz,Bayern Munich,Bayern Munich,359370,Aleksandar Pavlovic,1,CM-L,0,90,0,0,1,0,0,0,0,0,0,0,1
-9,Mainz,Bayern Munich,Bayern Munich,169189,Konrad Laimer,1,RB,1,86,0,0,0,0,3,3,1,0,0,0,0
-9,Mainz,Bayern Munich,Bayern Munich,190161,Joshua Kimmich,1,CM-R,1,86,1,0,3,2,0,4,0,0,0,0,0
+9,Mainz,Bayern Munich,Bayern Munich,169189,Konrad Laimer,1,RB,0,86,0,0,0,0,3,3,1,0,0,0,0
+9,Mainz,Bayern Munich,Bayern Munich,190161,Joshua Kimmich,1,CM-R,0,86,1,0,3,2,0,4,0,0,0,0,0
 9,Mainz,Bayern Munich,Bayern Munich,276329,Josip Stanisic,1,LB,0,67,0,0,1,0,0,0,0,0,0,0,0
-9,Mainz,Bayern Munich,Bayern Munich,402841,Lennart Karl,1,AM,1,67,1,0,4,1,0,0,0,0,0,0,0
+9,Mainz,Bayern Munich,Bayern Munich,402841,Lennart Karl,1,AM,0,67,1,0,4,1,0,0,0,0,0,0,0
 9,Mainz,Bayern Munich,Bayern Munich,84774,Manuel Neuer,1,G,0,45,0,0,0,0,0,0,0,0,0,0,0
 9,Mainz,Bayern Munich,Bayern Munich,323790,Jonas Urbig,0,,0,45,0,0,0,0,0,0,0,0,0,0,1
 9,Mainz,Bayern Munich,Bayern Munich,236721,Alphonso Davies,0,,0,23,0,0,1,1,0,0,0,0,0,0,1
@@ -2391,9 +2391,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Paderborn,Frankfurt,Paderborn,366370,Jano Ter Horst,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,2
 9,Paderborn,Frankfurt,Paderborn,371806,Tjark Scheller,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,2
 9,Paderborn,Frankfurt,Paderborn,332543,Stefano Marino,1,CF-L,0,74,0,0,1,0,2,4,0,0,0,0,1
-9,Paderborn,Frankfurt,Paderborn,251639,Raphael Obermair,1,LWB,1,65,1,0,1,1,0,0,0,0,0,0,1
-9,Paderborn,Frankfurt,Paderborn,406466,Ruben Müller,1,CF-R,1,65,0,1,3,0,1,0,0,0,0,0,1
-9,Paderborn,Frankfurt,Paderborn,323936,Gabriel Vidovic,1,CM-L,1,47,0,0,2,1,2,3,0,0,0,0,1
+9,Paderborn,Frankfurt,Paderborn,251639,Raphael Obermair,1,LWB,0,65,1,0,1,1,0,0,0,0,0,0,1
+9,Paderborn,Frankfurt,Paderborn,406466,Ruben Müller,1,CF-R,0,65,0,1,3,0,1,0,0,0,0,0,1
+9,Paderborn,Frankfurt,Paderborn,323936,Gabriel Vidovic,1,CM-L,0,47,0,0,2,1,2,3,0,0,0,0,1
 9,Paderborn,Frankfurt,Paderborn,386466,Deniz Zeitler,0,,0,43,0,0,0,0,1,0,1,0,0,0,0
 9,Paderborn,Frankfurt,Paderborn,312389,Marvin Pieringer,0,,0,25,1,0,1,1,1,1,0,0,0,0,1
 9,Paderborn,Frankfurt,Paderborn,3098337,Clemens Lippmann,0,,0,25,0,0,0,0,1,1,0,0,0,0,1
@@ -2404,8 +2404,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Paderborn,Frankfurt,Frankfurt,290141,Lilian Brassier,1,CD-L,0,90,0,0,2,0,1,1,0,0,0,0,2
 9,Paderborn,Frankfurt,Frankfurt,321064,Noah Atubolu,1,G,0,90,0,0,1,0,0,0,0,0,0,1,2
 9,Paderborn,Frankfurt,Frankfurt,337306,Farès Chaïbi,1,AM-L,0,90,0,1,3,1,0,1,0,0,0,0,2
-9,Paderborn,Frankfurt,Frankfurt,372788,Elias Baum,1,LB,0,90,0,0,1,0,2,2,0,1,0,0,2
 9,Paderborn,Frankfurt,Frankfurt,320882,Raphael Onyedika,1,CM-R,0,85,0,0,0,0,2,0,0,0,0,0,2
+9,Paderborn,Frankfurt,Frankfurt,372788,Elias Baum,1,LB,0,75,0,0,1,0,2,2,0,1,0,0,2
 9,Paderborn,Frankfurt,Frankfurt,219627,Ritsu Doan,1,AM-R,0,64,0,0,3,0,2,0,0,0,0,0,1
 9,Paderborn,Frankfurt,Frankfurt,355369,Can Uzun,1,AM,0,64,0,0,1,0,1,3,0,0,0,0,1
 9,Paderborn,Frankfurt,Frankfurt,305555,Ansgar Knauff,1,RB,0,45,0,0,0,0,1,0,0,0,0,0,1
@@ -2452,10 +2452,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Köln,Leverkusen,Köln,380795,Said El Mala,1,CF-L,0,90,1,0,3,1,1,3,0,0,0,0,2
 9,Köln,Leverkusen,Köln,403528,Paul Okon-Engstler,1,CM,0,90,0,0,0,0,3,0,0,0,0,0,2
 9,Köln,Leverkusen,Köln,302981,Sebastian Sebulonsen,1,RWB,0,84,0,0,1,1,0,0,0,0,0,0,1
-9,Köln,Leverkusen,Köln,365332,Mikey Moore,1,CM-L,1,84,0,0,2,1,3,1,1,0,0,0,1
+9,Köln,Leverkusen,Köln,365332,Mikey Moore,1,CM-L,0,84,0,0,2,1,3,1,1,0,0,0,1
+9,Köln,Leverkusen,Köln,231173,Linton Maina,1,CM-R,0,75,0,0,3,1,0,1,1,0,0,0,1
 9,Köln,Leverkusen,Köln,275797,Marius Bulter,1,CF-R,0,75,0,0,1,0,1,2,0,0,0,0,1
-9,Köln,Leverkusen,Köln,283683,Tom Krauss,1,CD-L,1,75,0,0,0,0,1,0,1,0,0,0,1
-9,Köln,Leverkusen,Köln,231173,Linton Maina,1,CM-R,1,74,0,0,3,1,0,1,1,0,0,0,1
+9,Köln,Leverkusen,Köln,283683,Tom Krauss,1,CD-L,0,74,0,0,0,0,1,0,1,0,0,0,1
 9,Köln,Leverkusen,Köln,286815,Ísak Jóhannesson,0,,0,16,0,0,0,0,0,0,0,0,0,0,1
 9,Köln,Leverkusen,Köln,378369,Reigan Heskey,0,,0,15,0,0,0,0,1,1,0,0,0,0,1
 9,Köln,Leverkusen,Köln,384155,Malek El Mala,0,,0,15,0,1,0,0,0,0,0,0,0,0,1
@@ -2481,11 +2481,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Freiburg,Union Berlin,Freiburg,231190,Niklas Beste,1,AM-R,0,90,0,0,2,0,0,1,0,0,0,0,0
 9,Freiburg,Union Berlin,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,0,0,0,0,0,0
 9,Freiburg,Union Berlin,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,0,0,0,0,0,0,0,0,0,0
-9,Freiburg,Union Berlin,Freiburg,310883,Igor Matanovic,1,F,1,85,0,0,4,2,1,1,1,0,0,0,0
+9,Freiburg,Union Berlin,Freiburg,303031,Yuito Suzuki,1,AM,0,85,1,0,3,2,2,1,0,0,0,0,0
 9,Freiburg,Union Berlin,Freiburg,364596,Philipp Treu,1,RB,0,85,0,0,1,0,0,4,0,0,0,0,0
-9,Freiburg,Union Berlin,Freiburg,337079,Yannick Engelhardt,1,CM-L,1,75,0,0,0,0,2,1,1,0,0,0,0
-9,Freiburg,Union Berlin,Freiburg,303031,Yuito Suzuki,1,AM,0,67,1,0,3,2,2,1,0,0,0,0,0
-9,Freiburg,Union Berlin,Freiburg,346619,Derry Scherhant,1,AM-L,0,67,0,1,5,2,1,2,0,0,0,0,0
+9,Freiburg,Union Berlin,Freiburg,337079,Yannick Engelhardt,1,CM-L,0,75,0,0,0,0,2,1,1,0,0,0,0
+9,Freiburg,Union Berlin,Freiburg,310883,Igor Matanovic,1,F,0,68,0,0,4,2,1,1,1,0,0,0,0
+9,Freiburg,Union Berlin,Freiburg,346619,Derry Scherhant,1,AM-L,0,68,0,1,5,2,1,2,0,0,0,0,0
 9,Freiburg,Union Berlin,Freiburg,179571,Vincenzo Grifo,0,,0,22,0,0,3,2,0,0,0,0,0,0,0
 9,Freiburg,Union Berlin,Freiburg,346208,Keisuke Goto,0,,0,22,0,0,0,0,1,2,0,0,0,0,0
 9,Freiburg,Union Berlin,Freiburg,291203,Patrick Osterhage,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
@@ -2512,10 +2512,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Hoffenheim,Schalke,Hoffenheim,238025,Koki Machida,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,1
 9,Hoffenheim,Schalke,Hoffenheim,266565,Ozan Kabak,1,CD-R,0,90,0,0,1,1,2,1,0,0,0,0,1
 9,Hoffenheim,Schalke,Hoffenheim,274860,Wouter Burger,1,CM-L,0,90,0,0,0,0,1,1,0,0,0,0,1
+9,Hoffenheim,Schalke,Hoffenheim,303792,Tim Lemperle,1,F,0,90,1,0,3,2,2,0,0,0,0,0,1
 9,Hoffenheim,Schalke,Hoffenheim,320939,Alexander Prass,1,AM-L,0,90,0,0,4,1,1,0,0,0,0,0,1
 9,Hoffenheim,Schalke,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,90,0,0,0,0,1,0,0,0,0,0,1
-9,Hoffenheim,Schalke,Hoffenheim,303792,Tim Lemperle,1,F,1,89,1,0,3,2,2,0,0,0,0,0,1
-9,Hoffenheim,Schalke,Hoffenheim,331057,Fisnik Asllani,1,AM,1,78,1,1,4,2,1,0,0,0,0,0,0
+9,Hoffenheim,Schalke,Hoffenheim,331057,Fisnik Asllani,1,AM,0,78,1,1,4,2,1,0,0,0,0,0,0
 9,Hoffenheim,Schalke,Hoffenheim,359744,Mats Rots,1,LB,0,78,0,0,1,1,0,0,0,0,0,0,0
 9,Hoffenheim,Schalke,Hoffenheim,139520,Andrej Kramaric,1,AM-R,0,70,0,0,1,0,0,1,0,0,0,0,0
 9,Hoffenheim,Schalke,Hoffenheim,292169,Adam Hlozek,0,,0,20,0,0,1,0,1,0,0,0,0,0,1
@@ -2560,11 +2560,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Bayern Munich,Köln,Köln,283683,Tom Krauss,1,CM-R,0,90,0,0,0,0,0,1,0,0,0,0,1
 10,Bayern Munich,Köln,Köln,306378,Joel Schmied,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,1
 10,Bayern Munich,Köln,Köln,357337,Jahmai Simpson-Pusey,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,1
-10,Bayern Munich,Köln,Köln,380795,Said El Mala,1,CF-L,1,89,0,1,2,1,0,0,1,0,0,0,1
+10,Bayern Munich,Köln,Köln,365332,Mikey Moore,1,CM-L,0,90,1,0,2,2,0,1,0,0,0,0,1
 10,Bayern Munich,Köln,Köln,302981,Sebastian Sebulonsen,1,RWB,0,85,0,0,0,0,0,0,0,0,0,0,1
-10,Bayern Munich,Köln,Köln,365332,Mikey Moore,1,CM-L,1,85,1,0,2,2,0,1,0,0,0,0,1
+10,Bayern Munich,Köln,Köln,380795,Said El Mala,1,CF-L,0,85,0,1,2,1,0,0,1,0,0,0,1
 10,Bayern Munich,Köln,Köln,231173,Linton Maina,1,CF-R,0,77,0,0,1,1,0,1,0,0,0,0,1
-10,Bayern Munich,Köln,Köln,403528,Paul Okon-Engstler,1,CM,1,77,0,0,0,0,1,0,1,0,0,0,1
+10,Bayern Munich,Köln,Köln,403528,Paul Okon-Engstler,1,CM,0,77,0,0,0,0,1,0,1,0,0,0,1
 10,Bayern Munich,Köln,Köln,286815,Ísak Jóhannesson,0,,0,13,0,0,0,0,0,0,0,0,0,0,0
 10,Bayern Munich,Köln,Köln,300444,Jan Thielmann,0,,0,13,0,0,0,0,0,0,0,0,0,0,0
 10,Bayern Munich,Köln,Köln,236136,Alessio Castro-Montes,0,,0,5,0,0,1,0,0,0,0,0,0,0,0
@@ -2593,9 +2593,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Elversberg,Freiburg,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,1,0,0,0,1,0
 10,Elversberg,Freiburg,Freiburg,364596,Philipp Treu,1,RB,0,90,0,0,0,0,1,1,0,0,0,0,0
 10,Elversberg,Freiburg,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,0,1,0,0,0,0,0,0,0,0
-10,Elversberg,Freiburg,Freiburg,310883,Igor Matanovic,1,F,1,81,1,0,4,1,2,2,1,0,0,0,0
+10,Elversberg,Freiburg,Freiburg,310883,Igor Matanovic,1,F,0,81,1,0,4,1,2,2,1,0,0,0,0
 10,Elversberg,Freiburg,Freiburg,346619,Derry Scherhant,1,AM-L,0,81,0,0,0,0,2,2,0,0,0,0,0
-10,Elversberg,Freiburg,Freiburg,231190,Niklas Beste,1,AM-R,1,71,0,1,1,0,0,1,1,0,0,0,0
+10,Elversberg,Freiburg,Freiburg,231190,Niklas Beste,1,AM-R,0,71,0,1,1,0,0,1,1,0,0,0,0
 10,Elversberg,Freiburg,Freiburg,238525,Lucas Höler,1,AM,0,71,0,0,1,0,2,2,0,0,0,0,0
 10,Elversberg,Freiburg,Freiburg,303031,Yuito Suzuki,0,,0,19,0,0,0,0,2,0,0,0,0,0,0
 10,Elversberg,Freiburg,Freiburg,390031,Cyriaque Irié,0,,0,19,0,0,0,0,1,0,0,0,0,0,0
@@ -2608,9 +2608,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Frankfurt,Hoffenheim,Frankfurt,321064,Noah Atubolu,1,G,0,90,0,0,0,0,0,1,1,0,0,5,0
 10,Frankfurt,Hoffenheim,Frankfurt,337306,Farès Chaïbi,1,LM,0,90,0,0,4,2,2,0,0,0,0,0,0
 10,Frankfurt,Hoffenheim,Frankfurt,371596,Keita Kosugi,1,LB,0,90,0,0,2,0,1,1,0,0,0,0,0
-10,Frankfurt,Hoffenheim,Frankfurt,274887,Jonathan Burkardt,1,CF-L,1,84,1,0,6,2,2,3,0,0,0,0,0
+10,Frankfurt,Hoffenheim,Frankfurt,274887,Jonathan Burkardt,1,CF-L,0,84,1,0,6,2,2,3,0,0,0,0,0
 10,Frankfurt,Hoffenheim,Frankfurt,359793,Younes Ebnoutalib,1,CF-R,0,84,0,0,5,1,0,1,0,0,0,0,0
-10,Frankfurt,Hoffenheim,Frankfurt,305555,Ansgar Knauff,1,RB,1,83,0,1,2,1,0,1,0,0,0,0,0
+10,Frankfurt,Hoffenheim,Frankfurt,305555,Ansgar Knauff,1,RB,0,83,0,1,2,1,0,1,0,0,0,0,0
 10,Frankfurt,Hoffenheim,Frankfurt,352179,Noël Aséko,1,CM-L,0,64,0,0,0,0,0,0,0,0,0,0,0
 10,Frankfurt,Hoffenheim,Frankfurt,365997,Oscar Højlund,0,,0,26,0,0,0,0,1,0,0,0,0,0,0
 10,Frankfurt,Hoffenheim,Frankfurt,305556,Nnamdi Collins,0,,0,7,0,0,0,0,0,0,0,0,0,0,0
@@ -2639,10 +2639,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Leverkusen,Paderborn,Leverkusen,300410,Loïc Badé,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 10,Leverkusen,Paderborn,Leverkusen,361258,Afonso Moreira,1,AM-L,0,90,2,1,4,3,0,0,0,0,0,0,0
 10,Leverkusen,Paderborn,Leverkusen,257287,Edmond Tapsoba,1,CD-L,0,78,0,0,0,0,0,0,0,0,0,0,0
-10,Leverkusen,Paderborn,Leverkusen,212330,Patrik Schick,1,F,1,67,1,0,4,2,1,0,0,0,0,0,0
-10,Leverkusen,Paderborn,Leverkusen,301416,Malik Tillman,1,AM,1,67,0,1,1,1,0,1,0,0,0,0,0
-10,Leverkusen,Paderborn,Leverkusen,263134,Nathan Tella,1,AM-R,1,60,0,2,3,1,3,1,0,0,0,0,0
-10,Leverkusen,Paderborn,Leverkusen,364080,Ezequiel Fernández,1,CM-R,1,60,1,0,2,2,1,3,1,0,0,0,0
+10,Leverkusen,Paderborn,Leverkusen,212330,Patrik Schick,1,F,0,67,1,0,4,2,1,0,0,0,0,0,0
+10,Leverkusen,Paderborn,Leverkusen,301416,Malik Tillman,1,AM,0,67,0,1,1,1,0,1,0,0,0,0,0
+10,Leverkusen,Paderborn,Leverkusen,263134,Nathan Tella,1,AM-R,0,60,0,2,3,1,3,1,0,0,0,0,0
+10,Leverkusen,Paderborn,Leverkusen,364080,Ezequiel Fernández,1,CM-R,0,60,1,0,2,2,1,3,1,0,0,0,0
 10,Leverkusen,Paderborn,Leverkusen,180998,Robert Andrich,0,,0,30,0,0,0,0,1,0,0,0,0,0,0
 10,Leverkusen,Paderborn,Leverkusen,270670,Moussa Diaby,0,,0,30,0,0,1,0,0,1,0,0,0,0,0
 10,Leverkusen,Paderborn,Leverkusen,174617,Jonas Hofmann,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
@@ -2702,9 +2702,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Union Berlin,Leipzig,Union Berlin,202642,Marvin Friedrich,1,CD-L,0,90,0,0,0,0,0,1,0,0,0,0,5
 10,Union Berlin,Leipzig,Union Berlin,263202,Derrick Köhn,1,LB,0,90,0,0,0,0,1,2,0,0,0,0,5
 10,Union Berlin,Leipzig,Union Berlin,314184,Zeno Van Den Bosch,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,5
-10,Union Berlin,Leipzig,Union Berlin,245623,Michel Aebischer,1,CM-R,1,78,1,0,2,1,0,0,0,0,0,0,4
+10,Union Berlin,Leipzig,Union Berlin,245623,Michel Aebischer,1,CM-R,0,78,1,0,2,1,0,0,0,0,0,0,4
 10,Union Berlin,Leipzig,Union Berlin,212478,Oliver Burke,1,CF-R,0,73,0,0,2,2,0,0,0,0,0,0,3
-10,Union Berlin,Leipzig,Union Berlin,284702,András Schäfer,1,CM,1,73,0,0,1,0,2,3,1,0,0,0,3
+10,Union Berlin,Leipzig,Union Berlin,284702,András Schäfer,1,CM,0,73,0,0,1,0,2,3,1,0,0,0,3
 10,Union Berlin,Leipzig,Union Berlin,289527,Kastriot Imeri,1,CM-L,0,61,0,0,1,0,0,0,0,0,0,0,2
 10,Union Berlin,Leipzig,Union Berlin,341441,Andrej Ilić,1,CF-L,0,61,0,0,3,3,0,1,0,0,0,0,2
 10,Union Berlin,Leipzig,Union Berlin,276323,Jeong Woo-Yeong,0,,0,29,0,0,0,0,0,0,0,0,0,0,3
@@ -2718,11 +2718,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Union Berlin,Leipzig,Leipzig,277377,Maarten Vandevoordt,1,G,0,90,0,0,0,0,0,0,0,0,0,6,1
 10,Union Berlin,Leipzig,Leipzig,319100,Castello Lukeba,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 10,Union Berlin,Leipzig,Leipzig,319368,Antonio Nusa,1,AM-L,0,90,1,0,5,2,1,0,0,0,0,0,1
-10,Union Berlin,Leipzig,Leipzig,357683,Brajan Gruda,1,AM-R,1,75,1,1,2,1,3,0,1,0,0,0,1
+10,Union Berlin,Leipzig,Leipzig,357683,Brajan Gruda,1,AM-R,0,75,1,1,2,1,3,0,1,0,0,0,1
 10,Union Berlin,Leipzig,Leipzig,323807,Neil El Aynaoui,1,CM-R,0,70,0,0,2,0,1,1,0,0,0,0,1
-10,Union Berlin,Leipzig,Leipzig,330233,Ezechiel Banzuzi,1,CM-L,1,70,0,0,0,0,2,2,1,0,0,0,1
+10,Union Berlin,Leipzig,Leipzig,324766,Rômulo,1,F,0,70,1,0,5,3,1,0,0,0,0,0,1
 10,Union Berlin,Leipzig,Leipzig,274897,Christoph Baumgartner,1,AM,0,61,0,0,3,0,1,2,0,0,0,0,1
-10,Union Berlin,Leipzig,Leipzig,324766,Rômulo,1,F,1,61,1,0,5,3,1,0,0,0,0,0,1
+10,Union Berlin,Leipzig,Leipzig,330233,Ezechiel Banzuzi,1,CM-L,0,61,0,0,0,0,2,2,1,0,0,0,1
 10,Union Berlin,Leipzig,Leipzig,222176,Christopher Nkunku,0,,0,29,0,1,3,2,0,0,0,0,0,0,0
 10,Union Berlin,Leipzig,Leipzig,305956,Nicolas Seiwald,0,,0,29,0,0,0,0,1,0,0,0,0,0,0
 10,Union Berlin,Leipzig,Leipzig,307364,Rocco Reitz,0,,0,20,1,0,1,1,0,1,0,0,0,0,0
@@ -2796,11 +2796,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Werder Bremen,Hamburg,Werder Bremen,282646,Karl Hein,1,G,0,90,0,0,0,0,0,1,0,0,0,1,0
 10,Werder Bremen,Hamburg,Werder Bremen,297292,Youri Regeer,1,CM-R,0,90,0,0,1,0,0,0,0,0,0,0,0
 10,Werder Bremen,Hamburg,Werder Bremen,334374,Arthur,1,RB,0,90,0,0,0,0,1,0,0,0,0,0,0
-10,Werder Bremen,Hamburg,Werder Bremen,261363,Ludovit Reis,1,CM-L,1,88,0,1,0,0,3,1,0,0,0,0,0
-10,Werder Bremen,Hamburg,Werder Bremen,282388,Olivier Deman,1,LB,1,88,0,0,2,0,1,0,1,0,0,0,0
-10,Werder Bremen,Hamburg,Werder Bremen,340639,Justin Njinmah,1,AM-L,1,88,2,0,5,3,1,4,0,0,0,0,0
+10,Werder Bremen,Hamburg,Werder Bremen,261363,Ludovit Reis,1,CM-L,0,88,0,1,0,0,3,1,0,0,0,0,0
+10,Werder Bremen,Hamburg,Werder Bremen,282388,Olivier Deman,1,LB,0,88,0,0,2,0,1,0,1,0,0,0,0
+10,Werder Bremen,Hamburg,Werder Bremen,340639,Justin Njinmah,1,AM-L,0,88,2,0,5,3,1,4,0,0,0,0,0
 10,Werder Bremen,Hamburg,Werder Bremen,312112,Eren Dinkci,1,AM-R,0,78,0,0,1,0,2,2,0,0,0,0,0
-10,Werder Bremen,Hamburg,Werder Bremen,371689,Chuki,1,AM,1,78,0,0,2,0,1,0,1,0,0,0,0
+10,Werder Bremen,Hamburg,Werder Bremen,371689,Chuki,1,AM,0,78,0,0,2,0,1,0,1,0,0,0,0
 10,Werder Bremen,Hamburg,Werder Bremen,399747,Dariusz Stalmach,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
 10,Werder Bremen,Hamburg,Werder Bremen,3106924,Paul Bright Max Erevbenagie,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
 10,Werder Bremen,Hamburg,Werder Bremen,234153,Cedric Itten,0,,0,2,0,0,0,0,0,0,0,0,0,0,0
@@ -2842,11 +2842,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Werder Bremen,Mönchengladbach,Mönchengladbach,275805,Philipp Sander,1,CD,0,90,0,0,2,0,0,1,1,0,0,0,3
 11,Werder Bremen,Mönchengladbach,Mönchengladbach,323061,Fabio Chiarodia,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,3
 11,Werder Bremen,Mönchengladbach,Mönchengladbach,408539,Wael Mohya,1,CF-L,0,90,0,1,3,1,0,1,0,0,0,0,3
-11,Werder Bremen,Mönchengladbach,Mönchengladbach,271352,Shuto Machino,1,F,1,89,0,0,1,0,0,1,1,0,0,0,2
-11,Werder Bremen,Mönchengladbach,Mönchengladbach,196029,Franck Honorat,1,CF-R,1,84,2,0,5,2,1,0,0,0,0,0,1
-11,Werder Bremen,Mönchengladbach,Mönchengladbach,341707,Zento Uno,1,CM-R,1,84,0,1,2,2,1,0,0,0,0,0,1
+11,Werder Bremen,Mönchengladbach,Mönchengladbach,271352,Shuto Machino,1,F,0,89,0,0,1,0,0,1,1,0,0,0,2
+11,Werder Bremen,Mönchengladbach,Mönchengladbach,196029,Franck Honorat,1,CF-R,0,84,2,0,5,2,1,0,0,0,0,0,1
+11,Werder Bremen,Mönchengladbach,Mönchengladbach,341707,Zento Uno,1,CM-R,0,84,0,1,2,2,1,0,0,0,0,0,1
 11,Werder Bremen,Mönchengladbach,Mönchengladbach,238527,Florian Neuhaus,1,CM-L,0,75,0,0,2,0,0,2,0,0,0,0,1
-11,Werder Bremen,Mönchengladbach,Mönchengladbach,304793,Jens Castrop,1,LWB,1,75,0,0,3,0,3,0,1,0,0,0,1
+11,Werder Bremen,Mönchengladbach,Mönchengladbach,304793,Jens Castrop,1,LWB,0,75,0,0,3,0,3,0,1,0,0,0,1
 11,Werder Bremen,Mönchengladbach,Mönchengladbach,345873,David Herold,0,,0,15,0,0,0,0,0,0,0,0,0,0,2
 11,Werder Bremen,Mönchengladbach,Mönchengladbach,403898,Mathieu Nguefack,0,,0,15,0,0,0,0,2,0,0,0,0,0,2
 11,Werder Bremen,Mönchengladbach,Mönchengladbach,238033,Kou Itakura,0,,0,6,0,0,0,0,0,0,0,0,0,0,2
@@ -2869,7 +2869,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Hamburg,Bayern Munich,Hamburg,289769,Terem Moffi,0,,0,14,0,0,0,0,0,0,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,157688,Kim Min-Jae,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,188052,Jonathan Tah,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,0
-11,Hamburg,Bayern Munich,Bayern Munich,190161,Joshua Kimmich,1,CM-R,0,90,0,0,1,0,1,0,0,1,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,276329,Josip Stanisic,1,LB,0,90,0,0,0,0,1,2,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,287225,Sacha Boey,1,RB,0,90,0,0,1,0,1,1,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,323790,Jonas Urbig,1,G,0,90,0,0,0,0,0,2,0,0,0,4,0
@@ -2878,6 +2877,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Hamburg,Bayern Munich,Bayern Munich,3104145,Noah Codjo-Evora,1,F,0,90,0,0,1,0,1,1,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,402841,Lennart Karl,1,AM-R,0,52,0,0,1,0,0,0,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,409016,Bara Sapoko Ndiaye,1,AM-L,0,45,0,0,1,0,0,0,0,0,0,0,0
+11,Hamburg,Bayern Munich,Bayern Munich,190161,Joshua Kimmich,1,CM-R,0,44,0,0,1,0,1,0,0,1,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,257390,Luis Díaz,0,,0,45,0,0,1,0,2,1,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,169189,Konrad Laimer,0,,0,35,0,0,0,0,0,2,0,0,0,0,0
 11,Hamburg,Bayern Munich,Bayern Munich,120829,Nathaniel Brown,0,,0,3,0,0,0,0,0,0,0,0,0,0,0
@@ -2888,10 +2888,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Köln,Elversberg,Köln,357337,Jahmai Simpson-Pusey,1,CD,0,90,0,0,1,0,0,1,0,0,0,0,0
 11,Köln,Elversberg,Köln,403528,Paul Okon-Engstler,1,DM,0,90,0,0,1,0,0,0,0,0,0,0,0
 11,Köln,Elversberg,Köln,283683,Tom Krauss,1,CD-L,0,78,0,0,0,0,1,2,0,0,0,0,0
-11,Köln,Elversberg,Köln,365332,Mikey Moore,1,CM-L,1,78,0,1,3,0,0,1,0,0,0,0,0
+11,Köln,Elversberg,Köln,380795,Said El Mala,1,CF-L,0,78,2,0,7,2,0,0,0,0,0,0,0
+11,Köln,Elversberg,Köln,275797,Marius Bulter,1,CF-R,0,73,3,0,3,3,0,3,0,0,0,0,0
 11,Köln,Elversberg,Köln,302981,Sebastian Sebulonsen,1,RWB,0,73,0,0,1,1,1,1,0,0,0,0,0
-11,Köln,Elversberg,Köln,380795,Said El Mala,1,CF-L,1,73,2,0,7,2,0,0,0,0,0,0,0
-11,Köln,Elversberg,Köln,275797,Marius Bulter,1,CF-R,1,65,3,0,3,3,0,3,0,0,0,0,0
+11,Köln,Elversberg,Köln,365332,Mikey Moore,1,CM-L,0,65,0,1,3,0,0,1,0,0,0,0,0
 11,Köln,Elversberg,Köln,286815,Ísak Jóhannesson,0,,0,25,0,0,0,0,0,0,0,0,0,0,0
 11,Köln,Elversberg,Köln,255355,Ragnar Ache,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
 11,Köln,Elversberg,Köln,300444,Jan Thielmann,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
@@ -2930,16 +2930,16 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Mainz,Union Berlin,Mainz,134103,Lee Jae-Sung,0,,0,11,0,0,0,0,0,0,0,0,0,0,0
 11,Mainz,Union Berlin,Mainz,307282,Paul Nebel,0,,0,11,0,0,1,1,0,0,0,0,0,0,0
 11,Mainz,Union Berlin,Union Berlin,165424,Frederik Ronnow,1,G,0,90,0,0,0,0,0,0,1,0,0,4,2
+11,Mainz,Union Berlin,Union Berlin,170604,Janik Haberer,1,RB,0,90,1,0,1,1,1,1,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,202642,Marvin Friedrich,1,CD-L,0,90,0,0,0,0,0,1,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,245623,Michel Aebischer,1,CM-R,0,90,0,0,0,0,0,2,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,263202,Derrick Köhn,1,LB,0,90,0,0,2,1,1,0,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,284702,András Schäfer,1,CM-L,0,90,0,0,2,0,4,2,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,330455,Leopold Querfeld,1,CD-R,0,90,0,0,3,0,1,1,0,0,0,0,2
-11,Mainz,Union Berlin,Union Berlin,289527,Kastriot Imeri,1,RM,1,89,0,1,1,1,0,0,0,0,0,0,0
 11,Mainz,Union Berlin,Union Berlin,276323,Jeong Woo-Yeong,1,LM,0,83,0,0,1,1,1,1,0,0,0,0,0
 11,Mainz,Union Berlin,Union Berlin,341441,Andrej Ilić,1,CF-L,0,83,0,0,0,0,3,0,0,0,0,0,0
-11,Mainz,Union Berlin,Union Berlin,170604,Janik Haberer,1,RB,1,76,1,0,1,1,1,1,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,212478,Oliver Burke,1,CF-R,0,76,0,0,0,0,0,0,0,0,0,0,0
+11,Mainz,Union Berlin,Union Berlin,289527,Kastriot Imeri,1,RM,0,76,0,1,1,1,0,0,0,0,0,0,0
 11,Mainz,Union Berlin,Union Berlin,146485,Christopher Trimmel,0,,0,14,0,0,0,0,0,0,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,349922,Aljoscha Kemlein,0,,0,14,0,0,0,0,1,0,0,0,0,0,2
 11,Mainz,Union Berlin,Union Berlin,220796,Tim Skarke,0,,0,7,0,0,0,0,0,0,0,0,0,0,2
@@ -2951,11 +2951,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Paderborn,Schalke,Paderborn,364892,Mattes Hansen,1,CD-L,0,90,0,0,0,0,0,1,0,0,0,0,1
 11,Paderborn,Schalke,Paderborn,366370,Jano Ter Horst,1,CD-R,0,90,1,0,1,1,0,1,0,0,0,0,1
 11,Paderborn,Schalke,Paderborn,371806,Tjark Scheller,1,CD,0,90,0,1,2,0,0,0,0,0,0,0,1
-11,Paderborn,Schalke,Paderborn,231764,Steffen Tigges,1,F,1,81,1,1,1,1,0,1,0,0,0,0,1
+11,Paderborn,Schalke,Paderborn,231764,Steffen Tigges,1,F,0,81,1,1,1,1,0,1,0,0,0,0,1
+11,Paderborn,Schalke,Paderborn,220823,Tom Baack,1,CM-L,0,76,0,1,0,0,3,0,0,0,0,0,1
 11,Paderborn,Schalke,Paderborn,251639,Raphael Obermair,1,LWB,0,76,0,0,1,0,2,0,0,0,0,0,1
-11,Paderborn,Schalke,Paderborn,406466,Ruben Müller,1,CF-R,1,76,0,1,3,0,0,0,0,0,0,0,0
-11,Paderborn,Schalke,Paderborn,220823,Tom Baack,1,CM-L,1,59,0,1,0,0,3,0,0,0,0,0,1
-11,Paderborn,Schalke,Paderborn,332543,Stefano Marino,1,CF-L,1,59,3,0,4,3,1,1,0,0,0,0,0
+11,Paderborn,Schalke,Paderborn,332543,Stefano Marino,1,CF-L,0,59,3,0,4,3,1,1,0,0,0,0,0
+11,Paderborn,Schalke,Paderborn,406466,Ruben Müller,1,CF-R,0,59,0,1,3,0,0,0,0,0,0,0,0
 11,Paderborn,Schalke,Paderborn,323936,Gabriel Vidovic,0,,0,31,1,1,3,2,0,1,0,0,0,0,1
 11,Paderborn,Schalke,Paderborn,386466,Deniz Zeitler,0,,0,31,1,0,4,1,0,0,0,0,0,0,1
 11,Paderborn,Schalke,Paderborn,245940,Felix Götze,0,,0,14,1,0,1,1,0,0,0,0,0,0,0
@@ -2983,9 +2983,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Stuttgart,Frankfurt,Stuttgart,290811,Jamie Leweling,1,RWB,0,90,0,0,5,0,0,1,0,0,0,0,2
 11,Stuttgart,Frankfurt,Stuttgart,332574,Luca Jaquez,1,CD-R,0,90,1,0,1,1,1,0,1,0,0,0,2
 11,Stuttgart,Frankfurt,Stuttgart,362585,Dennis Seimen,1,G,0,90,0,0,0,0,0,0,0,0,0,5,2
-11,Stuttgart,Frankfurt,Stuttgart,273300,Deniz Undav,1,CF-L,1,85,0,1,4,1,0,1,0,0,0,0,2
-11,Stuttgart,Frankfurt,Stuttgart,269136,Ermedin Demirovic,1,CF-R,1,84,0,1,2,1,1,0,0,0,0,0,2
-11,Stuttgart,Frankfurt,Stuttgart,241742,Atakan Karazor,1,CM-R,1,67,0,0,0,0,2,0,1,0,0,0,2
+11,Stuttgart,Frankfurt,Stuttgart,273300,Deniz Undav,1,CF-L,0,85,0,1,4,1,0,1,0,0,0,0,2
+11,Stuttgart,Frankfurt,Stuttgart,269136,Ermedin Demirovic,1,CF-R,0,84,0,1,2,1,1,0,0,0,0,0,2
+11,Stuttgart,Frankfurt,Stuttgart,241742,Atakan Karazor,1,CM-R,0,67,0,0,0,0,2,0,1,0,0,0,2
 11,Stuttgart,Frankfurt,Stuttgart,289322,Ramon Hendriks,1,CD-L,0,67,0,0,0,0,0,0,0,0,0,0,2
 11,Stuttgart,Frankfurt,Stuttgart,259878,Nikolas Nartey,1,CM-L,0,57,0,0,1,0,0,1,0,0,0,0,1
 11,Stuttgart,Frankfurt,Stuttgart,290232,Angelo Stiller,0,,0,33,0,0,0,0,0,1,0,0,0,0,1
@@ -3029,10 +3029,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Freiburg,Leipzig,Leipzig,319368,Antonio Nusa,1,AM-L,0,90,0,0,2,2,0,3,0,0,0,0,2
 11,Freiburg,Leipzig,Leipzig,324766,Rômulo,1,F,0,90,0,0,3,1,0,0,0,0,0,0,2
 11,Freiburg,Leipzig,Leipzig,220711,Benjamin Henrichs,1,RB,0,85,0,0,1,0,1,1,0,0,0,0,2
-11,Freiburg,Leipzig,Leipzig,323807,Neil El Aynaoui,1,CM-R,1,76,0,0,1,0,4,0,1,0,0,0,2
-11,Freiburg,Leipzig,Leipzig,357683,Brajan Gruda,1,AM-R,1,76,0,0,1,0,3,1,1,0,0,0,2
-11,Freiburg,Leipzig,Leipzig,222176,Christopher Nkunku,1,AM,1,66,1,0,1,1,0,1,0,0,0,0,2
-11,Freiburg,Leipzig,Leipzig,330233,Ezechiel Banzuzi,1,CM-L,1,45,0,0,0,0,2,2,1,0,0,0,2
+11,Freiburg,Leipzig,Leipzig,222176,Christopher Nkunku,1,AM,0,76,1,0,1,1,0,1,0,0,0,0,2
+11,Freiburg,Leipzig,Leipzig,357683,Brajan Gruda,1,AM-R,0,76,0,0,1,0,3,1,1,0,0,0,2
+11,Freiburg,Leipzig,Leipzig,330233,Ezechiel Banzuzi,1,CM-L,0,66,0,0,0,0,2,2,1,0,0,0,2
+11,Freiburg,Leipzig,Leipzig,323807,Neil El Aynaoui,1,CM-R,0,45,0,0,1,0,4,0,1,0,0,0,2
 11,Freiburg,Leipzig,Leipzig,305956,Nicolas Seiwald,0,,0,45,0,0,1,0,1,0,0,0,0,0,0
 11,Freiburg,Leipzig,Leipzig,274897,Christoph Baumgartner,0,,0,24,1,0,3,2,1,0,0,0,0,0,0
 11,Freiburg,Leipzig,Leipzig,307364,Rocco Reitz,0,,0,14,0,0,0,0,0,0,0,0,0,0,0
@@ -3043,12 +3043,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Hoffenheim,Augsburg,Hoffenheim,238025,Koki Machida,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,4
 11,Hoffenheim,Augsburg,Hoffenheim,320939,Alexander Prass,1,CM-L,0,90,0,0,2,0,2,1,0,0,0,0,4
 11,Hoffenheim,Augsburg,Hoffenheim,338854,Adam Daghim,1,RWB,0,90,0,0,2,1,2,4,0,0,0,0,4
-11,Hoffenheim,Augsburg,Hoffenheim,359744,Mats Rots,1,CD-L,0,90,0,0,0,0,1,0,0,1,0,0,1
 11,Hoffenheim,Augsburg,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,83,0,0,0,0,0,2,0,0,0,0,4
 11,Hoffenheim,Augsburg,Hoffenheim,139520,Andrej Kramaric,1,CF-R,0,71,0,0,3,1,0,0,0,0,0,0,4
 11,Hoffenheim,Augsburg,Hoffenheim,300095,Patrick Wimmer,1,LWB,0,61,0,0,3,2,2,1,0,0,0,0,4
 11,Hoffenheim,Augsburg,Hoffenheim,303792,Tim Lemperle,1,F,0,61,0,0,1,0,0,0,0,0,0,0,4
 11,Hoffenheim,Augsburg,Hoffenheim,336355,Bambasé Conté,1,CF-L,0,45,0,0,1,0,0,1,0,0,0,0,4
+11,Hoffenheim,Augsburg,Hoffenheim,359744,Mats Rots,1,CD-L,0,20,0,0,0,0,1,0,0,1,0,0,1
 11,Hoffenheim,Augsburg,Hoffenheim,218980,Bernardo,0,,0,45,0,0,1,0,0,0,0,0,0,0,0
 11,Hoffenheim,Augsburg,Hoffenheim,292169,Adam Hlozek,0,,0,29,0,0,0,0,1,1,0,0,0,0,0
 11,Hoffenheim,Augsburg,Hoffenheim,331057,Fisnik Asllani,0,,0,29,0,0,0,0,0,1,0,0,0,0,0
@@ -3061,10 +3061,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Hoffenheim,Augsburg,Augsburg,308908,Fabian Rieder,1,CM-L,0,90,1,1,2,1,1,1,0,0,0,0,0
 11,Hoffenheim,Augsburg,Augsburg,333837,Anton Kade,1,CF-R,0,90,0,0,5,3,1,0,0,0,0,0,0
 11,Hoffenheim,Augsburg,Augsburg,345106,Calvin Brackelmann,1,CD-L,0,84,0,0,1,0,1,2,0,0,0,0,0
-11,Hoffenheim,Augsburg,Augsburg,228503,Alexis Claude-Maurice,1,CF-L,1,75,0,1,0,0,2,4,0,0,0,0,0
+11,Hoffenheim,Augsburg,Augsburg,399214,Hennes Behrens,1,LWB,0,75,0,0,0,0,1,2,1,0,0,0,0
 11,Hoffenheim,Augsburg,Augsburg,146804,Michael Gregoritsch,1,F,0,57,0,0,1,0,0,0,0,0,0,0,0
-11,Hoffenheim,Augsburg,Augsburg,399214,Hennes Behrens,1,LWB,0,56,0,0,0,0,1,2,1,0,0,0,0
-11,Hoffenheim,Augsburg,Augsburg,370703,Juma Bah,1,CD-R,1,45,1,0,1,1,1,0,1,0,0,0,0
+11,Hoffenheim,Augsburg,Augsburg,228503,Alexis Claude-Maurice,1,CF-L,0,57,0,1,0,0,2,4,0,0,0,0,0
+11,Hoffenheim,Augsburg,Augsburg,370703,Juma Bah,1,CD-R,0,45,1,0,1,1,1,0,1,0,0,0,0
 11,Hoffenheim,Augsburg,Augsburg,416416,Tim Schnitzer,0,,0,45,0,0,1,0,1,0,0,0,0,0,0
 11,Hoffenheim,Augsburg,Augsburg,332689,Rodrigo Ribeiro,0,,0,33,0,0,2,0,1,1,0,0,0,0,0
 11,Hoffenheim,Augsburg,Augsburg,333400,Arijon Ibrahimovic,0,,0,33,0,0,3,0,1,0,0,0,0,0,0
@@ -3076,11 +3076,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Dortmund,Leverkusen,Dortmund,286828,Nico Schlotterbeck,1,CD-L,0,90,0,0,1,0,1,1,0,0,0,0,2
 11,Dortmund,Leverkusen,Dortmund,310709,Daniel Svensson,1,RWB,0,90,0,0,2,1,1,1,0,0,0,0,2
 11,Dortmund,Leverkusen,Dortmund,371500,Kouakou Gadou,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,2
+11,Dortmund,Leverkusen,Dortmund,220714,Waldemar Anton,1,CD,0,70,0,0,0,0,4,0,1,0,0,0,1
 11,Dortmund,Leverkusen,Dortmund,290639,Maximilian Beier,1,LWB,0,70,0,0,0,0,0,1,0,0,0,0,1
 11,Dortmund,Leverkusen,Dortmund,324820,Jobe Bellingham,1,CM-R,0,70,0,0,0,0,0,1,0,0,0,0,1
-11,Dortmund,Leverkusen,Dortmund,357801,Konstantinos Karetsas,1,CF-R,1,70,0,1,1,0,0,0,0,0,0,0,0
 11,Dortmund,Leverkusen,Dortmund,186381,Serhou Guirassy,1,CF-L,0,62,0,0,2,1,1,1,0,0,0,0,0
-11,Dortmund,Leverkusen,Dortmund,220714,Waldemar Anton,1,CD,1,39,0,0,0,0,4,0,1,0,0,0,1
+11,Dortmund,Leverkusen,Dortmund,357801,Konstantinos Karetsas,1,CF-R,0,39,0,1,1,0,0,0,0,0,0,0,0
 11,Dortmund,Leverkusen,Dortmund,291629,Fábio Silva,0,,0,51,0,0,0,0,0,2,0,0,0,0,2
 11,Dortmund,Leverkusen,Dortmund,222991,Julian Ryerson,0,,0,28,0,0,0,0,0,0,0,0,0,0,2
 11,Dortmund,Leverkusen,Dortmund,220703,Ramy Bensebaini,0,,0,20,0,0,0,0,1,0,0,0,0,0,1
@@ -3105,13 +3105,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Bayern Munich,Paderborn,Bayern Munich,157688,Kim Min-Jae,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,188052,Jonathan Tah,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,276329,Josip Stanisic,1,LB,0,90,0,0,3,1,0,1,1,0,0,0,0
+12,Bayern Munich,Paderborn,Bayern Munich,286831,Michael Olise,1,AM-R,0,90,1,0,4,3,0,2,1,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,287225,Sacha Boey,1,RB,0,90,0,0,1,0,0,1,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,324660,Tom Bischof,1,CM-R,0,90,0,0,3,2,3,1,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,359370,Aleksandar Pavlovic,1,CM-L,0,90,0,0,0,0,1,1,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,3104145,Noah Codjo-Evora,1,F,0,90,0,0,3,1,2,0,0,0,0,0,0
-12,Bayern Munich,Paderborn,Bayern Munich,286831,Michael Olise,1,AM-R,1,89,1,0,4,3,0,2,1,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,120829,Nathaniel Brown,1,AM-L,0,85,0,0,3,0,0,1,0,0,0,0,0
-12,Bayern Munich,Paderborn,Bayern Munich,402841,Lennart Karl,1,AM,1,59,0,1,5,1,0,0,0,0,0,0,0
+12,Bayern Munich,Paderborn,Bayern Munich,402841,Lennart Karl,1,AM,0,59,0,1,5,1,0,0,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,257390,Luis Díaz,0,,0,31,0,0,1,0,0,0,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,97111,Hiroki Ito,0,,0,5,0,0,0,0,0,0,0,0,0,0,0
 12,Bayern Munich,Paderborn,Bayern Munich,409016,Bara Sapoko Ndiaye,0,,0,1,0,0,0,0,0,0,0,0,0,0,0
@@ -3169,9 +3169,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Freiburg,Hoffenheim,Freiburg,303031,Yuito Suzuki,1,AM,0,90,0,0,1,0,0,1,0,0,0,0,1
 12,Freiburg,Hoffenheim,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,0,0,0,0,1,1
 12,Freiburg,Hoffenheim,Freiburg,367558,Jordy Makengo,1,LB,0,90,0,0,0,0,1,0,0,0,0,0,1
-12,Freiburg,Hoffenheim,Freiburg,310883,Igor Matanovic,1,F,1,87,0,0,3,2,3,2,1,0,0,0,1
-12,Freiburg,Hoffenheim,Freiburg,390031,Cyriaque Irié,1,AM-R,1,87,0,1,3,1,1,0,0,0,0,0,1
-12,Freiburg,Hoffenheim,Freiburg,179571,Vincenzo Grifo,1,AM-L,1,83,1,0,3,3,1,1,0,0,0,0,1
+12,Freiburg,Hoffenheim,Freiburg,179571,Vincenzo Grifo,1,AM-L,0,87,1,0,3,3,1,1,0,0,0,0,1
+12,Freiburg,Hoffenheim,Freiburg,390031,Cyriaque Irié,1,AM-R,0,87,0,1,3,1,1,0,0,0,0,0,1
+12,Freiburg,Hoffenheim,Freiburg,310883,Igor Matanovic,1,F,0,83,0,0,3,2,3,2,1,0,0,0,1
 12,Freiburg,Hoffenheim,Freiburg,337079,Yannick Engelhardt,1,CM-L,0,72,0,0,0,0,0,1,0,0,0,0,1
 12,Freiburg,Hoffenheim,Freiburg,364596,Philipp Treu,1,RB,0,72,0,0,0,0,0,3,0,0,0,0,1
 12,Freiburg,Hoffenheim,Freiburg,171701,Lukas Kübler,0,,0,18,0,0,0,0,0,0,0,0,0,0,0
@@ -3213,12 +3213,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Leipzig,Mainz,Mainz,154603,Danny da Costa,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,1
 12,Leipzig,Mainz,Mainz,175905,Silvan Widmer,1,RWB,0,90,0,0,2,1,0,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,206114,Robin Zentner,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
+12,Leipzig,Mainz,Mainz,234376,Phillip Tietz,1,CF-L,0,90,1,0,3,2,2,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,238906,Stefan Posch,1,CD-L,0,90,0,1,2,1,1,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,241297,Anthony Caci,1,LWB,0,90,0,0,0,0,3,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,290398,Eric Martel,1,CM-R,0,90,0,0,3,1,5,4,1,0,0,0,1
 12,Leipzig,Mainz,Mainz,357030,Kaishu Sano,1,DM,0,90,0,0,1,0,1,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,399746,Fabio Gruber,1,CD,0,90,0,0,1,1,1,1,0,0,0,0,1
-12,Leipzig,Mainz,Mainz,234376,Phillip Tietz,1,CF-L,0,89,1,0,3,2,2,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,210818,Nadiem Amiri,1,CM-L,0,79,0,0,0,0,1,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,300961,Ransford-Yeboah Königsdörffer,1,CF-R,0,71,0,0,3,0,1,0,0,0,0,0,1
 12,Leipzig,Mainz,Mainz,195027,Sheraldo Becker,0,,0,19,0,0,1,0,1,0,0,0,0,0,0
@@ -3262,16 +3262,17 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Union Berlin,Hamburg,Union Berlin,314184,Zeno Van Den Bosch,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,2
 12,Union Berlin,Hamburg,Union Berlin,324269,Tom Rothe,1,CD-L,0,90,0,0,0,0,2,0,0,0,0,0,2
 12,Union Berlin,Hamburg,Union Berlin,330455,Leopold Querfeld,1,CD,0,90,0,0,0,0,2,1,0,0,0,0,2
-12,Union Berlin,Hamburg,Union Berlin,170604,Janik Haberer,1,RWB,1,88,0,0,4,1,0,1,1,0,0,0,1
-12,Union Berlin,Hamburg,Union Berlin,341441,Andrej Ilić,1,CF-L,1,88,1,0,7,2,0,0,0,0,0,0,1
+12,Union Berlin,Hamburg,Union Berlin,170604,Janik Haberer,1,RWB,0,88,0,0,4,1,0,1,1,0,0,0,1
+12,Union Berlin,Hamburg,Union Berlin,341441,Andrej Ilić,1,CF-L,0,88,1,0,7,2,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Union Berlin,276323,Jeong Woo-Yeong,1,CF-R,0,79,0,0,0,0,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Union Berlin,284702,András Schäfer,1,CM-L,0,79,0,0,2,0,0,3,0,0,0,0,1
-12,Union Berlin,Hamburg,Union Berlin,242439,Emmanuel Latte Lath,1,F,1,67,0,1,4,0,0,0,0,0,0,0,1
+12,Union Berlin,Hamburg,Union Berlin,242439,Emmanuel Latte Lath,1,F,0,67,0,1,4,0,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Union Berlin,212478,Oliver Burke,0,,0,23,0,0,1,1,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Union Berlin,289527,Kastriot Imeri,0,,0,11,0,0,0,0,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Union Berlin,366823,Livan Burcu,0,,0,11,0,0,0,0,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Union Berlin,146485,Christopher Trimmel,0,,0,2,0,0,0,0,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Union Berlin,322098,Marin Ljubicic,0,,0,2,0,0,0,0,1,0,0,0,0,0,1
+12,Union Berlin,Hamburg,Hamburg,88865,Fabio Vieira,1,CF-L,0,90,1,0,4,2,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Hamburg,180162,Daniel Heuer Fernandes,1,G,0,90,0,0,0,0,0,0,0,0,0,3,1
 12,Union Berlin,Hamburg,Hamburg,271130,Sebastiaan Bornauw,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Hamburg,297750,Albert Grønbaek,1,CM-L,0,90,0,1,4,1,1,1,0,0,0,0,1
@@ -3280,8 +3281,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Union Berlin,Hamburg,Hamburg,313361,David Møller Wolfe,1,LWB,0,90,0,0,1,1,0,0,0,0,0,0,1
 12,Union Berlin,Hamburg,Hamburg,325024,Zakaria El Ouahdi,1,RWB,0,90,0,0,0,0,1,2,0,0,0,0,1
 12,Union Berlin,Hamburg,Hamburg,332878,Martin Adeline,1,CM-R,0,90,0,0,0,0,2,0,0,0,0,0,1
-12,Union Berlin,Hamburg,Hamburg,88865,Fabio Vieira,1,CF-L,1,89,1,0,4,2,0,0,0,0,0,0,1
-12,Union Berlin,Hamburg,Hamburg,384471,Alexander Røssing-Lelesiit,1,CF-R,1,79,0,0,3,0,3,4,1,0,0,0,1
+12,Union Berlin,Hamburg,Hamburg,384471,Alexander Røssing-Lelesiit,1,CF-R,0,79,0,0,3,0,3,4,1,0,0,0,1
 12,Union Berlin,Hamburg,Hamburg,232662,Patson Daka,1,F,0,74,0,0,1,1,2,1,0,0,0,0,1
 12,Union Berlin,Hamburg,Hamburg,289769,Terem Moffi,0,,0,16,0,0,0,0,0,0,0,0,0,0,0
 12,Union Berlin,Hamburg,Hamburg,284835,Nicolás Capaldo,0,,0,11,1,0,1,1,1,1,0,0,0,0,0
@@ -3291,11 +3291,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Frankfurt,Werder Bremen,Frankfurt,305555,Ansgar Knauff,1,RB,0,90,0,0,2,1,2,3,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Frankfurt,320882,Raphael Onyedika,1,CM-L,0,90,0,0,5,2,0,1,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Frankfurt,321064,Noah Atubolu,1,G,0,90,0,0,0,0,0,0,0,0,0,3,1
+12,Frankfurt,Werder Bremen,Frankfurt,337306,Farès Chaïbi,1,RM,0,90,1,0,3,1,1,1,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Frankfurt,355369,Can Uzun,1,LM,0,90,0,0,5,0,1,2,1,0,0,0,1
 12,Frankfurt,Werder Bremen,Frankfurt,372788,Elias Baum,1,LB,0,90,0,0,2,0,0,1,0,0,0,0,1
-12,Frankfurt,Werder Bremen,Frankfurt,359793,Younes Ebnoutalib,1,CF-R,1,89,0,1,2,0,0,0,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Frankfurt,143020,Mario Götze,1,CM-R,0,74,0,0,0,0,1,0,0,0,0,0,1
-12,Frankfurt,Werder Bremen,Frankfurt,337306,Farès Chaïbi,1,RM,1,74,1,0,3,1,1,1,0,0,0,0,1
+12,Frankfurt,Werder Bremen,Frankfurt,359793,Younes Ebnoutalib,1,CF-R,0,74,0,1,2,0,0,0,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Frankfurt,208285,Robin Koch,1,CD-R,0,33,0,0,1,0,0,0,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Frankfurt,406374,Jeremiaha Maluze,0,,0,57,0,0,1,0,2,0,0,0,0,0,0
 12,Frankfurt,Werder Bremen,Frankfurt,352179,Noël Aséko,0,,0,16,0,0,0,0,2,1,0,0,0,0,0
@@ -3310,8 +3310,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Frankfurt,Werder Bremen,Werder Bremen,399865,Mick Schmetgens,1,RB,0,90,1,0,2,1,0,1,1,0,0,0,2
 12,Frankfurt,Werder Bremen,Werder Bremen,297292,Youri Regeer,1,CM-L,0,89,0,0,0,0,2,1,0,0,0,0,2
 12,Frankfurt,Werder Bremen,Werder Bremen,312112,Eren Dinkci,1,AM-R,0,88,0,0,2,0,0,1,0,0,0,0,2
-12,Frankfurt,Werder Bremen,Werder Bremen,282388,Olivier Deman,1,LB,1,78,0,0,0,0,1,1,1,0,0,0,2
-12,Frankfurt,Werder Bremen,Werder Bremen,371689,Chuki,1,AM,1,62,0,1,2,0,1,1,0,0,0,0,1
+12,Frankfurt,Werder Bremen,Werder Bremen,282388,Olivier Deman,1,LB,0,78,0,0,0,0,1,1,1,0,0,0,2
+12,Frankfurt,Werder Bremen,Werder Bremen,371689,Chuki,1,AM,0,62,0,1,2,0,1,1,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Werder Bremen,159139,Mitchell Weiser,1,AM-L,0,45,0,0,1,1,1,0,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Werder Bremen,305853,Marco Grüll,0,,0,45,0,0,1,0,1,2,0,0,0,0,1
 12,Frankfurt,Werder Bremen,Werder Bremen,270389,Senne Lynen,0,,0,28,0,0,1,1,1,0,0,0,0,0,1
@@ -3339,10 +3339,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Schalke,Dortmund,Dortmund,240912,Joey Veerman,1,CM,0,90,0,0,2,0,1,0,0,0,0,0,0
 12,Schalke,Dortmund,Dortmund,281122,Felix Nmecha,1,CM-L,0,90,0,0,2,0,1,2,1,0,0,0,0
 12,Schalke,Dortmund,Dortmund,286828,Nico Schlotterbeck,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,0
+12,Schalke,Dortmund,Dortmund,290639,Maximilian Beier,1,RWB,0,90,0,1,1,0,2,3,0,0,0,0,0
 12,Schalke,Dortmund,Dortmund,371500,Kouakou Gadou,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,0
 12,Schalke,Dortmund,Dortmund,387437,Filippo Mané,1,CD,0,90,0,0,1,0,1,1,0,0,0,0,0
-12,Schalke,Dortmund,Dortmund,186381,Serhou Guirassy,1,CF-L,1,89,1,0,4,1,0,0,0,0,0,0,0
-12,Schalke,Dortmund,Dortmund,290639,Maximilian Beier,1,RWB,1,86,0,1,1,0,2,3,0,0,0,0,0
+12,Schalke,Dortmund,Dortmund,186381,Serhou Guirassy,1,CF-L,0,86,1,0,4,1,0,0,0,0,0,0,0
 12,Schalke,Dortmund,Dortmund,291629,Fábio Silva,1,CF-R,0,69,0,0,1,0,0,1,0,0,0,0,0
 12,Schalke,Dortmund,Dortmund,324820,Jobe Bellingham,1,CM-R,0,69,0,0,2,1,1,0,0,0,0,0,0
 12,Schalke,Dortmund,Dortmund,173907,Marcel Sabitzer,0,,0,21,0,0,0,0,0,0,0,0,0,0,0
@@ -3356,10 +3356,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Elversberg,Stuttgart,Elversberg,324021,Nicolas Kristof,1,G,0,90,0,0,0,0,0,0,0,0,0,2,2
 12,Elversberg,Stuttgart,Elversberg,326499,Lukasz Poreba,1,CM-L,0,90,0,0,0,0,1,2,1,0,0,0,2
 12,Elversberg,Stuttgart,Elversberg,341826,Lukas Finn Pinckert,1,CD-R,0,90,0,0,1,0,1,0,0,0,0,0,2
-12,Elversberg,Stuttgart,Elversberg,310692,Lukas Petkov,1,AM-R,1,87,0,1,6,2,3,3,0,0,0,0,2
+12,Elversberg,Stuttgart,Elversberg,310692,Lukas Petkov,1,AM-R,0,87,0,1,6,2,3,3,0,0,0,0,2
 12,Elversberg,Stuttgart,Elversberg,340739,Felix Keidel,1,CM-R,0,87,0,0,1,0,0,1,0,0,0,0,2
-12,Elversberg,Stuttgart,Elversberg,306991,Noel Futkeu,1,F,1,76,2,0,4,2,1,0,0,0,0,0,1
-12,Elversberg,Stuttgart,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,1,75,1,0,4,3,2,0,1,0,0,0,1
+12,Elversberg,Stuttgart,Elversberg,306991,Noel Futkeu,1,F,0,76,2,0,4,2,1,0,0,0,0,0,1
+12,Elversberg,Stuttgart,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,0,75,1,0,4,3,2,0,1,0,0,0,1
 12,Elversberg,Stuttgart,Elversberg,364790,Tom Zimmerschied,1,AM-L,0,67,0,0,2,0,1,1,0,0,0,0,0
 12,Elversberg,Stuttgart,Elversberg,358496,Maurice Krattenmacher,0,,0,23,1,1,3,2,0,1,0,0,0,0,2
 12,Elversberg,Stuttgart,Elversberg,372032,Noah Darvich,0,,0,15,0,0,1,0,0,1,0,0,0,0,1
@@ -3389,8 +3389,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Hamburg,Schalke,Hamburg,307725,Mario Vuskovic,1,CD,0,90,0,0,0,0,2,0,0,0,0,0,3
 13,Hamburg,Schalke,Hamburg,313361,David Møller Wolfe,1,LWB,0,90,0,0,0,0,1,0,0,0,0,0,3
 13,Hamburg,Schalke,Hamburg,325024,Zakaria El Ouahdi,1,RWB,0,90,0,0,5,3,1,3,1,0,0,0,3
+13,Hamburg,Schalke,Hamburg,271130,Sebastiaan Bornauw,1,CD-L,0,84,1,0,2,2,1,1,0,0,0,0,3
 13,Hamburg,Schalke,Hamburg,384471,Alexander Røssing-Lelesiit,1,CM-R,0,84,0,0,2,1,1,2,0,0,0,0,3
-13,Hamburg,Schalke,Hamburg,271130,Sebastiaan Bornauw,1,CD-L,0,83,1,0,2,2,1,1,0,0,0,0,3
 13,Hamburg,Schalke,Hamburg,332878,Martin Adeline,1,DM,0,65,0,0,0,0,2,1,1,0,0,0,3
 13,Hamburg,Schalke,Hamburg,376056,Otto Stange,1,CF-L,0,65,0,0,0,0,1,1,0,0,0,0,3
 13,Hamburg,Schalke,Hamburg,232662,Patson Daka,0,,0,25,0,0,2,1,0,0,0,0,0,0,0
@@ -3403,11 +3403,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Hamburg,Schalke,Schalke,318343,Soufian El-Faouzi,1,CM-R,0,90,0,1,0,0,2,1,0,0,0,0,1
 13,Hamburg,Schalke,Schalke,386465,Vitalie Becker,1,RWB,0,90,0,0,0,0,4,2,0,0,0,0,1
 13,Hamburg,Schalke,Schalke,403400,Mert Can Ayhan,1,CD-R,0,90,0,0,0,0,2,0,0,0,0,0,1
-13,Hamburg,Schalke,Schalke,198087,Robin Gosens,1,LWB,1,81,0,1,0,0,0,0,0,0,0,0,0
-13,Hamburg,Schalke,Schalke,40791,Moussa Sylla,1,F,1,76,1,0,2,1,1,2,0,0,0,0,0
-13,Hamburg,Schalke,Schalke,237224,Hwang Hee-Chan,1,CF-L,1,76,1,0,2,1,1,2,0,0,0,0,0
-13,Hamburg,Schalke,Schalke,262862,Dejan Ljubicic,1,CM-L,1,76,0,0,0,0,3,0,1,0,0,0,0
-13,Hamburg,Schalke,Schalke,188057,Kenan Karaman,1,CF-R,1,65,1,0,2,1,1,0,0,0,0,0,0
+13,Hamburg,Schalke,Schalke,198087,Robin Gosens,1,LWB,0,81,0,1,0,0,0,0,0,0,0,0,0
+13,Hamburg,Schalke,Schalke,40791,Moussa Sylla,1,F,0,76,1,0,2,1,1,2,0,0,0,0,0
+13,Hamburg,Schalke,Schalke,188057,Kenan Karaman,1,CF-R,0,76,1,0,2,1,1,0,0,0,0,0,0
+13,Hamburg,Schalke,Schalke,262862,Dejan Ljubicic,1,CM-L,0,76,0,0,0,0,3,0,1,0,0,0,0
+13,Hamburg,Schalke,Schalke,237224,Hwang Hee-Chan,1,CF-L,0,65,1,0,2,1,1,2,0,0,0,0,0
 13,Hamburg,Schalke,Schalke,305957,Junior Adamu,0,,0,25,0,0,0,0,0,1,0,0,0,0,1
 13,Hamburg,Schalke,Schalke,102337,Edin Dzeko,0,,0,14,0,0,0,0,1,1,1,0,0,0,1
 13,Hamburg,Schalke,Schalke,169481,Timo Becker,0,,0,14,0,0,0,0,1,0,0,0,0,0,1
@@ -3421,9 +3421,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Dortmund,Augsburg,Dortmund,290639,Maximilian Beier,1,LWB,0,90,0,0,1,1,0,3,0,0,0,0,2
 13,Dortmund,Augsburg,Dortmund,324820,Jobe Bellingham,1,CM-R,0,90,0,0,0,0,3,1,1,0,0,0,2
 13,Dortmund,Augsburg,Dortmund,371500,Kouakou Gadou,1,CD-R,0,90,0,0,0,0,3,0,0,0,0,0,2
-13,Dortmund,Augsburg,Dortmund,186381,Serhou Guirassy,1,CF-R,1,82,1,0,2,2,0,1,0,0,0,0,2
+13,Dortmund,Augsburg,Dortmund,291629,Fábio Silva,1,CF-L,0,82,1,0,1,1,1,0,0,0,0,0,2
+13,Dortmund,Augsburg,Dortmund,186381,Serhou Guirassy,1,CF-R,0,72,1,0,2,2,0,1,0,0,0,0,2
 13,Dortmund,Augsburg,Dortmund,220714,Waldemar Anton,1,CD,0,72,0,0,0,0,0,0,0,0,0,0,2
-13,Dortmund,Augsburg,Dortmund,291629,Fábio Silva,1,CF-L,1,72,1,0,1,1,1,0,0,0,0,0,2
 13,Dortmund,Augsburg,Dortmund,220703,Ramy Bensebaini,0,,0,18,0,0,0,0,0,0,0,0,0,0,0
 13,Dortmund,Augsburg,Dortmund,387437,Filippo Mané,0,,0,18,0,0,0,0,0,0,0,0,0,0,0
 13,Dortmund,Augsburg,Dortmund,294317,Carney Chukwuemeka,0,,0,8,0,0,0,0,0,0,0,0,0,0,0
@@ -3450,11 +3450,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Köln,Leipzig,Köln,357337,Jahmai Simpson-Pusey,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,1
 13,Köln,Leipzig,Köln,365332,Mikey Moore,1,CF-R,0,90,2,0,5,3,0,1,1,0,0,0,1
 13,Köln,Leipzig,Köln,403528,Paul Okon-Engstler,1,CM-L,0,90,0,0,0,0,1,1,0,0,0,0,1
-13,Köln,Leipzig,Köln,283683,Tom Krauss,1,CM-R,1,89,0,0,1,0,2,1,1,0,0,0,1
-13,Köln,Leipzig,Köln,228319,Borna Sosa,1,LB,1,76,0,1,0,0,1,0,0,0,0,0,1
+13,Köln,Leipzig,Köln,283683,Tom Krauss,1,CM-R,0,89,0,0,1,0,2,1,1,0,0,0,1
 13,Köln,Leipzig,Köln,231173,Linton Maina,1,LM,0,76,0,0,1,0,0,1,0,0,0,0,1
+13,Köln,Leipzig,Köln,380795,Said El Mala,1,CF-L,0,76,1,2,3,3,1,1,0,0,0,0,1
+13,Köln,Leipzig,Köln,228319,Borna Sosa,1,LB,0,63,0,1,0,0,1,0,0,0,0,0,1
 13,Köln,Leipzig,Köln,286815,Ísak Jóhannesson,1,RM,0,63,0,0,0,0,0,1,0,0,0,0,1
-13,Köln,Leipzig,Köln,380795,Said El Mala,1,CF-L,1,63,1,2,3,3,1,1,0,0,0,0,1
 13,Köln,Leipzig,Köln,255355,Ragnar Ache,0,,0,27,1,0,1,1,0,0,0,0,0,0,0
 13,Köln,Leipzig,Köln,264484,Gideon Mensah,0,,0,27,0,0,0,0,1,1,0,0,0,0,0
 13,Köln,Leipzig,Köln,300444,Jan Thielmann,0,,0,14,0,0,0,0,1,1,0,0,0,0,0
@@ -3496,11 +3496,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Paderborn,Elversberg,Elversberg,326499,Lukasz Poreba,1,CM-L,0,90,0,0,0,0,1,1,0,0,0,0,1
 13,Paderborn,Elversberg,Elversberg,340739,Felix Keidel,1,CM-R,0,90,0,0,1,0,1,0,1,0,0,0,1
 13,Paderborn,Elversberg,Elversberg,341826,Lukas Finn Pinckert,1,CD-R,0,90,0,0,2,0,0,2,0,0,0,0,1
-13,Paderborn,Elversberg,Elversberg,310692,Lukas Petkov,1,AM-R,1,86,1,1,5,3,1,4,0,0,0,0,1
+13,Paderborn,Elversberg,Elversberg,310692,Lukas Petkov,1,AM-R,0,86,1,1,5,3,1,4,0,0,0,0,1
 13,Paderborn,Elversberg,Elversberg,321061,Lasse Günther,1,LB,0,86,0,0,0,0,0,0,0,0,0,0,1
-13,Paderborn,Elversberg,Elversberg,306991,Noel Futkeu,1,F,1,70,1,2,5,3,1,0,0,0,0,0,0
+13,Paderborn,Elversberg,Elversberg,306991,Noel Futkeu,1,F,0,70,1,2,5,3,1,0,0,0,0,0,0
 13,Paderborn,Elversberg,Elversberg,364790,Tom Zimmerschied,1,AM-L,0,58,0,0,0,0,0,2,0,0,0,0,0
-13,Paderborn,Elversberg,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,1,58,2,0,3,2,1,1,1,0,0,0,0
+13,Paderborn,Elversberg,Elversberg,379180,Francis-Ikechukwu Onyeka,1,AM,0,58,2,0,3,2,1,1,1,0,0,0,0
 13,Paderborn,Elversberg,Elversberg,358496,Maurice Krattenmacher,0,,0,32,0,0,1,0,1,1,0,0,0,0,1
 13,Paderborn,Elversberg,Elversberg,372032,Noah Darvich,0,,0,32,0,0,1,1,0,1,0,0,0,0,1
 13,Paderborn,Elversberg,Elversberg,398004,David Mokwa,0,,0,20,0,0,0,0,0,0,0,0,0,0,1
@@ -3510,10 +3510,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Stuttgart,Union Berlin,Stuttgart,241742,Atakan Karazor,1,CM-R,0,90,0,0,1,1,0,0,0,0,0,0,1
 13,Stuttgart,Union Berlin,Stuttgart,290232,Angelo Stiller,1,CM-L,0,90,0,0,0,0,0,3,0,0,0,0,1
 13,Stuttgart,Union Berlin,Stuttgart,308461,Lorenz Assignon,1,RB,0,90,0,0,4,0,1,1,0,0,0,0,1
+13,Stuttgart,Union Berlin,Stuttgart,336595,Bilal El Khannouss,1,AM,0,90,1,0,8,4,0,1,0,0,0,0,1
 13,Stuttgart,Union Berlin,Stuttgart,345905,Dzenan Pejcinovic,1,F,0,90,0,0,1,1,1,0,0,0,0,0,1
 13,Stuttgart,Union Berlin,Stuttgart,372026,Finn Jeltsch,1,CD-R,0,90,0,0,2,0,0,2,0,0,0,0,1
-13,Stuttgart,Union Berlin,Stuttgart,268951,Chris Führich,1,AM-L,1,89,1,0,7,2,0,1,0,0,0,0,0
-13,Stuttgart,Union Berlin,Stuttgart,336595,Bilal El Khannouss,1,AM,1,71,1,0,8,4,0,1,0,0,0,0,1
+13,Stuttgart,Union Berlin,Stuttgart,268951,Chris Führich,1,AM-L,0,71,1,0,7,2,0,1,0,0,0,0,0
 13,Stuttgart,Union Berlin,Stuttgart,258870,Dan-Axel Zagadou,1,CD-L,0,70,0,0,0,0,0,0,0,0,0,0,0
 13,Stuttgart,Union Berlin,Stuttgart,304019,Tiago Tomás,1,AM-R,0,70,0,0,3,1,3,1,0,0,0,0,0
 13,Stuttgart,Union Berlin,Stuttgart,259878,Nikolas Nartey,1,LB,0,56,0,0,0,0,0,1,0,0,0,0,0
@@ -3525,7 +3525,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Stuttgart,Union Berlin,Union Berlin,165424,Frederik Ronnow,1,G,0,90,0,0,0,0,0,0,0,0,0,7,2
 13,Stuttgart,Union Berlin,Union Berlin,170604,Janik Haberer,1,RWB,0,90,0,0,1,0,0,0,0,0,0,0,2
 13,Stuttgart,Union Berlin,Union Berlin,202642,Marvin Friedrich,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,2
-13,Stuttgart,Union Berlin,Union Berlin,263202,Derrick Köhn,1,LWB,0,90,0,0,0,0,2,1,0,1,0,0,0
 13,Stuttgart,Union Berlin,Union Berlin,324269,Tom Rothe,1,CD-L,0,90,1,0,1,1,1,1,1,0,0,0,2
 13,Stuttgart,Union Berlin,Union Berlin,330455,Leopold Querfeld,1,CD,0,90,0,0,1,0,1,1,0,0,0,0,2
 13,Stuttgart,Union Berlin,Union Berlin,245623,Michel Aebischer,1,CM,0,79,0,0,0,0,1,1,0,0,0,0,2
@@ -3533,6 +3532,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Stuttgart,Union Berlin,Union Berlin,284702,András Schäfer,1,CM-L,0,63,0,0,1,0,0,1,0,0,0,0,1
 13,Stuttgart,Union Berlin,Union Berlin,341441,Andrej Ilić,1,CF-R,0,63,0,0,0,0,1,0,0,0,0,0,1
 13,Stuttgart,Union Berlin,Union Berlin,242439,Emmanuel Latte Lath,1,CF-L,0,41,0,0,0,0,1,0,0,0,0,0,1
+13,Stuttgart,Union Berlin,Union Berlin,263202,Derrick Köhn,1,LWB,0,36,0,0,0,0,2,1,0,1,0,0,0
 13,Stuttgart,Union Berlin,Union Berlin,314184,Zeno Van Den Bosch,0,,0,49,0,0,0,0,0,1,0,0,0,0,1
 13,Stuttgart,Union Berlin,Union Berlin,212478,Oliver Burke,0,,0,27,0,0,0,0,0,0,0,0,0,0,1
 13,Stuttgart,Union Berlin,Union Berlin,349922,Aljoscha Kemlein,0,,0,27,0,0,1,0,0,0,0,0,0,0,1
@@ -3573,8 +3573,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Mainz,Freiburg,Mainz,234376,Phillip Tietz,1,CF-L,0,81,0,0,0,0,3,0,0,0,0,0,3
 13,Mainz,Freiburg,Mainz,357030,Kaishu Sano,1,CM,0,81,0,0,0,0,1,0,0,0,0,0,3
 13,Mainz,Freiburg,Mainz,154603,Danny da Costa,1,CD-R,0,72,0,0,0,0,0,0,0,0,0,0,2
-13,Mainz,Freiburg,Mainz,175905,Silvan Widmer,1,RWB,1,72,0,0,0,0,1,0,1,0,0,0,2
-13,Mainz,Freiburg,Mainz,300961,Ransford-Yeboah Königsdörffer,1,CF-R,1,60,1,0,1,1,0,0,0,0,0,0,2
+13,Mainz,Freiburg,Mainz,175905,Silvan Widmer,1,RWB,0,72,0,0,0,0,1,0,1,0,0,0,2
+13,Mainz,Freiburg,Mainz,300961,Ransford-Yeboah Königsdörffer,1,CF-R,0,60,1,0,1,1,0,0,0,0,0,0,2
 13,Mainz,Freiburg,Mainz,195027,Sheraldo Becker,0,,0,30,0,0,4,2,1,0,0,0,0,0,2
 13,Mainz,Freiburg,Mainz,239574,Phillipp Mwene,0,,0,18,0,0,0,0,1,0,0,0,0,0,2
 13,Mainz,Freiburg,Mainz,307282,Paul Nebel,0,,0,18,0,0,0,0,0,0,0,0,0,0,2
@@ -3583,14 +3583,14 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Mainz,Freiburg,Freiburg,170209,Matthias Ginter,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,1
 13,Mainz,Freiburg,Freiburg,214203,Maximilian Eggestein,1,CM-R,0,90,0,0,0,0,0,0,0,0,0,0,1
 13,Mainz,Freiburg,Freiburg,219316,Philipp Lienhart,1,CD-L,0,90,0,0,0,0,1,1,1,0,0,0,1
+13,Mainz,Freiburg,Freiburg,231190,Niklas Beste,1,AM-R,0,90,1,1,2,2,0,0,0,0,0,0,1
+13,Mainz,Freiburg,Freiburg,303031,Yuito Suzuki,1,AM,0,90,1,0,1,1,1,0,0,0,0,0,1
 13,Mainz,Freiburg,Freiburg,337079,Yannick Engelhardt,1,CM-L,0,90,0,0,0,0,0,2,0,0,0,0,1
 13,Mainz,Freiburg,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
 13,Mainz,Freiburg,Freiburg,364596,Philipp Treu,1,LB,0,90,0,0,1,0,0,2,0,0,0,0,1
-13,Mainz,Freiburg,Freiburg,303031,Yuito Suzuki,1,AM,1,89,1,0,1,1,1,0,0,0,0,0,1
-13,Mainz,Freiburg,Freiburg,310883,Igor Matanovic,1,F,1,89,2,0,5,3,0,3,0,0,0,0,1
-13,Mainz,Freiburg,Freiburg,171701,Lukas Kübler,1,RB,1,82,0,1,2,1,0,1,0,0,0,0,1
+13,Mainz,Freiburg,Freiburg,171701,Lukas Kübler,1,RB,0,82,0,1,2,1,0,1,0,0,0,0,1
 13,Mainz,Freiburg,Freiburg,238525,Lucas Höler,1,AM-L,0,81,0,0,1,1,1,2,0,0,0,0,1
-13,Mainz,Freiburg,Freiburg,231190,Niklas Beste,1,AM-R,1,72,1,1,2,2,0,0,0,0,0,0,1
+13,Mainz,Freiburg,Freiburg,310883,Igor Matanovic,1,F,0,72,2,0,5,3,0,3,0,0,0,0,1
 13,Mainz,Freiburg,Freiburg,346208,Keisuke Goto,0,,0,18,0,0,1,1,0,1,0,0,0,0,0
 13,Mainz,Freiburg,Freiburg,179571,Vincenzo Grifo,0,,0,9,0,1,0,0,0,0,0,0,0,0,0
 13,Mainz,Freiburg,Freiburg,367557,Max Rosenfelder,0,,0,8,0,0,0,0,0,0,0,0,0,0,0
@@ -3602,9 +3602,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Hoffenheim,Bayern Munich,Hoffenheim,322510,Robin Hranác,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,1
 13,Hoffenheim,Bayern Munich,Hoffenheim,359744,Mats Rots,1,LB,0,90,0,0,0,0,0,0,0,0,0,0,1
 13,Hoffenheim,Bayern Munich,Hoffenheim,362590,Leon Avdullahu,1,CM-R,0,90,0,0,1,0,1,0,1,0,0,0,1
-13,Hoffenheim,Bayern Munich,Hoffenheim,331057,Fisnik Asllani,1,CF-R,1,88,1,0,6,3,0,0,0,0,0,0,1
+13,Hoffenheim,Bayern Munich,Hoffenheim,331057,Fisnik Asllani,1,CF-R,0,88,1,0,6,3,0,0,0,0,0,0,1
 13,Hoffenheim,Bayern Munich,Hoffenheim,338854,Adam Daghim,1,LM,0,88,0,0,1,1,1,0,0,0,0,0,1
-13,Hoffenheim,Bayern Munich,Hoffenheim,292169,Adam Hlozek,1,CF-L,1,78,2,0,7,3,1,1,0,0,0,0,1
+13,Hoffenheim,Bayern Munich,Hoffenheim,292169,Adam Hlozek,1,CF-L,0,78,2,0,7,3,1,1,0,0,0,0,1
 13,Hoffenheim,Bayern Munich,Hoffenheim,336355,Bambasé Conté,1,RM,0,64,0,0,1,0,1,0,0,0,0,0,1
 13,Hoffenheim,Bayern Munich,Hoffenheim,320939,Alexander Prass,1,CM-L,0,45,0,0,0,0,0,1,0,0,0,0,1
 13,Hoffenheim,Bayern Munich,Hoffenheim,274860,Wouter Burger,0,,0,45,0,1,1,1,1,2,1,0,0,0,0
@@ -3628,7 +3628,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Hoffenheim,Bayern Munich,Bayern Munich,178980,Serge Gnabry,0,,0,19,0,0,0,0,0,0,0,0,0,0,1
 13,Hoffenheim,Bayern Munich,Bayern Munich,3104151,Tim Binder,0,,0,6,0,0,0,0,0,0,0,0,0,0,1
 13,Werder Bremen,Leverkusen,Werder Bremen,170257,Niclas Füllkrug,1,F,0,90,0,0,4,2,2,0,0,0,0,0,3
-13,Werder Bremen,Leverkusen,Werder Bremen,232477,Marco Friedl,1,CD-L,0,90,0,0,0,0,1,2,0,1,0,0,2
 13,Werder Bremen,Leverkusen,Werder Bremen,261363,Ludovit Reis,1,CM-R,0,90,0,0,2,1,1,2,0,0,0,0,3
 13,Werder Bremen,Leverkusen,Werder Bremen,275844,Amos Pieper,1,CD-R,0,90,0,0,1,0,1,0,0,0,0,0,3
 13,Werder Bremen,Leverkusen,Werder Bremen,282646,Karl Hein,1,G,0,90,0,0,0,0,0,0,0,0,0,2,3
@@ -3636,6 +3635,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Werder Bremen,Leverkusen,Werder Bremen,399865,Mick Schmetgens,1,LB,0,90,0,0,0,0,0,0,0,0,0,0,3
 13,Werder Bremen,Leverkusen,Werder Bremen,305853,Marco Grüll,1,AM-L,0,82,0,0,1,0,0,0,0,0,0,0,2
 13,Werder Bremen,Leverkusen,Werder Bremen,371689,Chuki,1,AM,0,82,0,0,1,0,2,2,0,0,0,0,2
+13,Werder Bremen,Leverkusen,Werder Bremen,232477,Marco Friedl,1,CD-L,0,74,0,0,0,0,1,2,0,1,0,0,2
 13,Werder Bremen,Leverkusen,Werder Bremen,334374,Arthur,1,RB,0,60,0,0,0,0,0,0,0,0,0,0,2
 13,Werder Bremen,Leverkusen,Werder Bremen,297292,Youri Regeer,1,CM-L,0,31,0,0,0,0,0,0,0,0,0,0,1
 13,Werder Bremen,Leverkusen,Werder Bremen,270389,Senne Lynen,0,,0,59,0,0,0,0,1,1,1,0,0,0,2
@@ -3649,10 +3649,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Werder Bremen,Leverkusen,Leverkusen,300410,Loïc Badé,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 13,Werder Bremen,Leverkusen,Leverkusen,364080,Ezequiel Fernández,1,CM-R,0,90,0,0,1,0,1,3,0,0,0,0,0
 13,Werder Bremen,Leverkusen,Leverkusen,398709,Christian Kofane,1,F,0,90,1,0,3,1,2,1,0,0,0,0,0
-13,Werder Bremen,Leverkusen,Leverkusen,361258,Afonso Moreira,1,AM-L,1,89,1,0,2,1,1,2,0,0,0,0,0
-13,Werder Bremen,Leverkusen,Leverkusen,298524,Jarell Quansah,1,RB,1,84,0,0,1,0,0,0,1,0,0,0,0
-13,Werder Bremen,Leverkusen,Leverkusen,361212,Ibrahim Maza,1,AM,1,84,0,1,5,1,2,0,0,0,0,0,0
-13,Werder Bremen,Leverkusen,Leverkusen,270670,Moussa Diaby,1,AM-R,1,66,0,1,1,0,0,0,0,0,0,0,0
+13,Werder Bremen,Leverkusen,Leverkusen,361258,Afonso Moreira,1,AM-L,0,89,1,0,2,1,1,2,0,0,0,0,0
+13,Werder Bremen,Leverkusen,Leverkusen,298524,Jarell Quansah,1,RB,0,84,0,0,1,0,0,0,1,0,0,0,0
+13,Werder Bremen,Leverkusen,Leverkusen,361212,Ibrahim Maza,1,AM,0,84,0,1,5,1,2,0,0,0,0,0,0
+13,Werder Bremen,Leverkusen,Leverkusen,270670,Moussa Diaby,1,AM-R,0,66,0,1,1,0,0,0,0,0,0,0,0
 13,Werder Bremen,Leverkusen,Leverkusen,263134,Nathan Tella,0,,0,24,0,0,1,1,0,1,0,0,0,0,0
 13,Werder Bremen,Leverkusen,Leverkusen,301416,Malik Tillman,0,,0,6,1,0,1,1,0,0,0,0,0,0,0
 13,Werder Bremen,Leverkusen,Leverkusen,346636,Guela Doué,0,,0,6,0,0,0,0,0,0,0,0,0,0,0
@@ -3691,11 +3691,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Augsburg,Paderborn,Augsburg,345106,Calvin Brackelmann,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,2
 14,Augsburg,Paderborn,Augsburg,370703,Juma Bah,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,2
 14,Augsburg,Paderborn,Augsburg,399214,Hennes Behrens,1,LWB,0,90,0,0,0,0,0,4,1,0,0,0,2
+14,Augsburg,Paderborn,Augsburg,146804,Michael Gregoritsch,1,F,0,86,1,0,5,1,0,0,0,0,0,0,2
 14,Augsburg,Paderborn,Augsburg,266657,Yannik Keitel,1,CD,0,86,0,0,1,0,1,0,0,0,0,0,2
-14,Augsburg,Paderborn,Augsburg,282885,Han-Noah Massengo,1,CM-R,1,86,0,0,0,0,1,3,1,0,0,0,1
 14,Augsburg,Paderborn,Augsburg,207623,Marius Wolf,1,RWB,0,78,0,0,2,0,0,0,0,0,0,0,1
-14,Augsburg,Paderborn,Augsburg,228503,Alexis Claude-Maurice,1,CF-L,1,78,1,1,3,2,0,4,0,0,0,0,1
-14,Augsburg,Paderborn,Augsburg,146804,Michael Gregoritsch,1,F,0,62,1,0,5,1,0,0,0,0,0,0,2
+14,Augsburg,Paderborn,Augsburg,228503,Alexis Claude-Maurice,1,CF-L,0,78,1,1,3,2,0,4,0,0,0,0,1
+14,Augsburg,Paderborn,Augsburg,282885,Han-Noah Massengo,1,CM-R,0,61,0,0,0,0,1,3,1,0,0,0,1
 14,Augsburg,Paderborn,Augsburg,306928,Robin Fellhauer,0,,0,29,0,0,0,0,0,0,0,0,0,0,1
 14,Augsburg,Paderborn,Augsburg,302793,Seol Young-Woo,0,,0,12,0,0,0,0,0,0,0,0,0,0,1
 14,Augsburg,Paderborn,Augsburg,359207,Mert Kömür,0,,0,12,0,0,0,0,0,0,0,0,0,0,1
@@ -3709,9 +3709,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Augsburg,Paderborn,Paderborn,371806,Tjark Scheller,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,3
 14,Augsburg,Paderborn,Paderborn,220823,Tom Baack,1,CM-L,0,78,0,0,0,0,2,0,0,0,0,0,3
 14,Augsburg,Paderborn,Paderborn,366828,Jonah Sticker,1,CD-L,0,78,0,0,0,0,1,1,0,0,0,0,3
+14,Augsburg,Paderborn,Paderborn,332543,Stefano Marino,1,CF-R,0,62,0,0,1,0,2,0,0,1,0,0,1
 14,Augsburg,Paderborn,Paderborn,386466,Deniz Zeitler,1,CF-L,0,62,0,0,3,3,0,0,0,0,0,0,1
-14,Augsburg,Paderborn,Paderborn,332543,Stefano Marino,1,CF-R,0,51,0,0,1,0,2,0,0,1,0,0,1
-14,Augsburg,Paderborn,Paderborn,231764,Steffen Tigges,1,F,0,20,1,0,1,1,0,0,0,0,0,0,0
+14,Augsburg,Paderborn,Paderborn,231764,Steffen Tigges,1,F,0,40,1,0,1,1,0,0,0,0,0,0,0
 14,Augsburg,Paderborn,Paderborn,312389,Marvin Pieringer,0,,0,50,1,0,3,2,3,1,0,0,0,0,3
 14,Augsburg,Paderborn,Paderborn,276330,Oliver Batista Meier,0,,0,28,0,0,0,0,0,0,0,0,0,0,2
 14,Augsburg,Paderborn,Paderborn,323936,Gabriel Vidovic,0,,0,28,0,0,0,0,1,0,0,0,0,0,2
@@ -3739,11 +3739,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Elversberg,Hamburg,Hamburg,304258,Sander Tangvik,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
 14,Elversberg,Hamburg,Hamburg,313361,David Møller Wolfe,1,LWB,0,90,0,0,0,0,0,1,1,0,0,0,1
 14,Elversberg,Hamburg,Hamburg,325024,Zakaria El Ouahdi,1,RWB,0,90,0,1,0,0,2,1,1,0,0,0,1
-14,Elversberg,Hamburg,Hamburg,307725,Mario Vuskovic,1,CD,0,87,0,0,0,0,2,0,1,0,0,0,1
-14,Elversberg,Hamburg,Hamburg,384471,Alexander Røssing-Lelesiit,1,CM-L,1,74,0,0,1,0,3,0,1,0,0,0,1
+14,Elversberg,Hamburg,Hamburg,307725,Mario Vuskovic,1,CD,0,88,0,0,0,0,2,0,1,0,0,0,1
+14,Elversberg,Hamburg,Hamburg,297750,Albert Grønbaek,1,CF-L,0,74,1,0,1,1,0,2,0,0,0,0,1
 14,Elversberg,Hamburg,Hamburg,232662,Patson Daka,1,CF-R,0,65,0,0,0,0,2,0,0,0,0,0,1
-14,Elversberg,Hamburg,Hamburg,297750,Albert Grønbaek,1,CF-L,1,65,1,0,1,1,0,2,0,0,0,0,1
 14,Elversberg,Hamburg,Hamburg,332878,Martin Adeline,1,CM-R,0,65,0,0,0,0,1,0,0,0,0,0,1
+14,Elversberg,Hamburg,Hamburg,384471,Alexander Røssing-Lelesiit,1,CM-L,0,65,0,0,1,0,3,0,1,0,0,0,1
 14,Elversberg,Hamburg,Hamburg,88865,Fabio Vieira,0,,0,25,0,0,0,0,1,0,0,0,0,0,0
 14,Elversberg,Hamburg,Hamburg,289769,Terem Moffi,0,,0,25,0,0,0,0,0,0,0,0,0,0,0
 14,Elversberg,Hamburg,Hamburg,376056,Otto Stange,0,,0,25,0,0,1,1,2,0,1,0,0,0,0
@@ -3756,10 +3756,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Leverkusen,Frankfurt,Leverkusen,298524,Jarell Quansah,1,RB,0,90,0,0,1,0,0,1,0,0,0,0,1
 14,Leverkusen,Frankfurt,Leverkusen,361212,Ibrahim Maza,1,AM,0,90,0,1,2,0,1,0,0,0,0,0,1
 14,Leverkusen,Frankfurt,Leverkusen,364080,Ezequiel Fernández,1,CM-R,0,90,0,0,0,0,1,4,1,0,0,0,1
-14,Leverkusen,Frankfurt,Leverkusen,270670,Moussa Diaby,1,AM-R,1,89,0,1,2,0,0,0,0,0,0,0,0
 14,Leverkusen,Frankfurt,Leverkusen,290044,Miguel Gutiérrez,1,LB,0,89,0,0,1,0,1,0,0,0,0,0,0
-14,Leverkusen,Frankfurt,Leverkusen,212330,Patrik Schick,1,F,0,83,1,0,3,2,0,2,0,0,0,0,0
-14,Leverkusen,Frankfurt,Leverkusen,361258,Afonso Moreira,1,AM-L,1,71,2,0,2,2,0,1,0,0,0,0,0
+14,Leverkusen,Frankfurt,Leverkusen,361258,Afonso Moreira,1,AM-L,0,89,2,0,2,2,0,1,0,0,0,0,0
+14,Leverkusen,Frankfurt,Leverkusen,212330,Patrik Schick,1,F,0,84,1,0,3,2,0,2,0,0,0,0,0
+14,Leverkusen,Frankfurt,Leverkusen,270670,Moussa Diaby,1,AM-R,0,71,0,1,2,0,0,0,0,0,0,0,0
 14,Leverkusen,Frankfurt,Leverkusen,301416,Malik Tillman,0,,0,19,0,1,0,0,0,2,0,0,0,0,1
 14,Leverkusen,Frankfurt,Leverkusen,398709,Christian Kofane,0,,0,6,0,0,1,1,1,0,0,0,0,0,1
 14,Leverkusen,Frankfurt,Leverkusen,263134,Nathan Tella,0,,0,1,1,0,1,1,0,0,0,0,0,0,1
@@ -3769,12 +3769,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Leverkusen,Frankfurt,Frankfurt,320882,Raphael Onyedika,1,CM-R,0,90,0,0,1,0,2,2,1,0,0,0,4
 14,Leverkusen,Frankfurt,Frankfurt,338950,Kauã Santos,1,G,0,90,0,0,0,0,0,0,0,0,0,3,4
 14,Leverkusen,Frankfurt,Frankfurt,355369,Can Uzun,1,AM,0,90,0,1,4,2,0,0,0,0,0,0,4
-14,Leverkusen,Frankfurt,Frankfurt,372788,Elias Baum,1,LB,0,90,0,0,0,0,1,0,0,1,0,0,1
 14,Leverkusen,Frankfurt,Frankfurt,406374,Jeremiaha Maluze,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,4
 14,Leverkusen,Frankfurt,Frankfurt,274887,Jonathan Burkardt,1,F,0,84,0,0,3,0,0,0,0,0,0,0,2
 14,Leverkusen,Frankfurt,Frankfurt,352179,Noël Aséko,1,CM-L,0,84,0,0,1,0,2,0,0,0,0,0,2
 14,Leverkusen,Frankfurt,Frankfurt,337306,Farès Chaïbi,1,AM-L,0,74,0,0,2,0,1,0,0,0,0,0,1
 14,Leverkusen,Frankfurt,Frankfurt,219627,Ritsu Doan,1,AM-R,0,71,0,0,0,0,1,1,1,0,0,0,1
+14,Leverkusen,Frankfurt,Frankfurt,372788,Elias Baum,1,LB,0,63,0,0,0,0,1,0,0,1,0,0,1
 14,Leverkusen,Frankfurt,Frankfurt,371596,Keita Kosugi,0,,0,19,0,0,0,0,0,0,0,0,0,0,3
 14,Leverkusen,Frankfurt,Frankfurt,416636,Ayoube Amaimouni,0,,0,16,0,0,1,0,0,0,0,0,0,0,3
 14,Leverkusen,Frankfurt,Frankfurt,359793,Younes Ebnoutalib,0,,0,6,0,0,0,0,0,0,0,0,0,0,2
@@ -3782,11 +3782,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Mainz,Köln,Mainz,154603,Danny da Costa,1,CD-R,0,90,0,0,2,0,0,0,0,0,0,0,2
 14,Mainz,Köln,Mainz,206114,Robin Zentner,1,G,0,90,0,0,0,0,0,0,0,0,0,2,2
 14,Mainz,Köln,Mainz,210818,Nadiem Amiri,1,CM-L,0,90,0,0,1,0,1,1,0,0,0,0,2
+14,Mainz,Köln,Mainz,234376,Phillip Tietz,1,CF-R,0,90,1,0,4,3,3,0,0,0,0,0,2
 14,Mainz,Köln,Mainz,238906,Stefan Posch,1,CD-L,0,90,1,0,3,1,1,0,0,0,0,0,2
 14,Mainz,Köln,Mainz,239574,Phillipp Mwene,1,LWB,0,90,0,1,0,0,2,0,0,0,0,0,2
 14,Mainz,Köln,Mainz,290398,Eric Martel,1,CM,0,90,0,1,1,0,1,1,0,0,0,0,2
 14,Mainz,Köln,Mainz,399746,Fabio Gruber,1,CD,0,90,0,0,0,0,1,0,1,0,0,0,2
-14,Mainz,Köln,Mainz,234376,Phillip Tietz,1,CF-R,0,89,1,0,4,3,3,0,0,0,0,0,2
 14,Mainz,Köln,Mainz,134103,Lee Jae-Sung,1,CM-R,0,71,0,0,2,1,0,1,0,0,0,0,2
 14,Mainz,Köln,Mainz,195027,Sheraldo Becker,1,CF-L,0,71,0,0,2,1,1,0,0,0,0,0,2
 14,Mainz,Köln,Mainz,175905,Silvan Widmer,1,RWB,0,26,0,0,1,0,1,0,0,0,0,0,1
@@ -3817,25 +3817,25 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Leipzig,Dortmund,Leipzig,277377,Maarten Vandevoordt,1,G,0,90,0,0,0,0,0,0,0,0,0,0,0
 14,Leipzig,Dortmund,Leipzig,323807,Neil El Aynaoui,1,CM-L,0,90,0,0,1,0,1,5,0,0,0,0,0
 14,Leipzig,Dortmund,Leipzig,357683,Brajan Gruda,1,RF,0,90,0,0,4,1,2,1,0,0,0,0,0
-14,Leipzig,Dortmund,Leipzig,222176,Christopher Nkunku,1,F,1,85,2,0,4,3,0,2,0,0,0,0,0
+14,Leipzig,Dortmund,Leipzig,222176,Christopher Nkunku,1,F,0,85,2,0,4,3,0,2,0,0,0,0,0
 14,Leipzig,Dortmund,Leipzig,319100,Castello Lukeba,1,CD-L,0,85,0,0,0,0,0,1,0,0,0,0,0
-14,Leipzig,Dortmund,Leipzig,319368,Antonio Nusa,1,LF,1,84,0,1,3,1,0,1,0,0,0,0,0
-14,Leipzig,Dortmund,Leipzig,330233,Ezechiel Banzuzi,1,CM-R,1,72,0,0,2,1,2,1,1,0,0,0,0
+14,Leipzig,Dortmund,Leipzig,319368,Antonio Nusa,1,LF,0,84,0,1,3,1,0,1,0,0,0,0,0
+14,Leipzig,Dortmund,Leipzig,330233,Ezechiel Banzuzi,1,CM-R,0,72,0,0,2,1,2,1,1,0,0,0,0
 14,Leipzig,Dortmund,Leipzig,307364,Rocco Reitz,0,,0,18,0,0,1,0,1,0,0,0,0,0,0
 14,Leipzig,Dortmund,Leipzig,366911,Tidiam Gomis,0,,0,6,0,0,2,0,0,0,0,0,0,0,0
 14,Leipzig,Dortmund,Leipzig,318316,Maxime Estève,0,,0,5,0,0,0,0,0,0,0,0,0,0,0
 14,Leipzig,Dortmund,Leipzig,324766,Rômulo,0,,0,5,0,0,1,0,0,0,0,0,0,0,0
 14,Leipzig,Dortmund,Dortmund,178380,Alexander Meyer,1,G,0,90,0,0,0,0,0,0,0,0,0,6,2
-14,Leipzig,Dortmund,Dortmund,220714,Waldemar Anton,1,CD,0,90,0,0,1,0,0,1,0,1,0,0,1
-14,Leipzig,Dortmund,Dortmund,222991,Julian Ryerson,1,RWB,0,90,0,0,0,0,2,3,0,1,0,0,1
 14,Leipzig,Dortmund,Dortmund,240912,Joey Veerman,1,CM,0,90,0,0,0,0,2,0,0,0,0,0,2
 14,Leipzig,Dortmund,Dortmund,286828,Nico Schlotterbeck,1,CD-L,0,90,0,0,1,0,1,2,0,0,0,0,2
 14,Leipzig,Dortmund,Dortmund,324820,Jobe Bellingham,1,CM-L,0,90,0,0,1,0,3,1,0,0,0,0,2
 14,Leipzig,Dortmund,Dortmund,371500,Kouakou Gadou,1,CD-R,0,90,0,0,0,0,2,0,0,0,0,0,2
 14,Leipzig,Dortmund,Dortmund,290639,Maximilian Beier,1,LWB,0,84,0,0,0,0,1,0,0,0,0,0,2
 14,Leipzig,Dortmund,Dortmund,291629,Fábio Silva,1,CF-L,0,84,0,0,1,0,1,1,0,0,0,0,2
+14,Leipzig,Dortmund,Dortmund,222991,Julian Ryerson,1,RWB,0,79,0,0,0,0,2,3,0,1,0,0,1
 14,Leipzig,Dortmund,Dortmund,294317,Carney Chukwuemeka,1,CM-R,0,75,0,0,0,0,0,0,0,0,0,0,1
 14,Leipzig,Dortmund,Dortmund,186381,Serhou Guirassy,1,CF-R,0,62,0,0,0,0,1,0,0,0,0,0,1
+14,Leipzig,Dortmund,Dortmund,220714,Waldemar Anton,1,CD,0,36,0,0,1,0,0,1,0,1,0,0,1
 14,Leipzig,Dortmund,Dortmund,403781,Mathis Albert,0,,0,28,0,0,2,0,0,1,0,0,0,0,1
 14,Leipzig,Dortmund,Dortmund,357801,Konstantinos Karetsas,0,,0,15,0,0,1,0,0,1,0,0,0,0,1
 14,Leipzig,Dortmund,Dortmund,310709,Daniel Svensson,0,,0,6,0,0,0,0,0,0,0,0,0,0,0
@@ -3846,9 +3846,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Freiburg,Stuttgart,Freiburg,337079,Yannick Engelhardt,1,CM-L,0,90,0,1,0,0,0,0,0,0,0,0,1
 14,Freiburg,Stuttgart,Freiburg,338852,Mio Backhaus,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
 14,Freiburg,Stuttgart,Freiburg,364596,Philipp Treu,1,LB,0,90,0,0,0,0,0,1,0,0,0,0,1
-14,Freiburg,Stuttgart,Freiburg,303031,Yuito Suzuki,1,AM,1,87,1,0,5,3,0,1,0,0,0,0,1
+14,Freiburg,Stuttgart,Freiburg,303031,Yuito Suzuki,1,AM,0,87,1,0,5,3,0,1,0,0,0,0,1
 14,Freiburg,Stuttgart,Freiburg,179571,Vincenzo Grifo,1,AM-L,0,86,0,0,2,0,0,0,0,0,0,0,1
-14,Freiburg,Stuttgart,Freiburg,171701,Lukas Kübler,1,RB,1,80,0,1,0,0,0,0,0,0,0,0,1
+14,Freiburg,Stuttgart,Freiburg,171701,Lukas Kübler,1,RB,0,80,0,1,0,0,0,0,0,0,0,0,1
 14,Freiburg,Stuttgart,Freiburg,231190,Niklas Beste,1,AM-R,0,65,0,0,2,1,0,0,0,0,0,0,1
 14,Freiburg,Stuttgart,Freiburg,238525,Lucas Höler,1,F,0,65,0,0,2,0,3,0,0,0,0,0,1
 14,Freiburg,Stuttgart,Freiburg,310883,Igor Matanovic,0,,0,25,0,0,0,0,1,0,0,0,0,0,0
@@ -3858,12 +3858,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Freiburg,Stuttgart,Freiburg,346208,Keisuke Goto,0,,0,3,1,0,2,2,0,0,0,0,0,0,0
 14,Freiburg,Stuttgart,Stuttgart,216225,Maximilian Mittelstädt,1,LB,0,90,1,0,1,1,0,1,0,0,0,0,2
 14,Freiburg,Stuttgart,Stuttgart,241742,Atakan Karazor,1,CM-R,0,90,0,0,0,0,1,3,0,0,0,0,2
-14,Freiburg,Stuttgart,Stuttgart,290232,Angelo Stiller,1,CM-L,0,90,0,0,0,0,1,0,0,1,0,0,1
+14,Freiburg,Stuttgart,Stuttgart,268951,Chris Führich,1,AM-L,0,90,0,1,0,0,0,0,0,0,0,0,1
 14,Freiburg,Stuttgart,Stuttgart,308461,Lorenz Assignon,1,RB,0,90,0,0,1,0,1,0,0,0,0,0,2
 14,Freiburg,Stuttgart,Stuttgart,336595,Bilal El Khannouss,1,AM,0,90,0,0,1,0,0,1,0,0,0,0,1
 14,Freiburg,Stuttgart,Stuttgart,362585,Dennis Seimen,1,G,0,90,0,0,0,0,0,0,0,0,0,6,2
 14,Freiburg,Stuttgart,Stuttgart,372026,Finn Jeltsch,1,CD-R,0,90,0,0,1,1,1,0,0,0,0,0,2
-14,Freiburg,Stuttgart,Stuttgart,268951,Chris Führich,1,AM-L,0,89,0,1,0,0,0,0,0,0,0,0,1
+14,Freiburg,Stuttgart,Stuttgart,290232,Angelo Stiller,1,CM-L,0,89,0,0,0,0,1,0,0,1,0,0,1
 14,Freiburg,Stuttgart,Stuttgart,269136,Ermedin Demirovic,1,F,0,70,0,0,4,2,0,0,0,0,0,0,1
 14,Freiburg,Stuttgart,Stuttgart,304019,Tiago Tomás,1,AM-R,0,70,0,0,3,0,0,0,0,0,0,0,1
 14,Freiburg,Stuttgart,Stuttgart,332574,Luca Jaquez,1,CD-L,0,70,0,0,1,0,0,1,0,0,0,0,1
@@ -3894,11 +3894,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Union Berlin,Hoffenheim,Hoffenheim,338854,Adam Daghim,1,RWB,0,90,2,0,5,4,0,1,0,0,0,0,1
 14,Union Berlin,Hoffenheim,Hoffenheim,359744,Mats Rots,1,CM-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 14,Union Berlin,Hoffenheim,Hoffenheim,362590,Leon Avdullahu,1,DM,0,90,0,0,0,0,0,3,0,0,0,0,1
-14,Union Berlin,Hoffenheim,Hoffenheim,336355,Bambasé Conté,1,CM-R,1,87,0,0,1,0,1,2,1,0,0,0,0
+14,Union Berlin,Hoffenheim,Hoffenheim,191209,Vladimír Coufal,1,CD-R,0,87,1,0,1,1,0,1,0,0,0,0,1
 14,Union Berlin,Hoffenheim,Hoffenheim,300095,Patrick Wimmer,1,LWB,0,78,0,0,2,0,1,2,0,0,0,0,0
-14,Union Berlin,Hoffenheim,Hoffenheim,191209,Vladimír Coufal,1,CD-R,1,72,1,0,1,1,0,1,0,0,0,0,1
-14,Union Berlin,Hoffenheim,Hoffenheim,292169,Adam Hlozek,1,CF-R,1,72,1,0,3,3,0,1,0,0,0,0,0
-14,Union Berlin,Hoffenheim,Hoffenheim,331057,Fisnik Asllani,1,CF-L,1,71,0,1,3,2,1,2,0,0,0,0,0
+14,Union Berlin,Hoffenheim,Hoffenheim,331057,Fisnik Asllani,1,CF-L,0,72,0,1,3,2,1,2,0,0,0,0,0
+14,Union Berlin,Hoffenheim,Hoffenheim,336355,Bambasé Conté,1,CM-R,0,72,0,0,1,0,1,2,1,0,0,0,0
+14,Union Berlin,Hoffenheim,Hoffenheim,292169,Adam Hlozek,1,CF-R,0,71,1,0,3,3,0,1,0,0,0,0,0
 14,Union Berlin,Hoffenheim,Hoffenheim,303792,Tim Lemperle,0,,0,19,0,0,0,0,0,0,0,0,0,0,1
 14,Union Berlin,Hoffenheim,Hoffenheim,139520,Andrej Kramaric,0,,0,18,0,1,2,0,0,0,0,0,0,0,1
 14,Union Berlin,Hoffenheim,Hoffenheim,403802,Natnael Abraha,0,,0,18,0,0,1,0,0,1,0,0,0,0,1
@@ -3910,8 +3910,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Schalke,Mönchengladbach,Schalke,246560,Hasan Kurucay,1,CD-L,0,90,0,0,0,0,0,2,0,0,0,0,1
 14,Schalke,Mönchengladbach,Schalke,318343,Soufian El-Faouzi,1,CM-R,0,90,0,0,2,1,1,2,0,0,0,0,1
 14,Schalke,Mönchengladbach,Schalke,403400,Mert Can Ayhan,1,CD-R,0,90,1,0,1,1,2,2,1,0,0,0,1
-14,Schalke,Mönchengladbach,Schalke,237224,Hwang Hee-Chan,1,CF-L,1,82,1,0,3,2,0,2,0,0,0,0,1
-14,Schalke,Mönchengladbach,Schalke,326766,Adrian Gantenbein,1,RWB,1,76,0,0,0,0,3,2,1,0,0,0,1
+14,Schalke,Mönchengladbach,Schalke,237224,Hwang Hee-Chan,1,CF-L,0,82,1,0,3,2,0,2,0,0,0,0,1
+14,Schalke,Mönchengladbach,Schalke,326766,Adrian Gantenbein,1,RWB,0,76,0,0,0,0,3,2,1,0,0,0,1
 14,Schalke,Mönchengladbach,Schalke,40791,Moussa Sylla,1,F,0,70,0,0,0,0,1,0,0,0,0,0,1
 14,Schalke,Mönchengladbach,Schalke,262862,Dejan Ljubicic,1,LWB,0,70,0,0,0,0,1,0,0,0,0,0,1
 14,Schalke,Mönchengladbach,Schalke,297565,Satoshi Tanaka,1,CM-L,0,70,0,0,0,0,1,1,0,0,0,0,1
@@ -3927,10 +3927,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Schalke,Mönchengladbach,Mönchengladbach,323061,Fabio Chiarodia,1,CD-L,0,90,0,0,1,0,0,1,0,0,0,0,2
 14,Schalke,Mönchengladbach,Mönchengladbach,341707,Zento Uno,1,CM-R,0,90,0,0,5,1,3,1,1,0,0,0,2
 14,Schalke,Mönchengladbach,Mönchengladbach,408539,Wael Mohya,1,CF-L,0,90,0,0,2,0,0,1,0,0,0,0,2
-14,Schalke,Mönchengladbach,Mönchengladbach,185906,Tim Kleindienst,1,F,1,81,1,0,3,1,1,0,0,0,0,0,1
+14,Schalke,Mönchengladbach,Mönchengladbach,185906,Tim Kleindienst,1,F,0,81,1,0,3,1,1,0,0,0,0,0,1
 14,Schalke,Mönchengladbach,Mönchengladbach,196029,Franck Honorat,1,CF-R,0,45,0,0,1,0,2,0,0,0,0,0,1
 14,Schalke,Mönchengladbach,Mönchengladbach,238033,Kou Itakura,1,CD,0,45,0,0,0,0,0,0,0,0,0,0,1
-14,Schalke,Mönchengladbach,Mönchengladbach,238527,Florian Neuhaus,1,CM-L,1,45,0,0,1,1,1,1,1,0,0,0,1
+14,Schalke,Mönchengladbach,Mönchengladbach,238527,Florian Neuhaus,1,CM-L,0,45,0,0,1,1,1,1,1,0,0,0,1
 14,Schalke,Mönchengladbach,Mönchengladbach,258876,Robin Hack,0,,0,45,0,1,1,1,1,0,0,0,0,0,1
 14,Schalke,Mönchengladbach,Mönchengladbach,330239,Hugo Bolin,0,,0,45,0,0,2,0,1,0,0,0,0,0,1
 14,Schalke,Mönchengladbach,Mönchengladbach,384410,Jan Leszczynski,0,,0,45,0,0,0,0,0,0,0,0,0,0,1

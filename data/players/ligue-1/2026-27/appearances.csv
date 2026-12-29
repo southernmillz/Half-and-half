@@ -2,10 +2,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Marseille,Strasbourg,Marseille,159051,Emerson,1,LB,0,90,0,0,0,0,1,2,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,159543,Pierre-Emile Højbjerg,1,CM-L,0,90,1,0,3,1,0,1,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,228707,Jeffrey de Lange,1,G,0,90,0,0,0,0,0,0,0,0,0,2,0
+1,Marseille,Strasbourg,Marseille,256773,Angel Gomes,1,AM,0,90,0,1,3,1,1,1,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,259743,Amine Gouiri,1,F,0,90,2,0,5,3,0,3,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,266027,Timothy Weah,1,RB,0,90,0,0,0,0,2,0,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,289114,Igor Paixão,1,AM-L,0,90,0,0,1,1,1,2,0,0,0,0,0
-1,Marseille,Strasbourg,Marseille,256773,Angel Gomes,1,AM,0,89,0,1,3,1,1,1,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,152270,Geoffrey Kondogbia,1,CD-L,0,83,0,0,0,0,0,1,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,238917,Amine Harit,1,AM-R,0,83,0,0,1,1,0,1,0,0,0,0,0
 1,Marseille,Strasbourg,Marseille,277525,Himad Abdelli,1,CM-R,0,83,0,0,0,0,0,0,0,0,0,0,0
@@ -19,13 +19,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Marseille,Strasbourg,Strasbourg,304256,Filip Jørgensen,1,G,0,90,0,0,0,0,0,0,0,0,0,4,4
 1,Marseille,Strasbourg,Strasbourg,346636,Guela Doué,1,RB,0,90,0,0,1,0,1,0,0,0,0,0,4
 1,Marseille,Strasbourg,Strasbourg,359934,Lucas Høgsberg,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,4
-1,Marseille,Strasbourg,Strasbourg,378491,Samir El Mourabet,1,CM-L,0,90,0,0,0,0,2,0,0,1,0,0,1
 1,Marseille,Strasbourg,Strasbourg,379012,Gessime Yassine,1,AM-L,0,90,0,0,2,1,2,3,0,0,0,0,4
 1,Marseille,Strasbourg,Strasbourg,303787,Sebastian Nanasi,1,AM,0,79,0,0,0,0,0,0,0,0,0,0,2
 1,Marseille,Strasbourg,Strasbourg,374221,Genesis Antwi,1,LB,0,79,0,0,0,0,0,0,0,0,0,0,2
 1,Marseille,Strasbourg,Strasbourg,305797,Sékou Mara,1,F,0,69,0,0,0,0,1,0,1,0,0,0,2
 1,Marseille,Strasbourg,Strasbourg,350501,Samuel Amo-Ameyaw,1,AM-R,0,69,0,0,1,0,0,2,1,0,0,0,2
 1,Marseille,Strasbourg,Strasbourg,368325,Diogo Sousa,1,CM-R,0,69,0,0,1,1,3,0,0,0,0,0,2
+1,Marseille,Strasbourg,Strasbourg,378491,Samir El Mourabet,1,CM-L,0,59,0,0,0,0,2,0,0,1,0,0,1
 1,Marseille,Strasbourg,Strasbourg,290230,Giovanni Reyna,0,,0,21,0,0,0,0,0,1,0,0,0,0,2
 1,Marseille,Strasbourg,Strasbourg,353378,Pape Diop,0,,0,21,0,0,0,0,0,0,0,0,0,0,2
 1,Marseille,Strasbourg,Strasbourg,3117410,Jacobo Ortega Conde,0,,0,21,0,0,0,0,0,0,0,0,0,0,2
@@ -37,11 +37,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Lens,Auxerre,Lens,341720,Yassine Titraoui,1,CM-L,0,90,0,0,0,0,0,2,0,0,0,0,2
 1,Lens,Auxerre,Lens,344517,Robin Risser,1,G,0,90,0,0,0,0,0,0,0,0,0,2,2
 1,Lens,Auxerre,Lens,401306,Souleymane Sagnan,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,2
-1,Lens,Auxerre,Lens,364180,Franjo Ivanovic,1,CF-L,1,79,1,0,3,2,1,2,0,0,0,0,1
+1,Lens,Auxerre,Lens,350577,Pierre Ganiou,1,CD,0,79,1,0,1,1,0,2,0,0,0,0,2
 1,Lens,Auxerre,Lens,258871,Michaël Cuisance,1,CM-R,0,71,0,0,1,0,1,0,0,0,0,0,2
-1,Lens,Auxerre,Lens,350577,Pierre Ganiou,1,CD,1,71,1,0,1,1,0,2,0,0,0,0,2
-1,Lens,Auxerre,Lens,286011,Saud Abdulhamid,1,RWB,1,62,1,0,1,1,1,1,0,0,0,0,1
-1,Lens,Auxerre,Lens,308246,Abdallah Sima,1,F,1,62,0,1,0,0,0,2,0,0,0,0,2
+1,Lens,Auxerre,Lens,308246,Abdallah Sima,1,F,0,71,0,1,0,0,0,2,0,0,0,0,2
+1,Lens,Auxerre,Lens,286011,Saud Abdulhamid,1,RWB,0,62,1,0,1,1,1,1,0,0,0,0,1
+1,Lens,Auxerre,Lens,364180,Franjo Ivanovic,1,CF-L,0,62,1,0,3,2,1,2,0,0,0,0,1
 1,Lens,Auxerre,Lens,158066,Thorgan Hazard,0,,0,28,0,0,1,0,0,1,0,0,0,0,1
 1,Lens,Auxerre,Lens,288481,Michal Skoras,0,,0,28,0,1,0,0,1,4,0,0,0,0,1
 1,Lens,Auxerre,Lens,222180,Odsonne Édouard,0,,0,19,0,0,1,1,0,1,0,0,0,0,0
@@ -52,12 +52,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Lens,Auxerre,Auxerre,335320,Lamine Sy,1,RB,0,90,1,0,1,1,2,0,0,0,0,0,5
 1,Lens,Auxerre,Auxerre,344520,Clément Akpa,1,LB,0,90,0,0,0,0,2,0,0,0,0,0,5
 1,Lens,Auxerre,Auxerre,345926,Mamadou Diop,1,G,0,90,0,0,0,0,0,0,0,0,0,4,5
-1,Lens,Auxerre,Auxerre,362476,Christ Makosso,1,CD-L,0,90,0,0,0,0,2,1,0,1,0,0,1
 1,Lens,Auxerre,Auxerre,359360,Arthur Piedfort,1,CM,0,87,0,0,0,0,2,0,0,0,0,0,5
 1,Lens,Auxerre,Auxerre,243748,Danny Namaso,1,F,0,77,1,0,2,1,2,1,0,0,0,0,4
 1,Lens,Auxerre,Auxerre,297775,Naouirou Ahamada,1,CM-R,0,77,0,0,1,1,0,1,0,0,0,0,4
 1,Lens,Auxerre,Auxerre,268591,Romain Faivre,1,RF,0,67,0,0,1,0,1,0,0,0,0,0,4
 1,Lens,Auxerre,Auxerre,392126,Aristide Zossou,1,LF,0,67,0,0,1,0,1,0,0,0,0,0,4
+1,Lens,Auxerre,Auxerre,362476,Christ Makosso,1,CD-L,0,35,0,0,0,0,2,1,0,1,0,0,1
 1,Lens,Auxerre,Auxerre,379070,Rayan Mandengue,0,,0,23,0,1,0,0,4,1,0,0,0,0,1
 1,Lens,Auxerre,Auxerre,416458,Lamfia Dioubaté,0,,0,23,0,0,1,0,1,0,1,0,0,0,1
 1,Lens,Auxerre,Auxerre,323175,Lasso Coulibaly,0,,0,13,0,0,0,0,0,0,0,0,0,0,1
@@ -70,10 +70,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Le Mans,Brest,Le Mans,397317,Théo Eyoum,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,2
 1,Le Mans,Brest,Le Mans,397394,Noa Boissé,1,CD-R,0,90,0,0,0,0,3,1,0,0,0,0,2
 1,Le Mans,Brest,Le Mans,289837,Yasser Larouci,1,LWB,0,81,0,0,2,1,1,1,0,0,0,0,2
-1,Le Mans,Brest,Le Mans,233702,Dame Guèye,1,CF-R,1,72,1,0,1,1,2,0,0,0,0,0,2
-1,Le Mans,Brest,Le Mans,268720,Louis Mafouta,1,CF-L,1,72,1,1,2,2,3,0,0,0,0,0,2
-1,Le Mans,Brest,Le Mans,287606,Alexandre Lauray,1,CM,1,63,0,0,0,0,1,1,1,0,0,0,2
-1,Le Mans,Brest,Le Mans,418536,Adil Bourabaa,1,CM-R,1,63,0,1,1,0,1,0,0,0,0,0,2
+1,Le Mans,Brest,Le Mans,233702,Dame Guèye,1,CF-R,0,72,1,0,1,1,2,0,0,0,0,0,2
+1,Le Mans,Brest,Le Mans,418536,Adil Bourabaa,1,CM-R,0,72,0,1,1,0,1,0,0,0,0,0,2
+1,Le Mans,Brest,Le Mans,268720,Louis Mafouta,1,CF-L,0,63,1,1,2,2,3,0,0,0,0,0,2
+1,Le Mans,Brest,Le Mans,287606,Alexandre Lauray,1,CM,0,63,0,0,0,0,1,1,1,0,0,0,2
 1,Le Mans,Brest,Le Mans,330722,Lucas Bretelle,0,,0,27,0,0,0,0,1,0,0,0,0,0,0
 1,Le Mans,Brest,Le Mans,357006,Erwan Colas,0,,0,27,0,0,0,0,0,0,0,0,0,0,0
 1,Le Mans,Brest,Le Mans,279137,Bilal Brahimi,0,,0,18,0,0,0,0,0,1,0,0,0,0,0
@@ -86,8 +86,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Le Mans,Brest,Brest,291850,Joris Chotard,1,CM-R,0,90,0,0,2,0,2,1,0,0,0,0,2
 1,Le Mans,Brest,Brest,324572,Bradley Locko,1,LB,0,90,0,0,0,0,0,1,0,0,0,0,2
 1,Le Mans,Brest,Brest,397594,Raphaël Le Guen,1,CD-L,0,90,0,0,3,0,0,0,0,0,0,0,2
-1,Le Mans,Brest,Brest,230896,Romain Del Castillo,1,AM-R,1,89,1,0,1,1,0,1,0,0,0,0,2
-1,Le Mans,Brest,Brest,330412,Kamory Doumbia,1,AM,1,71,1,1,4,1,1,1,0,0,0,0,2
+1,Le Mans,Brest,Brest,330412,Kamory Doumbia,1,AM,0,89,1,1,4,1,1,1,0,0,0,0,2
+1,Le Mans,Brest,Brest,230896,Romain Del Castillo,1,AM-R,0,71,1,0,1,1,0,1,0,0,0,0,2
 1,Le Mans,Brest,Brest,365783,Pathé Mboup,1,AM-L,0,71,0,0,2,1,6,1,0,0,0,0,2
 1,Le Mans,Brest,Brest,355998,Joseph Nonge,1,CM-L,0,63,0,0,0,0,0,3,0,0,0,0,2
 1,Le Mans,Brest,Brest,321098,Mamady Diambou,0,,0,27,0,0,2,0,1,0,0,0,0,0,0
@@ -208,9 +208,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Angers,Lille,Lille,340900,Alexsandro,1,CD-L,0,90,0,0,0,0,1,1,0,0,0,0,0
 1,Angers,Lille,Lille,345988,Ngal'ayel Mukau,1,CM-R,0,90,0,0,0,0,2,0,0,0,0,0,0
 1,Angers,Lille,Lille,346844,Tiago Santos,1,RB,0,90,1,0,2,2,1,1,0,0,0,0,0
-1,Angers,Lille,Lille,250853,Romain Perraud,1,LB,1,76,0,0,1,0,1,0,1,0,0,0,0
-1,Angers,Lille,Lille,318779,Hákon Haraldsson,1,AM,1,76,0,0,3,3,4,1,1,0,0,0,0
-1,Angers,Lille,Lille,88965,Olivier Giroud,1,F,1,63,1,0,1,1,0,1,0,0,0,0,0
+1,Angers,Lille,Lille,250853,Romain Perraud,1,LB,0,76,0,0,1,0,1,0,1,0,0,0,0
+1,Angers,Lille,Lille,318779,Hákon Haraldsson,1,AM,0,76,0,0,3,3,4,1,1,0,0,0,0
+1,Angers,Lille,Lille,88965,Olivier Giroud,1,F,0,63,1,0,1,1,0,1,0,0,0,0,0
 1,Angers,Lille,Lille,355971,Ethan Mbappé,1,AM-R,0,63,0,0,2,1,0,2,0,0,0,0,0
 1,Angers,Lille,Lille,337855,Basar Önal,1,AM-L,0,57,0,0,0,0,1,1,0,0,0,0,0
 1,Angers,Lille,Lille,288900,Felix Correia,0,,0,33,0,0,0,0,1,1,0,0,0,0,0
@@ -240,9 +240,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Le Havre,Monaco,Monaco,195501,Aleksandr Golovin,1,AM,0,90,0,0,2,2,0,0,1,0,0,0,0
 1,Le Havre,Monaco,Monaco,222628,Denis Zakaria,1,CM-L,0,90,0,0,1,0,0,3,0,0,0,0,0
 1,Le Havre,Monaco,Monaco,362288,Sadibou Sané,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,0
-1,Le Havre,Monaco,Monaco,310640,Vanderson,1,RB,1,89,0,0,1,0,3,0,1,0,0,0,0
+1,Le Havre,Monaco,Monaco,310640,Vanderson,1,RB,0,89,0,0,1,0,3,0,1,0,0,0,0
 1,Le Havre,Monaco,Monaco,356925,Stanis Idumbo,1,AM-L,0,81,0,0,4,1,1,2,0,0,0,0,0
-1,Le Havre,Monaco,Monaco,316559,Názinho,1,LB,1,80,0,1,0,0,0,1,0,0,0,0,0
+1,Le Havre,Monaco,Monaco,316559,Názinho,1,LB,0,80,0,1,0,0,0,1,0,0,0,0,0
 1,Le Havre,Monaco,Monaco,208518,Mamadou Coulibaly,1,AM-R,0,57,0,0,0,0,1,2,0,0,0,0,0
 1,Le Havre,Monaco,Monaco,365789,Paris Brunner,1,F,0,57,0,0,4,1,0,0,0,0,0,0,0
 1,Le Havre,Monaco,Monaco,308552,Mika Biereth,0,,0,33,0,0,0,0,0,2,0,0,0,0,0
@@ -256,11 +256,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Rennes,PSG,Rennes,307713,Charlie Cresswell,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,2
 1,Rennes,PSG,Rennes,323850,Esteban Lepaul,1,F,0,90,1,0,2,1,0,0,0,0,0,0,2
 1,Rennes,PSG,Rennes,376339,Abdelhamid Aït Boudlal,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,2
-1,Rennes,PSG,Rennes,190806,Przemyslaw Frankowski,1,RB,1,88,0,1,0,0,0,0,0,0,0,0,2
+1,Rennes,PSG,Rennes,190806,Przemyslaw Frankowski,1,RB,0,88,0,1,0,0,0,0,0,0,0,0,2
 1,Rennes,PSG,Rennes,297743,Issa Soumaré,1,LM,0,88,0,0,0,0,1,3,0,0,0,0,2
-1,Rennes,PSG,Rennes,257489,Mousa Al-Tamari,1,RM,1,78,0,0,2,0,1,0,1,0,0,0,1
+1,Rennes,PSG,Rennes,243844,Sebastian Szymanski,1,CM-R,0,78,1,0,1,1,0,1,0,0,0,0,1
 1,Rennes,PSG,Rennes,372260,Mahamadou Nagida,1,LB,0,78,0,0,2,0,2,0,0,0,0,0,1
-1,Rennes,PSG,Rennes,243844,Sebastian Szymanski,1,CM-R,1,72,1,0,1,1,0,1,0,0,0,0,1
+1,Rennes,PSG,Rennes,257489,Mousa Al-Tamari,1,RM,0,72,0,0,2,0,1,0,1,0,0,0,1
 1,Rennes,PSG,Rennes,223120,Ludovic Blas,0,,0,18,0,0,2,1,0,0,0,0,0,0,1
 1,Rennes,PSG,Rennes,313890,Quentin Merlin,0,,0,12,0,0,0,0,0,0,0,0,0,0,1
 1,Rennes,PSG,Rennes,398977,Henrick Do Marcolino,0,,0,12,0,0,0,0,0,0,0,0,0,0,1
@@ -289,9 +289,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Lille,PSG,Lille,318577,Nathan Ngoy,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,2
 2,Lille,PSG,Lille,340900,Alexsandro,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,2
 2,Lille,PSG,Lille,346844,Tiago Santos,1,RB,0,90,0,0,0,0,0,1,0,0,0,0,2
-2,Lille,PSG,Lille,318779,Hákon Haraldsson,1,AM,1,80,1,0,2,1,1,0,0,0,0,0,0
+2,Lille,PSG,Lille,318779,Hákon Haraldsson,1,AM,0,80,1,0,2,1,1,0,0,0,0,0,0
 2,Lille,PSG,Lille,355971,Ethan Mbappé,1,AM-R,0,68,0,0,2,1,1,2,0,0,0,0,0
-2,Lille,PSG,Lille,123683,Benjamin André,1,CM-R,1,61,0,0,0,0,3,1,1,0,0,0,0
+2,Lille,PSG,Lille,123683,Benjamin André,1,CM-R,0,61,0,0,0,0,3,1,1,0,0,0,0
 2,Lille,PSG,Lille,288900,Felix Correia,1,AM-L,0,61,0,0,1,0,1,0,0,0,0,0,0
 2,Lille,PSG,Lille,231778,Gaetan Perrin,0,,0,29,0,0,0,0,0,0,0,0,0,0,2
 2,Lille,PSG,Lille,345988,Ngal'ayel Mukau,0,,0,29,0,0,0,0,0,0,0,0,0,0,2
@@ -314,13 +314,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Lille,PSG,PSG,379088,Senny Mayulu,0,,0,18,0,0,0,0,1,0,0,0,0,0,1
 2,Lille,PSG,PSG,403578,Dro Fernández,0,,0,12,0,0,0,0,0,0,0,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,290101,Andrew Omobamidele,1,CD-L,0,90,0,0,1,0,0,0,0,0,0,0,1
+2,Strasbourg,Lens,Strasbourg,303787,Sebastian Nanasi,1,LF,0,90,0,2,2,1,1,0,0,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,304256,Filip Jørgensen,1,G,0,90,0,0,0,0,0,1,0,0,0,6,1
 2,Strasbourg,Lens,Strasbourg,353378,Pape Diop,1,CM,0,90,0,0,3,0,2,3,0,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,362926,Jeyland Mitchell,1,CD-R,0,90,0,0,1,0,1,0,1,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,368325,Diogo Sousa,1,CM-R,0,90,0,0,0,0,3,0,0,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,374221,Genesis Antwi,1,RB,0,90,0,0,0,0,0,0,0,0,0,0,1
-2,Strasbourg,Lens,Strasbourg,303787,Sebastian Nanasi,1,LF,0,89,0,2,2,1,1,0,0,0,0,0,1
-2,Strasbourg,Lens,Strasbourg,379012,Gessime Yassine,1,RF,0,89,2,0,3,2,1,4,1,0,0,0,1
+2,Strasbourg,Lens,Strasbourg,379012,Gessime Yassine,1,RF,0,90,2,0,3,2,1,4,1,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,359934,Lucas Høgsberg,1,LB,0,83,0,0,0,0,0,0,0,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,3117410,Jacobo Ortega Conde,1,F,0,83,0,0,3,2,2,1,0,0,0,0,1
 2,Strasbourg,Lens,Strasbourg,290230,Giovanni Reyna,1,CM-L,0,76,0,0,2,1,0,1,0,0,0,0,1
@@ -353,9 +353,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Auxerre,Angers,Auxerre,345926,Mamadou Diop,1,G,0,90,0,0,0,0,0,0,0,0,0,3,3
 2,Auxerre,Angers,Auxerre,359360,Arthur Piedfort,1,CM,0,80,0,0,0,0,0,2,0,0,0,0,3
 2,Auxerre,Angers,Auxerre,243748,Danny Namaso,1,F,0,71,0,0,1,1,1,0,0,0,0,0,2
-2,Auxerre,Angers,Auxerre,268591,Romain Faivre,1,RF,1,71,0,1,2,1,1,0,0,0,0,0,2
-2,Auxerre,Angers,Auxerre,349185,Remy Labeau Lascary,1,LF,1,62,1,0,5,4,0,1,0,0,0,0,1
-2,Auxerre,Angers,Auxerre,404532,Elikya Legros,1,CD-L,1,61,0,0,0,0,3,0,1,0,0,0,1
+2,Auxerre,Angers,Auxerre,268591,Romain Faivre,1,RF,0,71,0,1,2,1,1,0,0,0,0,0,2
+2,Auxerre,Angers,Auxerre,404532,Elikya Legros,1,CD-L,0,62,0,0,0,0,3,0,1,0,0,0,1
+2,Auxerre,Angers,Auxerre,349185,Remy Labeau Lascary,1,LF,0,61,1,0,5,4,0,1,0,0,0,0,1
 2,Auxerre,Angers,Auxerre,310134,Fredrik Oppegard,0,,0,29,0,0,0,0,0,0,0,0,0,0,2
 2,Auxerre,Angers,Auxerre,392126,Aristide Zossou,0,,0,28,0,0,1,0,1,0,0,0,0,0,2
 2,Auxerre,Angers,Auxerre,255625,Thelonius Bair,0,,0,19,0,0,1,0,0,0,0,0,0,0,1
@@ -384,9 +384,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Brest,Toulouse,Brest,324572,Bradley Locko,1,LB,0,90,0,0,0,0,2,4,1,0,0,0,2
 2,Brest,Toulouse,Brest,397594,Raphaël Le Guen,1,CD-R,0,90,0,0,2,0,0,1,0,0,0,0,2
 2,Brest,Toulouse,Brest,180174,Gautier Lloris,1,CD-L,0,83,0,0,1,0,0,0,0,0,0,0,2
-2,Brest,Toulouse,Brest,330412,Kamory Doumbia,1,AM,1,83,1,0,2,1,1,4,0,0,0,0,2
-2,Brest,Toulouse,Brest,321098,Mamady Diambou,1,CM-L,1,75,0,1,4,2,2,1,0,0,0,0,2
-2,Brest,Toulouse,Brest,365783,Pathé Mboup,1,AM-L,1,75,0,0,4,1,7,0,1,0,0,0,2
+2,Brest,Toulouse,Brest,365783,Pathé Mboup,1,AM-L,0,83,0,0,4,1,7,0,1,0,0,0,2
+2,Brest,Toulouse,Brest,321098,Mamady Diambou,1,CM-L,0,75,0,1,4,2,2,1,0,0,0,0,2
+2,Brest,Toulouse,Brest,330412,Kamory Doumbia,1,AM,0,75,1,0,2,1,1,4,0,0,0,0,2
 2,Brest,Toulouse,Brest,230896,Romain Del Castillo,1,AM-R,0,67,0,0,0,0,3,0,0,0,0,0,2
 2,Brest,Toulouse,Brest,259960,Mama Baldé,0,,0,23,0,0,3,0,1,1,0,0,0,0,0
 2,Brest,Toulouse,Brest,250377,Hugo Magnetti,0,,0,15,0,1,1,0,0,1,0,0,0,0,0
@@ -431,10 +431,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Lorient,Troyes,Troyes,346359,Mouhamed Diop,1,CM-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 2,Lorient,Troyes,Troyes,386387,Merwan Ifnaoui,1,AM-R,0,90,0,0,0,0,1,1,0,0,0,0,1
 2,Lorient,Troyes,Troyes,408780,Anis Ouzenadji,1,LB,0,90,0,0,0,0,0,3,0,0,0,0,1
-2,Lorient,Troyes,Troyes,176406,Renaud Ripart,1,F,1,86,1,0,5,1,0,1,0,0,0,0,1
-2,Lorient,Troyes,Troyes,334281,Lucas Maronnier,1,RB,1,86,1,0,1,1,2,0,0,0,0,0,1
+2,Lorient,Troyes,Troyes,176406,Renaud Ripart,1,F,0,86,1,0,5,1,0,1,0,0,0,0,1
+2,Lorient,Troyes,Troyes,334281,Lucas Maronnier,1,RB,0,86,1,0,1,1,2,0,0,0,0,0,1
 2,Lorient,Troyes,Troyes,286972,Iron Gomis,1,AM-L,0,85,0,0,2,0,2,1,0,0,0,0,1
-2,Lorient,Troyes,Troyes,270173,Antoine Mille,1,CM-R,1,78,0,1,1,0,3,0,0,0,0,0,1
+2,Lorient,Troyes,Troyes,270173,Antoine Mille,1,CM-R,0,78,0,1,1,0,3,0,0,0,0,0,1
 2,Lorient,Troyes,Troyes,351379,Hugo Picard,1,AM,0,67,0,0,0,0,1,0,0,0,0,0,1
 2,Lorient,Troyes,Troyes,298511,Kandet Diawara,0,,0,23,0,0,0,0,0,1,0,0,0,0,0
 2,Lorient,Troyes,Troyes,323058,Dermane Karim,0,,0,12,0,0,0,0,1,0,0,0,0,0,0
@@ -457,12 +457,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Lyon,Le Havre,Lyon,285088,Abner,0,,0,10,0,0,0,0,0,1,0,0,0,0,0
 2,Lyon,Le Havre,Lyon,305545,Pavel Sulc,0,,0,10,0,0,1,1,0,0,0,0,0,0,0
 2,Lyon,Le Havre,Le Havre,211669,Lionel Mpasi,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
+2,Lyon,Le Havre,Le Havre,231366,Mbwana Samatta,1,F,0,90,1,0,4,1,0,0,0,0,0,0,1
 2,Lyon,Le Havre,Le Havre,246847,Ahmed Touba,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 2,Lyon,Le Havre,Le Havre,258270,Ayumu Seko,1,CD-R,0,90,0,0,1,0,2,0,1,0,0,0,1
 2,Lyon,Le Havre,Le Havre,291982,Rassoul Ndiaye,1,CF-R,0,90,0,0,1,1,2,2,0,0,0,0,1
 2,Lyon,Le Havre,Le Havre,319285,Amir Richardson,1,CM-L,0,90,0,0,1,0,0,1,0,0,0,0,1
 2,Lyon,Le Havre,Le Havre,340583,Junior Mwanga,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,1
-2,Lyon,Le Havre,Le Havre,231366,Mbwana Samatta,1,F,0,89,1,0,4,1,0,0,0,0,0,0,1
 2,Lyon,Le Havre,Le Havre,297167,Timothee Pembélé,1,LWB,0,76,0,0,0,0,2,0,0,0,0,0,0
 2,Lyon,Le Havre,Le Havre,346519,Simon Ebonog,1,CM-R,0,76,0,0,1,1,1,2,0,0,0,0,0
 2,Lyon,Le Havre,Le Havre,325043,Kaito Mizuta,1,CF-L,0,65,0,0,2,0,1,1,0,0,0,0,0
@@ -510,10 +510,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Rennes,Le Mans,Rennes,323850,Esteban Lepaul,1,F,0,90,2,0,6,4,1,2,1,0,0,0,2
 2,Rennes,Le Mans,Rennes,376339,Abdelhamid Aït Boudlal,1,CD-L,0,90,0,0,0,0,1,0,1,0,0,0,2
 2,Rennes,Le Mans,Rennes,313890,Quentin Merlin,1,LB,0,78,0,0,0,0,2,1,0,0,0,0,2
+2,Rennes,Le Mans,Rennes,207136,Valentin Rongier,1,CM,0,74,1,0,1,1,2,0,0,0,0,0,2
 2,Rennes,Le Mans,Rennes,257489,Mousa Al-Tamari,1,RF,0,74,0,0,3,2,1,1,0,0,0,0,2
-2,Rennes,Le Mans,Rennes,297743,Issa Soumaré,1,LF,1,74,0,1,2,0,2,1,1,0,0,0,2
-2,Rennes,Le Mans,Rennes,207136,Valentin Rongier,1,CM,1,60,1,0,1,1,2,0,0,0,0,0,2
 2,Rennes,Le Mans,Rennes,243844,Sebastian Szymanski,1,CM-R,0,60,0,0,1,0,0,0,0,0,0,0,2
+2,Rennes,Le Mans,Rennes,297743,Issa Soumaré,1,LF,0,60,0,1,2,0,2,1,1,0,0,0,2
 2,Rennes,Le Mans,Rennes,242738,Arnaud Nordin,0,,0,30,0,0,2,1,0,0,0,0,0,0,0
 2,Rennes,Le Mans,Rennes,268966,Mahdi Camara,0,,0,30,0,0,0,0,0,1,0,0,0,0,0
 2,Rennes,Le Mans,Rennes,223120,Ludovic Blas,0,,0,16,0,0,2,0,0,1,0,0,0,0,0
@@ -525,16 +525,16 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Rennes,Le Mans,Le Mans,393721,Harold Voyer,1,CD-L,0,90,0,0,0,0,1,0,1,0,0,0,3
 2,Rennes,Le Mans,Le Mans,397317,Théo Eyoum,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,3
 2,Rennes,Le Mans,Le Mans,397394,Noa Boissé,1,CD-R,0,90,0,0,0,0,2,0,0,0,0,0,3
+2,Rennes,Le Mans,Le Mans,331636,Lucas Calodat,1,LWB,0,89,0,1,1,1,1,1,0,0,0,0,2
 2,Rennes,Le Mans,Le Mans,233308,Nicolas Kocik,1,G,0,81,0,0,0,0,0,0,0,0,0,5,2
 2,Rennes,Le Mans,Le Mans,418536,Adil Bourabaa,1,CM-L,0,81,0,0,2,0,2,3,0,0,0,0,2
 2,Rennes,Le Mans,Le Mans,233702,Dame Guèye,1,CF-R,0,68,0,0,2,0,1,0,0,0,0,0,2
-2,Rennes,Le Mans,Le Mans,331636,Lucas Calodat,1,LWB,0,68,0,1,1,1,1,1,0,0,0,0,2
 2,Rennes,Le Mans,Le Mans,330722,Lucas Bretelle,1,CM-R,0,60,0,0,0,0,0,0,0,0,0,0,2
 2,Rennes,Le Mans,Le Mans,315460,Jean Vercruysse,0,,0,30,0,0,0,0,2,2,0,0,0,0,1
-2,Rennes,Le Mans,Le Mans,30302,Djibril Sidibé,0,,0,22,0,0,0,0,1,0,0,1,0,0,0
 2,Rennes,Le Mans,Le Mans,232335,Antoine Rabillard,0,,0,22,0,0,0,0,0,1,0,0,0,0,1
 2,Rennes,Le Mans,Le Mans,299457,Ewan Hatfout,0,,0,9,0,0,0,0,0,1,0,0,0,0,1
 2,Rennes,Le Mans,Le Mans,332827,Milan Robin,0,,0,9,0,0,0,0,0,0,0,0,0,0,1
+2,Rennes,Le Mans,Le Mans,30302,Djibril Sidibé,0,,0,1,0,0,0,0,1,0,0,1,0,0,0
 2,Monaco,Marseille,Monaco,38721,Lamine Camara,1,CM-R,0,90,0,0,0,0,1,3,1,0,0,0,0
 2,Monaco,Marseille,Monaco,134169,Lukas Hradecky,1,G,0,90,0,0,0,0,0,0,1,0,0,2,0
 2,Monaco,Marseille,Monaco,155532,Eric Dier,1,CD-L,0,90,0,1,1,0,0,0,0,0,0,0,0
@@ -604,11 +604,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Lyon,Auxerre,Lyon,276265,Loïs Openda,1,F,0,90,0,1,9,3,1,0,0,0,0,0,1
 3,Lyon,Auxerre,Lyon,285088,Abner,1,LB,0,90,0,0,0,0,0,2,0,0,0,0,1
 3,Lyon,Auxerre,Lyon,370758,Zachary Athekame,1,RB,0,90,1,0,1,1,0,0,0,0,0,0,1
-3,Lyon,Auxerre,Lyon,298522,Tyler Morton,1,CM,1,86,0,0,1,0,2,0,1,0,0,0,1
-3,Lyon,Auxerre,Lyon,320945,Felix Bacher,1,CD-R,1,86,1,0,1,1,1,0,1,0,0,0,1
+3,Lyon,Auxerre,Lyon,298522,Tyler Morton,1,CM,0,86,0,0,1,0,2,0,1,0,0,0,1
+3,Lyon,Auxerre,Lyon,320945,Felix Bacher,1,CD-R,0,86,1,0,1,1,1,0,1,0,0,0,1
 3,Lyon,Auxerre,Lyon,290401,Mads Bidstrup,1,CM-R,0,76,0,0,2,0,0,2,0,0,0,0,1
-3,Lyon,Auxerre,Lyon,305545,Pavel Sulc,1,CF-L,1,67,0,1,0,0,2,0,0,0,0,0,1
-3,Lyon,Auxerre,Lyon,333310,Ernest Nuamah,1,CF-R,1,67,1,1,4,1,3,1,0,0,0,0,1
+3,Lyon,Auxerre,Lyon,305545,Pavel Sulc,1,CF-L,0,67,0,1,0,0,2,0,0,0,0,0,1
+3,Lyon,Auxerre,Lyon,333310,Ernest Nuamah,1,CF-R,0,67,1,1,4,1,3,1,0,0,0,0,1
 3,Lyon,Auxerre,Lyon,379066,Kail Boudache,0,,0,23,0,0,1,0,0,1,0,0,0,0,0
 3,Lyon,Auxerre,Lyon,408345,Khalis Merah,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
 3,Lyon,Auxerre,Lyon,303308,Tanner Tessmann,0,,0,14,0,0,1,0,1,0,0,0,0,0,0
@@ -693,16 +693,16 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Lens,Lorient,Lorient,325992,Théo Le Bris,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
 3,Lens,Lorient,Lorient,355870,Arthur Avom,0,,0,23,0,0,1,0,0,0,0,0,0,0,0
 3,Lens,Lorient,Lorient,309651,Isak Jensen,0,,0,15,0,0,1,0,0,1,0,0,0,0,0
+3,Le Havre,Brest,Le Havre,211669,Lionel Mpasi,1,G,0,90,0,0,0,0,1,0,1,0,0,7,2
 3,Le Havre,Brest,Le Havre,231366,Mbwana Samatta,1,CF-L,0,90,0,0,4,2,1,0,0,0,0,0,2
 3,Le Havre,Brest,Le Havre,246847,Ahmed Touba,1,CD-L,0,90,0,0,1,0,0,0,0,0,0,0,2
 3,Le Havre,Brest,Le Havre,258270,Ayumu Seko,1,CD-R,0,90,0,0,1,0,1,0,0,0,0,0,2
 3,Le Havre,Brest,Le Havre,319285,Amir Richardson,1,CM-L,0,90,0,0,2,1,3,3,0,0,0,0,2
-3,Le Havre,Brest,Le Havre,340583,Junior Mwanga,1,CD,0,90,0,0,0,0,1,1,0,1,0,0,1
 3,Le Havre,Brest,Le Havre,346519,Simon Ebonog,1,CM-R,0,90,0,0,0,0,3,4,0,0,0,0,2
-3,Le Havre,Brest,Le Havre,211669,Lionel Mpasi,1,G,0,89,0,0,0,0,1,0,1,0,0,7,2
 3,Le Havre,Brest,Le Havre,329755,Elias Jelert,1,RWB,0,79,0,0,0,0,1,0,0,0,0,0,2
 3,Le Havre,Brest,Le Havre,243514,Josh Maja,1,F,0,62,0,0,1,0,1,0,0,0,0,0,2
 3,Le Havre,Brest,Le Havre,297167,Timothee Pembélé,1,LWB,0,62,0,0,2,0,2,1,0,0,0,0,2
+3,Le Havre,Brest,Le Havre,340583,Junior Mwanga,1,CD,0,47,0,0,0,0,1,1,0,1,0,0,1
 3,Le Havre,Brest,Le Havre,291982,Rassoul Ndiaye,1,CF-R,0,45,0,0,2,0,0,0,0,0,0,0,1
 3,Le Havre,Brest,Le Havre,399434,Sota Nakamura,0,,0,45,0,0,1,0,1,0,0,0,0,0,1
 3,Le Havre,Brest,Le Havre,401045,Rayan Fofana,0,,0,28,1,0,3,1,0,1,0,0,0,0,0
@@ -716,9 +716,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Le Havre,Brest,Brest,324572,Bradley Locko,1,LB,0,90,0,0,0,0,0,2,0,0,0,0,1
 3,Le Havre,Brest,Brest,397594,Raphaël Le Guen,1,CD-R,0,90,0,0,2,0,0,0,0,0,0,0,1
 3,Le Havre,Brest,Brest,250377,Hugo Magnetti,1,CM-L,0,75,0,0,1,1,1,1,0,0,0,0,0
-3,Le Havre,Brest,Brest,259960,Mama Baldé,1,AM-R,1,75,0,1,2,1,1,2,0,0,0,0,0
+3,Le Havre,Brest,Brest,330412,Kamory Doumbia,1,AM,0,75,2,0,3,2,1,1,1,0,0,0,0
 3,Le Havre,Brest,Brest,365783,Pathé Mboup,1,AM-L,0,75,0,0,4,2,2,2,0,0,0,0,0
-3,Le Havre,Brest,Brest,330412,Kamory Doumbia,1,AM,1,67,2,0,3,2,1,1,1,0,0,0,0
+3,Le Havre,Brest,Brest,259960,Mama Baldé,1,AM-R,0,67,0,1,2,1,1,2,0,0,0,0,0
 3,Le Havre,Brest,Brest,164187,Kenny Lala,1,RB,0,22,0,0,0,0,1,1,0,0,0,0,0
 3,Le Havre,Brest,Brest,363150,Luc Zogbe,0,,0,68,0,0,1,0,2,1,0,0,0,0,1
 3,Le Havre,Brest,Brest,367360,Noah Edjouma,0,,0,23,0,0,1,1,0,0,0,0,0,0,1
@@ -748,10 +748,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Nice,Le Mans,Le Mans,393721,Harold Voyer,1,CD-L,0,90,0,0,1,1,2,0,0,0,0,0,1
 3,Nice,Le Mans,Le Mans,397394,Noa Boissé,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,1
 3,Nice,Le Mans,Le Mans,331636,Lucas Calodat,1,LWB,0,78,0,0,0,0,0,0,0,0,0,0,1
-3,Nice,Le Mans,Le Mans,418536,Adil Bourabaa,1,CM-R,1,70,1,0,1,1,0,1,0,0,0,0,1
+3,Nice,Le Mans,Le Mans,418536,Adil Bourabaa,1,CM-R,0,70,1,0,1,1,0,1,0,0,0,0,1
 3,Nice,Le Mans,Le Mans,233702,Dame Guèye,1,CF-L,0,61,0,0,1,0,0,0,0,0,0,0,1
 3,Nice,Le Mans,Le Mans,310024,Raúl Torrente,1,CD,0,61,0,0,0,0,2,0,0,0,0,0,1
-3,Nice,Le Mans,Le Mans,315460,Jean Vercruysse,1,CM-L,1,61,0,1,1,0,1,0,0,0,0,0,1
+3,Nice,Le Mans,Le Mans,315460,Jean Vercruysse,1,CM-L,0,61,0,1,1,0,1,0,0,0,0,0,1
 3,Nice,Le Mans,Le Mans,223117,Samuel Yohou,0,,0,29,0,0,0,0,1,0,0,0,0,0,0
 3,Nice,Le Mans,Le Mans,223376,Habib Diallo,0,,0,29,0,0,1,0,1,1,0,0,0,0,0
 3,Nice,Le Mans,Le Mans,232335,Antoine Rabillard,0,,0,29,0,0,0,0,0,0,0,0,0,0,0
@@ -779,10 +779,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Troyes,Strasbourg,Strasbourg,368325,Diogo Sousa,1,CM-R,0,90,1,1,4,3,1,0,0,0,0,0,2
 3,Troyes,Strasbourg,Strasbourg,374221,Genesis Antwi,1,RB,0,90,0,0,0,0,2,0,0,0,0,0,2
 3,Troyes,Strasbourg,Strasbourg,377782,Oso,1,LB,0,90,0,0,0,0,0,1,0,0,0,0,2
-3,Troyes,Strasbourg,Strasbourg,379012,Gessime Yassine,1,RF,1,79,0,1,2,1,3,2,0,0,0,0,1
-3,Troyes,Strasbourg,Strasbourg,3117410,Jacobo Ortega Conde,1,F,1,71,1,1,2,2,2,0,0,0,0,0,1
+3,Troyes,Strasbourg,Strasbourg,379012,Gessime Yassine,1,RF,0,79,0,1,2,1,3,2,0,0,0,0,1
+3,Troyes,Strasbourg,Strasbourg,3117410,Jacobo Ortega Conde,1,F,0,71,1,1,2,2,2,0,0,0,0,0,1
 3,Troyes,Strasbourg,Strasbourg,305935,Ismael Doukoure,1,CD-L,0,70,0,0,0,0,1,0,0,0,0,0,1
-3,Troyes,Strasbourg,Strasbourg,290230,Giovanni Reyna,1,CM-L,1,63,1,0,3,2,1,0,0,0,0,0,1
+3,Troyes,Strasbourg,Strasbourg,290230,Giovanni Reyna,1,CM-L,0,63,1,0,3,2,1,0,0,0,0,0,1
 3,Troyes,Strasbourg,Strasbourg,303787,Sebastian Nanasi,1,LF,0,63,0,0,1,0,1,0,0,0,0,0,1
 3,Troyes,Strasbourg,Strasbourg,316560,Dário Essugo,0,,0,27,0,1,2,0,0,2,0,0,0,0,1
 3,Troyes,Strasbourg,Strasbourg,350501,Samuel Amo-Ameyaw,0,,0,27,2,0,3,3,2,0,0,0,0,0,1
@@ -841,13 +841,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Marseille,Paris FC,Paris FC,196729,Hamari Traoré,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,2
 3,Marseille,Paris FC,Paris FC,221527,Pierre Lees-Melou,1,CM-L,0,90,0,0,1,0,2,2,0,0,0,0,2
 3,Marseille,Paris FC,Paris FC,223122,Maxime López,1,CM-R,0,90,0,0,0,0,0,0,0,0,0,0,2
+3,Marseille,Paris FC,Paris FC,271137,Lassine Sinayoko,1,F,0,90,3,0,4,4,1,3,1,0,0,0,2
 3,Marseille,Paris FC,Paris FC,287572,Samir Chergui,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,2
 3,Marseille,Paris FC,Paris FC,332549,Diego Coppola,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,2
 3,Marseille,Paris FC,Paris FC,364746,Adama Camara,1,RWB,0,90,0,0,1,0,0,1,0,0,0,0,2
-3,Marseille,Paris FC,Paris FC,271137,Lassine Sinayoko,1,F,1,89,3,0,4,4,1,3,1,0,0,0,2
 3,Marseille,Paris FC,Paris FC,304918,Ilan Kebbal,1,CF-R,0,77,0,0,3,1,1,1,0,0,0,0,2
-3,Marseille,Paris FC,Paris FC,334359,Pablo Pagis,1,CF-L,1,77,0,1,2,0,2,1,0,0,0,0,2
-3,Marseille,Paris FC,Paris FC,341333,Luca Koleosho,1,LWB,1,64,0,1,4,1,2,1,0,0,0,0,2
+3,Marseille,Paris FC,Paris FC,341333,Luca Koleosho,1,LWB,0,77,0,1,4,1,2,1,0,0,0,0,2
+3,Marseille,Paris FC,Paris FC,334359,Pablo Pagis,1,CF-L,0,64,0,1,2,0,2,1,0,0,0,0,2
 3,Marseille,Paris FC,Paris FC,402888,Rudy Matondo,0,,0,26,0,0,0,0,1,0,1,0,0,0,0
 3,Marseille,Paris FC,Paris FC,187647,Moses Simon,0,,0,13,0,0,3,1,0,0,0,0,0,0,0
 3,Marseille,Paris FC,Paris FC,398780,Zabi Gueu,0,,0,13,0,0,0,0,1,0,0,0,0,0,0
@@ -862,8 +862,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Rennes,Marseille,Rennes,372260,Mahamadou Nagida,1,LB,0,90,0,0,0,0,0,1,0,0,0,0,0
 4,Rennes,Marseille,Rennes,223120,Ludovic Blas,1,RM,0,78,0,0,3,2,4,1,0,0,0,0,0
 4,Rennes,Marseille,Rennes,323850,Esteban Lepaul,1,F,0,78,0,0,2,0,0,0,0,0,0,0,0
+4,Rennes,Marseille,Rennes,190806,Przemyslaw Frankowski,1,RB,0,68,0,0,1,0,2,1,1,0,0,0,0
 4,Rennes,Marseille,Rennes,297743,Issa Soumaré,1,LM,0,45,0,0,2,1,1,0,0,0,0,0,0
-4,Rennes,Marseille,Rennes,190806,Przemyslaw Frankowski,1,RB,0,43,0,0,1,0,2,1,1,0,0,0,0
 4,Rennes,Marseille,Rennes,257489,Mousa Al-Tamari,0,,0,41,0,0,3,1,1,0,0,0,0,0,0
 4,Rennes,Marseille,Rennes,250758,Bryan Reynolds,0,,0,22,0,0,0,0,1,0,0,0,0,0,0
 4,Rennes,Marseille,Rennes,243844,Sebastian Szymanski,0,,0,12,0,0,0,0,1,0,0,0,0,0,0
@@ -877,8 +877,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Rennes,Marseille,Marseille,307115,CJ Egan-Riley,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,1
 4,Rennes,Marseille,Marseille,245243,Nayef Aguerd,1,CD-L,0,88,0,0,0,0,0,0,0,0,0,0,1
 4,Rennes,Marseille,Marseille,259743,Amine Gouiri,1,F,0,88,0,0,2,0,1,0,0,0,0,0,1
-4,Rennes,Marseille,Marseille,289114,Igor Paixão,1,LM,1,88,0,0,2,1,4,2,1,0,0,0,1
-4,Rennes,Marseille,Marseille,277525,Himad Abdelli,1,CM-L,1,78,0,0,0,0,1,0,1,0,0,0,1
+4,Rennes,Marseille,Marseille,289114,Igor Paixão,1,LM,0,88,0,0,2,1,4,2,1,0,0,0,1
+4,Rennes,Marseille,Marseille,277525,Himad Abdelli,1,CM-L,0,78,0,0,0,0,1,0,1,0,0,0,1
 4,Rennes,Marseille,Marseille,256773,Angel Gomes,1,CM-R,0,65,0,0,1,0,1,0,0,0,0,0,1
 4,Rennes,Marseille,Marseille,384005,Keyliane Abdallah,0,,0,25,0,0,0,0,1,0,0,0,0,0,0
 4,Rennes,Marseille,Marseille,178760,Neal Maupay,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
@@ -984,9 +984,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Lorient,Toulouse,Lorient,345563,Nathaniel Adjei,1,CD-L,0,90,0,0,0,0,1,2,0,0,0,0,2
 4,Lorient,Toulouse,Lorient,347940,Dembo Sylla,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,2
 4,Lorient,Toulouse,Lorient,381626,Arsène Kouassi,1,LWB,0,90,0,0,1,0,1,2,0,0,0,0,2
-4,Lorient,Toulouse,Lorient,324565,Ibrahima Baldé,1,F,1,69,1,0,1,1,2,0,0,0,0,0,2
-4,Lorient,Toulouse,Lorient,364754,Panos Katseris,1,RWB,1,69,0,2,0,0,0,1,1,0,0,0,1
-4,Lorient,Toulouse,Lorient,315454,Noah Mbamba,1,CM-L,1,58,1,0,1,1,2,2,0,0,0,0,2
+4,Lorient,Toulouse,Lorient,315454,Noah Mbamba,1,CM-L,0,69,1,0,1,1,2,2,0,0,0,0,2
+4,Lorient,Toulouse,Lorient,324565,Ibrahima Baldé,1,F,0,69,1,0,1,1,2,0,0,0,0,0,2
+4,Lorient,Toulouse,Lorient,364754,Panos Katseris,1,RWB,0,58,0,2,0,0,0,1,1,0,0,0,1
 4,Lorient,Toulouse,Lorient,397392,Gabin Bernardeau,1,CF-R,0,58,0,0,0,0,0,2,0,0,0,0,1
 4,Lorient,Toulouse,Lorient,309651,Isak Jensen,0,,0,32,0,0,1,0,0,1,0,0,0,0,1
 4,Lorient,Toulouse,Lorient,325992,Théo Le Bris,0,,0,32,0,0,1,0,1,0,0,0,0,0,1
@@ -1076,9 +1076,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Le Mans,Lens,Le Mans,418536,Adil Bourabaa,1,CM-R,0,90,1,1,2,1,2,0,0,0,0,0,2
 4,Le Mans,Lens,Le Mans,223117,Samuel Yohou,1,CD,0,77,0,0,0,0,0,0,0,0,0,0,2
 4,Le Mans,Lens,Le Mans,233702,Dame Guèye,1,CF-L,0,65,0,0,2,1,0,1,0,0,0,0,2
-4,Le Mans,Lens,Le Mans,315460,Jean Vercruysse,1,CM-L,1,65,0,0,2,0,2,0,1,0,0,0,2
+4,Le Mans,Lens,Le Mans,315460,Jean Vercruysse,1,CM-L,0,65,0,0,2,0,2,0,1,0,0,0,2
 4,Le Mans,Lens,Le Mans,330722,Lucas Bretelle,1,DM,0,65,0,0,0,0,4,4,0,0,0,0,2
-4,Le Mans,Lens,Le Mans,397394,Noa Boissé,1,CD-R,1,45,0,0,0,0,1,0,1,0,0,0,1
+4,Le Mans,Lens,Le Mans,397394,Noa Boissé,1,CD-R,0,45,0,0,0,0,1,0,1,0,0,0,1
 4,Le Mans,Lens,Le Mans,30302,Djibril Sidibé,0,,0,45,0,0,1,0,1,1,0,0,0,0,1
 4,Le Mans,Lens,Le Mans,223376,Habib Diallo,0,,0,25,0,0,0,0,0,2,0,0,0,0,0
 4,Le Mans,Lens,Le Mans,273021,Daouda Traoré,0,,0,25,0,0,1,0,2,0,0,0,0,0,0
@@ -1090,10 +1090,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Le Mans,Lens,Lens,344517,Robin Risser,1,G,0,90,0,0,0,0,0,0,0,0,0,3,2
 4,Le Mans,Lens,Lens,387061,Andrija Bulatovic,1,CM-L,0,90,0,0,1,0,1,2,1,0,0,0,2
 4,Le Mans,Lens,Lens,393432,Kyllian Antonio,1,CD,0,90,0,0,0,0,0,2,0,0,0,0,2
-4,Le Mans,Lens,Lens,308246,Abdallah Sima,1,CF-R,1,76,1,0,2,1,2,1,0,0,0,0,2
+4,Le Mans,Lens,Lens,308246,Abdallah Sima,1,CF-R,0,76,1,0,2,1,2,1,0,0,0,0,2
 4,Le Mans,Lens,Lens,197187,Jonathan Gradit,1,CD-R,0,55,0,0,1,0,1,0,0,0,0,0,2
 4,Le Mans,Lens,Lens,222180,Odsonne Édouard,1,F,0,45,0,0,0,0,0,0,0,0,0,0,2
-4,Le Mans,Lens,Lens,258871,Michaël Cuisance,1,CM-R,1,45,0,0,0,0,1,0,1,0,0,0,2
+4,Le Mans,Lens,Lens,258871,Michaël Cuisance,1,CM-R,0,45,0,0,0,0,1,0,1,0,0,0,2
 4,Le Mans,Lens,Lens,288481,Michal Skoras,1,LWB,0,45,0,0,0,0,0,1,0,0,0,0,2
 4,Le Mans,Lens,Lens,228557,Amadou Haidara,0,,0,45,0,0,0,0,0,0,0,0,0,0,0
 4,Le Mans,Lens,Lens,364180,Franjo Ivanovic,0,,0,45,1,0,1,1,1,1,0,0,0,0,0
@@ -1121,9 +1121,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Brest,PSG,PSG,288897,Vitinha,1,CM,0,90,0,0,0,0,1,1,1,0,0,0,0
 4,Brest,PSG,PSG,290591,Nuno Mendes,1,LB,0,90,0,0,1,0,0,2,0,0,0,0,0
 4,Brest,PSG,PSG,355061,João Neves,1,CM-L,0,90,0,0,2,2,0,1,0,0,0,0,0
-4,Brest,PSG,PSG,265869,Ferran Torres,1,F,1,77,1,0,1,1,0,1,0,0,0,0,0
+4,Brest,PSG,PSG,265869,Ferran Torres,1,F,0,77,1,0,1,1,0,1,0,0,0,0,0
 4,Brest,PSG,PSG,345581,Warren Zaïre-Emery,1,CM-R,0,77,0,0,0,0,2,0,0,0,0,0,0
-4,Brest,PSG,PSG,229744,Ousmane Dembélé,1,RF,1,66,0,1,4,2,0,0,0,0,0,0,0
+4,Brest,PSG,PSG,229744,Ousmane Dembélé,1,RF,0,66,0,1,4,2,0,0,0,0,0,0,0
 4,Brest,PSG,PSG,274745,Khvicha Kvaratskhelia,1,LF,0,66,0,0,4,2,0,1,0,0,0,0,0
 4,Brest,PSG,PSG,240233,Achraf Hakimi,1,RB,0,39,0,0,1,0,0,1,0,0,0,0,0
 4,Brest,PSG,PSG,214596,Fabián Ruiz,0,,0,51,0,0,0,0,0,0,0,0,0,0,0
@@ -1138,9 +1138,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Monaco,Lens,Monaco,310640,Vanderson,1,RB,0,90,0,0,0,0,3,1,0,0,0,0,1
 5,Monaco,Lens,Monaco,316559,Názinho,1,LB,0,90,0,0,0,0,1,1,0,0,0,0,1
 5,Monaco,Lens,Monaco,362288,Sadibou Sané,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,1
-5,Monaco,Lens,Monaco,365789,Paris Brunner,1,CF-L,1,89,1,0,3,3,3,2,0,0,0,0,1
+5,Monaco,Lens,Monaco,365789,Paris Brunner,1,CF-L,0,90,1,0,3,3,3,2,0,0,0,0,1
 5,Monaco,Lens,Monaco,222628,Denis Zakaria,1,CM-L,0,76,0,0,1,1,1,0,0,0,0,0,1
-5,Monaco,Lens,Monaco,318389,Matthis Abline,1,CF-R,1,76,0,1,3,1,1,3,0,0,0,0,1
+5,Monaco,Lens,Monaco,318389,Matthis Abline,1,CF-R,0,76,0,1,3,1,1,3,0,0,0,0,1
 5,Monaco,Lens,Monaco,345645,Edan Diop,1,RM,0,62,0,0,0,0,0,0,0,0,0,0,1
 5,Monaco,Lens,Monaco,397994,Mathys Detourbet,0,,0,28,0,0,0,0,0,1,0,0,0,0,0
 5,Monaco,Lens,Monaco,282643,Folarin Balogun,0,,0,14,0,0,1,1,1,0,0,0,0,0,0
@@ -1168,10 +1168,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Paris FC,Strasbourg,Paris FC,332549,Diego Coppola,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 5,Paris FC,Strasbourg,Paris FC,341333,Luca Koleosho,1,AM-L,0,90,0,0,4,2,1,0,1,0,0,0,1
 5,Paris FC,Strasbourg,Paris FC,364746,Adama Camara,1,RB,0,90,0,0,0,0,4,0,0,0,0,0,1
-5,Paris FC,Strasbourg,Paris FC,271137,Lassine Sinayoko,1,F,1,87,0,1,5,2,1,2,0,0,0,0,0
-5,Paris FC,Strasbourg,Paris FC,304918,Ilan Kebbal,1,AM-R,1,86,1,0,2,1,1,1,0,0,0,0,0
-5,Paris FC,Strasbourg,Paris FC,223122,Maxime López,1,CM-R,1,68,0,1,2,0,1,0,1,0,0,0,0
-5,Paris FC,Strasbourg,Paris FC,334359,Pablo Pagis,1,AM,1,68,1,0,2,1,1,1,0,0,0,0,0
+5,Paris FC,Strasbourg,Paris FC,271137,Lassine Sinayoko,1,F,0,87,0,1,5,2,1,2,0,0,0,0,0
+5,Paris FC,Strasbourg,Paris FC,223122,Maxime López,1,CM-R,0,86,0,1,2,0,1,0,1,0,0,0,0
+5,Paris FC,Strasbourg,Paris FC,304918,Ilan Kebbal,1,AM-R,0,68,1,0,2,1,1,1,0,0,0,0,0
+5,Paris FC,Strasbourg,Paris FC,334359,Pablo Pagis,1,AM,0,68,1,0,2,1,1,1,0,0,0,0,0
 5,Paris FC,Strasbourg,Paris FC,196729,Hamari Traoré,1,LB,0,54,0,0,0,0,2,1,0,0,0,0,0
 5,Paris FC,Strasbourg,Paris FC,246805,Thibault De Smet,0,,0,36,0,0,0,0,1,2,1,0,0,0,1
 5,Paris FC,Strasbourg,Paris FC,225559,Jonathan Ikoné,0,,0,22,0,0,0,0,0,0,0,0,0,0,1
@@ -1200,11 +1200,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Angers,Troyes,Angers,338006,Yassin Belkhdim,1,CM-R,0,90,0,0,0,0,2,0,1,0,0,0,0
 5,Angers,Troyes,Angers,377899,Joseph Kalulu Kyatengwa,1,LB,0,90,0,0,0,0,2,0,0,0,0,0,0
 5,Angers,Troyes,Angers,412232,Ousmane Camara,1,CD-R,0,90,0,0,0,0,2,1,1,0,0,0,0
-5,Angers,Troyes,Angers,403232,Prosper Peter,1,CF-L,1,85,1,0,2,1,0,2,0,0,0,0,0
+5,Angers,Troyes,Angers,314388,Amine Sbaï,1,LM,0,85,1,1,2,1,1,1,0,0,0,0,0
 5,Angers,Troyes,Angers,218703,Carlens Arcus,1,RB,0,77,0,0,0,0,0,0,0,0,0,0,0
-5,Angers,Troyes,Angers,284333,Jim Allevinah,1,RM,1,77,0,0,4,1,3,4,1,0,0,0,0
-5,Angers,Troyes,Angers,301262,Amine El Ouazzani,1,CF-R,1,69,0,1,0,0,2,0,0,0,0,0,0
-5,Angers,Troyes,Angers,314388,Amine Sbaï,1,LM,1,69,1,1,2,1,1,1,0,0,0,0,0
+5,Angers,Troyes,Angers,301262,Amine El Ouazzani,1,CF-R,0,77,0,1,0,0,2,0,0,0,0,0,0
+5,Angers,Troyes,Angers,284333,Jim Allevinah,1,RM,0,69,0,0,4,1,3,4,1,0,0,0,0
+5,Angers,Troyes,Angers,403232,Prosper Peter,1,CF-L,0,69,1,0,2,1,0,2,0,0,0,0,0
 5,Angers,Troyes,Angers,312399,Mamadou Simbakoli,0,,0,21,0,0,2,0,1,3,0,0,0,0,0
 5,Angers,Troyes,Angers,412871,Harouna Djibirin,0,,0,21,0,0,1,0,0,0,0,0,0,0,0
 5,Angers,Troyes,Angers,206993,Haris Belkebla,0,,0,13,0,0,0,0,1,1,0,0,0,0,0
@@ -1232,10 +1232,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Le Mans,Lorient,Le Mans,268720,Louis Mafouta,1,CF-L,0,90,0,0,3,2,0,2,0,0,0,0,1
 5,Le Mans,Lorient,Le Mans,382872,Rayan Bamba,1,RWB,0,90,0,1,0,0,3,1,0,0,0,0,1
 5,Le Mans,Lorient,Le Mans,393721,Harold Voyer,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
-5,Le Mans,Lorient,Le Mans,330722,Lucas Bretelle,1,DM,1,85,0,1,0,0,1,3,0,0,0,0,0
+5,Le Mans,Lorient,Le Mans,418536,Adil Bourabaa,1,CM-R,0,85,1,0,1,1,1,1,1,0,0,0,1
 5,Le Mans,Lorient,Le Mans,315460,Jean Vercruysse,1,CM-L,0,72,0,0,1,1,2,1,0,0,0,0,0
-5,Le Mans,Lorient,Le Mans,418536,Adil Bourabaa,1,CM-R,1,72,1,0,1,1,1,1,1,0,0,0,1
-5,Le Mans,Lorient,Le Mans,223376,Habib Diallo,1,CF-R,1,59,1,0,2,2,3,1,1,0,0,0,0
+5,Le Mans,Lorient,Le Mans,330722,Lucas Bretelle,1,DM,0,72,0,1,0,0,1,3,0,0,0,0,0
+5,Le Mans,Lorient,Le Mans,223376,Habib Diallo,1,CF-R,0,59,1,0,2,2,3,1,1,0,0,0,0
 5,Le Mans,Lorient,Le Mans,289837,Yasser Larouci,1,LWB,0,58,0,0,2,1,0,2,0,0,0,0,0
 5,Le Mans,Lorient,Le Mans,331636,Lucas Calodat,0,,0,32,0,0,0,0,0,0,0,0,0,0,1
 5,Le Mans,Lorient,Le Mans,233702,Dame Guèye,0,,0,31,0,0,0,0,1,0,0,0,0,0,1
@@ -1267,8 +1267,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Lyon,Rennes,Lyon,276265,Loïs Openda,1,F,0,79,0,0,3,1,0,2,0,0,0,0,0
 5,Lyon,Rennes,Lyon,290401,Mads Bidstrup,1,CM-R,0,79,0,0,0,0,3,0,0,0,0,0,0
 5,Lyon,Rennes,Lyon,298522,Tyler Morton,1,CM-L,0,79,0,0,0,0,0,3,0,0,0,0,0
-5,Lyon,Rennes,Lyon,333310,Ernest Nuamah,1,AM-R,1,73,2,0,6,4,1,1,0,0,0,0,0
-5,Lyon,Rennes,Lyon,305545,Pavel Sulc,1,AM,1,64,0,1,1,1,2,1,1,0,0,0,0
+5,Lyon,Rennes,Lyon,333310,Ernest Nuamah,1,AM-R,0,73,2,0,6,4,1,1,0,0,0,0,0
+5,Lyon,Rennes,Lyon,305545,Pavel Sulc,1,AM,0,64,0,1,1,1,2,1,1,0,0,0,0
 5,Lyon,Rennes,Lyon,408345,Khalis Merah,0,,0,26,0,0,1,0,1,0,0,0,0,0,0
 5,Lyon,Rennes,Lyon,379066,Kail Boudache,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
 5,Lyon,Rennes,Lyon,265953,Keito Nakamura,0,,0,11,0,0,0,0,0,0,0,0,0,0,0
@@ -1342,9 +1342,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Auxerre,Brest,Brest,330412,Kamory Doumbia,1,AM,0,90,0,0,1,0,1,3,0,0,0,0,2
 5,Auxerre,Brest,Brest,397594,Raphaël Le Guen,1,CD-R,0,90,0,0,1,0,1,0,0,0,1,0,2
 5,Auxerre,Brest,Brest,192015,Ludovic Ajorque,1,F,0,86,0,0,0,0,2,2,0,0,0,0,2
-5,Auxerre,Brest,Brest,365783,Pathé Mboup,1,AM-L,1,86,1,0,3,1,3,3,0,0,0,0,1
+5,Auxerre,Brest,Brest,291850,Joris Chotard,1,CM-R,0,86,0,1,2,0,2,1,0,0,0,0,2
 5,Auxerre,Brest,Brest,180174,Gautier Lloris,1,CD-L,0,78,0,0,1,1,0,1,0,0,0,0,1
-5,Auxerre,Brest,Brest,291850,Joris Chotard,1,CM-R,1,78,0,1,2,0,2,1,0,0,0,0,2
+5,Auxerre,Brest,Brest,365783,Pathé Mboup,1,AM-L,0,78,1,0,3,1,3,3,0,0,0,0,1
 5,Auxerre,Brest,Brest,359402,Giovani Versini,1,AM-R,0,68,0,0,0,0,2,3,0,0,0,0,1
 5,Auxerre,Brest,Brest,259960,Mama Baldé,0,,0,22,0,0,0,0,0,0,0,0,0,0,1
 5,Auxerre,Brest,Brest,215574,Lucas Tousart,0,,0,12,0,0,0,0,0,0,0,0,0,0,1
@@ -1387,11 +1387,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Marseille,PSG,Marseille,228707,Jeffrey de Lange,1,G,0,90,0,0,0,0,0,0,0,0,0,8,2
 5,Marseille,PSG,Marseille,245243,Nayef Aguerd,1,CD-L,0,90,0,0,2,0,0,0,0,0,0,0,2
 5,Marseille,PSG,Marseille,259743,Amine Gouiri,1,CF-L,0,90,0,1,0,0,0,0,0,0,0,0,2
-5,Marseille,PSG,Marseille,266027,Timothy Weah,1,RB,0,90,0,0,1,0,2,0,0,1,0,0,2
 5,Marseille,PSG,Marseille,307115,CJ Egan-Riley,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,2
 5,Marseille,PSG,Marseille,159051,Emerson,1,LB,0,84,0,0,0,0,0,1,0,0,0,0,2
 5,Marseille,PSG,Marseille,178760,Neal Maupay,1,CF-R,0,84,0,0,2,0,0,1,0,0,0,0,2
 5,Marseille,PSG,Marseille,277525,Himad Abdelli,1,CM-L,0,84,0,0,0,0,0,0,0,0,0,0,2
+5,Marseille,PSG,Marseille,266027,Timothy Weah,1,RB,0,77,0,0,1,0,2,0,0,1,0,0,2
 5,Marseille,PSG,Marseille,238917,Amine Harit,1,RM,0,63,0,0,0,0,0,1,0,0,0,0,0
 5,Marseille,PSG,Marseille,289114,Igor Paixão,1,LM,0,30,0,0,0,0,0,0,0,0,0,0,0
 5,Marseille,PSG,Marseille,256773,Angel Gomes,0,,0,60,1,0,2,1,2,0,1,0,0,0,2
@@ -1416,15 +1416,15 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Marseille,PSG,PSG,353363,Mika Godts,0,,0,11,0,0,0,0,0,1,0,0,0,0,0
 6,Lens,Lyon,Lens,156898,Florian Thauvin,1,CF-R,0,90,0,2,2,2,1,2,0,0,0,0,1
 6,Lens,Lyon,Lens,181946,Ruben Aguilar,1,RWB,0,90,0,0,2,0,0,0,0,0,0,0,1
-6,Lens,Lyon,Lens,233199,Matthieu Udol,1,LWB,0,90,1,0,2,1,1,0,0,1,0,0,0
 6,Lens,Lyon,Lens,344517,Robin Risser,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
 6,Lens,Lyon,Lens,350577,Pierre Ganiou,1,CD,0,90,0,0,1,0,1,1,0,0,0,0,1
 6,Lens,Lyon,Lens,393432,Kyllian Antonio,1,CD-L,0,90,0,0,0,0,3,2,0,0,0,0,1
+6,Lens,Lyon,Lens,233199,Matthieu Udol,1,LWB,0,84,1,0,2,1,1,0,0,1,0,0,0
 6,Lens,Lyon,Lens,258871,Michaël Cuisance,1,CM-R,0,83,0,0,0,0,1,1,0,0,0,0,0
-6,Lens,Lyon,Lens,215687,Florian Sotoca,1,CF-L,1,69,1,0,4,2,0,2,0,0,0,0,0
+6,Lens,Lyon,Lens,215687,Florian Sotoca,1,CF-L,0,69,1,0,4,2,0,2,0,0,0,0,0
 6,Lens,Lyon,Lens,222180,Odsonne Édouard,1,F,0,69,0,0,2,1,1,2,0,0,0,0,0
 6,Lens,Lyon,Lens,341720,Yassine Titraoui,1,CM-L,0,54,0,0,0,0,2,0,0,0,0,0,0
-6,Lens,Lyon,Lens,197187,Jonathan Gradit,1,CD-R,1,53,0,0,1,0,3,0,1,0,0,0,0
+6,Lens,Lyon,Lens,197187,Jonathan Gradit,1,CD-R,0,53,0,0,1,0,3,0,1,0,0,0,0
 6,Lens,Lyon,Lens,329484,Samson Baidoo,0,,0,37,0,0,0,0,0,0,0,0,0,0,1
 6,Lens,Lyon,Lens,228557,Amadou Haidara,0,,0,36,0,0,0,0,0,0,0,0,0,0,1
 6,Lens,Lyon,Lens,333228,Junior Kadile,0,,0,21,0,0,1,1,0,1,0,0,0,0,1
@@ -1465,7 +1465,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lille,Le Havre,Le Havre,190293,Gauthier Gallon,1,G,0,90,0,0,0,0,0,0,0,0,0,0,1
 6,Lille,Le Havre,Le Havre,231366,Mbwana Samatta,1,LF,0,90,0,0,6,0,0,0,0,0,0,0,1
 6,Lille,Le Havre,Le Havre,246847,Ahmed Touba,1,CD-L,0,90,0,0,0,0,0,1,0,0,0,0,1
-6,Lille,Le Havre,Le Havre,258270,Ayumu Seko,1,CD-R,0,90,0,0,0,0,1,0,0,1,0,0,1
 6,Lille,Le Havre,Le Havre,291982,Rassoul Ndiaye,1,CM-R,0,90,0,0,3,1,2,2,1,0,0,0,1
 6,Lille,Le Havre,Le Havre,346519,Simon Ebonog,1,CM,0,90,0,0,2,1,2,4,0,0,0,0,1
 6,Lille,Le Havre,Le Havre,408085,Mouhamed N'Diaye,1,LB,0,90,0,0,2,0,2,3,0,0,0,0,1
@@ -1473,6 +1472,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lille,Le Havre,Le Havre,319285,Amir Richardson,1,CM-L,0,82,0,0,1,0,4,2,0,0,0,0,1
 6,Lille,Le Havre,Le Havre,243514,Josh Maja,1,F,0,69,0,0,2,0,0,1,0,0,0,0,1
 6,Lille,Le Havre,Le Havre,399434,Sota Nakamura,1,RF,0,69,0,0,0,0,0,0,0,0,0,0,1
+6,Lille,Le Havre,Le Havre,258270,Ayumu Seko,1,CD-R,0,61,0,0,0,0,1,0,0,1,0,0,1
 6,Lille,Le Havre,Le Havre,340583,Junior Mwanga,0,,0,21,0,0,0,0,0,0,0,0,0,0,0
 6,Lille,Le Havre,Le Havre,401045,Rayan Fofana,0,,0,21,0,0,0,0,0,2,0,0,0,0,0
 6,Lille,Le Havre,Le Havre,325043,Kaito Mizuta,0,,0,8,0,0,0,0,0,0,0,0,0,0,0
@@ -1482,18 +1482,17 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Brest,Angers,Brest,250377,Hugo Magnetti,1,CM-L,0,90,0,1,1,0,1,0,0,0,0,0,1
 6,Brest,Angers,Brest,286433,Egil Selvik,1,G,0,90,0,0,0,0,0,0,0,0,0,2,1
 6,Brest,Angers,Brest,324572,Bradley Locko,1,LB,0,90,0,0,0,0,1,1,0,0,0,0,1
-6,Brest,Angers,Brest,192015,Ludovic Ajorque,1,F,1,86,1,1,2,1,1,0,1,0,0,0,1
-6,Brest,Angers,Brest,291850,Joris Chotard,1,CM-R,1,85,0,1,0,0,0,1,0,0,0,0,1
-6,Brest,Angers,Brest,259960,Mama Baldé,1,AM-R,1,79,1,0,2,1,1,1,0,0,0,0,1
+6,Brest,Angers,Brest,192015,Ludovic Ajorque,1,F,0,86,1,1,2,1,1,0,1,0,0,0,1
+6,Brest,Angers,Brest,365783,Pathé Mboup,1,AM-L,0,85,1,1,3,3,0,2,0,0,0,0,1
+6,Brest,Angers,Brest,291850,Joris Chotard,1,CM-R,0,79,0,1,0,0,0,1,0,0,0,0,1
 6,Brest,Angers,Brest,330412,Kamory Doumbia,1,AM,0,79,0,0,1,1,0,1,0,0,0,0,1
-6,Brest,Angers,Brest,365783,Pathé Mboup,1,AM-L,1,61,1,1,3,3,0,2,0,0,0,0,1
+6,Brest,Angers,Brest,259960,Mama Baldé,1,AM-R,0,61,1,0,2,1,1,1,0,0,0,0,1
 6,Brest,Angers,Brest,355998,Joseph Nonge,0,,0,29,0,0,1,0,0,3,0,0,0,0,0
 6,Brest,Angers,Brest,321098,Mamady Diambou,0,,0,11,0,0,0,0,0,0,0,0,0,0,0
 6,Brest,Angers,Brest,367360,Noah Edjouma,0,,0,11,0,0,2,0,0,0,0,0,0,0,0
 6,Brest,Angers,Brest,388421,Ibrahim Kanté,0,,0,5,0,0,1,0,0,0,0,0,0,0,0
 6,Brest,Angers,Brest,398380,Djylian N'Guessan,0,,0,4,0,0,1,1,0,0,0,0,0,0,0
 6,Brest,Angers,Angers,131743,Anthony Lopes,1,G,0,90,0,0,0,0,0,0,0,0,0,4,5
-6,Brest,Angers,Angers,191712,Jordan Lefort,1,CD-L,0,90,0,0,1,0,1,1,0,1,0,0,5
 6,Brest,Angers,Angers,196234,Branco van den Boomen,1,CM-L,0,90,0,0,0,0,3,0,1,0,0,0,5
 6,Brest,Angers,Angers,284333,Jim Allevinah,1,RF,0,90,0,0,1,1,1,0,0,0,0,0,5
 6,Brest,Angers,Angers,314388,Amine Sbaï,1,LF,0,90,0,0,2,0,1,2,0,0,0,0,5
@@ -1501,6 +1500,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Brest,Angers,Angers,206993,Haris Belkebla,1,CM,0,85,0,0,0,0,1,0,0,0,0,0,5
 6,Brest,Angers,Angers,338006,Yassin Belkhdim,1,CM-R,0,62,0,0,0,0,0,1,0,0,0,0,5
 6,Brest,Angers,Angers,403232,Prosper Peter,1,F,0,62,1,0,3,1,0,0,0,0,0,0,5
+6,Brest,Angers,Angers,191712,Jordan Lefort,1,CD-L,0,59,0,0,1,0,1,1,0,1,0,0,5
 6,Brest,Angers,Angers,394476,Marius Louãr,1,RB,0,45,0,0,1,0,1,0,0,0,0,0,4
 6,Brest,Angers,Angers,412232,Ousmane Camara,1,CD-R,0,34,0,0,0,0,1,0,0,0,0,0,3
 6,Brest,Angers,Angers,356211,Emmanuel Biumla,0,,0,56,0,0,1,1,0,0,0,0,0,0,2
@@ -1529,9 +1529,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lorient,Paris FC,Paris FC,332549,Diego Coppola,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,1
 6,Lorient,Paris FC,Paris FC,334359,Pablo Pagis,1,AM,0,90,0,0,4,0,1,2,0,0,0,0,1
 6,Lorient,Paris FC,Paris FC,341333,Luca Koleosho,1,AM-L,0,90,0,0,2,0,1,1,0,0,0,0,1
-6,Lorient,Paris FC,Paris FC,271137,Lassine Sinayoko,1,F,1,86,0,0,3,1,3,1,1,0,0,0,1
+6,Lorient,Paris FC,Paris FC,271137,Lassine Sinayoko,1,F,0,86,0,0,3,1,3,1,1,0,0,0,1
 6,Lorient,Paris FC,Paris FC,221527,Pierre Lees-Melou,1,CM-L,0,78,0,0,0,0,0,0,0,0,0,0,1
-6,Lorient,Paris FC,Paris FC,287572,Samir Chergui,1,CD-R,1,66,0,0,0,0,2,1,1,0,0,0,0
+6,Lorient,Paris FC,Paris FC,287572,Samir Chergui,1,CD-R,0,66,0,0,0,0,2,1,1,0,0,0,0
 6,Lorient,Paris FC,Paris FC,304918,Ilan Kebbal,1,AM-R,0,65,0,0,3,1,0,1,0,0,0,0,0
 6,Lorient,Paris FC,Paris FC,364746,Adama Camara,1,RB,0,65,0,0,1,1,1,0,0,0,0,0,0
 6,Lorient,Paris FC,Paris FC,398780,Zabi Gueu,0,,0,25,0,0,0,0,1,1,1,0,0,0,1
@@ -1546,8 +1546,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Monaco,Toulouse,Monaco,316559,Názinho,1,LB,0,90,0,0,0,0,2,0,1,0,0,0,2
 6,Monaco,Toulouse,Monaco,362288,Sadibou Sané,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,2
 6,Monaco,Toulouse,Monaco,310640,Vanderson,1,RB,0,75,0,0,0,0,3,0,0,0,0,0,2
-6,Monaco,Toulouse,Monaco,345645,Edan Diop,1,AM-R,1,75,1,1,2,1,0,0,0,0,0,0,1
-6,Monaco,Toulouse,Monaco,318389,Matthis Abline,1,F,1,58,1,0,3,1,1,0,0,0,0,0,2
+6,Monaco,Toulouse,Monaco,318389,Matthis Abline,1,F,0,75,1,0,3,1,1,0,0,0,0,0,2
+6,Monaco,Toulouse,Monaco,345645,Edan Diop,1,AM-R,0,58,1,1,2,1,0,0,0,0,0,0,1
 6,Monaco,Toulouse,Monaco,397994,Mathys Detourbet,1,AM-L,0,58,0,0,2,0,2,2,0,0,0,0,1
 6,Monaco,Toulouse,Monaco,222628,Denis Zakaria,1,CM-L,0,51,0,0,0,0,0,0,0,0,0,0,1
 6,Monaco,Toulouse,Monaco,3124794,Safouane Benzahra,0,,0,39,0,0,0,0,0,1,0,0,0,0,1
@@ -1593,8 +1593,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,PSG,Le Mans,Le Mans,382872,Rayan Bamba,1,RWB,0,90,0,0,0,0,3,0,1,0,0,0,3
 6,PSG,Le Mans,Le Mans,393721,Harold Voyer,1,CD-L,0,90,0,0,1,0,1,0,0,0,0,0,3
 6,PSG,Le Mans,Le Mans,397394,Noa Boissé,1,CD-R,0,90,0,0,0,0,0,1,1,0,0,0,3
-6,PSG,Le Mans,Le Mans,331636,Lucas Calodat,1,LWB,1,77,0,1,0,0,0,0,0,0,0,0,3
-6,PSG,Le Mans,Le Mans,268720,Louis Mafouta,1,CF-L,1,72,1,0,2,2,1,0,1,0,0,0,3
+6,PSG,Le Mans,Le Mans,331636,Lucas Calodat,1,LWB,0,77,0,1,0,0,0,0,0,0,0,0,3
+6,PSG,Le Mans,Le Mans,268720,Louis Mafouta,1,CF-L,0,72,1,0,2,2,1,0,1,0,0,0,3
 6,PSG,Le Mans,Le Mans,287606,Alexandre Lauray,1,DM,0,72,0,0,0,0,1,0,0,0,0,0,3
 6,PSG,Le Mans,Le Mans,315460,Jean Vercruysse,1,CM-L,0,66,0,0,2,0,1,0,0,0,0,0,2
 6,PSG,Le Mans,Le Mans,223376,Habib Diallo,1,CF-R,0,45,0,0,0,0,0,0,0,0,0,0,1
@@ -1625,9 +1625,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Nice,Strasbourg,Strasbourg,377782,Oso,1,LB,0,90,0,0,1,0,1,0,1,0,0,0,2
 6,Nice,Strasbourg,Strasbourg,379012,Gessime Yassine,1,LF,0,90,0,0,0,0,0,3,0,0,0,0,2
 6,Nice,Strasbourg,Strasbourg,362926,Jeyland Mitchell,1,CD-R,0,76,0,0,0,0,1,0,0,0,0,0,1
-6,Nice,Strasbourg,Strasbourg,316560,Dário Essugo,1,CM-L,1,73,1,0,2,1,0,0,0,0,0,0,1
+6,Nice,Strasbourg,Strasbourg,316560,Dário Essugo,1,CM-L,0,73,1,0,2,1,0,0,0,0,0,0,1
 6,Nice,Strasbourg,Strasbourg,350501,Samuel Amo-Ameyaw,1,RF,0,73,0,0,2,1,0,0,0,0,0,0,1
-6,Nice,Strasbourg,Strasbourg,362794,Conrad Harder,1,F,1,63,0,1,2,1,2,0,0,0,0,0,1
+6,Nice,Strasbourg,Strasbourg,362794,Conrad Harder,1,F,0,63,0,1,2,1,2,0,0,0,0,0,1
 6,Nice,Strasbourg,Strasbourg,368325,Diogo Sousa,1,CM-R,0,63,0,0,2,0,1,0,0,0,0,0,1
 6,Nice,Strasbourg,Strasbourg,290230,Giovanni Reyna,0,,0,27,0,0,0,0,0,0,0,0,0,0,1
 6,Nice,Strasbourg,Strasbourg,3117410,Jacobo Ortega Conde,0,,0,27,0,0,0,0,0,0,0,0,0,0,1
@@ -1641,10 +1641,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Rennes,Auxerre,Rennes,291614,Anthony Rouault,1,CD-L,0,90,0,0,0,0,1,0,1,0,0,0,1
 6,Rennes,Auxerre,Rennes,307713,Charlie Cresswell,1,CD-R,0,90,0,1,1,1,3,1,0,0,0,0,1
 6,Rennes,Auxerre,Rennes,372260,Mahamadou Nagida,1,LB,0,85,0,0,0,0,1,1,0,0,0,0,1
-6,Rennes,Auxerre,Rennes,173266,Adrien Thomasson,1,CM-R,1,77,1,0,1,1,1,1,1,0,0,0,1
 6,Rennes,Auxerre,Rennes,297743,Issa Soumaré,1,LF,0,77,0,0,5,1,0,1,0,0,0,0,1
+6,Rennes,Auxerre,Rennes,323850,Esteban Lepaul,1,F,0,77,1,0,5,3,0,0,1,0,0,0,1
+6,Rennes,Auxerre,Rennes,173266,Adrien Thomasson,1,CM-R,0,67,1,0,1,1,1,1,1,0,0,0,1
 6,Rennes,Auxerre,Rennes,257489,Mousa Al-Tamari,1,RF,0,67,0,0,1,1,0,2,0,0,0,0,1
-6,Rennes,Auxerre,Rennes,323850,Esteban Lepaul,1,F,1,67,1,0,5,3,0,0,1,0,0,0,1
 6,Rennes,Auxerre,Rennes,332862,Eliezer Mayenda,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
 6,Rennes,Auxerre,Rennes,355982,Djaoui Cissé,0,,0,23,0,0,2,1,2,1,1,0,0,0,0
 6,Rennes,Auxerre,Rennes,223120,Ludovic Blas,0,,0,13,0,1,1,0,0,0,0,0,0,0,0
@@ -1688,10 +1688,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Troyes,Marseille,Marseille,277525,Himad Abdelli,1,CM-R,0,90,1,0,2,1,2,1,0,0,0,0,0
 6,Troyes,Marseille,Marseille,307115,CJ Egan-Riley,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 6,Troyes,Marseille,Marseille,422095,Kelyann Bezahaf,1,RB,0,90,0,0,0,0,0,1,0,0,0,0,0
-6,Troyes,Marseille,Marseille,256773,Angel Gomes,1,AM,1,87,0,0,0,0,1,1,1,0,0,0,0
+6,Troyes,Marseille,Marseille,256773,Angel Gomes,1,AM,0,87,0,0,0,0,1,1,1,0,0,0,0
 6,Troyes,Marseille,Marseille,289114,Igor Paixão,1,AM-L,0,87,0,0,1,0,2,2,0,0,0,0,0
 6,Troyes,Marseille,Marseille,421851,Nouhoum Kamissoko,1,CM-L,0,73,0,0,0,0,1,2,0,0,0,0,0
-6,Troyes,Marseille,Marseille,238917,Amine Harit,1,AM-R,1,63,1,0,1,1,2,0,0,0,0,0,0
+6,Troyes,Marseille,Marseille,238917,Amine Harit,1,AM-R,0,63,1,0,1,1,2,0,0,0,0,0,0
 6,Troyes,Marseille,Marseille,259743,Amine Gouiri,1,F,0,63,0,0,0,0,0,0,0,0,0,0,0
 6,Troyes,Marseille,Marseille,178760,Neal Maupay,0,,0,27,0,0,0,0,1,1,0,0,0,0,0
 6,Troyes,Marseille,Marseille,384005,Keyliane Abdallah,0,,0,27,0,0,0,0,1,0,0,0,0,0,0
@@ -1723,8 +1723,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Le Mans,Toulouse,Toulouse,384162,Rafik Messali,1,RB,0,90,0,0,0,0,0,1,0,0,0,0,0
 7,Le Mans,Toulouse,Toulouse,385000,Christ Tapé,1,LB,0,90,0,0,1,0,2,0,0,0,0,0,0
 7,Le Mans,Toulouse,Toulouse,238213,Rasmus Nicolaisen,1,CD-L,0,85,0,0,0,0,2,2,0,0,0,0,0
-7,Le Mans,Toulouse,Toulouse,297121,Jacen Russell-Rowe,1,CF-R,1,76,1,0,2,2,1,0,1,0,0,0,0
-7,Le Mans,Toulouse,Toulouse,252740,Aron Donnum,1,RM,1,64,1,1,1,1,1,3,0,0,0,0,0
+7,Le Mans,Toulouse,Toulouse,297121,Jacen Russell-Rowe,1,CF-R,0,76,1,0,2,2,1,0,1,0,0,0,0
+7,Le Mans,Toulouse,Toulouse,252740,Aron Donnum,1,RM,0,64,1,1,1,1,1,3,0,0,0,0,0
 7,Le Mans,Toulouse,Toulouse,408251,Alexis Vossah,0,,0,26,0,0,0,0,0,2,0,0,0,0,0
 7,Le Mans,Toulouse,Toulouse,380400,Julián Vignolo,0,,0,14,0,0,0,0,0,1,0,0,0,0,0
 7,Le Mans,Toulouse,Toulouse,408252,Seny Koumbassa,0,,0,5,0,0,0,0,0,0,0,0,0,0,0
@@ -1782,9 +1782,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Lille,Brest,Brest,286433,Egil Selvik,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
 7,Lille,Brest,Brest,291850,Joris Chotard,1,CM-R,0,90,0,0,0,0,0,2,0,0,0,0,1
 7,Lille,Brest,Brest,324572,Bradley Locko,1,LB,0,90,0,0,1,0,2,0,1,0,0,0,1
-7,Lille,Brest,Brest,330412,Kamory Doumbia,1,AM,1,82,0,0,0,0,2,5,1,0,0,0,1
+7,Lille,Brest,Brest,330412,Kamory Doumbia,1,AM,0,82,0,0,0,0,2,5,1,0,0,0,1
 7,Lille,Brest,Brest,365783,Pathé Mboup,1,AM-L,0,77,0,0,0,0,2,0,0,0,0,0,1
-7,Lille,Brest,Brest,259960,Mama Baldé,1,AM-R,1,45,1,0,1,1,1,0,0,0,0,0,0
+7,Lille,Brest,Brest,259960,Mama Baldé,1,AM-R,0,45,1,0,1,1,1,0,0,0,0,0,0
 7,Lille,Brest,Brest,355998,Joseph Nonge,0,,0,45,0,0,1,0,2,2,0,0,0,0,1
 7,Lille,Brest,Brest,388421,Ibrahim Kanté,0,,0,13,0,0,2,1,1,1,0,0,0,0,0
 7,Lille,Brest,Brest,321098,Mamady Diambou,0,,0,8,0,0,0,0,1,0,0,0,0,0,0
@@ -1809,9 +1809,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Troyes,Lens,Lens,350577,Pierre Ganiou,1,CD,0,90,0,0,0,0,1,1,0,0,0,0,1
 7,Troyes,Lens,Lens,387061,Andrija Bulatovic,1,CM-L,0,90,0,0,3,1,2,1,0,0,0,0,1
 7,Troyes,Lens,Lens,393432,Kyllian Antonio,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,1
-7,Troyes,Lens,Lens,156898,Florian Thauvin,1,CF-R,1,72,0,2,0,0,1,2,0,0,0,0,1
-7,Troyes,Lens,Lens,181946,Ruben Aguilar,1,RWB,1,67,1,0,4,1,1,1,0,0,0,0,1
-7,Troyes,Lens,Lens,222180,Odsonne Édouard,1,F,1,67,1,0,3,1,0,0,0,0,0,0,1
+7,Troyes,Lens,Lens,181946,Ruben Aguilar,1,RWB,0,72,1,0,4,1,1,1,0,0,0,0,1
+7,Troyes,Lens,Lens,156898,Florian Thauvin,1,CF-R,0,67,0,2,0,0,1,2,0,0,0,0,1
+7,Troyes,Lens,Lens,222180,Odsonne Édouard,1,F,0,67,1,0,3,1,0,0,0,0,0,0,1
 7,Troyes,Lens,Lens,341720,Yassine Titraoui,1,CM-R,0,67,0,0,0,0,0,2,0,0,0,0,1
 7,Troyes,Lens,Lens,277327,Jean-Clair Todibo,1,CD-L,0,60,0,0,1,0,0,0,0,0,0,0,1
 7,Troyes,Lens,Lens,329484,Samson Baidoo,0,,0,30,0,0,0,0,1,1,1,0,0,0,0
@@ -1825,10 +1825,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Angers,Marseille,Angers,338006,Yassin Belkhdim,1,CM-R,0,90,0,0,0,0,2,1,0,0,0,0,5
 7,Angers,Marseille,Angers,357154,Lilian Raolisoa,1,LB,0,90,1,0,3,1,0,1,0,0,0,0,5
 7,Angers,Marseille,Angers,416401,Maël Gernigon,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,5
-7,Angers,Marseille,Angers,301262,Amine El Ouazzani,1,F,1,89,1,0,2,1,0,3,0,0,0,0,5
+7,Angers,Marseille,Angers,301262,Amine El Ouazzani,1,F,0,89,1,0,2,1,0,3,0,0,0,0,5
 7,Angers,Marseille,Angers,314388,Amine Sbaï,1,AM-L,0,89,0,0,0,0,1,0,0,0,0,0,5
 7,Angers,Marseille,Angers,284333,Jim Allevinah,1,AM-R,0,72,0,0,0,0,0,3,0,0,0,0,3
-7,Angers,Marseille,Angers,356211,Emmanuel Biumla,1,CD-R,1,72,0,0,0,0,2,1,1,0,0,0,3
+7,Angers,Marseille,Angers,356211,Emmanuel Biumla,1,CD-R,0,72,0,0,0,0,2,1,1,0,0,0,3
 7,Angers,Marseille,Angers,333845,Louis Mouton,1,AM,0,57,0,0,1,0,0,0,0,0,0,0,2
 7,Angers,Marseille,Angers,403232,Prosper Peter,0,,0,33,0,0,3,1,2,0,0,0,0,0,3
 7,Angers,Marseille,Angers,377899,Joseph Kalulu Kyatengwa,0,,0,18,0,0,0,0,0,0,0,0,0,0,2
@@ -1837,14 +1837,14 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Angers,Marseille,Angers,421740,Bané Diatta,0,,0,1,0,0,1,0,0,0,0,0,0,0,0
 7,Angers,Marseille,Marseille,159051,Emerson,1,LB,0,90,0,1,1,0,1,1,0,0,0,0,2
 7,Angers,Marseille,Marseille,228707,Jeffrey de Lange,1,G,0,90,0,0,0,0,0,0,0,0,0,1,2
+7,Angers,Marseille,Marseille,238917,Amine Harit,1,AM-R,0,90,1,0,1,1,0,2,0,0,0,0,2
 7,Angers,Marseille,Marseille,259743,Amine Gouiri,1,F,0,90,1,0,4,3,1,3,0,0,0,0,2
 7,Angers,Marseille,Marseille,266027,Timothy Weah,1,RB,0,90,0,2,1,0,1,0,0,0,0,0,2
 7,Angers,Marseille,Marseille,289114,Igor Paixão,1,AM-L,0,90,1,0,8,2,0,0,0,0,0,0,2
 7,Angers,Marseille,Marseille,307115,CJ Egan-Riley,1,CD-R,0,90,0,0,0,0,2,1,0,0,0,0,2
-7,Angers,Marseille,Marseille,238917,Amine Harit,1,AM-R,1,89,1,0,1,1,0,2,0,0,0,0,2
-7,Angers,Marseille,Marseille,421851,Nouhoum Kamissoko,1,CM-L,1,89,1,0,1,1,2,1,0,0,0,0,2
-7,Angers,Marseille,Marseille,277525,Himad Abdelli,1,AM,1,80,1,0,2,1,2,0,0,0,0,0,2
-7,Angers,Marseille,Marseille,343114,Tochukwu Nnadi,1,CM-R,1,80,0,1,1,0,2,2,1,0,0,0,2
+7,Angers,Marseille,Marseille,343114,Tochukwu Nnadi,1,CM-R,0,90,0,1,1,0,2,2,1,0,0,0,2
+7,Angers,Marseille,Marseille,277525,Himad Abdelli,1,AM,0,80,1,0,2,1,2,0,0,0,0,0,2
+7,Angers,Marseille,Marseille,421851,Nouhoum Kamissoko,1,CM-L,0,80,1,0,1,1,2,1,0,0,0,0,2
 7,Angers,Marseille,Marseille,152270,Geoffrey Kondogbia,1,CD-L,0,60,0,0,0,0,1,0,0,0,0,0,1
 7,Angers,Marseille,Marseille,245243,Nayef Aguerd,0,,0,30,0,0,0,0,0,0,0,0,0,0,1
 7,Angers,Marseille,Marseille,256773,Angel Gomes,0,,0,10,0,0,0,0,0,0,0,0,0,0,0
@@ -1915,10 +1915,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Paris FC,Rennes,Paris FC,271137,Lassine Sinayoko,1,F,0,90,2,2,6,2,0,2,0,0,0,0,3
 7,Paris FC,Rennes,Paris FC,332549,Diego Coppola,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,3
 7,Paris FC,Rennes,Paris FC,364746,Adama Camara,1,RB,0,90,0,0,1,1,2,1,0,0,0,0,3
-7,Paris FC,Rennes,Paris FC,304918,Ilan Kebbal,1,AM-R,1,86,0,0,1,1,1,6,1,0,0,0,2
+7,Paris FC,Rennes,Paris FC,287572,Samir Chergui,1,CD-R,0,86,0,0,1,0,3,0,1,0,0,0,2
 7,Paris FC,Rennes,Paris FC,341333,Luca Koleosho,1,AM-L,0,86,0,0,3,1,0,1,0,0,0,0,2
 7,Paris FC,Rennes,Paris FC,196729,Hamari Traoré,1,LB,0,79,0,0,1,1,1,0,1,0,0,0,2
-7,Paris FC,Rennes,Paris FC,287572,Samir Chergui,1,CD-R,1,79,0,0,1,0,3,0,1,0,0,0,2
+7,Paris FC,Rennes,Paris FC,304918,Ilan Kebbal,1,AM-R,0,79,0,0,1,1,1,6,1,0,0,0,2
 7,Paris FC,Rennes,Paris FC,334359,Pablo Pagis,1,AM,0,70,0,0,3,1,1,1,0,0,0,0,1
 7,Paris FC,Rennes,Paris FC,402888,Rudy Matondo,0,,0,20,0,0,0,0,1,0,0,0,0,0,2
 7,Paris FC,Rennes,Paris FC,187647,Moses Simon,0,,0,11,0,0,0,0,0,1,0,0,0,0,1
@@ -1932,10 +1932,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Paris FC,Rennes,Rennes,307713,Charlie Cresswell,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,4
 7,Paris FC,Rennes,Rennes,323850,Esteban Lepaul,1,F,0,90,3,0,4,3,1,1,0,0,0,0,4
 7,Paris FC,Rennes,Rennes,297743,Issa Soumaré,1,LF,0,79,0,0,0,0,1,1,0,0,0,0,3
-7,Paris FC,Rennes,Rennes,173266,Adrien Thomasson,1,CM-L,1,62,0,0,0,0,2,0,1,0,0,0,2
-7,Paris FC,Rennes,Rennes,190806,Przemyslaw Frankowski,1,LB,1,45,0,0,0,0,3,1,1,0,0,0,2
+7,Paris FC,Rennes,Rennes,355982,Djaoui Cissé,1,CM,0,62,0,0,2,0,2,3,1,0,0,0,2
+7,Paris FC,Rennes,Rennes,173266,Adrien Thomasson,1,CM-L,0,45,0,0,0,0,2,0,1,0,0,0,2
+7,Paris FC,Rennes,Rennes,190806,Przemyslaw Frankowski,1,LB,0,45,0,0,0,0,3,1,1,0,0,0,2
 7,Paris FC,Rennes,Rennes,223120,Ludovic Blas,1,RF,0,45,0,0,1,1,1,1,0,0,0,0,2
-7,Paris FC,Rennes,Rennes,355982,Djaoui Cissé,1,CM,1,45,0,0,2,0,2,3,1,0,0,0,2
 7,Paris FC,Rennes,Rennes,207136,Valentin Rongier,0,,0,45,0,0,0,0,1,0,0,0,0,0,2
 7,Paris FC,Rennes,Rennes,257489,Mousa Al-Tamari,0,,0,45,0,0,2,1,0,1,0,0,0,0,2
 7,Paris FC,Rennes,Rennes,372260,Mahamadou Nagida,0,,0,45,0,0,0,0,0,1,0,0,0,0,2
@@ -1949,12 +1949,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Lyon,Nice,Lyon,370758,Zachary Athekame,1,RB,0,90,0,1,0,0,0,3,0,0,0,0,1
 7,Lyon,Nice,Lyon,285088,Abner,1,LB,0,81,0,0,1,0,0,1,0,0,0,0,1
 7,Lyon,Nice,Lyon,305545,Pavel Sulc,1,F,0,81,1,0,1,1,1,0,0,0,0,0,1
+7,Lyon,Nice,Lyon,341375,Julien Duranville,1,AM-L,0,81,0,0,1,1,1,1,0,0,0,0,1
 7,Lyon,Nice,Lyon,379066,Kail Boudache,1,AM-R,0,75,0,0,0,0,0,5,0,0,0,0,1
-7,Lyon,Nice,Lyon,341375,Julien Duranville,1,AM-L,0,61,0,0,1,1,1,1,0,0,0,0,1
 7,Lyon,Nice,Lyon,365562,Noah Nartey,1,AM,0,61,0,0,1,1,0,0,0,0,0,0,1
 7,Lyon,Nice,Lyon,192060,Corentin Tolisso,0,,0,29,0,0,0,0,0,1,0,0,0,0,0
-7,Lyon,Nice,Lyon,265953,Keito Nakamura,0,,0,29,0,0,0,0,1,0,0,1,0,0,0
 7,Lyon,Nice,Lyon,320945,Felix Bacher,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
+7,Lyon,Nice,Lyon,265953,Keito Nakamura,0,,0,9,0,0,0,0,1,0,0,1,0,0,0
 7,Lyon,Nice,Lyon,301354,Ruben Kluivert,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
 7,Lyon,Nice,Lyon,408345,Khalis Merah,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
 7,Lyon,Nice,Nice,232089,Jonathan Clauss,1,RWB,0,90,0,1,0,0,0,1,0,0,0,0,2
@@ -2046,21 +2046,21 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Monaco,Lille,Monaco,208518,Mamadou Coulibaly,1,AM-R,0,45,0,0,0,0,2,0,1,0,0,0,1
 8,Monaco,Lille,Monaco,222628,Denis Zakaria,1,CM-L,0,45,0,0,1,0,1,0,0,0,0,0,1
 8,Monaco,Lille,Monaco,292957,Ansu Fati,1,AM-L,0,15,0,0,0,0,0,0,0,0,0,0,0
-8,Monaco,Lille,Monaco,397994,Mathys Detourbet,0,,0,76,0,0,0,0,1,0,1,0,0,0,1
+8,Monaco,Lille,Monaco,397994,Mathys Detourbet,0,,0,75,0,0,0,0,1,0,1,0,0,0,1
 8,Monaco,Lille,Monaco,318389,Matthis Abline,0,,0,45,0,0,3,1,2,2,0,0,0,0,0
 8,Monaco,Lille,Monaco,345645,Edan Diop,0,,0,45,1,0,2,1,1,0,0,0,0,0,0
 8,Monaco,Lille,Monaco,282643,Folarin Balogun,0,,0,1,0,0,0,0,1,0,0,0,0,0,0
 8,Monaco,Lille,Lille,123683,Benjamin André,1,CM-L,0,90,0,0,0,0,4,1,0,0,0,0,1
 8,Monaco,Lille,Lille,250853,Romain Perraud,1,LB,0,90,0,0,0,0,0,4,1,0,0,0,1
 8,Monaco,Lille,Lille,257267,Berke Özer,1,G,0,90,0,0,0,0,0,1,1,0,0,5,1
-8,Monaco,Lille,Lille,290165,Tanguy Nianzou,1,CD-R,0,90,0,0,0,0,1,1,0,1,0,0,0
 8,Monaco,Lille,Lille,318577,Nathan Ngoy,1,RB,0,90,0,0,1,1,0,1,0,0,0,0,1
 8,Monaco,Lille,Lille,340900,Alexsandro,1,CD-L,0,90,0,0,0,0,0,2,0,0,0,0,1
 8,Monaco,Lille,Lille,345988,Ngal'ayel Mukau,1,CM-R,0,90,0,0,0,0,2,2,0,0,0,0,1
 8,Monaco,Lille,Lille,179187,Nabil Bentaleb,1,CM,0,80,0,0,1,0,2,0,0,0,0,0,1
-8,Monaco,Lille,Lille,318779,Hákon Haraldsson,1,F,1,80,0,0,0,0,1,2,1,0,0,0,1
-8,Monaco,Lille,Lille,355971,Ethan Mbappé,1,RF,1,69,1,0,1,1,1,2,0,0,0,0,0
-8,Monaco,Lille,Lille,400352,Soriba Diaoune,1,LF,1,63,0,1,0,0,1,0,0,0,0,0,0
+8,Monaco,Lille,Lille,318779,Hákon Haraldsson,1,F,0,80,0,0,0,0,1,2,1,0,0,0,1
+8,Monaco,Lille,Lille,355971,Ethan Mbappé,1,RF,0,69,1,0,1,1,1,2,0,0,0,0,0
+8,Monaco,Lille,Lille,290165,Tanguy Nianzou,1,CD-R,0,66,0,0,0,0,1,1,0,1,0,0,0
+8,Monaco,Lille,Lille,400352,Soriba Diaoune,1,LF,0,63,0,1,0,0,1,0,0,0,0,0,0
 8,Monaco,Lille,Lille,393321,Isaac Cossier,0,,0,27,0,0,0,0,0,1,0,0,0,0,1
 8,Monaco,Lille,Lille,408359,Maxima Goffi,0,,0,21,0,0,0,0,1,0,1,0,0,0,1
 8,Monaco,Lille,Lille,304011,Maurits Kjaergaard,0,,0,10,0,0,1,0,0,0,0,0,0,0,0
@@ -2098,13 +2098,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Auxerre,Le Mans,Auxerre,159312,Paul Nardi,1,G,0,90,0,0,0,0,0,0,0,0,0,1,1
 8,Auxerre,Le Mans,Auxerre,229524,Axel Tuanzebe,1,CD,0,90,0,0,0,0,2,0,0,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,268591,Romain Faivre,1,CF-R,0,90,0,0,3,2,1,3,0,0,0,0,1
+8,Auxerre,Le Mans,Auxerre,293347,Cameron Archer,1,F,0,90,1,0,2,1,1,0,0,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,297775,Naouirou Ahamada,1,CM-R,0,90,0,0,1,0,1,2,0,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,310134,Fredrik Oppegard,1,LWB,0,90,0,0,0,0,1,1,0,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,344520,Clément Akpa,1,CD-L,0,90,0,0,1,0,1,2,0,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,362476,Christ Makosso,1,CD-R,0,90,0,0,1,0,2,0,0,0,0,0,1
-8,Auxerre,Le Mans,Auxerre,323722,Kévin Danois,1,CM-L,1,89,0,0,0,0,2,2,1,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,243748,Danny Namaso,1,CF-L,0,86,0,0,2,0,3,2,0,0,0,0,1
-8,Auxerre,Le Mans,Auxerre,293347,Cameron Archer,1,F,1,86,1,0,2,1,1,0,0,0,0,0,1
+8,Auxerre,Le Mans,Auxerre,323722,Kévin Danois,1,CM-L,0,86,0,0,0,0,2,2,1,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,335320,Lamine Sy,1,RWB,0,73,0,0,1,1,0,0,0,0,0,0,1
 8,Auxerre,Le Mans,Auxerre,379070,Rayan Mandengue,0,,0,17,0,0,1,0,1,0,0,0,0,0,0
 8,Auxerre,Le Mans,Auxerre,307159,Pierre Ekwah,0,,0,4,0,0,0,0,0,0,0,0,0,0,0
@@ -2117,10 +2117,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Auxerre,Le Mans,Le Mans,310024,Raúl Torrente,1,CD-L,0,90,0,0,0,0,0,2,0,0,0,0,1
 8,Auxerre,Le Mans,Le Mans,330722,Lucas Bretelle,1,CM-L,0,90,0,1,0,0,1,2,0,0,0,0,1
 8,Auxerre,Le Mans,Le Mans,331636,Lucas Calodat,1,LWB,0,90,0,0,0,0,0,2,0,0,0,0,1
-8,Auxerre,Le Mans,Le Mans,287606,Alexandre Lauray,1,DM,1,87,0,0,0,0,2,0,1,0,0,0,1
+8,Auxerre,Le Mans,Le Mans,262482,Lucas Buades,1,RWB,0,87,1,0,3,1,2,2,1,0,0,0,1
 8,Auxerre,Le Mans,Le Mans,232335,Antoine Rabillard,1,CM-R,0,86,0,0,0,0,2,0,0,0,0,0,1
 8,Auxerre,Le Mans,Le Mans,223376,Habib Diallo,1,CF-L,0,63,0,0,0,0,1,3,0,0,0,0,1
-8,Auxerre,Le Mans,Le Mans,262482,Lucas Buades,1,RWB,1,63,1,0,3,1,2,2,1,0,0,0,1
+8,Auxerre,Le Mans,Le Mans,287606,Alexandre Lauray,1,DM,0,63,0,0,0,0,2,0,1,0,0,0,1
 8,Auxerre,Le Mans,Le Mans,30302,Djibril Sidibé,1,CD-R,0,53,0,0,2,0,1,1,0,0,0,0,0
 8,Auxerre,Le Mans,Le Mans,397394,Noa Boissé,0,,0,37,0,0,0,0,0,0,0,0,0,0,1
 8,Auxerre,Le Mans,Le Mans,233702,Dame Guèye,0,,0,27,0,0,2,0,0,0,0,0,0,0,0
@@ -2131,13 +2131,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Marseille,Le Havre,Marseille,228707,Jeffrey de Lange,1,G,0,90,0,0,0,0,0,1,0,0,0,3,3
 8,Marseille,Le Havre,Marseille,245243,Nayef Aguerd,1,CD-L,0,90,0,0,1,0,1,0,0,0,0,0,3
 8,Marseille,Le Havre,Marseille,266027,Timothy Weah,1,RB,0,90,1,0,1,1,1,1,0,0,0,0,3
+8,Marseille,Le Havre,Marseille,289114,Igor Paixão,1,AM-L,0,90,1,0,2,2,0,1,0,0,0,0,3
 8,Marseille,Le Havre,Marseille,307115,CJ Egan-Riley,1,CD-R,0,90,1,0,1,1,0,0,0,0,0,0,3
 8,Marseille,Le Havre,Marseille,343114,Tochukwu Nnadi,1,CM-R,0,90,0,0,0,0,4,1,0,0,0,0,3
-8,Marseille,Le Havre,Marseille,289114,Igor Paixão,1,AM-L,1,89,1,0,2,2,0,1,0,0,0,0,3
 8,Marseille,Le Havre,Marseille,159543,Pierre-Emile Højbjerg,1,CM-L,0,84,0,0,2,0,3,3,0,0,0,0,1
-8,Marseille,Le Havre,Marseille,277525,Himad Abdelli,1,AM,1,84,1,0,3,1,3,0,0,0,0,0,1
+8,Marseille,Le Havre,Marseille,277525,Himad Abdelli,1,AM,0,84,1,0,3,1,3,0,0,0,0,0,1
 8,Marseille,Le Havre,Marseille,238917,Amine Harit,1,AM-R,0,78,0,0,0,0,1,2,0,0,0,0,1
-8,Marseille,Le Havre,Marseille,259743,Amine Gouiri,1,F,1,78,0,1,0,0,1,1,0,0,0,0,1
+8,Marseille,Le Havre,Marseille,259743,Amine Gouiri,1,F,0,78,0,1,0,0,1,1,0,0,0,0,1
 8,Marseille,Le Havre,Marseille,178760,Neal Maupay,0,,0,12,0,0,0,0,1,0,1,0,0,0,2
 8,Marseille,Le Havre,Marseille,384005,Keyliane Abdallah,0,,0,12,0,0,0,0,0,0,0,0,0,0,2
 8,Marseille,Le Havre,Marseille,256773,Angel Gomes,0,,0,6,0,0,0,0,0,0,0,0,0,0,2
@@ -2165,11 +2165,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Rennes,Strasbourg,Rennes,291614,Anthony Rouault,1,CD-L,0,90,0,0,3,1,1,1,0,0,0,0,0
 8,Rennes,Strasbourg,Rennes,307713,Charlie Cresswell,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,0
 8,Rennes,Strasbourg,Rennes,376339,Abdelhamid Aït Boudlal,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,0
+8,Rennes,Strasbourg,Rennes,243844,Sebastian Szymanski,1,CM-R,0,78,2,0,4,2,0,2,0,0,0,0,0
 8,Rennes,Strasbourg,Rennes,268966,Mahdi Camara,1,CM-L,0,78,0,0,0,0,2,1,0,0,0,0,0
-8,Rennes,Strasbourg,Rennes,282381,Boulaye Dia,1,CF-R,1,78,1,0,3,1,1,1,1,0,0,0,0
-8,Rennes,Strasbourg,Rennes,372260,Mahamadou Nagida,1,LB,1,71,0,1,1,0,3,2,0,0,0,0,0
-8,Rennes,Strasbourg,Rennes,243844,Sebastian Szymanski,1,CM-R,1,64,2,0,4,2,0,2,0,0,0,0,0
-8,Rennes,Strasbourg,Rennes,257489,Mousa Al-Tamari,1,CF-L,1,64,0,1,0,0,0,0,0,0,0,0,0
+8,Rennes,Strasbourg,Rennes,372260,Mahamadou Nagida,1,LB,0,71,0,1,1,0,3,2,0,0,0,0,0
+8,Rennes,Strasbourg,Rennes,257489,Mousa Al-Tamari,1,CF-L,0,64,0,1,0,0,0,0,0,0,0,0,0
+8,Rennes,Strasbourg,Rennes,282381,Boulaye Dia,1,CF-R,0,64,1,0,3,1,1,1,1,0,0,0,0
 8,Rennes,Strasbourg,Rennes,173266,Adrien Thomasson,0,,0,26,0,0,0,0,0,0,0,0,0,0,0
 8,Rennes,Strasbourg,Rennes,332862,Eliezer Mayenda,0,,0,26,0,0,0,0,0,1,0,0,0,0,0
 8,Rennes,Strasbourg,Rennes,313890,Quentin Merlin,0,,0,19,0,0,1,1,0,0,0,0,0,0,0
@@ -2181,10 +2181,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Rennes,Strasbourg,Strasbourg,362926,Jeyland Mitchell,1,CD-R,0,90,0,0,0,0,3,1,0,0,0,0,3
 8,Rennes,Strasbourg,Strasbourg,374221,Genesis Antwi,1,RB,0,90,0,0,0,0,2,0,0,0,0,0,3
 8,Rennes,Strasbourg,Strasbourg,377782,Oso,1,LB,0,90,0,0,0,0,1,0,0,0,0,0,3
-8,Rennes,Strasbourg,Strasbourg,379012,Gessime Yassine,1,AM-R,1,84,0,0,0,0,1,5,1,0,0,0,3
-8,Rennes,Strasbourg,Strasbourg,290230,Giovanni Reyna,1,AM-L,1,70,0,0,1,1,1,1,1,0,0,0,3
+8,Rennes,Strasbourg,Strasbourg,290230,Giovanni Reyna,1,AM-L,0,84,0,0,1,1,1,1,1,0,0,0,3
 8,Rennes,Strasbourg,Strasbourg,362794,Conrad Harder,1,F,0,70,0,0,2,1,1,0,0,0,0,0,3
 8,Rennes,Strasbourg,Strasbourg,368325,Diogo Sousa,1,AM,0,70,0,0,2,0,1,1,0,0,0,0,3
+8,Rennes,Strasbourg,Strasbourg,379012,Gessime Yassine,1,AM-R,0,70,0,0,0,0,1,5,1,0,0,0,3
 8,Rennes,Strasbourg,Strasbourg,316560,Dário Essugo,1,CM-L,0,45,0,0,1,0,1,0,0,0,0,0,2
 8,Rennes,Strasbourg,Strasbourg,371556,Yaya Diémé,0,,0,45,0,0,2,0,0,0,0,0,0,0,1
 8,Rennes,Strasbourg,Strasbourg,348301,Martial Godo,0,,0,20,0,0,1,0,0,0,0,0,0,0,0
@@ -2200,8 +2200,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Toulouse,Troyes,Toulouse,385000,Christ Tapé,1,LB,0,90,0,0,0,0,1,1,0,0,0,0,0
 8,Toulouse,Troyes,Toulouse,297121,Jacen Russell-Rowe,1,CF-R,0,84,0,0,0,0,1,2,0,0,0,0,0
 8,Toulouse,Troyes,Toulouse,362777,Thomas Jørgensen,1,LM,0,84,0,0,1,0,1,1,0,0,0,0,0
-8,Toulouse,Troyes,Toulouse,252740,Aron Donnum,1,RM,1,67,0,0,1,1,0,2,1,0,0,0,0
-8,Toulouse,Troyes,Toulouse,384162,Rafik Messali,1,RB,1,58,0,0,0,0,3,0,1,0,0,0,0
+8,Toulouse,Troyes,Toulouse,252740,Aron Donnum,1,RM,0,67,0,0,1,1,0,2,1,0,0,0,0
+8,Toulouse,Troyes,Toulouse,384162,Rafik Messali,1,RB,0,58,0,0,0,0,3,0,1,0,0,0,0
 8,Toulouse,Troyes,Toulouse,408251,Alexis Vossah,0,,0,32,0,0,0,0,1,0,1,0,0,0,0
 8,Toulouse,Troyes,Toulouse,403310,Ilyas Azizi,0,,0,23,0,0,1,0,2,1,0,0,0,0,0
 8,Toulouse,Troyes,Toulouse,225565,Niklas Schmidt,0,,0,6,0,0,0,0,0,1,0,0,0,0,0
@@ -2288,10 +2288,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Nice,Rennes,Nice,298030,Niels Nkounkou,1,LWB,0,90,0,0,0,0,1,0,0,0,0,0,2
 9,Nice,Rennes,Nice,315384,Mohamed Amoura,1,CF-L,0,90,1,0,3,1,0,1,1,0,0,0,2
 9,Nice,Rennes,Nice,3117261,Xavier Junior Mandza Tsiendi,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,2
-9,Nice,Rennes,Nice,232089,Jonathan Clauss,1,RWB,1,85,1,0,1,1,1,1,0,0,0,0,2
-9,Nice,Rennes,Nice,311118,Elye Wahi,1,F,1,85,3,1,6,4,0,3,1,0,0,0,2
+9,Nice,Rennes,Nice,232089,Jonathan Clauss,1,RWB,0,85,1,0,1,1,1,1,0,0,0,0,2
+9,Nice,Rennes,Nice,311118,Elye Wahi,1,F,0,85,3,1,6,4,0,3,1,0,0,0,2
 9,Nice,Rennes,Nice,357425,Djibril Coulibaly,1,CM-R,0,74,0,0,1,0,0,1,0,0,0,0,2
-9,Nice,Rennes,Nice,276995,Sofiane Diop,1,CF-R,1,68,0,1,1,0,2,1,0,0,0,0,2
+9,Nice,Rennes,Nice,276995,Sofiane Diop,1,CF-R,0,68,0,1,1,0,2,1,0,0,0,0,2
 9,Nice,Rennes,Nice,239905,Gauthier Hein,0,,0,22,0,1,1,1,0,1,0,0,0,0,0
 9,Nice,Rennes,Nice,176816,Morgan Sanson,0,,0,16,0,0,0,0,1,0,0,0,0,0,0
 9,Nice,Rennes,Nice,282676,Nathan N'Goumou,0,,0,5,0,0,1,1,0,0,0,0,0,0,0
@@ -2351,9 +2351,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Troyes,Le Mans,Troyes,334281,Lucas Maronnier,1,RB,0,90,0,0,0,0,2,2,0,0,0,0,0
 9,Troyes,Le Mans,Troyes,386387,Merwan Ifnaoui,1,RF,0,90,0,0,1,0,0,0,0,0,0,0,0
 9,Troyes,Le Mans,Troyes,176406,Renaud Ripart,1,F,0,79,0,0,1,1,1,0,0,0,0,0,0
-9,Troyes,Le Mans,Troyes,287514,Timothé Nkada,1,LF,1,79,0,1,1,0,1,0,0,0,0,0,0
-9,Troyes,Le Mans,Troyes,287576,Paolo Gozzi Iweru,1,LB,1,66,0,0,0,0,3,0,1,0,0,0,0
-9,Troyes,Le Mans,Troyes,346359,Mouhamed Diop,1,CM-L,1,45,1,0,3,2,0,4,0,0,0,0,0
+9,Troyes,Le Mans,Troyes,346359,Mouhamed Diop,1,CM-L,0,79,1,0,3,2,0,4,0,0,0,0,0
+9,Troyes,Le Mans,Troyes,287576,Paolo Gozzi Iweru,1,LB,0,66,0,0,0,0,3,0,1,0,0,0,0
+9,Troyes,Le Mans,Troyes,287514,Timothé Nkada,1,LF,0,45,0,1,1,0,1,0,0,0,0,0,0
 9,Troyes,Le Mans,Troyes,298511,Kandet Diawara,0,,0,45,0,0,2,2,0,2,0,0,0,0,0
 9,Troyes,Le Mans,Troyes,304898,Ismael Boura,0,,0,24,1,0,2,2,1,0,1,0,0,0,0
 9,Troyes,Le Mans,Troyes,286972,Iron Gomis,0,,0,11,0,0,0,0,1,2,0,0,0,0,0
@@ -2381,11 +2381,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Strasbourg,Auxerre,Strasbourg,377782,Oso,1,LB,0,90,0,2,0,0,0,0,0,0,0,0,1
 9,Strasbourg,Auxerre,Strasbourg,378491,Samir El Mourabet,1,CM,0,90,0,0,1,0,1,3,0,0,0,0,1
 9,Strasbourg,Auxerre,Strasbourg,379012,Gessime Yassine,1,RF,0,90,2,1,4,3,1,3,0,0,0,0,1
-9,Strasbourg,Auxerre,Strasbourg,316560,Dário Essugo,1,CM-R,1,78,1,0,1,1,1,0,0,0,0,0,1
-9,Strasbourg,Auxerre,Strasbourg,362794,Conrad Harder,1,F,1,78,1,0,2,1,3,2,0,0,0,0,1
+9,Strasbourg,Auxerre,Strasbourg,316560,Dário Essugo,1,CM-R,0,78,1,0,1,1,1,0,0,0,0,0,1
+9,Strasbourg,Auxerre,Strasbourg,362794,Conrad Harder,1,F,0,78,1,0,2,1,3,2,0,0,0,0,1
 9,Strasbourg,Auxerre,Strasbourg,290230,Giovanni Reyna,1,CM-L,0,66,0,0,2,0,1,1,0,0,0,0,0
 9,Strasbourg,Auxerre,Strasbourg,305935,Ismael Doukoure,1,CD-R,0,66,0,0,2,0,0,1,0,0,0,0,0
-9,Strasbourg,Auxerre,Strasbourg,348301,Martial Godo,1,LF,1,59,1,0,3,1,1,2,0,0,0,0,0
+9,Strasbourg,Auxerre,Strasbourg,348301,Martial Godo,1,LF,0,59,1,0,3,1,1,2,0,0,0,0,0
 9,Strasbourg,Auxerre,Strasbourg,303787,Sebastian Nanasi,0,,0,31,0,1,2,0,0,2,0,0,0,0,1
 9,Strasbourg,Auxerre,Strasbourg,362926,Jeyland Mitchell,0,,0,24,0,0,1,0,0,0,0,0,0,0,1
 9,Strasbourg,Auxerre,Strasbourg,368325,Diogo Sousa,0,,0,24,0,0,0,0,1,0,0,0,0,0,1
@@ -2397,16 +2397,16 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Strasbourg,Auxerre,Auxerre,293347,Cameron Archer,1,F,0,90,1,0,2,1,1,0,0,0,0,0,5
 9,Strasbourg,Auxerre,Auxerre,310134,Fredrik Oppegard,1,LWB,0,90,0,0,1,0,2,1,0,0,0,0,5
 9,Strasbourg,Auxerre,Auxerre,344520,Clément Akpa,1,CD-L,0,90,0,0,0,0,1,3,0,0,0,0,5
+9,Strasbourg,Auxerre,Auxerre,335320,Lamine Sy,1,RWB,0,79,0,0,0,0,2,1,1,0,0,0,3
 9,Strasbourg,Auxerre,Auxerre,297775,Naouirou Ahamada,1,CM-R,0,73,0,0,1,0,0,0,0,0,0,0,3
 9,Strasbourg,Auxerre,Auxerre,243748,Danny Namaso,1,CF-L,0,63,0,0,0,0,3,0,0,0,0,0,3
 9,Strasbourg,Auxerre,Auxerre,323722,Kévin Danois,1,CM-L,0,63,0,0,0,0,1,0,0,0,0,0,3
-9,Strasbourg,Auxerre,Auxerre,335320,Lamine Sy,1,RWB,0,63,0,0,0,0,2,1,1,0,0,0,3
 9,Strasbourg,Auxerre,Auxerre,362476,Christ Makosso,1,CD-R,0,63,0,0,0,0,2,1,1,0,0,0,3
 9,Strasbourg,Auxerre,Auxerre,309638,Marvin Senaya,0,,0,27,0,0,0,0,0,0,0,0,0,0,2
 9,Strasbourg,Auxerre,Auxerre,359360,Arthur Piedfort,0,,0,27,0,0,0,0,1,0,0,0,0,0,2
 9,Strasbourg,Auxerre,Auxerre,379070,Rayan Mandengue,0,,0,27,0,0,0,0,1,0,0,0,0,0,2
-9,Strasbourg,Auxerre,Auxerre,416458,Lamfia Dioubaté,0,,0,27,0,0,0,0,1,0,0,1,0,0,0
 9,Strasbourg,Auxerre,Auxerre,3145596,Youssef Khoudda,0,,0,17,0,0,0,0,0,0,0,0,0,0,2
+9,Strasbourg,Auxerre,Auxerre,416458,Lamfia Dioubaté,0,,0,11,0,0,0,0,1,0,0,1,0,0,0
 9,Lyon,Angers,Lyon,213181,Moussa Niakhaté,1,CD-L,0,90,0,0,0,0,3,0,0,0,0,0,0
 9,Lyon,Angers,Lyon,221278,Dominik Greif,1,G,0,90,0,0,0,0,0,0,0,0,0,2,0
 9,Lyon,Angers,Lyon,265953,Keito Nakamura,1,LF,0,90,0,0,0,0,0,0,0,0,0,0,0
@@ -2414,9 +2414,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Lyon,Angers,Lyon,303308,Tanner Tessmann,1,CM,0,90,0,0,1,0,1,0,0,0,0,0,0
 9,Lyon,Angers,Lyon,320945,Felix Bacher,1,CD-R,0,90,0,1,2,0,3,0,0,0,0,0,0
 9,Lyon,Angers,Lyon,370758,Zachary Athekame,1,RB,0,90,0,0,2,0,1,0,0,0,0,0,0
-9,Lyon,Angers,Lyon,192060,Corentin Tolisso,1,CM-L,1,88,1,1,3,2,1,1,0,0,0,0,0
+9,Lyon,Angers,Lyon,192060,Corentin Tolisso,1,CM-L,0,88,1,1,3,2,1,1,0,0,0,0,0
 9,Lyon,Angers,Lyon,290401,Mads Bidstrup,1,CM-R,0,75,0,0,1,0,3,0,0,0,0,0,0
-9,Lyon,Angers,Lyon,333310,Ernest Nuamah,1,F,1,75,1,0,4,2,1,1,0,0,0,0,0
+9,Lyon,Angers,Lyon,333310,Ernest Nuamah,1,F,0,75,1,0,4,2,1,1,0,0,0,0,0
 9,Lyon,Angers,Lyon,341375,Julien Duranville,1,RF,0,63,0,0,3,0,3,1,0,0,0,0,0
 9,Lyon,Angers,Lyon,379066,Kail Boudache,0,,0,27,0,0,1,0,0,1,0,0,0,0,0
 9,Lyon,Angers,Lyon,365562,Noah Nartey,0,,0,15,0,0,1,1,0,0,0,0,0,0,0
@@ -2444,9 +2444,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Paris FC,Monaco,Paris FC,308195,Otavio,1,LB,0,90,0,0,0,0,2,3,0,0,0,0,1
 9,Paris FC,Monaco,Paris FC,332549,Diego Coppola,1,CD-L,0,90,0,0,0,0,1,1,0,0,0,0,1
 9,Paris FC,Monaco,Paris FC,334359,Pablo Pagis,1,AM,0,90,1,0,5,3,1,2,1,0,0,0,1
-9,Paris FC,Monaco,Paris FC,196729,Hamari Traoré,1,RB,1,89,0,0,0,0,1,0,1,0,0,0,1
-9,Paris FC,Monaco,Paris FC,187647,Moses Simon,1,AM-L,1,79,0,1,0,0,0,1,0,0,0,0,1
-9,Paris FC,Monaco,Paris FC,271137,Lassine Sinayoko,1,F,1,73,2,1,3,3,1,0,0,0,0,0,1
+9,Paris FC,Monaco,Paris FC,196729,Hamari Traoré,1,RB,0,89,0,0,0,0,1,0,1,0,0,0,1
+9,Paris FC,Monaco,Paris FC,271137,Lassine Sinayoko,1,F,0,79,2,1,3,3,1,0,0,0,0,0,1
+9,Paris FC,Monaco,Paris FC,187647,Moses Simon,1,AM-L,0,73,0,1,0,0,0,1,0,0,0,0,1
 9,Paris FC,Monaco,Paris FC,304918,Ilan Kebbal,1,AM-R,0,73,0,0,6,1,0,5,0,0,0,0,1
 9,Paris FC,Monaco,Paris FC,287572,Samir Chergui,1,CD-R,0,45,0,0,1,0,1,1,0,0,0,0,0
 9,Paris FC,Monaco,Paris FC,287474,Moustapha Mbow,0,,0,45,0,0,0,0,0,0,0,0,0,0,1
@@ -2476,9 +2476,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Marseille,Toulouse,Marseille,266027,Timothy Weah,1,RB,0,90,0,0,3,0,0,0,0,0,0,0,0
 9,Marseille,Toulouse,Marseille,289114,Igor Paixão,1,LM,0,90,0,1,2,0,0,1,0,0,0,0,0
 9,Marseille,Toulouse,Marseille,307115,CJ Egan-Riley,1,CD-R,0,90,0,0,0,0,0,1,1,0,0,0,0
-9,Marseille,Toulouse,Marseille,259743,Amine Gouiri,1,F,1,87,1,1,3,1,3,2,0,0,0,0,0
+9,Marseille,Toulouse,Marseille,259743,Amine Gouiri,1,F,0,87,1,1,3,1,3,2,0,0,0,0,0
 9,Marseille,Toulouse,Marseille,343114,Tochukwu Nnadi,1,CM-L,0,87,0,0,1,0,2,3,0,0,0,0,0
-9,Marseille,Toulouse,Marseille,238917,Amine Harit,1,RM,1,73,1,0,1,1,0,2,0,0,0,0,0
+9,Marseille,Toulouse,Marseille,238917,Amine Harit,1,RM,0,73,1,0,1,1,0,2,0,0,0,0,0
 9,Marseille,Toulouse,Marseille,277525,Himad Abdelli,1,CM-R,0,73,0,0,1,0,0,1,0,0,0,0,0
 9,Marseille,Toulouse,Marseille,159051,Emerson,1,LB,0,19,0,0,0,0,0,0,0,0,0,0,0
 9,Marseille,Toulouse,Marseille,220718,Ulisses Garcia,0,,0,71,0,0,0,0,0,2,0,0,0,0,0
@@ -2537,12 +2537,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Toulouse,Strasbourg,Toulouse,271244,Cristian Cásseres Jr.,1,CM-R,0,90,0,1,0,0,1,2,0,0,0,0,1
 10,Toulouse,Strasbourg,Toulouse,306664,Casper Tengstedt,1,CF-L,0,90,0,0,4,1,0,4,0,0,0,0,1
 10,Toulouse,Strasbourg,Toulouse,324289,Guillaume Restes,1,G,0,90,0,0,0,0,0,0,0,0,0,3,1
+10,Toulouse,Strasbourg,Toulouse,362777,Thomas Jørgensen,1,RM,0,90,1,0,1,1,1,2,1,0,0,0,1
 10,Toulouse,Strasbourg,Toulouse,363538,Niko Sigur,1,CM-L,0,90,0,0,0,0,3,2,1,0,0,0,1
 10,Toulouse,Strasbourg,Toulouse,385000,Christ Tapé,1,LB,0,90,0,0,0,0,2,1,1,0,0,0,1
 10,Toulouse,Strasbourg,Toulouse,397384,Ismail Diallo,1,RB,0,90,0,0,0,0,1,0,0,0,0,0,1
-10,Toulouse,Strasbourg,Toulouse,362777,Thomas Jørgensen,1,RM,1,89,1,0,1,1,1,2,1,0,0,0,1
-10,Toulouse,Strasbourg,Toulouse,399428,Sion Oppong,1,LM,1,72,0,1,1,0,2,1,0,0,0,0,1
-10,Toulouse,Strasbourg,Toulouse,338873,Santiago Hidalgo,1,CF-R,1,67,1,0,3,2,1,1,0,0,0,0,0
+10,Toulouse,Strasbourg,Toulouse,399428,Sion Oppong,1,LM,0,72,0,1,1,0,2,1,0,0,0,0,1
+10,Toulouse,Strasbourg,Toulouse,338873,Santiago Hidalgo,1,CF-R,0,67,1,0,3,2,1,1,0,0,0,0,0
 10,Toulouse,Strasbourg,Toulouse,297121,Jacen Russell-Rowe,0,,0,23,0,0,0,0,1,0,0,0,0,0,1
 10,Toulouse,Strasbourg,Toulouse,403310,Ilyas Azizi,0,,0,18,0,0,0,0,2,0,0,0,0,0,0
 10,Toulouse,Strasbourg,Toulouse,408251,Alexis Vossah,0,,0,1,0,0,0,0,0,0,0,0,0,0,0
@@ -2554,10 +2554,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Toulouse,Strasbourg,Strasbourg,377782,Oso,1,LB,0,90,0,0,1,1,2,1,0,0,0,0,3
 10,Toulouse,Strasbourg,Strasbourg,378491,Samir El Mourabet,1,CM,0,90,0,0,0,0,0,1,0,0,0,0,3
 10,Toulouse,Strasbourg,Strasbourg,316560,Dário Essugo,1,CM-R,0,77,0,0,1,0,0,1,0,0,0,0,3
-10,Toulouse,Strasbourg,Strasbourg,290230,Giovanni Reyna,1,CM-L,1,70,1,0,2,1,3,4,0,0,0,0,2
+10,Toulouse,Strasbourg,Strasbourg,290230,Giovanni Reyna,1,CM-L,0,70,1,0,2,1,3,4,0,0,0,0,2
 10,Toulouse,Strasbourg,Strasbourg,348301,Martial Godo,1,LF,0,62,0,0,0,0,0,2,0,0,0,0,2
 10,Toulouse,Strasbourg,Strasbourg,362794,Conrad Harder,1,F,0,62,0,0,0,0,3,2,0,0,0,0,2
-10,Toulouse,Strasbourg,Strasbourg,379012,Gessime Yassine,1,RF,1,62,0,0,2,1,0,2,1,0,0,0,2
+10,Toulouse,Strasbourg,Strasbourg,379012,Gessime Yassine,1,RF,0,62,0,0,2,1,0,2,1,0,0,0,2
 10,Toulouse,Strasbourg,Strasbourg,303787,Sebastian Nanasi,0,,0,28,0,0,2,1,0,1,0,0,0,0,1
 10,Toulouse,Strasbourg,Strasbourg,350501,Samuel Amo-Ameyaw,0,,0,28,0,0,1,0,0,1,0,0,0,0,1
 10,Toulouse,Strasbourg,Strasbourg,3117410,Jacobo Ortega Conde,0,,0,28,0,0,0,0,3,0,1,0,0,0,1
@@ -2583,11 +2583,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Auxerre,Paris FC,Paris FC,196729,Hamari Traoré,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,221527,Pierre Lees-Melou,1,CM-L,0,90,0,0,1,0,1,3,1,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,223122,Maxime López,1,CM-R,0,90,0,0,1,0,1,0,0,0,0,0,0
+10,Auxerre,Paris FC,Paris FC,271137,Lassine Sinayoko,1,F,0,90,1,0,2,1,3,1,0,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,308195,Otavio,1,CD-L,0,90,0,0,1,0,3,3,0,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,332549,Diego Coppola,1,CD,0,90,0,0,1,1,0,1,0,0,0,0,0
+10,Auxerre,Paris FC,Paris FC,334359,Pablo Pagis,1,CF-L,0,90,0,1,2,1,2,3,0,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,402888,Rudy Matondo,1,RWB,0,90,0,0,1,0,1,2,0,0,0,0,0
-10,Auxerre,Paris FC,Paris FC,271137,Lassine Sinayoko,1,F,0,89,1,0,2,1,3,1,0,0,0,0,0
-10,Auxerre,Paris FC,Paris FC,334359,Pablo Pagis,1,CF-L,0,89,0,1,2,1,2,3,0,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,304918,Ilan Kebbal,1,CF-R,0,73,0,0,0,0,0,2,0,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,187647,Moses Simon,1,LWB,0,66,0,0,0,0,1,1,0,0,0,0,0
 10,Auxerre,Paris FC,Paris FC,341333,Luca Koleosho,0,,0,24,0,0,1,0,0,3,0,0,0,0,0
@@ -2697,8 +2697,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Brest,Lyon,Brest,286433,Egil Selvik,1,G,0,90,0,0,0,0,0,1,0,0,0,2,0
 10,Brest,Lyon,Brest,291850,Joris Chotard,1,CM-R,0,90,0,0,0,0,2,0,0,0,0,0,0
 10,Brest,Lyon,Brest,324572,Bradley Locko,1,LB,0,90,0,0,1,0,0,2,0,0,0,0,0
-10,Brest,Lyon,Brest,330412,Kamory Doumbia,1,AM,1,73,0,1,2,0,1,2,0,0,0,0,0
-10,Brest,Lyon,Brest,367360,Noah Edjouma,1,AM-R,1,67,1,0,2,2,2,2,0,0,0,0,0
+10,Brest,Lyon,Brest,330412,Kamory Doumbia,1,AM,0,73,0,1,2,0,1,2,0,0,0,0,0
+10,Brest,Lyon,Brest,367360,Noah Edjouma,1,AM-R,0,67,1,0,2,2,2,2,0,0,0,0,0
 10,Brest,Lyon,Brest,259960,Mama Baldé,1,AM-L,0,66,0,0,0,0,1,0,0,0,0,0,0
 10,Brest,Lyon,Brest,365783,Pathé Mboup,0,,0,24,0,0,0,0,2,0,0,0,0,0,0
 10,Brest,Lyon,Brest,359402,Giovani Versini,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
@@ -2814,10 +2814,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Troyes,Le Havre,Troyes,181582,Adrien Monfray,1,CD-R,0,90,0,0,0,0,2,1,0,0,0,0,1
 11,Troyes,Le Havre,Troyes,206835,Hillel Konaté,1,G,0,90,0,0,0,0,0,0,0,0,0,1,1
 11,Troyes,Le Havre,Troyes,270173,Antoine Mille,1,CM-R,0,90,2,0,4,2,4,0,0,0,0,0,1
+11,Troyes,Le Havre,Troyes,298511,Kandet Diawara,1,LM,0,90,0,1,1,1,1,1,0,0,0,0,1
 11,Troyes,Le Havre,Troyes,304898,Ismael Boura,1,CD-L,0,90,0,0,0,0,2,0,1,0,0,0,1
 11,Troyes,Le Havre,Troyes,323058,Dermane Karim,1,DM,0,90,0,0,1,0,6,2,1,0,0,0,1
 11,Troyes,Le Havre,Troyes,408780,Anis Ouzenadji,1,LB,0,90,0,1,1,0,0,5,0,0,0,0,1
-11,Troyes,Le Havre,Troyes,298511,Kandet Diawara,1,LM,0,89,0,1,1,1,1,1,0,0,0,0,1
 11,Troyes,Le Havre,Troyes,346359,Mouhamed Diop,1,CM-L,0,87,0,0,1,0,0,2,0,0,0,0,1
 11,Troyes,Le Havre,Troyes,305693,Jeremy Le Douaron,1,F,0,78,0,0,3,0,2,4,0,0,0,0,1
 11,Troyes,Le Havre,Troyes,386387,Merwan Ifnaoui,1,RM,0,78,0,0,0,0,0,2,0,0,0,0,1
@@ -2832,7 +2832,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Troyes,Le Havre,Le Havre,258270,Ayumu Seko,1,CD,0,90,0,0,1,1,3,0,0,0,0,0,3
 11,Troyes,Le Havre,Le Havre,319285,Amir Richardson,1,CM,0,90,0,0,1,0,3,4,0,0,0,0,3
 11,Troyes,Le Havre,Le Havre,340583,Junior Mwanga,1,CM-L,0,90,0,0,0,0,2,0,1,0,0,0,3
-11,Troyes,Le Havre,Le Havre,411169,Enzo Koffi,1,LWB,0,90,0,0,0,0,2,1,0,1,0,0,2
+11,Troyes,Le Havre,Le Havre,411169,Enzo Koffi,1,LWB,0,89,0,0,0,0,2,1,0,1,0,0,2
 11,Troyes,Le Havre,Le Havre,138563,Vincent Sasso,1,CD-R,0,87,0,0,0,0,1,0,0,0,0,0,2
 11,Troyes,Le Havre,Le Havre,243514,Josh Maja,1,CF-L,0,87,1,0,4,2,2,3,1,0,0,0,2
 11,Troyes,Le Havre,Le Havre,346519,Simon Ebonog,1,CM-R,0,79,0,0,0,0,1,4,0,0,0,0,2
@@ -2868,8 +2868,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Nice,PSG,PSG,196200,Lucas Hernández,1,CD-L,0,79,0,0,0,0,2,0,0,0,0,0,1
 11,Nice,PSG,PSG,329690,Maghnes Akliouche,1,RF,0,62,0,0,0,0,0,1,0,0,0,0,1
 11,Nice,PSG,PSG,290591,Nuno Mendes,1,LB,0,61,0,0,2,0,0,0,0,0,0,0,1
-11,Nice,PSG,PSG,336388,Désiré Doué,1,LF,1,61,1,0,1,1,0,0,0,0,0,0,1
-11,Nice,PSG,PSG,379088,Senny Mayulu,1,F,1,44,1,0,2,1,4,0,0,0,0,0,1
+11,Nice,PSG,PSG,379088,Senny Mayulu,1,F,0,61,1,0,2,1,4,0,0,0,0,0,1
+11,Nice,PSG,PSG,336388,Désiré Doué,1,LF,0,44,1,0,1,1,0,0,0,0,0,0,1
 11,Nice,PSG,PSG,265869,Ferran Torres,0,,0,46,1,0,2,1,0,1,0,0,0,0,1
 11,Nice,PSG,PSG,229744,Ousmane Dembélé,0,,0,29,0,1,0,0,1,0,0,0,0,0,1
 11,Nice,PSG,PSG,287005,Willian Pacho,0,,0,29,0,0,0,0,0,1,0,0,0,0,1
@@ -2899,8 +2899,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Lens,Toulouse,Toulouse,363538,Niko Sigur,1,CM-L,0,90,0,0,0,0,3,1,1,0,0,0,1
 11,Lens,Toulouse,Toulouse,385000,Christ Tapé,1,LB,0,90,0,0,0,0,1,0,0,0,0,0,1
 11,Lens,Toulouse,Toulouse,397384,Ismail Diallo,1,RB,0,90,0,0,0,0,0,0,0,0,0,0,1
-11,Lens,Toulouse,Toulouse,297121,Jacen Russell-Rowe,1,CF-R,1,81,1,0,3,2,1,0,0,0,0,0,1
-11,Lens,Toulouse,Toulouse,338873,Santiago Hidalgo,1,LM,1,63,0,0,3,0,1,2,1,0,0,0,1
+11,Lens,Toulouse,Toulouse,297121,Jacen Russell-Rowe,1,CF-R,0,81,1,0,3,2,1,0,0,0,0,0,1
+11,Lens,Toulouse,Toulouse,338873,Santiago Hidalgo,1,LM,0,63,0,0,3,0,1,2,1,0,0,0,1
 11,Lens,Toulouse,Toulouse,77072,Mark McKenzie,1,CD-R,0,45,0,0,0,0,0,1,0,0,0,0,1
 11,Lens,Toulouse,Toulouse,408252,Seny Koumbassa,0,,0,45,0,0,0,0,0,0,0,0,0,0,0
 11,Lens,Toulouse,Toulouse,399428,Sion Oppong,0,,0,27,0,0,0,0,1,0,0,0,0,0,0
@@ -3005,9 +3005,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Paris FC,Angers,Paris FC,332549,Diego Coppola,1,CD-L,0,90,1,1,4,3,1,0,0,0,0,0,0
 11,Paris FC,Angers,Paris FC,341333,Luca Koleosho,1,AM-L,0,90,1,0,3,2,4,0,1,0,0,0,0
 11,Paris FC,Angers,Paris FC,398780,Zabi Gueu,1,F,0,90,1,0,2,1,0,1,0,0,0,0,0
-11,Paris FC,Angers,Paris FC,334359,Pablo Pagis,1,AM,1,84,0,1,1,1,2,3,0,0,0,0,0
-11,Paris FC,Angers,Paris FC,223122,Maxime López,1,CM-R,1,76,1,0,1,1,0,1,0,0,0,0,0
+11,Paris FC,Angers,Paris FC,223122,Maxime López,1,CM-R,0,84,1,0,1,1,0,1,0,0,0,0,0
 11,Paris FC,Angers,Paris FC,287572,Samir Chergui,1,CD-R,0,76,0,0,0,0,1,0,0,0,0,0,0
+11,Paris FC,Angers,Paris FC,334359,Pablo Pagis,1,AM,0,76,0,1,1,1,2,3,0,0,0,0,0
 11,Paris FC,Angers,Paris FC,304918,Ilan Kebbal,1,AM-R,0,66,0,0,0,0,1,2,0,0,0,0,0
 11,Paris FC,Angers,Paris FC,402888,Rudy Matondo,1,RB,0,66,0,0,1,0,1,0,0,0,0,0,0
 11,Paris FC,Angers,Paris FC,225559,Jonathan Ikoné,0,,0,24,0,0,0,0,0,0,0,0,0,0,0
@@ -3052,10 +3052,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Lorient,Rennes,Rennes,291614,Anthony Rouault,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,1
 11,Lorient,Rennes,Rennes,307713,Charlie Cresswell,1,CD,0,90,0,0,0,0,0,2,0,0,0,0,1
 11,Lorient,Rennes,Rennes,401410,Gonçalo Oliveira,1,CD-L,0,90,0,0,2,0,3,0,0,0,0,0,1
-11,Lorient,Rennes,Rennes,372260,Mahamadou Nagida,1,LB,1,82,0,0,1,1,3,1,1,0,0,0,1
-11,Lorient,Rennes,Rennes,243844,Sebastian Szymanski,1,CM-R,1,71,0,0,1,0,3,0,1,0,0,0,1
-11,Lorient,Rennes,Rennes,257489,Mousa Al-Tamari,1,CF-R,1,71,0,1,2,1,0,1,0,0,0,0,1
-11,Lorient,Rennes,Rennes,282381,Boulaye Dia,1,CF-L,1,71,1,0,1,1,3,1,0,0,0,0,1
+11,Lorient,Rennes,Rennes,372260,Mahamadou Nagida,1,LB,0,82,0,0,1,1,3,1,1,0,0,0,1
+11,Lorient,Rennes,Rennes,243844,Sebastian Szymanski,1,CM-R,0,71,0,0,1,0,3,0,1,0,0,0,1
+11,Lorient,Rennes,Rennes,257489,Mousa Al-Tamari,1,CF-R,0,71,0,1,2,1,0,1,0,0,0,0,1
+11,Lorient,Rennes,Rennes,282381,Boulaye Dia,1,CF-L,0,71,1,0,1,1,3,1,0,0,0,0,1
 11,Lorient,Rennes,Rennes,207136,Valentin Rongier,1,CM,0,29,0,0,0,0,0,2,0,0,0,0,0
 11,Lorient,Rennes,Rennes,355982,Djaoui Cissé,0,,0,61,0,0,0,0,0,0,0,0,0,0,1
 11,Lorient,Rennes,Rennes,173266,Adrien Thomasson,0,,0,19,0,0,0,0,3,1,0,1,0,0,0
@@ -3083,10 +3083,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Marseille,Le Mans,Le Mans,330722,Lucas Bretelle,1,DM,0,90,0,0,0,0,0,2,0,0,0,0,2
 11,Marseille,Le Mans,Le Mans,331636,Lucas Calodat,1,LWB,0,90,0,0,0,0,0,1,0,0,0,0,2
 11,Marseille,Le Mans,Le Mans,382872,Rayan Bamba,1,CD-R,0,90,0,1,1,0,2,1,1,0,0,0,2
-11,Marseille,Le Mans,Le Mans,268720,Louis Mafouta,1,CF-R,1,83,1,0,5,2,2,1,0,0,0,0,2
+11,Marseille,Le Mans,Le Mans,268720,Louis Mafouta,1,CF-R,0,83,1,0,5,2,2,1,0,0,0,0,2
 11,Marseille,Le Mans,Le Mans,262482,Lucas Buades,1,RWB,0,82,0,0,0,0,0,2,0,0,0,0,2
-11,Marseille,Le Mans,Le Mans,393721,Harold Voyer,1,CD-L,1,82,0,0,0,0,1,0,1,0,0,0,2
-11,Marseille,Le Mans,Le Mans,232335,Antoine Rabillard,1,CM-R,1,63,0,0,1,1,3,1,1,0,0,0,2
+11,Marseille,Le Mans,Le Mans,393721,Harold Voyer,1,CD-L,0,82,0,0,0,0,1,0,1,0,0,0,2
+11,Marseille,Le Mans,Le Mans,232335,Antoine Rabillard,1,CM-R,0,63,0,0,1,1,3,1,1,0,0,0,2
 11,Marseille,Le Mans,Le Mans,233702,Dame Guèye,1,CF-L,0,63,0,0,3,2,1,2,0,0,0,0,2
 11,Marseille,Le Mans,Le Mans,315460,Jean Vercruysse,0,,0,27,1,0,1,1,1,1,0,0,0,0,0
 11,Marseille,Le Mans,Le Mans,357006,Erwan Colas,0,,0,27,1,0,4,3,0,1,0,0,0,0,0
@@ -3114,8 +3114,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Brest,Paris FC,Paris FC,332549,Diego Coppola,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 12,Brest,Paris FC,Paris FC,334359,Pablo Pagis,1,AM,0,90,0,0,2,1,1,2,0,0,0,0,1
 12,Brest,Paris FC,Paris FC,196729,Hamari Traoré,1,LB,0,80,0,0,0,0,2,0,0,0,0,0,1
-12,Brest,Paris FC,Paris FC,221527,Pierre Lees-Melou,1,CM-L,1,80,0,0,1,1,2,0,1,0,0,0,1
-12,Brest,Paris FC,Paris FC,341333,Luca Koleosho,1,AM-R,1,73,0,0,3,2,2,2,1,0,0,0,1
+12,Brest,Paris FC,Paris FC,341333,Luca Koleosho,1,AM-R,0,80,0,0,3,2,2,2,1,0,0,0,1
+12,Brest,Paris FC,Paris FC,221527,Pierre Lees-Melou,1,CM-L,0,73,0,0,1,1,2,0,1,0,0,0,1
 12,Brest,Paris FC,Paris FC,187647,Moses Simon,1,AM-L,0,45,0,0,3,1,1,1,0,0,0,0,1
 12,Brest,Paris FC,Paris FC,364746,Adama Camara,1,RB,0,45,0,0,0,0,1,0,0,0,0,0,1
 12,Brest,Paris FC,Paris FC,304918,Ilan Kebbal,0,,0,45,0,0,2,0,1,0,1,0,0,0,0
@@ -3155,7 +3155,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Angers,Lens,Lens,350577,Pierre Ganiou,0,,0,16,0,0,0,0,0,0,0,0,0,0,0
 12,Angers,Lens,Lens,364180,Franjo Ivanovic,0,,0,6,0,0,0,0,1,2,0,0,0,0,0
 12,Angers,Lens,Lens,387061,Andrija Bulatovic,0,,0,6,0,0,1,0,0,0,0,0,0,0,0
-12,Le Havre,Strasbourg,Le Havre,231366,Mbwana Samatta,1,LM,0,90,0,0,1,0,3,1,0,1,0,0,1
 12,Le Havre,Strasbourg,Le Havre,246847,Ahmed Touba,1,CD-L,0,90,0,0,0,0,2,1,0,0,0,0,3
 12,Le Havre,Strasbourg,Le Havre,255780,Arnaud Bodart,1,G,0,90,0,0,0,0,0,0,0,0,0,10,3
 12,Le Havre,Strasbourg,Le Havre,258270,Ayumu Seko,1,CD-R,0,90,0,1,2,0,0,0,0,0,0,0,3
@@ -3166,6 +3165,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Le Havre,Strasbourg,Le Havre,319285,Amir Richardson,1,CM-R,0,69,0,0,0,0,0,0,0,0,0,0,2
 12,Le Havre,Strasbourg,Le Havre,329755,Elias Jelert,1,RB,0,69,0,0,0,0,1,1,0,0,0,0,2
 12,Le Havre,Strasbourg,Le Havre,3140852,Hakim Dongopandji,1,RM,0,69,0,0,0,0,2,1,0,0,0,0,2
+12,Le Havre,Strasbourg,Le Havre,231366,Mbwana Samatta,1,LM,0,49,0,0,1,0,3,1,0,1,0,0,1
 12,Le Havre,Strasbourg,Le Havre,291982,Rassoul Ndiaye,0,,0,21,0,0,1,0,0,0,0,0,0,0,1
 12,Le Havre,Strasbourg,Le Havre,399434,Sota Nakamura,0,,0,21,1,0,1,1,0,0,0,0,0,0,1
 12,Le Havre,Strasbourg,Le Havre,401045,Rayan Fofana,0,,0,21,0,0,1,0,0,0,0,0,0,0,1
@@ -3178,9 +3178,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Le Havre,Strasbourg,Strasbourg,359934,Lucas Høgsberg,1,RB,0,90,0,0,0,0,2,2,0,0,0,0,1
 12,Le Havre,Strasbourg,Strasbourg,378491,Samir El Mourabet,1,CM-R,0,90,1,0,2,1,2,1,0,0,0,0,1
 12,Le Havre,Strasbourg,Strasbourg,348301,Martial Godo,1,AM-L,0,79,0,0,3,1,1,1,0,0,0,0,0
-12,Le Havre,Strasbourg,Strasbourg,379012,Gessime Yassine,1,AM-R,1,79,0,1,1,0,0,3,0,0,0,0,0
-12,Le Havre,Strasbourg,Strasbourg,303787,Sebastian Nanasi,1,AM,1,66,1,0,6,4,0,0,0,0,0,0,0
-12,Le Havre,Strasbourg,Strasbourg,362794,Conrad Harder,1,F,1,66,1,0,4,2,1,2,0,0,0,0,0
+12,Le Havre,Strasbourg,Strasbourg,379012,Gessime Yassine,1,AM-R,0,79,0,1,1,0,0,3,0,0,0,0,0
+12,Le Havre,Strasbourg,Strasbourg,303787,Sebastian Nanasi,1,AM,0,66,1,0,6,4,0,0,0,0,0,0,0
+12,Le Havre,Strasbourg,Strasbourg,362794,Conrad Harder,1,F,0,66,1,0,4,2,1,2,0,0,0,0,0
 12,Le Havre,Strasbourg,Strasbourg,305935,Ismael Doukoure,1,CD-R,0,34,0,0,0,0,1,0,1,0,0,0,0
 12,Le Havre,Strasbourg,Strasbourg,418506,Tyrese Noubissie,0,,0,56,0,0,0,0,2,1,1,0,0,0,1
 12,Le Havre,Strasbourg,Strasbourg,290230,Giovanni Reyna,0,,0,24,0,0,0,0,0,0,0,0,0,0,1
@@ -3193,11 +3193,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Le Mans,Lille,Le Mans,330722,Lucas Bretelle,1,DM,0,90,0,0,1,0,1,0,0,0,0,0,1
 12,Le Mans,Lille,Le Mans,331636,Lucas Calodat,1,LWB,0,90,0,0,2,1,0,2,0,0,0,0,1
 12,Le Mans,Lille,Le Mans,382872,Rayan Bamba,1,CD-R,0,90,0,0,0,0,0,0,1,0,0,0,1
+12,Le Mans,Lille,Le Mans,268720,Louis Mafouta,1,CF-L,0,82,1,0,2,1,1,2,0,0,0,0,1
 12,Le Mans,Lille,Le Mans,273021,Daouda Traoré,1,CM-L,0,82,0,0,1,1,2,0,0,0,0,0,1
-12,Le Mans,Lille,Le Mans,393721,Harold Voyer,1,CD-L,1,82,0,0,1,0,1,1,1,0,0,0,1
 12,Le Mans,Lille,Le Mans,315460,Jean Vercruysse,1,CM-R,0,71,0,0,1,0,1,1,0,0,0,0,1
 12,Le Mans,Lille,Le Mans,233702,Dame Guèye,1,CF-R,0,62,0,0,3,0,2,0,0,0,0,0,1
-12,Le Mans,Lille,Le Mans,268720,Louis Mafouta,1,CF-L,1,62,1,0,2,1,1,2,0,0,0,0,1
+12,Le Mans,Lille,Le Mans,393721,Harold Voyer,1,CD-L,0,62,0,0,1,0,1,1,1,0,0,0,1
 12,Le Mans,Lille,Le Mans,310024,Raúl Torrente,0,,0,28,0,0,0,0,0,1,0,0,0,0,0
 12,Le Mans,Lille,Le Mans,357006,Erwan Colas,0,,0,28,0,0,0,0,2,0,1,0,0,0,0
 12,Le Mans,Lille,Le Mans,232335,Antoine Rabillard,0,,0,19,1,0,1,1,0,0,0,0,0,0,0
@@ -3225,11 +3225,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Nice,Troyes,Nice,255192,Youssouf Ndayishimiye,1,CD,0,90,1,0,1,1,0,0,0,0,0,0,1
 12,Nice,Troyes,Nice,287078,Hicham Boudaoui,1,CM-R,0,90,0,0,1,0,2,4,0,0,0,0,1
 12,Nice,Troyes,Nice,305669,Alidu Seidu,1,CD-R,0,90,0,0,0,0,1,2,0,0,0,0,1
-12,Nice,Troyes,Nice,311118,Elye Wahi,1,F,1,82,3,0,5,4,0,0,0,0,0,0,1
+12,Nice,Troyes,Nice,311118,Elye Wahi,1,F,0,82,3,0,5,4,0,0,0,0,0,0,1
 12,Nice,Troyes,Nice,164895,Axel Witsel,1,CM-L,0,74,0,0,0,0,0,0,0,0,0,0,1
-12,Nice,Troyes,Nice,298030,Niels Nkounkou,1,LWB,1,74,0,2,2,0,1,0,0,0,0,0,1
-12,Nice,Troyes,Nice,315384,Mohamed Amoura,1,CF-L,1,74,0,1,2,0,1,0,0,0,0,0,1
-12,Nice,Troyes,Nice,276995,Sofiane Diop,1,CF-R,1,61,0,0,2,1,2,1,1,0,0,0,1
+12,Nice,Troyes,Nice,276995,Sofiane Diop,1,CF-R,0,74,0,0,2,1,2,1,1,0,0,0,1
+12,Nice,Troyes,Nice,298030,Niels Nkounkou,1,LWB,0,74,0,2,2,0,1,0,0,0,0,0,1
+12,Nice,Troyes,Nice,315384,Mohamed Amoura,1,CF-L,0,61,0,1,2,0,1,0,0,0,0,0,1
 12,Nice,Troyes,Nice,239905,Gauthier Hein,0,,0,29,0,0,0,0,0,1,0,0,0,0,0
 12,Nice,Troyes,Nice,176816,Morgan Sanson,0,,0,16,0,0,1,0,2,1,0,0,0,0,0
 12,Nice,Troyes,Nice,265234,Ali Abdi,0,,0,16,0,0,0,0,1,0,0,0,0,0,0
@@ -3259,9 +3259,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,PSG,Lorient,PSG,353363,Mika Godts,1,LF,0,90,0,1,5,1,1,0,0,0,0,0,0
 12,PSG,Lorient,PSG,288897,Vitinha,1,CM,0,80,0,0,2,0,2,0,0,0,0,0,0
 12,PSG,Lorient,PSG,196200,Lucas Hernández,1,LB,0,75,0,0,0,0,0,1,0,0,0,0,0
+12,PSG,Lorient,PSG,229744,Ousmane Dembélé,1,RF,0,75,1,0,9,5,1,0,0,0,0,0,0
 12,PSG,Lorient,PSG,379088,Senny Mayulu,1,F,0,75,1,0,2,1,0,1,0,0,0,0,0
-12,PSG,Lorient,PSG,403578,Dro Fernández,1,CM-L,0,75,0,1,2,0,4,1,0,0,0,0,0
-12,PSG,Lorient,PSG,229744,Ousmane Dembélé,1,RF,0,67,1,0,9,5,1,0,0,0,0,0,0
+12,PSG,Lorient,PSG,403578,Dro Fernández,1,CM-L,0,68,0,1,2,0,4,1,0,0,0,0,0
 12,PSG,Lorient,PSG,329690,Maghnes Akliouche,0,,0,22,0,0,2,2,0,0,0,0,0,0,0
 12,PSG,Lorient,PSG,160115,Lucas Digne,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
 12,PSG,Lorient,PSG,265869,Ferran Torres,0,,0,15,0,0,0,0,0,1,0,0,0,0,0
@@ -3284,7 +3284,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,PSG,Lorient,Lorient,344634,Srdjan Kuzmic,0,,0,19,0,0,0,0,0,0,0,0,0,0,0
 12,PSG,Lorient,Lorient,315454,Noah Mbamba,0,,0,14,0,0,2,1,0,0,0,0,0,0,0
 12,Auxerre,Marseille,Auxerre,159312,Paul Nardi,1,G,0,90,0,0,0,0,0,0,0,0,0,3,2
-12,Auxerre,Marseille,Auxerre,229524,Axel Tuanzebe,1,CD-R,0,90,0,0,0,0,2,0,0,1,0,0,1
 12,Auxerre,Marseille,Auxerre,268591,Romain Faivre,1,CF-R,0,90,0,0,3,1,0,5,0,0,0,0,2
 12,Auxerre,Marseille,Auxerre,293347,Cameron Archer,1,F,0,90,0,0,1,0,1,2,0,0,0,0,2
 12,Auxerre,Marseille,Auxerre,297775,Naouirou Ahamada,1,CM-R,0,90,0,0,5,1,2,1,0,0,0,0,2
@@ -3293,6 +3292,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Auxerre,Marseille,Auxerre,309638,Marvin Senaya,1,RWB,0,77,0,0,2,0,1,0,1,0,0,0,2
 12,Auxerre,Marseille,Auxerre,307159,Pierre Ekwah,1,CM-L,0,70,0,0,1,1,3,0,0,0,0,0,2
 12,Auxerre,Marseille,Auxerre,323722,Kévin Danois,1,CF-L,0,59,0,0,0,0,1,0,0,0,0,0,2
+12,Auxerre,Marseille,Auxerre,229524,Axel Tuanzebe,1,CD-R,0,47,0,0,0,0,2,0,0,1,0,0,1
 12,Auxerre,Marseille,Auxerre,310134,Fredrik Oppegard,1,LWB,0,45,0,0,1,0,0,0,0,0,0,0,2
 12,Auxerre,Marseille,Auxerre,379070,Rayan Mandengue,0,,0,45,0,0,1,1,1,0,1,0,0,0,0
 12,Auxerre,Marseille,Auxerre,349185,Remy Labeau Lascary,0,,0,31,0,0,1,0,1,0,1,0,0,0,0
@@ -3302,11 +3302,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Auxerre,Marseille,Marseille,220718,Ulisses Garcia,1,LB,0,90,0,0,0,0,2,0,0,0,0,0,0
 12,Auxerre,Marseille,Marseille,228707,Jeffrey de Lange,1,G,0,90,0,0,0,0,0,0,0,0,0,4,0
 12,Auxerre,Marseille,Marseille,245243,Nayef Aguerd,1,CD-L,0,90,0,0,3,0,1,1,0,0,0,0,0
+12,Auxerre,Marseille,Marseille,259743,Amine Gouiri,1,F,0,90,1,0,5,3,0,0,0,0,0,0,0
 12,Auxerre,Marseille,Marseille,266027,Timothy Weah,1,RB,0,90,0,0,0,0,1,0,0,0,0,0,0
 12,Auxerre,Marseille,Marseille,289114,Igor Paixão,1,AM-L,0,90,1,0,2,1,0,2,0,0,0,0,0
 12,Auxerre,Marseille,Marseille,307115,CJ Egan-Riley,1,CD-R,0,90,0,0,0,0,2,0,0,0,0,0,0
-12,Auxerre,Marseille,Marseille,259743,Amine Gouiri,1,F,1,89,1,0,5,3,0,0,0,0,0,0,0
-12,Auxerre,Marseille,Marseille,238917,Amine Harit,1,AM-R,1,88,0,1,0,0,0,2,0,0,0,0,0
+12,Auxerre,Marseille,Marseille,238917,Amine Harit,1,AM-R,0,88,0,1,0,0,0,2,0,0,0,0,0
 12,Auxerre,Marseille,Marseille,343114,Tochukwu Nnadi,1,CM-L,0,88,0,0,0,0,1,2,0,0,0,0,0
 12,Auxerre,Marseille,Marseille,277525,Himad Abdelli,1,AM,0,70,0,0,1,0,1,0,0,0,0,0,0
 12,Auxerre,Marseille,Marseille,256773,Angel Gomes,0,,0,20,0,0,0,0,1,1,0,0,0,0,0
@@ -3320,16 +3320,16 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Toulouse,Rennes,Toulouse,362777,Thomas Jørgensen,1,RM,0,90,1,0,1,1,2,0,0,0,0,0,2
 12,Toulouse,Rennes,Toulouse,363538,Niko Sigur,1,CM-R,0,90,0,0,0,0,1,1,0,0,0,0,2
 12,Toulouse,Rennes,Toulouse,385000,Christ Tapé,1,LB,0,90,0,0,1,0,2,1,0,0,0,0,2
-12,Toulouse,Rennes,Toulouse,306664,Casper Tengstedt,1,CF-L,1,76,1,1,3,1,1,2,0,0,0,0,0
+12,Toulouse,Rennes,Toulouse,306664,Casper Tengstedt,1,CF-L,0,89,1,1,3,1,1,2,0,0,0,0,0
+12,Toulouse,Rennes,Toulouse,399428,Sion Oppong,1,LM,0,76,1,0,1,1,0,2,0,0,0,0,0
 12,Toulouse,Rennes,Toulouse,297121,Jacen Russell-Rowe,1,CF-R,0,71,0,0,2,0,0,0,0,0,0,0,0
 12,Toulouse,Rennes,Toulouse,397384,Ismail Diallo,1,RB,0,71,0,0,0,0,2,1,0,0,0,0,0
-12,Toulouse,Rennes,Toulouse,399428,Sion Oppong,1,LM,1,57,1,0,1,1,0,2,0,0,0,0,0
 12,Toulouse,Rennes,Toulouse,238213,Rasmus Nicolaisen,1,CD-L,0,45,0,0,1,1,0,0,0,0,0,0,0
 12,Toulouse,Rennes,Toulouse,408252,Seny Koumbassa,0,,0,45,0,0,0,0,0,0,0,0,0,0,2
-12,Toulouse,Rennes,Toulouse,252740,Aron Donnum,0,,0,33,0,0,0,0,0,0,1,0,0,0,2
 12,Toulouse,Rennes,Toulouse,338873,Santiago Hidalgo,0,,0,19,0,0,0,0,0,0,0,0,0,0,2
 12,Toulouse,Rennes,Toulouse,408251,Alexis Vossah,0,,0,19,0,0,0,0,1,1,0,0,0,0,2
 12,Toulouse,Rennes,Toulouse,403310,Ilyas Azizi,0,,0,14,0,0,0,0,2,2,0,0,0,0,2
+12,Toulouse,Rennes,Toulouse,252740,Aron Donnum,0,,0,1,0,0,0,0,0,0,1,0,0,0,2
 12,Toulouse,Rennes,Rennes,207136,Valentin Rongier,1,CM-R,0,90,0,1,2,1,1,0,0,0,0,0,3
 12,Toulouse,Rennes,Rennes,243844,Sebastian Szymanski,1,AM,0,90,0,0,2,0,0,2,0,0,0,0,3
 12,Toulouse,Rennes,Rennes,291614,Anthony Rouault,1,CD-L,0,90,0,0,3,1,1,1,0,0,0,0,3
@@ -3337,8 +3337,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Toulouse,Rennes,Rennes,372260,Mahamadou Nagida,1,RB,0,90,0,0,3,0,3,0,1,0,0,0,3
 12,Toulouse,Rennes,Rennes,376339,Abdelhamid Aït Boudlal,1,CD-R,0,90,0,0,0,0,2,1,0,0,0,0,3
 12,Toulouse,Rennes,Rennes,414191,Kilian Belazzoug,1,G,0,90,0,0,0,0,0,0,0,0,0,1,3
-12,Toulouse,Rennes,Rennes,398977,Henrick Do Marcolino,1,CM-L,1,89,0,0,0,0,1,2,1,0,0,0,3
-12,Toulouse,Rennes,Rennes,313890,Quentin Merlin,1,LB,1,75,0,0,1,0,2,0,1,0,0,0,3
+12,Toulouse,Rennes,Rennes,398977,Henrick Do Marcolino,1,CM-L,0,89,0,0,0,0,1,2,1,0,0,0,3
+12,Toulouse,Rennes,Rennes,313890,Quentin Merlin,1,LB,0,75,0,0,1,0,2,0,1,0,0,0,3
 12,Toulouse,Rennes,Rennes,257489,Mousa Al-Tamari,1,AM-L,0,66,0,0,2,0,0,2,0,0,0,0,3
 12,Toulouse,Rennes,Rennes,282381,Boulaye Dia,1,AM-R,0,66,0,0,1,0,0,1,0,0,0,0,3
 12,Toulouse,Rennes,Rennes,242738,Arnaud Nordin,0,,0,24,0,0,1,1,1,1,0,0,0,0,0
@@ -3352,9 +3352,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Lyon,Monaco,Lyon,301354,Ruben Kluivert,1,LB,0,90,0,0,1,0,3,0,0,0,0,0,3
 12,Lyon,Monaco,Lyon,303308,Tanner Tessmann,1,CM-R,0,90,0,0,2,0,0,1,0,0,0,0,3
 12,Lyon,Monaco,Lyon,370758,Zachary Athekame,1,RB,0,90,0,0,1,1,4,0,0,0,0,0,3
-12,Lyon,Monaco,Lyon,265953,Keito Nakamura,1,LF,1,86,1,0,2,1,0,1,0,0,0,0,2
+12,Lyon,Monaco,Lyon,265953,Keito Nakamura,1,LF,0,86,1,0,2,1,0,1,0,0,0,0,2
 12,Lyon,Monaco,Lyon,320945,Felix Bacher,1,CD-R,0,79,0,0,1,0,1,0,0,0,0,0,2
-12,Lyon,Monaco,Lyon,333310,Ernest Nuamah,1,RF,1,73,0,0,0,0,2,1,1,0,0,0,2
+12,Lyon,Monaco,Lyon,333310,Ernest Nuamah,1,RF,0,73,0,0,0,0,2,1,1,0,0,0,2
 12,Lyon,Monaco,Lyon,408345,Khalis Merah,1,F,0,73,0,0,1,0,3,2,0,0,0,0,2
 12,Lyon,Monaco,Lyon,379066,Kail Boudache,0,,0,17,0,0,1,0,1,0,1,0,0,0,1
 12,Lyon,Monaco,Lyon,402949,Alejandro Rodríguez,0,,0,17,0,0,0,0,0,0,0,0,0,0,1
@@ -3369,8 +3369,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Lyon,Monaco,Monaco,350525,Christian Mawissa,1,LWB,0,90,0,0,0,0,0,2,0,0,0,0,1
 12,Lyon,Monaco,Monaco,362288,Sadibou Sané,1,CD,0,90,0,0,0,0,1,1,0,0,0,0,1
 12,Lyon,Monaco,Monaco,159348,Takumi Minamino,1,CF-R,0,85,0,0,2,1,1,1,0,0,0,0,1
-12,Lyon,Monaco,Monaco,318389,Matthis Abline,1,CF-L,1,81,1,0,5,2,0,4,0,0,0,0,1
-12,Lyon,Monaco,Monaco,310640,Vanderson,1,RWB,1,77,1,0,2,1,2,1,1,0,0,0,1
+12,Lyon,Monaco,Monaco,318389,Matthis Abline,1,CF-L,0,81,1,0,5,2,0,4,0,0,0,0,1
+12,Lyon,Monaco,Monaco,310640,Vanderson,1,RWB,0,77,1,0,2,1,2,1,1,0,0,0,1
 12,Lyon,Monaco,Monaco,316559,Názinho,0,,0,13,0,1,0,0,0,2,0,0,0,0,0
 12,Lyon,Monaco,Monaco,345645,Edan Diop,0,,0,9,0,0,0,0,0,1,0,0,0,0,0
 12,Lyon,Monaco,Monaco,3124795,Anis Soubeir,0,,0,5,0,0,0,0,1,0,0,0,0,0,0
@@ -3393,11 +3393,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Toulouse,PSG,PSG,345581,Warren Zaïre-Emery,1,RB,0,90,0,0,0,0,0,1,0,0,0,0,0
 13,Toulouse,PSG,PSG,353363,Mika Godts,1,AM-L,0,90,0,0,2,1,1,3,0,0,0,0,0
 13,Toulouse,PSG,PSG,355061,João Neves,1,CM-R,0,90,0,0,3,0,2,3,0,0,0,0,0
-13,Toulouse,PSG,PSG,379088,Senny Mayulu,1,AM,0,90,0,0,4,1,2,1,0,1,0,0,0
 13,Toulouse,PSG,PSG,159047,Marquinhos,1,CD-L,0,81,0,0,0,0,0,0,0,0,0,0,0
-13,Toulouse,PSG,PSG,290591,Nuno Mendes,1,LB,1,81,0,1,0,0,0,1,0,0,0,0,0
-13,Toulouse,PSG,PSG,265869,Ferran Torres,1,F,1,73,1,0,1,1,1,1,0,0,0,0,0
+13,Toulouse,PSG,PSG,265869,Ferran Torres,1,F,0,81,1,0,1,1,1,1,0,0,0,0,0
 13,Toulouse,PSG,PSG,288897,Vitinha,1,CM-L,0,73,0,0,3,2,0,0,0,0,0,0,0
+13,Toulouse,PSG,PSG,290591,Nuno Mendes,1,LB,0,73,0,1,0,0,0,1,0,0,0,0,0
+13,Toulouse,PSG,PSG,379088,Senny Mayulu,1,AM,0,64,0,0,4,1,2,1,0,1,0,0,0
 13,Toulouse,PSG,PSG,229744,Ousmane Dembélé,1,AM-R,0,59,0,0,4,0,2,0,0,0,0,0,0
 13,Toulouse,PSG,PSG,329690,Maghnes Akliouche,0,,0,31,0,0,1,0,0,0,0,0,0,0,0
 13,Toulouse,PSG,PSG,196200,Lucas Hernández,0,,0,17,0,0,0,0,0,1,0,0,0,0,0
@@ -3410,11 +3410,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Lille,Auxerre,Lille,318577,Nathan Ngoy,1,CD-R,0,90,0,0,3,0,0,2,0,0,0,0,1
 13,Lille,Auxerre,Lille,340900,Alexsandro,1,CD-L,0,90,0,0,2,0,1,3,0,0,0,0,1
 13,Lille,Auxerre,Lille,408359,Maxima Goffi,1,RB,0,90,0,0,2,0,1,3,0,0,0,0,1
-13,Lille,Auxerre,Lille,355971,Ethan Mbappé,1,RF,1,85,0,0,1,1,5,3,1,0,0,0,1
+13,Lille,Auxerre,Lille,274277,Ayase Ueda,1,F,0,85,1,0,6,1,0,1,0,0,0,0,1
 13,Lille,Auxerre,Lille,123683,Benjamin André,1,CM-L,0,78,0,0,7,3,1,2,0,0,0,0,1
-13,Lille,Auxerre,Lille,274277,Ayase Ueda,1,F,1,78,1,0,6,1,0,1,0,0,0,0,1
 13,Lille,Auxerre,Lille,318779,Hákon Haraldsson,1,LF,0,78,0,0,1,0,2,3,0,0,0,0,1
-13,Lille,Auxerre,Lille,345988,Ngal'ayel Mukau,1,CM-R,1,45,0,0,1,0,1,0,1,0,0,0,1
+13,Lille,Auxerre,Lille,355971,Ethan Mbappé,1,RF,0,78,0,0,1,1,5,3,1,0,0,0,1
+13,Lille,Auxerre,Lille,345988,Ngal'ayel Mukau,1,CM-R,0,45,0,0,1,0,1,0,1,0,0,0,1
 13,Lille,Auxerre,Lille,400352,Soriba Diaoune,0,,0,45,0,0,3,0,0,1,0,0,0,0,0
 13,Lille,Auxerre,Lille,283626,Osame Sahraoui,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
 13,Lille,Auxerre,Lille,297157,Dilane Bakwa,0,,0,12,0,0,0,0,0,0,0,0,0,0,0
@@ -3489,9 +3489,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Monaco,Angers,Angers,356211,Emmanuel Biumla,1,CD-R,0,90,0,0,0,0,1,2,1,0,0,0,2
 13,Monaco,Angers,Angers,377899,Joseph Kalulu Kyatengwa,1,LB,0,90,0,0,0,0,1,2,0,0,0,0,2
 13,Monaco,Angers,Angers,412232,Ousmane Camara,1,CD,0,90,0,0,0,0,1,0,1,0,0,0,2
-13,Monaco,Angers,Angers,301262,Amine El Ouazzani,1,CF-R,1,82,1,0,2,2,0,4,0,0,0,0,1
+13,Monaco,Angers,Angers,196234,Branco van den Boomen,1,CM-L,0,82,0,1,1,0,1,0,0,0,0,0,1
 13,Monaco,Angers,Angers,314388,Amine Sbaï,1,CF-L,0,82,0,0,2,0,0,4,0,0,0,0,1
-13,Monaco,Angers,Angers,196234,Branco van den Boomen,1,CM-L,1,72,0,1,1,0,1,0,0,0,0,0,1
+13,Monaco,Angers,Angers,301262,Amine El Ouazzani,1,CF-R,0,72,1,0,2,2,0,4,0,0,0,0,1
 13,Monaco,Angers,Angers,357154,Lilian Raolisoa,1,RB,0,72,0,0,2,1,1,0,0,0,0,0,1
 13,Monaco,Angers,Angers,416401,Maël Gernigon,1,CD-L,0,12,0,0,0,0,0,0,0,0,0,0,0
 13,Monaco,Angers,Angers,218703,Carlens Arcus,0,,0,78,0,0,0,0,1,0,0,0,0,0,2
@@ -3552,11 +3552,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Strasbourg,Lorient,Lorient,325992,Théo Le Bris,1,LWB,0,90,0,0,0,0,0,0,0,0,0,0,0
 13,Strasbourg,Lorient,Lorient,344634,Srdjan Kuzmic,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,0
 13,Strasbourg,Lorient,Lorient,355870,Arthur Avom,1,CM-R,0,90,0,0,0,0,0,2,0,0,0,0,0
-13,Strasbourg,Lorient,Lorient,225557,Jean-Victor Makengo,1,CF-R,1,89,0,0,0,0,2,2,1,0,0,0,0
-13,Strasbourg,Lorient,Lorient,347940,Dembo Sylla,1,RWB,1,89,0,1,0,0,0,1,0,0,0,0,0
+13,Strasbourg,Lorient,Lorient,225557,Jean-Victor Makengo,1,CF-R,0,89,0,0,0,0,2,2,1,0,0,0,0
+13,Strasbourg,Lorient,Lorient,347940,Dembo Sylla,1,RWB,0,89,0,1,0,0,0,1,0,0,0,0,0
 13,Strasbourg,Lorient,Lorient,315215,Noah Cadiou,1,CM-L,0,84,0,0,2,1,0,0,0,0,0,0,0
 13,Strasbourg,Lorient,Lorient,297345,Souleymane Faye,1,CF-L,0,73,0,0,2,2,1,2,0,0,0,0,0
-13,Strasbourg,Lorient,Lorient,416429,Mamadou Koné,1,F,1,73,2,0,4,2,1,0,0,0,0,0,0
+13,Strasbourg,Lorient,Lorient,416429,Mamadou Koné,1,F,0,73,2,0,4,2,1,0,0,0,0,0,0
 13,Strasbourg,Lorient,Lorient,258100,Tosin Aiyegun,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
 13,Strasbourg,Lorient,Lorient,309651,Isak Jensen,0,,0,17,0,0,0,0,1,0,0,0,0,0,0
 13,Strasbourg,Lorient,Lorient,315454,Noah Mbamba,0,,0,6,0,0,0,0,0,1,0,0,0,0,0
@@ -3586,23 +3586,23 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Troyes,Lyon,Lyon,320945,Felix Bacher,1,CD-R,0,90,0,0,0,0,2,3,0,0,0,0,1
 13,Troyes,Lyon,Lyon,370758,Zachary Athekame,1,RB,0,90,0,0,1,1,1,1,1,0,0,0,1
 13,Troyes,Lyon,Lyon,408345,Khalis Merah,1,CM-R,0,90,0,0,0,0,1,2,0,0,0,0,1
-13,Troyes,Lyon,Lyon,333310,Ernest Nuamah,1,RF,1,88,0,0,1,0,1,0,1,0,0,0,1
-13,Troyes,Lyon,Lyon,265953,Keito Nakamura,1,LF,1,79,0,1,0,0,2,0,0,0,0,0,1
-13,Troyes,Lyon,Lyon,402949,Alejandro Rodríguez,1,F,1,45,1,0,1,1,1,1,0,0,0,0,0
+13,Troyes,Lyon,Lyon,333310,Ernest Nuamah,1,RF,0,88,0,0,1,0,1,0,1,0,0,0,1
+13,Troyes,Lyon,Lyon,265953,Keito Nakamura,1,LF,0,79,0,1,0,0,2,0,0,0,0,0,1
+13,Troyes,Lyon,Lyon,402949,Alejandro Rodríguez,1,F,0,45,1,0,1,1,1,1,0,0,0,0,0
 13,Troyes,Lyon,Lyon,403842,Rémi Himbert,0,,0,45,1,0,2,2,2,1,0,0,0,0,1
 13,Troyes,Lyon,Lyon,145190,Nicolás Tagliafico,0,,0,11,0,0,0,0,0,0,0,0,0,0,0
 13,Troyes,Lyon,Lyon,379066,Kail Boudache,0,,0,2,0,0,0,0,1,0,0,0,0,0,0
 13,Rennes,Brest,Rennes,173266,Adrien Thomasson,1,CM-L,0,90,0,1,1,0,4,2,1,0,0,0,3
 13,Rennes,Brest,Rennes,207136,Valentin Rongier,1,CM,0,90,0,0,1,0,0,2,0,0,0,0,3
+13,Rennes,Brest,Rennes,243844,Sebastian Szymanski,1,CM-R,0,90,0,1,1,0,1,0,0,0,0,0,2
 13,Rennes,Brest,Rennes,291614,Anthony Rouault,1,CD-L,0,90,0,0,0,0,0,1,0,0,0,0,3
 13,Rennes,Brest,Rennes,307713,Charlie Cresswell,1,CD-R,0,90,0,0,0,0,2,1,0,0,0,0,3
 13,Rennes,Brest,Rennes,323850,Esteban Lepaul,1,F,0,90,2,1,6,3,1,0,0,0,0,0,3
 13,Rennes,Brest,Rennes,372260,Mahamadou Nagida,1,LB,0,90,0,0,0,0,3,2,0,0,0,0,3
 13,Rennes,Brest,Rennes,414191,Kilian Belazzoug,1,G,0,90,0,0,0,0,0,0,0,0,0,0,3
-13,Rennes,Brest,Rennes,332862,Eliezer Mayenda,1,RF,1,89,1,0,3,2,0,0,0,0,0,0,1
-13,Rennes,Brest,Rennes,190806,Przemyslaw Frankowski,1,RB,1,81,0,0,0,0,1,0,1,0,0,0,2
+13,Rennes,Brest,Rennes,190806,Przemyslaw Frankowski,1,RB,0,81,0,0,0,0,1,0,1,0,0,0,2
 13,Rennes,Brest,Rennes,282381,Boulaye Dia,1,LF,0,81,0,0,3,1,0,0,0,0,0,0,2
-13,Rennes,Brest,Rennes,243844,Sebastian Szymanski,1,CM-R,1,66,0,1,1,0,1,0,0,0,0,0,2
+13,Rennes,Brest,Rennes,332862,Eliezer Mayenda,1,RF,0,66,1,0,3,2,0,0,0,0,0,0,1
 13,Rennes,Brest,Rennes,242738,Arnaud Nordin,0,,0,24,1,0,3,2,0,0,0,0,0,0,2
 13,Rennes,Brest,Rennes,250758,Bryan Reynolds,0,,0,9,0,0,0,0,0,0,0,0,0,0,1
 13,Rennes,Brest,Rennes,415193,Elias Legendre,0,,0,9,0,0,0,0,0,0,0,0,0,0,1
@@ -3687,11 +3687,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,PSG,Paris FC,PSG,287005,Willian Pacho,1,CD-L,0,90,0,0,0,0,2,0,0,0,0,0,0
 14,PSG,Paris FC,PSG,345581,Warren Zaïre-Emery,1,CM-R,0,90,0,0,1,0,2,0,0,0,0,0,0
 14,PSG,Paris FC,PSG,353363,Mika Godts,1,LF,0,90,0,0,2,0,1,2,0,0,0,0,0
-14,PSG,Paris FC,PSG,288897,Vitinha,1,CM,1,76,1,0,2,2,0,0,0,0,0,0,0
-14,PSG,Paris FC,PSG,403419,Quentin Ndjantou,1,RF,1,70,1,0,4,1,0,2,0,0,0,0,0
+14,PSG,Paris FC,PSG,288897,Vitinha,1,CM,0,76,1,0,2,2,0,0,0,0,0,0,0
+14,PSG,Paris FC,PSG,265869,Ferran Torres,1,F,0,70,0,1,3,1,2,0,0,0,0,0,0
 14,PSG,Paris FC,PSG,403578,Dro Fernández,1,CM-L,0,69,0,0,0,0,2,2,0,0,0,0,0
 14,PSG,Paris FC,PSG,196200,Lucas Hernández,1,LB,0,63,0,0,1,0,0,0,0,0,0,0,0
-14,PSG,Paris FC,PSG,265869,Ferran Torres,1,F,1,63,0,1,3,1,2,0,0,0,0,0,0
+14,PSG,Paris FC,PSG,403419,Quentin Ndjantou,1,RF,0,63,1,0,4,1,0,2,0,0,0,0,0
 14,PSG,Paris FC,PSG,229744,Ousmane Dembélé,0,,0,27,0,0,2,0,0,0,0,0,0,0,0
 14,PSG,Paris FC,PSG,290591,Nuno Mendes,0,,0,27,0,0,0,0,0,0,0,0,0,0,0
 14,PSG,Paris FC,PSG,214596,Fabián Ruiz,0,,0,21,0,0,1,0,0,0,0,0,0,0,0
@@ -3721,9 +3721,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Angers,Strasbourg,Angers,338006,Yassin Belkhdim,1,CM-R,0,90,0,0,0,0,1,0,0,0,0,0,0
 14,Angers,Strasbourg,Angers,377899,Joseph Kalulu Kyatengwa,1,LB,0,90,0,0,0,0,6,3,0,0,0,0,0
 14,Angers,Strasbourg,Angers,412232,Ousmane Camara,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,0
-14,Angers,Strasbourg,Angers,301262,Amine El Ouazzani,1,CF-R,1,67,1,0,2,2,0,1,0,0,0,0,0
-14,Angers,Strasbourg,Angers,314388,Amine Sbaï,1,CF-L,1,67,0,1,0,0,0,1,0,0,0,0,0
-14,Angers,Strasbourg,Angers,356211,Emmanuel Biumla,1,CD-R,1,28,0,0,0,0,1,0,1,0,0,0,0
+14,Angers,Strasbourg,Angers,301262,Amine El Ouazzani,1,CF-R,0,67,1,0,2,2,0,1,0,0,0,0,0
+14,Angers,Strasbourg,Angers,314388,Amine Sbaï,1,CF-L,0,67,0,1,0,0,0,1,0,0,0,0,0
+14,Angers,Strasbourg,Angers,356211,Emmanuel Biumla,1,CD-R,0,28,0,0,0,0,1,0,1,0,0,0,0
 14,Angers,Strasbourg,Angers,394476,Marius Louãr,0,,0,62,0,0,0,0,1,0,1,0,0,0,0
 14,Angers,Strasbourg,Angers,403232,Prosper Peter,0,,0,23,0,0,0,0,1,1,0,0,0,0,0
 14,Angers,Strasbourg,Angers,412871,Harouna Djibirin,0,,0,23,0,0,0,0,2,0,0,0,0,0,0
@@ -3749,9 +3749,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Brest,Troyes,Brest,250377,Hugo Magnetti,1,CM-L,0,90,0,0,1,0,3,0,0,0,0,0,1
 14,Brest,Troyes,Brest,286433,Egil Selvik,1,G,0,90,0,0,0,0,0,0,0,0,0,1,1
 14,Brest,Troyes,Brest,324572,Bradley Locko,1,LB,0,90,0,0,0,0,2,1,1,0,0,0,1
-14,Brest,Troyes,Brest,291850,Joris Chotard,1,CM-R,1,84,0,0,1,0,1,0,1,0,0,0,0
+14,Brest,Troyes,Brest,291850,Joris Chotard,1,CM-R,0,84,0,0,1,0,1,0,1,0,0,0,0
 14,Brest,Troyes,Brest,359402,Giovani Versini,1,AM-R,0,74,0,0,1,0,1,1,0,0,0,0,0
-14,Brest,Troyes,Brest,363150,Luc Zogbe,1,RB,1,74,0,0,0,0,1,0,1,0,0,0,0
+14,Brest,Troyes,Brest,363150,Luc Zogbe,1,RB,0,74,0,0,0,0,1,0,1,0,0,0,0
 14,Brest,Troyes,Brest,259960,Mama Baldé,1,AM-L,0,62,0,0,4,2,0,1,0,0,0,0,0
 14,Brest,Troyes,Brest,355998,Joseph Nonge,1,AM,0,62,0,0,0,0,4,2,0,0,0,0,0
 14,Brest,Troyes,Brest,365783,Pathé Mboup,0,,0,28,0,0,0,0,0,0,0,0,0,0,1
@@ -3778,11 +3778,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Le Havre,Le Mans,Le Havre,329755,Elias Jelert,1,RB,0,90,0,0,0,0,0,4,0,0,0,0,0
 14,Le Havre,Le Mans,Le Havre,399434,Sota Nakamura,1,AM-L,0,90,0,0,1,0,1,2,0,0,0,0,0
 14,Le Havre,Le Mans,Le Havre,3132216,Djibril Ouziad,1,LB,0,90,0,0,0,0,1,0,0,0,0,0,0
+14,Le Havre,Le Mans,Le Havre,243514,Josh Maja,1,F,0,77,1,0,3,2,1,2,0,0,0,0,0
 14,Le Havre,Le Mans,Le Havre,291982,Rassoul Ndiaye,1,CM-L,0,77,0,0,1,0,1,0,0,0,0,0,0
-14,Le Havre,Le Mans,Le Havre,3140852,Hakim Dongopandji,1,AM-R,1,77,0,0,0,0,2,2,1,0,0,0,0
-14,Le Havre,Le Mans,Le Havre,325043,Kaito Mizuta,1,AM,1,76,0,1,1,1,3,0,0,0,0,0,0
+14,Le Havre,Le Mans,Le Havre,3140852,Hakim Dongopandji,1,AM-R,0,76,0,0,0,0,2,2,1,0,0,0,0
 14,Le Havre,Le Mans,Le Havre,138563,Vincent Sasso,1,CD-R,0,68,0,0,0,0,0,0,0,0,0,0,0
-14,Le Havre,Le Mans,Le Havre,243514,Josh Maja,1,F,1,63,1,0,3,2,1,2,0,0,0,0,0
+14,Le Havre,Le Mans,Le Havre,325043,Kaito Mizuta,1,AM,0,63,0,1,1,1,3,0,0,0,0,0,0
 14,Le Havre,Le Mans,Le Havre,371557,Ismail Bouneb,0,,0,27,1,0,1,1,1,1,0,0,0,0,0
 14,Le Havre,Le Mans,Le Havre,340583,Junior Mwanga,0,,0,22,0,0,1,0,0,0,0,0,0,0,0
 14,Le Havre,Le Mans,Le Havre,319285,Amir Richardson,0,,0,14,0,0,1,1,0,1,0,0,0,0,0
@@ -3854,12 +3854,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Lorient,Lille,Lille,257267,Berke Özer,1,G,0,90,0,0,0,0,0,0,0,0,0,8,2
 14,Lorient,Lille,Lille,318577,Nathan Ngoy,1,RB,0,90,0,0,0,0,0,1,0,0,0,0,1
 14,Lorient,Lille,Lille,340900,Alexsandro,1,CD-R,0,90,0,0,0,0,1,3,1,0,0,0,2
-14,Lorient,Lille,Lille,345988,Ngal'ayel Mukau,1,RM,0,90,0,0,0,0,1,1,0,1,0,0,0
 14,Lorient,Lille,Lille,393321,Isaac Cossier,1,CD-L,0,90,0,0,0,0,2,0,1,0,0,0,2
 14,Lorient,Lille,Lille,217381,Calvin Verdonk,1,LB,0,78,0,0,0,0,1,0,0,0,0,0,0
 14,Lorient,Lille,Lille,274277,Ayase Ueda,1,F,0,78,0,0,2,1,0,0,0,0,0,0,0
 14,Lorient,Lille,Lille,318779,Hákon Haraldsson,1,CM-R,0,64,0,0,2,0,0,3,0,0,0,0,0
 14,Lorient,Lille,Lille,400352,Soriba Diaoune,1,LM,0,64,0,0,2,1,0,1,0,0,0,0,0
+14,Lorient,Lille,Lille,345988,Ngal'ayel Mukau,1,RM,0,18,0,0,0,0,1,1,0,1,0,0,0
 14,Lorient,Lille,Lille,231778,Gaetan Perrin,0,,0,26,0,0,0,0,0,1,0,0,0,0,2
 14,Lorient,Lille,Lille,297157,Dilane Bakwa,0,,0,26,0,0,0,0,1,1,0,0,0,0,2
 14,Lorient,Lille,Lille,88965,Olivier Giroud,0,,0,12,0,0,0,0,0,0,0,0,0,0,2
@@ -3872,10 +3872,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Rennes,Monaco,Rennes,372260,Mahamadou Nagida,1,LB,0,90,0,3,4,0,0,1,0,0,0,0,2
 14,Rennes,Monaco,Rennes,401410,Gonçalo Oliveira,1,CD-L,0,90,0,0,1,0,1,0,0,0,0,0,2
 14,Rennes,Monaco,Rennes,414191,Kilian Belazzoug,1,G,0,90,0,0,0,0,0,0,0,0,0,3,2
-14,Rennes,Monaco,Rennes,173266,Adrien Thomasson,1,CM-L,1,88,0,0,2,0,1,3,1,0,0,0,2
-14,Rennes,Monaco,Rennes,282381,Boulaye Dia,1,LF,1,88,1,0,3,3,1,1,0,0,0,0,2
-14,Rennes,Monaco,Rennes,323850,Esteban Lepaul,1,F,1,81,1,1,6,2,1,1,0,0,0,0,2
-14,Rennes,Monaco,Rennes,332862,Eliezer Mayenda,1,RF,1,68,1,0,3,2,1,2,1,0,0,0,2
+14,Rennes,Monaco,Rennes,173266,Adrien Thomasson,1,CM-L,0,88,0,0,2,0,1,3,1,0,0,0,2
+14,Rennes,Monaco,Rennes,323850,Esteban Lepaul,1,F,0,88,1,1,6,2,1,1,0,0,0,0,2
+14,Rennes,Monaco,Rennes,282381,Boulaye Dia,1,LF,0,81,1,0,3,3,1,1,0,0,0,0,2
+14,Rennes,Monaco,Rennes,332862,Eliezer Mayenda,1,RF,0,68,1,0,3,2,1,2,1,0,0,0,2
 14,Rennes,Monaco,Rennes,242738,Arnaud Nordin,0,,0,22,1,0,2,2,0,1,0,0,0,0,0
 14,Rennes,Monaco,Rennes,415193,Elias Legendre,0,,0,9,0,0,2,1,0,0,0,0,0,0,0
 14,Rennes,Monaco,Rennes,297743,Issa Soumaré,0,,0,2,0,0,0,0,0,0,0,0,0,0,0

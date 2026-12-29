@@ -5,11 +5,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Inter,Monza,Inter,249280,Alessandro Bastoni,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 1,Inter,Monza,Inter,266660,Yann Bisseck,1,CD-R,0,90,1,0,1,1,0,0,0,0,0,0,1
 1,Inter,Monza,Inter,362674,Pio Esposito,1,CF-R,0,90,1,1,5,1,0,4,0,0,0,0,1
-1,Inter,Monza,Inter,319167,Andy Diouf,1,RWB,1,83,0,2,0,0,1,0,0,0,0,0,1
-1,Inter,Monza,Inter,170785,Hakan Çalhanoglu,1,CM,1,75,1,0,1,1,1,0,1,0,0,0,1
+1,Inter,Monza,Inter,177782,Piotr Zielinski,1,CM-L,0,83,1,0,1,1,0,1,0,0,0,0,1
 1,Inter,Monza,Inter,214562,Manuel Akanji,1,CD,0,75,0,0,1,0,0,0,0,0,0,0,1
-1,Inter,Monza,Inter,177782,Piotr Zielinski,1,CM-L,1,54,1,0,1,1,0,1,0,0,0,0,1
-1,Inter,Monza,Inter,219713,Lautaro Martínez,1,CF-L,1,54,0,0,0,0,1,2,1,0,0,0,1
+1,Inter,Monza,Inter,319167,Andy Diouf,1,RWB,0,75,0,2,0,0,1,0,0,0,0,0,1
+1,Inter,Monza,Inter,170785,Hakan Çalhanoglu,1,CM,0,54,1,0,1,1,1,0,1,0,0,0,1
+1,Inter,Monza,Inter,219713,Lautaro Martínez,1,CF-L,0,54,0,0,0,0,1,2,1,0,0,0,1
 1,Inter,Monza,Inter,309185,Ange-Yoan Bonny,0,,0,36,0,0,1,0,0,1,0,0,0,0,0
 1,Inter,Monza,Inter,341494,Petar Sucic,0,,0,36,0,0,0,0,0,1,0,0,0,0,0
 1,Inter,Monza,Inter,157974,John Stones,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
@@ -21,11 +21,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Inter,Monza,Monza,301278,Andrea Carboni,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,4
 1,Inter,Monza,Monza,376261,Manga Foe Ondoa,1,CM-R,0,90,0,0,0,0,2,0,0,0,0,0,4
 1,Inter,Monza,Monza,390673,Eddy Kouadio,1,CD-R,0,90,0,0,0,0,2,0,1,0,0,0,4
-1,Inter,Monza,Monza,416515,Mathis Mout,1,CM-L,1,88,0,1,1,0,0,0,0,0,0,0,4
-1,Inter,Monza,Monza,367635,Lorenzo Lucchesi,1,CD,0,84,0,0,0,0,4,0,1,0,0,0,4
+1,Inter,Monza,Monza,367635,Lorenzo Lucchesi,1,CD,0,88,0,0,0,0,4,0,1,0,0,0,4
+1,Inter,Monza,Monza,384482,Gustavo Varela,1,F,0,83,1,0,3,1,1,0,0,0,0,0,4
 1,Inter,Monza,Monza,272892,Andrea Colpani,1,CF-R,0,70,0,0,0,0,0,1,0,0,0,0,4
 1,Inter,Monza,Monza,355859,Adam Bakoune,1,RWB,0,70,0,0,0,0,3,2,0,0,0,0,4
-1,Inter,Monza,Monza,384482,Gustavo Varela,1,F,1,70,1,0,3,1,1,0,0,0,0,0,4
+1,Inter,Monza,Monza,416515,Mathis Mout,1,CM-L,0,70,0,1,1,0,0,0,0,0,0,0,4
 1,Inter,Monza,Monza,238885,Patrick Cutrone,0,,0,20,0,0,0,0,0,0,0,0,0,0,0
 1,Inter,Monza,Monza,308288,Nicolas Galazzi,0,,0,20,0,0,1,0,0,0,0,0,0,0,0
 1,Inter,Monza,Monza,325554,Omari Forson,0,,0,20,0,0,0,0,0,0,0,0,0,0,0
@@ -38,9 +38,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Udinese,Como,Udinese,261066,Oumar Solet,1,CD-L,0,90,0,0,0,0,2,1,0,0,0,0,1
 1,Udinese,Como,Udinese,295476,Maduka Okoye,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
 1,Udinese,Como,Udinese,342837,James Abankwah,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,1
-1,Udinese,Como,Udinese,270817,Jurgen Ekkelenkamp,1,CF-L,1,85,0,1,2,0,0,0,0,0,0,0,1
+1,Udinese,Como,Udinese,270817,Jurgen Ekkelenkamp,1,CF-L,0,85,0,1,2,0,0,0,0,0,0,0,1
 1,Udinese,Como,Udinese,377170,Idrissa Gueye,1,F,0,72,0,0,3,0,1,0,0,0,0,0,1
-1,Udinese,Como,Udinese,276267,Jakub Piotrowski,1,CM-L,1,71,0,0,1,0,1,3,1,0,0,0,1
+1,Udinese,Como,Udinese,276267,Jakub Piotrowski,1,CM-L,0,71,0,0,1,0,1,3,1,0,0,0,1
 1,Udinese,Como,Udinese,384519,Matteo Palma,1,CD,0,45,0,0,0,0,0,1,0,0,0,0,0
 1,Udinese,Como,Udinese,242601,Enzo Ebosse,0,,0,45,0,0,0,0,0,0,0,0,0,0,1
 1,Udinese,Como,Udinese,347009,Lennon Miller,0,,0,19,0,0,1,1,2,0,0,0,0,0,0
@@ -246,8 +246,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Torino,AC Milan,AC Milan,309570,Koni De Winter,1,CD,0,90,0,0,1,0,1,0,0,0,0,0,1
 1,Torino,AC Milan,AC Milan,324097,Mario Gila,1,CD-R,0,76,0,0,0,0,1,1,0,0,0,0,0
 1,Torino,AC Milan,AC Milan,214689,Pervis Estupiñán,1,LWB,0,66,0,0,1,0,0,0,0,0,0,0,0
-1,Torino,AC Milan,AC Milan,359754,Alphadjo Cissè,1,CF-L,1,66,1,0,4,1,1,4,0,0,0,0,0
-1,Torino,AC Milan,AC Milan,186505,Ruben Loftus-Cheek,1,CF-R,1,56,0,0,4,0,1,0,1,0,0,0,0
+1,Torino,AC Milan,AC Milan,359754,Alphadjo Cissè,1,CF-L,0,66,1,0,4,1,1,4,0,0,0,0,0
+1,Torino,AC Milan,AC Milan,186505,Ruben Loftus-Cheek,1,CF-R,0,56,0,0,4,0,1,0,1,0,0,0,0
 1,Torino,AC Milan,AC Milan,303973,Ardon Jashari,1,CM-L,0,56,0,0,0,0,2,0,0,0,0,0,0
 1,Torino,AC Milan,AC Milan,76762,Luka Modric,0,,0,34,0,0,0,0,0,0,0,0,0,0,1
 1,Torino,AC Milan,AC Milan,176203,Adrien Rabiot,0,,0,34,1,1,1,1,1,1,0,0,0,0,1
@@ -260,11 +260,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Bologna,Lazio,Bologna,261616,Juan Miranda,1,LB,0,90,0,0,0,0,0,0,0,0,0,0,1
 1,Bologna,Lazio,Bologna,272867,Torbjørn Heggem,1,CD-L,0,90,0,0,0,0,1,1,1,0,0,0,1
 1,Bologna,Lazio,Bologna,361818,Eivind Helland,1,CD-R,0,90,0,0,2,1,1,0,0,0,0,0,1
-1,Bologna,Lazio,Bologna,287790,Nicolò Cambiaghi,1,AM-L,1,79,0,0,2,0,4,4,1,0,0,0,1
+1,Bologna,Lazio,Bologna,320947,Oussama El Azzouzi,1,CM-R,0,79,0,0,0,0,1,2,1,0,0,0,1
 1,Bologna,Lazio,Bologna,291560,Nadir Zortea,1,RB,0,69,0,0,1,0,0,0,0,0,0,0,1
 1,Bologna,Lazio,Bologna,234426,Riccardo Orsolini,1,AM-R,0,60,0,0,0,0,0,1,0,0,0,0,1
 1,Bologna,Lazio,Bologna,285438,Roberto Piccoli,1,F,0,60,0,0,1,0,2,3,0,0,0,0,1
-1,Bologna,Lazio,Bologna,320947,Oussama El Azzouzi,1,CM-R,1,60,0,0,0,0,1,2,1,0,0,0,1
+1,Bologna,Lazio,Bologna,287790,Nicolò Cambiaghi,1,AM-L,0,60,0,0,2,0,4,4,1,0,0,0,1
 1,Bologna,Lazio,Bologna,118279,Jon Rowe,0,,0,30,0,0,1,1,1,2,0,0,0,0,0
 1,Bologna,Lazio,Bologna,180956,Federico Bernardeschi,0,,0,30,0,0,2,1,0,2,0,0,0,0,0
 1,Bologna,Lazio,Bologna,226211,Artem Dovbyk,0,,0,30,0,0,0,0,1,0,0,0,0,0,0
@@ -279,7 +279,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Bologna,Lazio,Lazio,282381,Boulaye Dia,1,F,0,79,0,1,0,0,2,0,1,0,0,0,0
 1,Bologna,Lazio,Lazio,218439,Alfonso Pedraza,1,LB,0,78,0,0,1,0,2,0,0,0,0,0,0
 1,Bologna,Lazio,Lazio,295515,Fisayo Dele-Bashiru,1,CM-R,0,54,0,0,0,0,0,2,0,0,0,0,0
-1,Bologna,Lazio,Lazio,308944,Matteo Cancellieri,1,RF,0,44,0,0,2,1,2,1,1,0,0,0,0
+1,Bologna,Lazio,Lazio,308944,Matteo Cancellieri,1,RF,0,45,0,0,2,1,2,1,1,0,0,0,0
 1,Bologna,Lazio,Lazio,218105,Adam Marusic,1,RB,0,19,0,0,0,0,1,1,0,0,0,0,0
 1,Bologna,Lazio,Lazio,330041,Romano Floriani,0,,0,71,0,0,1,0,1,0,1,0,0,0,0
 1,Bologna,Lazio,Lazio,291550,Gustav Isaksen,0,,0,45,0,0,1,0,1,3,0,0,0,0,0
@@ -292,10 +292,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 1,Roma,Fiorentina,Roma,242593,Evan Ndicka,1,CD,0,90,0,0,1,0,3,0,0,0,0,0,0
 1,Roma,Fiorentina,Roma,332354,Wesley,1,LWB,0,90,0,0,0,0,1,1,0,0,0,0,0
 1,Roma,Fiorentina,Roma,409371,Emanuele Lulli,1,RWB,0,90,0,0,1,0,2,1,0,0,0,0,0
-1,Roma,Fiorentina,Roma,164839,Paulo Dybala,1,CF-R,1,79,0,3,4,1,1,2,0,0,0,0,0
-1,Roma,Fiorentina,Roma,285226,Manu Koné,1,CM-L,1,79,0,0,0,0,1,2,1,0,0,0,0
-1,Roma,Fiorentina,Roma,222529,Mario Hermoso,1,CD-L,1,68,0,0,0,0,2,1,1,0,0,0,0
-1,Roma,Fiorentina,Roma,259481,Donyell Malen,1,F,1,68,3,0,5,3,1,2,0,0,0,0,0
+1,Roma,Fiorentina,Roma,164839,Paulo Dybala,1,CF-R,0,79,0,3,4,1,1,2,0,0,0,0,0
+1,Roma,Fiorentina,Roma,285226,Manu Koné,1,CM-L,0,79,0,0,0,0,1,2,1,0,0,0,0
+1,Roma,Fiorentina,Roma,222529,Mario Hermoso,1,CD-L,0,68,0,0,0,0,2,1,1,0,0,0,0
+1,Roma,Fiorentina,Roma,259481,Donyell Malen,1,F,0,68,3,0,5,3,1,2,0,0,0,0,0
 1,Roma,Fiorentina,Roma,387204,Rodrigo Mora,1,CF-L,0,54,0,0,2,2,0,0,0,0,0,0,0
 1,Roma,Fiorentina,Roma,323974,Matìas Soulè,0,,0,36,0,0,2,1,0,0,0,0,0,0,0
 1,Roma,Fiorentina,Roma,250284,Santiago Castro,0,,0,22,0,0,1,0,2,1,0,0,0,0,0
@@ -341,8 +341,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,AC Milan,Venezia,Venezia,345152,Joel Schingtienne,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,2
 2,AC Milan,Venezia,Venezia,346916,Antoine Hainaut,1,RWB,0,90,0,0,1,0,2,1,0,0,0,0,2
 2,AC Milan,Venezia,Venezia,265926,John Yeboah,1,CF-R,0,80,0,0,3,1,1,1,0,0,0,0,1
-2,AC Milan,Venezia,Venezia,276636,Enrique Perez,1,CM-R,1,80,0,0,0,0,1,1,1,0,0,0,1
-2,AC Milan,Venezia,Venezia,181192,Ridgeciano Haps,1,LWB,1,66,0,0,0,0,1,0,1,0,0,0,0
+2,AC Milan,Venezia,Venezia,276636,Enrique Perez,1,CM-R,0,80,0,0,0,0,1,1,1,0,0,0,1
+2,AC Milan,Venezia,Venezia,181192,Ridgeciano Haps,1,LWB,0,66,0,0,0,0,1,0,1,0,0,0,0
 2,AC Milan,Venezia,Venezia,221057,Toma Basic,1,CM-L,0,65,0,0,0,0,0,0,0,0,0,0,0
 2,AC Milan,Venezia,Venezia,291405,Bartol Franjic,1,CD-L,0,48,0,0,0,0,0,1,0,0,0,0,0
 2,AC Milan,Venezia,Venezia,328300,Redouane Halhal,0,,0,42,0,0,0,0,2,0,0,0,1,0,2
@@ -356,8 +356,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Fiorentina,Frosinone,Fiorentina,356213,Arthur Atta,1,CM-L,0,90,0,0,5,1,1,1,0,0,0,0,3
 2,Fiorentina,Frosinone,Fiorentina,376473,Franco Mastantuono,1,RF,0,90,0,0,7,1,1,2,0,0,0,0,3
 2,Fiorentina,Frosinone,Fiorentina,401558,Víctor Valdepeñas,1,LB,0,90,0,0,1,0,0,2,0,0,0,0,3
-2,Fiorentina,Frosinone,Fiorentina,367861,Álex Jiménez,1,RB,1,84,0,0,1,0,1,1,1,0,0,0,3
-2,Fiorentina,Frosinone,Fiorentina,224044,Albert Gudmundsson,1,LF,1,71,0,0,4,1,2,1,1,0,0,0,3
+2,Fiorentina,Frosinone,Fiorentina,367861,Álex Jiménez,1,RB,0,84,0,0,1,0,1,1,1,0,0,0,3
+2,Fiorentina,Frosinone,Fiorentina,224044,Albert Gudmundsson,1,LF,0,71,0,0,4,1,2,1,1,0,0,0,3
 2,Fiorentina,Frosinone,Fiorentina,386989,Christ Inao Oulaï,1,CM,0,71,0,0,0,0,1,4,0,0,0,0,3
 2,Fiorentina,Frosinone,Fiorentina,255650,Marin Pongracic,1,CD-L,0,61,0,0,0,0,3,0,0,0,0,0,2
 2,Fiorentina,Frosinone,Fiorentina,360061,Cher Ndour,1,CM-R,0,61,0,0,2,0,0,1,0,0,0,0,2
@@ -372,10 +372,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Fiorentina,Frosinone,Frosinone,325056,Lorenzo Palmisani,1,G,0,90,0,0,0,0,0,1,0,0,0,4,0
 2,Fiorentina,Frosinone,Frosinone,346840,Patrizio Masini,1,CM-R,0,90,0,0,0,0,2,1,0,0,0,0,0
 2,Fiorentina,Frosinone,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,90,0,1,2,0,1,1,0,0,0,0,0
-2,Fiorentina,Frosinone,Frosinone,319265,Antonio Raimondo,1,F,1,89,2,0,2,2,2,1,1,0,0,0,0
-2,Fiorentina,Frosinone,Frosinone,236038,Giacomo Calo,1,CM-L,1,82,0,1,0,0,1,2,0,0,0,0,0
-2,Fiorentina,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,1,74,1,1,2,2,3,0,1,0,0,0,0
-2,Fiorentina,Frosinone,Frosinone,352751,Gabriele Calvani,1,CD-R,1,74,0,0,0,0,1,0,1,0,0,0,0
+2,Fiorentina,Frosinone,Frosinone,319265,Antonio Raimondo,1,F,0,89,2,0,2,2,2,1,1,0,0,0,0
+2,Fiorentina,Frosinone,Frosinone,236038,Giacomo Calo,1,CM-L,0,82,0,1,0,0,1,2,0,0,0,0,0
+2,Fiorentina,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,0,74,1,1,2,2,3,0,1,0,0,0,0
+2,Fiorentina,Frosinone,Frosinone,352751,Gabriele Calvani,1,CD-R,0,74,0,0,0,0,1,0,1,0,0,0,0
 2,Fiorentina,Frosinone,Frosinone,347409,Seydou Fini,1,AM-R,0,45,0,0,1,0,0,1,0,0,0,0,0
 2,Fiorentina,Frosinone,Frosinone,252447,Alessio Zerbin,0,,0,45,0,0,0,0,1,1,0,0,0,0,0
 2,Fiorentina,Frosinone,Frosinone,260005,Aleksa Terzic,0,,0,16,0,0,0,0,0,0,0,0,0,0,0
@@ -389,8 +389,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Monza,Udinese,Monza,384482,Gustavo Varela,1,F,0,90,1,0,3,1,1,0,0,0,0,0,3
 2,Monza,Udinese,Monza,390673,Eddy Kouadio,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,3
 2,Monza,Udinese,Monza,248440,Samuele Birindelli,1,RWB,0,84,0,0,1,1,0,0,0,0,0,0,3
-2,Monza,Udinese,Monza,272892,Andrea Colpani,1,CF-R,1,84,1,0,2,1,0,1,0,0,0,0,3
-2,Monza,Udinese,Monza,367635,Lorenzo Lucchesi,1,CD,1,61,0,0,0,0,1,0,1,0,0,0,3
+2,Monza,Udinese,Monza,272892,Andrea Colpani,1,CF-R,0,84,1,0,2,1,0,1,0,0,0,0,3
+2,Monza,Udinese,Monza,367635,Lorenzo Lucchesi,1,CD,0,61,0,0,0,0,1,0,1,0,0,0,3
 2,Monza,Udinese,Monza,376261,Manga Foe Ondoa,1,CM-R,0,54,0,0,2,1,0,0,0,0,0,0,3
 2,Monza,Udinese,Monza,416515,Mathis Mout,1,CM-L,0,54,0,0,0,0,0,1,0,0,0,0,3
 2,Monza,Udinese,Monza,252385,Michael Folorunsho,0,,0,36,0,0,2,0,1,4,0,0,0,0,0
@@ -414,17 +414,17 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Monza,Udinese,Udinese,319437,Nicolò Bertola,0,,0,22,0,0,0,0,0,0,0,0,0,0,0
 2,Monza,Udinese,Udinese,377170,Idrissa Gueye,0,,0,22,0,0,1,0,0,2,0,0,0,0,0
 2,Monza,Udinese,Udinese,360207,Juan David Arizala,0,,0,5,0,0,0,0,0,0,0,0,0,0,0
+2,Sassuolo,Torino,Sassuolo,135743,Nemanja Matic,1,CM,0,90,0,0,1,0,2,0,1,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,259838,Arijanet Muric,1,G,0,90,0,0,0,0,0,1,0,0,0,3,1
 2,Sassuolo,Torino,Sassuolo,272719,Armand Laurienté,1,LF,0,90,0,0,7,2,0,1,1,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,272873,Jay Idzes,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,310140,Fedde Leysen,1,CD-L,0,90,0,1,0,0,0,0,0,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,384170,Darryl Bakola,1,CM-L,0,90,0,0,0,0,2,0,0,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,412248,Simone Cinquegrano,1,RB,0,90,0,0,2,1,1,0,0,0,0,0,1
-2,Sassuolo,Torino,Sassuolo,344917,Vasilije Adzic,1,CM-R,1,89,0,1,1,0,2,0,0,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,283375,Kieron Bowie,1,F,0,72,0,0,3,1,2,1,0,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,290418,Josh Doig,1,LB,0,61,0,0,0,0,1,0,0,0,0,0,1
-2,Sassuolo,Torino,Sassuolo,135743,Nemanja Matic,1,CM,1,60,0,0,1,0,2,0,1,0,0,0,1
-2,Sassuolo,Torino,Sassuolo,330259,Cristian Volpato,1,RF,1,60,1,0,3,2,1,1,1,0,0,0,1
+2,Sassuolo,Torino,Sassuolo,330259,Cristian Volpato,1,RF,0,60,1,0,3,2,1,1,1,0,0,0,1
+2,Sassuolo,Torino,Sassuolo,344917,Vasilije Adzic,1,CM-R,0,60,0,1,1,0,2,0,0,0,0,0,1
 2,Sassuolo,Torino,Sassuolo,284212,Kristian Thorstvedt,0,,0,30,0,0,1,0,0,0,0,0,0,0,0
 2,Sassuolo,Torino,Sassuolo,331231,Benjamín Domínguez,0,,0,30,0,0,0,0,0,2,0,0,0,0,0
 2,Sassuolo,Torino,Sassuolo,304217,Rafael Obrador,0,,0,29,0,0,0,0,0,1,0,0,0,0,0
@@ -454,9 +454,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Juventus,Parma,Juventus,290129,Pierre Kalulu,1,RB,0,90,0,0,0,0,0,2,0,0,0,0,0
 2,Juventus,Parma,Juventus,320074,Douglas Luiz,1,CM-L,0,90,0,0,6,2,4,2,0,0,0,0,0
 2,Juventus,Parma,Juventus,312659,Francisco Conceição,1,RM,0,76,0,0,2,0,4,1,0,0,0,0,0
+2,Juventus,Parma,Juventus,227697,Jhon Lucumí,1,CD-L,0,75,0,0,1,0,1,0,1,0,0,0,0
 2,Juventus,Parma,Juventus,206153,Jérémie Boga,1,LM,0,57,0,0,0,0,0,0,0,0,0,0,0
 2,Juventus,Parma,Juventus,273499,Jonathan David,1,CF-L,0,57,0,0,2,0,0,0,0,0,0,0,0
-2,Juventus,Parma,Juventus,227697,Jhon Lucumí,1,CD-L,0,10,0,0,1,0,1,0,1,0,0,0,0
 2,Juventus,Parma,Juventus,76017,Nico González,0,,0,33,1,0,4,2,0,2,0,0,0,0,0
 2,Juventus,Parma,Juventus,391034,Kerim Alajbegovic,0,,0,33,0,0,0,0,0,0,0,0,0,0,0
 2,Juventus,Parma,Juventus,243787,Lloyd Kelly,0,,0,15,0,0,0,0,1,0,0,0,0,0,0
@@ -502,9 +502,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Napoli,Como,Como,380318,Jacobo Ramón,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,1
 2,Napoli,Como,Como,337970,Nico Paz,1,AM,0,81,0,0,5,0,1,1,0,0,0,0,1
 2,Napoli,Como,Como,291285,Lucas Da Cunha,1,CM-L,0,66,0,0,3,0,0,0,0,0,0,0,1
-2,Napoli,Como,Como,311475,Martin Baturina,1,AM-L,1,65,1,1,4,2,0,1,0,0,0,0,1
+2,Napoli,Como,Como,364742,Assane Diao,1,AM-R,0,65,0,1,2,1,0,0,0,0,0,0,1
 2,Napoli,Como,Como,297084,Yan Couto,1,RB,0,58,0,0,0,0,0,0,0,0,0,0,1
-2,Napoli,Como,Como,364742,Assane Diao,1,AM-R,1,58,0,1,2,1,0,0,0,0,0,0,1
+2,Napoli,Como,Como,311475,Martin Baturina,1,AM-L,0,58,1,1,4,2,0,1,0,0,0,0,1
 2,Napoli,Como,Como,265912,Maxence Caqueret,0,,0,32,0,0,0,0,1,0,0,0,0,0,0
 2,Napoli,Como,Como,323273,Ivan Smolcic,0,,0,32,0,0,0,0,0,1,0,0,0,0,0
 2,Napoli,Como,Como,175887,Marc-Oliver Kempf,0,,0,25,0,0,0,0,0,1,0,0,0,0,0
@@ -533,8 +533,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Cagliari,Inter,Inter,240533,Josep Martínez,1,G,0,90,0,0,0,0,0,0,0,0,0,0,0
 2,Cagliari,Inter,Inter,249280,Alessandro Bastoni,1,CD-L,0,90,0,0,2,0,1,0,0,0,0,0,0
 2,Cagliari,Inter,Inter,286369,Luis Henrique,1,RWB,0,81,0,0,1,0,0,1,0,0,0,0,0
-2,Cagliari,Inter,Inter,214562,Manuel Akanji,1,CD,1,68,0,0,1,0,1,0,1,0,0,0,0
-2,Cagliari,Inter,Inter,170785,Hakan Çalhanoglu,1,CM,1,65,1,0,2,1,0,1,0,0,0,0,0
+2,Cagliari,Inter,Inter,214562,Manuel Akanji,1,CD,0,68,0,0,1,0,1,0,1,0,0,0,0
+2,Cagliari,Inter,Inter,170785,Hakan Çalhanoglu,1,CM,0,65,1,0,2,1,0,1,0,0,0,0,0
 2,Cagliari,Inter,Inter,341494,Petar Sucic,1,CM-L,0,65,0,0,0,0,0,1,0,0,0,0,0
 2,Cagliari,Inter,Inter,362674,Pio Esposito,1,CF-L,0,65,0,0,4,2,0,1,0,0,0,0,0
 2,Cagliari,Inter,Inter,177782,Piotr Zielinski,0,,0,25,0,0,1,0,0,0,0,0,0,0,0
@@ -596,10 +596,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 2,Lecce,Roma,Roma,340705,Daniele Ghilardi,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,0
 2,Lecce,Roma,Roma,409371,Emanuele Lulli,1,RWB,0,90,0,0,0,0,0,0,0,0,0,0,0
 2,Lecce,Roma,Roma,164839,Paulo Dybala,1,CF-R,0,84,0,0,3,1,0,0,0,0,0,0,0
+2,Lecce,Roma,Roma,259481,Donyell Malen,1,F,0,67,2,0,5,3,1,0,1,0,0,0,0
 2,Lecce,Roma,Roma,285226,Manu Koné,1,CM-R,0,67,0,0,0,0,0,0,0,0,0,0,0
-2,Lecce,Roma,Roma,332354,Wesley,1,LWB,1,67,0,1,1,0,1,2,0,0,0,0,0
-2,Lecce,Roma,Roma,259481,Donyell Malen,1,F,1,60,2,0,5,3,1,0,1,0,0,0,0
-2,Lecce,Roma,Roma,323974,Matìas Soulè,1,CF-L,1,60,1,0,4,3,0,1,0,0,0,0,0
+2,Lecce,Roma,Roma,323974,Matìas Soulè,1,CF-L,0,60,1,0,4,3,0,1,0,0,0,0,0
+2,Lecce,Roma,Roma,332354,Wesley,1,LWB,0,60,0,1,1,0,1,2,0,0,0,0,0
 2,Lecce,Roma,Roma,164826,Nahuel Molina,0,,0,30,0,0,0,0,0,0,0,0,0,0,0
 2,Lecce,Roma,Roma,387204,Rodrigo Mora,0,,0,30,1,0,1,1,0,1,0,0,0,0,0
 2,Lecce,Roma,Roma,250284,Santiago Castro,0,,0,23,0,0,1,0,3,0,0,0,0,0,0
@@ -644,8 +644,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Genoa,Como,Genoa,281736,Leo Østigard,1,CD,0,90,0,0,0,0,2,0,1,0,0,0,4
 3,Genoa,Como,Genoa,324256,Mikael Ellertsson,1,LWB,0,90,0,0,1,0,1,1,0,0,0,0,4
 3,Genoa,Como,Genoa,364761,Alessandro Marcandalli,1,CD-R,0,81,0,0,0,0,1,0,0,0,0,0,4
-3,Genoa,Como,Genoa,222446,Djibril Sow,1,CM-R,1,75,0,0,0,0,1,1,1,0,0,0,3
-3,Genoa,Como,Genoa,297220,Lorenzo Colombo,1,CF-R,1,66,0,1,1,0,1,0,0,0,0,0,3
+3,Genoa,Como,Genoa,222446,Djibril Sow,1,CM-R,0,75,0,0,0,0,1,1,1,0,0,0,3
+3,Genoa,Como,Genoa,297220,Lorenzo Colombo,1,CF-R,0,66,0,1,1,0,1,0,0,0,0,0,3
 3,Genoa,Como,Genoa,309518,Tommaso Baldanzi,1,CM-L,0,66,0,0,3,0,0,0,0,0,0,0,3
 3,Genoa,Como,Genoa,177862,Stefano Sabelli,1,RWB,0,45,0,0,0,0,2,1,0,0,0,0,3
 3,Genoa,Como,Genoa,403234,Vitinha,0,,0,45,0,0,1,1,0,1,0,0,0,0,1
@@ -659,11 +659,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Genoa,Como,Como,297084,Yan Couto,1,RB,0,90,0,1,2,1,0,0,0,0,0,0,1
 3,Genoa,Como,Como,309241,Máximo Perrone,1,CM-R,0,90,0,0,2,0,0,0,0,0,0,0,1
 3,Genoa,Como,Como,380318,Jacobo Ramón,1,CD-R,0,90,0,0,1,1,1,0,0,0,0,0,1
-3,Genoa,Como,Como,364742,Assane Diao,1,AM-R,1,84,2,0,3,2,2,1,0,0,0,0,1
-3,Genoa,Como,Como,311475,Martin Baturina,1,AM-L,1,80,1,0,1,1,2,3,1,0,0,0,1
+3,Genoa,Como,Como,364742,Assane Diao,1,AM-R,0,84,2,0,3,2,2,1,0,0,0,0,1
+3,Genoa,Como,Como,337970,Nico Paz,1,AM,0,80,1,0,3,2,1,0,0,0,0,0,1
 3,Genoa,Como,Como,291285,Lucas Da Cunha,1,CM-L,0,79,0,0,3,0,0,0,0,0,0,0,1
 3,Genoa,Como,Como,262071,Tasos Douvikas,1,F,0,66,0,0,3,0,0,2,0,0,0,0,1
-3,Genoa,Como,Como,337970,Nico Paz,1,AM,1,66,1,0,3,2,1,0,0,0,0,0,1
+3,Genoa,Como,Como,311475,Martin Baturina,1,AM-L,0,66,1,0,1,1,2,3,1,0,0,0,1
 3,Genoa,Como,Como,248633,Moise Kean,0,,0,24,0,1,0,0,0,0,0,0,0,0,0
 3,Genoa,Como,Como,265912,Maxence Caqueret,0,,0,24,0,0,0,0,0,0,0,0,0,0,0
 3,Genoa,Como,Como,276822,Samuele Ricci,0,,0,11,0,0,1,1,0,0,0,0,0,0,0
@@ -725,9 +725,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Inter,Napoli,Napoli,297360,Rafa Marín,1,CD-L,0,90,0,0,1,0,3,1,1,0,0,0,3
 3,Inter,Napoli,Napoli,319697,Alisson Santos,1,LF,0,80,0,0,3,1,0,1,0,0,0,0,1
 3,Inter,Napoli,Napoli,188412,Stanislav Lobotka,1,CM,0,79,0,0,1,1,0,1,0,0,0,0,1
-3,Inter,Napoli,Napoli,309273,Rasmus Højlund,1,F,1,72,1,0,2,2,0,0,0,0,0,0,1
-3,Inter,Napoli,Napoli,188306,Matteo Politano,1,RF,1,62,1,0,3,2,1,0,0,0,0,0,1
-3,Inter,Napoli,Napoli,332411,Antonio Vergara,1,CM-L,1,62,0,0,0,0,1,0,1,0,0,0,1
+3,Inter,Napoli,Napoli,309273,Rasmus Højlund,1,F,0,72,1,0,2,2,0,0,0,0,0,0,1
+3,Inter,Napoli,Napoli,188306,Matteo Politano,1,RF,0,62,1,0,3,2,1,0,0,0,0,0,1
+3,Inter,Napoli,Napoli,332411,Antonio Vergara,1,CM-L,0,62,0,0,0,0,1,0,1,0,0,0,1
 3,Inter,Napoli,Napoli,134947,Kevin De Bruyne,0,,0,28,0,0,0,0,0,1,0,0,0,0,2
 3,Inter,Napoli,Napoli,245637,David Neres,0,,0,28,0,0,1,0,1,0,0,0,0,0,2
 3,Inter,Napoli,Napoli,282564,Lorenzo Lucca,0,,0,18,0,0,1,0,0,0,0,0,0,0,2
@@ -772,9 +772,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Frosinone,Venezia,Frosinone,352751,Gabriele Calvani,1,CD-R,0,90,0,0,1,0,0,2,0,0,0,0,2
 3,Frosinone,Venezia,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,90,1,0,3,2,1,0,0,0,0,0,2
 3,Frosinone,Venezia,Frosinone,236038,Giacomo Calo,1,CM-R,0,88,0,0,1,1,1,2,0,0,0,0,2
-3,Frosinone,Venezia,Frosinone,238296,Romano Schmid,1,AM,1,79,0,0,0,0,0,0,1,0,0,0,0
+3,Frosinone,Venezia,Frosinone,319265,Antonio Raimondo,1,F,0,79,2,0,4,2,2,3,0,0,0,0,2
 3,Frosinone,Venezia,Frosinone,333598,Giorgio Cittadini,1,CD-L,0,79,0,0,0,0,1,0,0,0,0,0,2
-3,Frosinone,Venezia,Frosinone,319265,Antonio Raimondo,1,F,1,57,2,0,4,2,2,3,0,0,0,0,2
+3,Frosinone,Venezia,Frosinone,238296,Romano Schmid,1,AM,0,57,0,0,0,0,0,0,1,0,0,0,0
 3,Frosinone,Venezia,Frosinone,347409,Seydou Fini,1,AM-R,0,57,0,0,0,0,4,0,0,0,0,0,0
 3,Frosinone,Venezia,Frosinone,356536,Farès Ghedjemis,0,,0,33,0,0,2,2,0,1,0,0,0,0,2
 3,Frosinone,Venezia,Frosinone,388779,Matteo Cichella,0,,0,33,0,0,1,1,0,0,0,0,0,0,2
@@ -789,8 +789,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Frosinone,Venezia,Venezia,346916,Antoine Hainaut,1,RWB,0,90,0,1,1,0,4,2,0,0,0,0,3
 3,Frosinone,Venezia,Venezia,181192,Ridgeciano Haps,1,LWB,0,75,0,0,0,0,0,4,0,0,0,0,2
 3,Frosinone,Venezia,Venezia,288472,Akor Adams,1,CF-L,0,70,0,0,2,1,0,1,0,0,0,0,2
+3,Frosinone,Venezia,Venezia,275015,Simon Sohm,1,CM-L,0,45,0,0,0,0,1,0,1,0,0,0,2
 3,Frosinone,Venezia,Venezia,342763,Albion Rrahmani,1,CF-R,0,45,0,0,1,0,1,0,0,0,0,0,2
-3,Frosinone,Venezia,Venezia,275015,Simon Sohm,1,CM-L,0,44,0,0,0,0,1,0,1,0,0,0,2
 3,Frosinone,Venezia,Venezia,286128,Armel Bella-Kotchap,1,CD,0,16,0,0,0,0,0,0,0,0,0,0,0
 3,Frosinone,Venezia,Venezia,345713,Richie Sagrado,0,,0,74,1,0,3,1,1,2,0,0,0,0,3
 3,Frosinone,Venezia,Venezia,265926,John Yeboah,0,,0,45,1,0,4,2,1,0,0,0,0,0,1
@@ -852,8 +852,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Bologna,Sassuolo,Sassuolo,310140,Fedde Leysen,1,CD-L,0,90,0,0,0,0,2,0,0,0,0,0,2
 3,Bologna,Sassuolo,Sassuolo,412248,Simone Cinquegrano,1,RB,0,90,0,0,1,0,0,2,0,0,0,0,2
 3,Bologna,Sassuolo,Sassuolo,135743,Nemanja Matic,1,CM,0,80,0,0,1,0,1,0,0,0,0,0,1
-3,Bologna,Sassuolo,Sassuolo,290418,Josh Doig,1,LB,1,80,1,0,1,1,1,0,0,0,0,0,1
-3,Bologna,Sassuolo,Sassuolo,344917,Vasilije Adzic,1,CM-R,1,60,1,0,3,1,1,1,0,0,0,0,1
+3,Bologna,Sassuolo,Sassuolo,290418,Josh Doig,1,LB,0,80,1,0,1,1,1,0,0,0,0,0,1
+3,Bologna,Sassuolo,Sassuolo,344917,Vasilije Adzic,1,CM-R,0,60,1,0,3,1,1,1,0,0,0,0,1
 3,Bologna,Sassuolo,Sassuolo,347408,Luca Lipani,1,CM-L,0,60,0,0,0,0,0,0,0,0,0,0,1
 3,Bologna,Sassuolo,Sassuolo,330259,Cristian Volpato,1,RF,0,38,0,0,0,0,0,0,0,0,0,0,0
 3,Bologna,Sassuolo,Sassuolo,173817,Domenico Berardi,0,,0,52,0,0,3,2,0,2,0,0,0,0,2
@@ -901,9 +901,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Cagliari,Lecce,Cagliari,322913,Adam Obert,1,LB,0,90,0,0,1,1,1,0,0,0,0,0,0
 3,Cagliari,Lecce,Cagliari,332684,Zé Pedro,1,RB,0,90,0,0,0,0,0,0,0,0,0,0,0
 3,Cagliari,Lecce,Cagliari,418819,Paul Mendy,1,F,0,74,0,0,2,1,2,2,0,0,0,0,0
+3,Cagliari,Lecce,Cagliari,290545,Daniel Maldini,1,CF-R,0,66,1,0,5,1,0,3,0,0,0,0,0
 3,Cagliari,Lecce,Cagliari,361506,Juan Rodríguez,1,CD-L,0,66,0,0,0,0,0,1,0,0,0,0,0
-3,Cagliari,Lecce,Cagliari,290545,Daniel Maldini,1,CF-R,0,29,1,0,5,1,0,3,0,0,0,0,0
-3,Cagliari,Lecce,Cagliari,333938,Jacopo Fazzini,1,CF-L,0,29,0,1,2,0,0,2,0,0,0,0,0
+3,Cagliari,Lecce,Cagliari,333938,Jacopo Fazzini,1,CF-L,0,61,0,1,2,0,0,2,0,0,0,0,0
 3,Cagliari,Lecce,Cagliari,324705,Alieu Fadera,0,,0,24,0,0,2,1,3,1,0,0,0,0,0
 3,Cagliari,Lecce,Cagliari,346596,Raphael Kofler,0,,0,24,0,0,1,0,0,0,0,0,0,0,0
 3,Cagliari,Lecce,Cagliari,193977,Roberto Gagliardini,0,,0,16,0,0,0,0,0,0,0,0,0,0,0
@@ -931,16 +931,17 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Udinese,Lazio,Udinese,242601,Enzo Ebosse,1,CD-L,0,90,0,0,0,0,1,1,0,0,0,0,2
 3,Udinese,Lazio,Udinese,270817,Jurgen Ekkelenkamp,1,CF-L,0,90,0,0,2,1,1,1,0,0,0,0,2
 3,Udinese,Lazio,Udinese,295476,Maduka Okoye,1,G,0,90,0,0,0,0,0,0,0,0,0,4,2
-3,Udinese,Lazio,Udinese,233654,Keinan Davis,1,F,1,76,0,1,3,2,0,0,0,0,0,0,1
+3,Udinese,Lazio,Udinese,233654,Keinan Davis,1,F,0,76,0,1,3,2,0,0,0,0,0,0,1
 3,Udinese,Lazio,Udinese,342837,James Abankwah,1,CD-R,0,76,0,0,0,0,1,1,0,0,0,0,1
 3,Udinese,Lazio,Udinese,362376,Unai Gómez,1,CF-R,0,45,0,0,1,0,0,0,0,0,0,0,0
 3,Udinese,Lazio,Udinese,261066,Oumar Solet,1,CD,0,38,0,0,0,0,0,1,0,0,0,0,0
-3,Udinese,Lazio,Udinese,276267,Jakub Piotrowski,1,CM-L,1,15,0,0,0,0,2,0,1,0,0,0,0
+3,Udinese,Lazio,Udinese,276267,Jakub Piotrowski,1,CM-L,0,15,0,0,0,0,2,0,1,0,0,0,0
 3,Udinese,Lazio,Udinese,347009,Lennon Miller,0,,0,75,0,0,0,0,2,2,1,0,0,0,2
 3,Udinese,Lazio,Udinese,150081,Christian Kabasele,0,,0,52,0,0,0,0,1,0,0,0,0,0,2
 3,Udinese,Lazio,Udinese,263508,Bayo Youssouf,0,,0,45,0,0,0,0,1,1,1,0,0,0,2
 3,Udinese,Lazio,Udinese,306579,Oier Zarraga,0,,0,14,0,0,0,0,0,1,0,0,0,0,1
 3,Udinese,Lazio,Udinese,319437,Nicolò Bertola,0,,0,14,0,0,0,0,1,0,1,0,0,0,1
+3,Udinese,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,0,90,0,1,4,2,0,0,0,0,0,0,1
 3,Udinese,Lazio,Lazio,233622,Danilho Doekhi,1,CD-R,0,90,0,1,1,0,0,0,0,0,0,0,1
 3,Udinese,Lazio,Lazio,265140,Christos Mandas,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
 3,Udinese,Lazio,Lazio,282228,Kenneth Taylor,1,CM-L,0,90,0,0,2,0,2,0,0,0,0,0,1
@@ -948,10 +949,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 3,Udinese,Lazio,Lazio,330041,Romano Floriani,1,RB,0,90,0,0,0,0,1,0,0,0,0,0,1
 3,Udinese,Lazio,Lazio,333311,Oliver Provstgaard,1,CD-L,0,90,0,0,1,0,2,0,0,0,0,0,1
 3,Udinese,Lazio,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,0,0,0,1,0,0,0,0,1
-3,Udinese,Lazio,Lazio,250850,Davide Frattesi,1,CM-R,1,89,1,0,3,1,0,3,0,0,0,0,1
-3,Udinese,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,1,80,0,1,4,2,0,0,0,0,0,0,1
+3,Udinese,Lazio,Lazio,250850,Davide Frattesi,1,CM-R,0,80,1,0,3,1,0,3,0,0,0,0,1
 3,Udinese,Lazio,Lazio,239086,Andrea Pinamonti,1,F,0,53,0,0,0,0,2,1,0,0,0,0,1
-3,Udinese,Lazio,Lazio,291550,Gustav Isaksen,1,RF,1,53,0,0,1,0,0,3,1,0,0,0,1
+3,Udinese,Lazio,Lazio,291550,Gustav Isaksen,1,RF,0,53,0,0,1,0,0,3,1,0,0,0,1
 3,Udinese,Lazio,Lazio,308944,Matteo Cancellieri,0,,0,37,0,0,2,1,0,0,0,0,0,0,0
 3,Udinese,Lazio,Lazio,323113,Tijjani Noslin,0,,0,37,0,0,1,0,0,0,0,0,0,0,0
 3,Udinese,Lazio,Lazio,224044,Albert Gudmundsson,0,,0,10,1,0,2,1,0,0,0,0,0,0,0
@@ -963,10 +963,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Venezia,Fiorentina,Venezia,345152,Joel Schingtienne,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,4
 4,Venezia,Fiorentina,Venezia,346916,Antoine Hainaut,1,RWB,0,90,1,0,1,1,3,1,0,0,0,0,4
 4,Venezia,Fiorentina,Venezia,265926,John Yeboah,1,CF-R,0,80,0,0,2,0,0,1,0,0,0,0,3
-4,Venezia,Fiorentina,Venezia,275015,Simon Sohm,1,CM-L,1,80,0,0,0,0,1,0,1,0,0,0,3
+4,Venezia,Fiorentina,Venezia,275015,Simon Sohm,1,CM-L,0,80,0,0,0,0,1,0,1,0,0,0,3
 4,Venezia,Fiorentina,Venezia,186457,Matías Moreno,1,CD,0,69,0,0,0,0,0,0,0,0,0,0,3
 4,Venezia,Fiorentina,Venezia,345713,Richie Sagrado,1,LWB,0,69,0,0,1,0,0,0,0,0,0,0,3
-4,Venezia,Fiorentina,Venezia,263705,Gianluca Busio,1,CM,1,44,0,1,0,0,1,0,0,0,0,0,2
+4,Venezia,Fiorentina,Venezia,263705,Gianluca Busio,1,CM,0,44,0,1,0,0,1,0,0,0,0,0,2
 4,Venezia,Fiorentina,Venezia,275227,Thorir Johann Helgason,0,,0,46,0,0,1,1,2,0,0,0,0,0,2
 4,Venezia,Fiorentina,Venezia,170663,Juan Jesus,0,,0,21,0,0,0,0,1,0,0,0,0,0,1
 4,Venezia,Fiorentina,Venezia,275983,Thierry Correia,0,,0,21,0,0,0,0,0,0,0,0,0,0,1
@@ -979,25 +979,25 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Venezia,Fiorentina,Fiorentina,364156,Viery,1,LB,0,90,0,0,0,0,1,0,0,0,0,0,2
 4,Venezia,Fiorentina,Fiorentina,367861,Álex Jiménez,1,RB,0,90,0,1,1,0,0,0,0,0,0,0,2
 4,Venezia,Fiorentina,Fiorentina,262481,Luca Ranieri,1,CD-L,0,89,0,0,1,0,1,0,0,0,0,0,2
-4,Venezia,Fiorentina,Fiorentina,367743,Alieu Njie,1,AM-L,1,89,0,0,3,2,1,4,1,0,0,0,1
-4,Venezia,Fiorentina,Fiorentina,289511,Beto,1,F,1,80,0,1,3,1,0,0,0,0,0,0,1
+4,Venezia,Fiorentina,Fiorentina,376473,Franco Mastantuono,1,AM-R,0,89,3,0,8,5,1,2,0,0,0,0,2
+4,Venezia,Fiorentina,Fiorentina,367743,Alieu Njie,1,AM-L,0,80,0,0,3,2,1,4,1,0,0,0,1
+4,Venezia,Fiorentina,Fiorentina,289511,Beto,1,F,0,60,0,1,3,1,0,0,0,0,0,0,1
 4,Venezia,Fiorentina,Fiorentina,356213,Arthur Atta,1,AM,0,60,0,0,0,0,0,0,0,0,0,0,1
-4,Venezia,Fiorentina,Fiorentina,376473,Franco Mastantuono,1,AM-R,1,60,3,0,8,5,1,2,0,0,0,0,2
 4,Venezia,Fiorentina,Fiorentina,297784,Wilfried Gnonto,0,,0,30,0,0,0,0,1,0,0,0,0,0,1
 4,Venezia,Fiorentina,Fiorentina,312757,Mateo Pellegrino,0,,0,30,1,0,1,1,0,1,0,0,0,0,1
 4,Venezia,Fiorentina,Fiorentina,262591,Pedro Gonçalves,0,,0,10,0,0,0,0,0,0,0,0,0,0,1
 4,Venezia,Fiorentina,Fiorentina,255650,Marin Pongracic,0,,0,1,0,0,0,0,0,0,0,0,0,0,0
 4,Venezia,Fiorentina,Fiorentina,276237,Marco Brescianini,0,,0,1,0,0,0,0,0,0,0,0,0,0,0
 4,Genoa,Frosinone,Genoa,205653,Justin Bijlow,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
-4,Genoa,Frosinone,Genoa,259975,Johan Vásquez,1,CD-L,0,90,1,0,2,1,1,1,0,1,0,0,1
 4,Genoa,Frosinone,Genoa,270884,Morten Frendrup,1,CM-R,0,90,0,0,0,0,0,1,0,0,0,0,1
 4,Genoa,Frosinone,Genoa,275444,Milutin Osmajic,1,CF-L,0,90,0,0,1,0,2,2,0,0,0,0,1
 4,Genoa,Frosinone,Genoa,281736,Leo Østigard,1,CD,0,90,0,0,2,1,1,0,0,0,0,0,1
 4,Genoa,Frosinone,Genoa,364761,Alessandro Marcandalli,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,1
+4,Genoa,Frosinone,Genoa,259975,Johan Vásquez,1,CD-L,0,86,1,0,2,1,1,1,0,1,0,0,1
 4,Genoa,Frosinone,Genoa,324256,Mikael Ellertsson,1,LWB,0,80,0,0,0,0,2,0,0,0,0,0,1
-4,Genoa,Frosinone,Genoa,212476,Kingsley Ehizibue,1,RWB,1,79,0,0,3,0,2,1,1,0,0,0,1
-4,Genoa,Frosinone,Genoa,297220,Lorenzo Colombo,1,CF-R,1,70,0,0,2,1,1,2,0,0,0,0,1
-4,Genoa,Frosinone,Genoa,222446,Djibril Sow,1,CM-L,1,60,0,1,0,0,1,1,0,0,0,0,1
+4,Genoa,Frosinone,Genoa,222446,Djibril Sow,1,CM-L,0,79,0,1,0,0,1,1,0,0,0,0,1
+4,Genoa,Frosinone,Genoa,297220,Lorenzo Colombo,1,CF-R,0,70,0,0,2,1,1,2,0,0,0,0,1
+4,Genoa,Frosinone,Genoa,212476,Kingsley Ehizibue,1,RWB,0,60,0,0,3,0,2,1,1,0,0,0,1
 4,Genoa,Frosinone,Genoa,309518,Tommaso Baldanzi,1,CM,0,45,0,0,2,1,1,0,0,0,0,0,1
 4,Genoa,Frosinone,Genoa,261054,Junior Messias,0,,0,45,0,0,3,0,0,1,0,0,0,0,0
 4,Genoa,Frosinone,Genoa,130036,Stephan El Shaarawy,0,,0,30,0,0,0,0,0,0,0,0,0,0,0
@@ -1010,11 +1010,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Genoa,Frosinone,Frosinone,346840,Patrizio Masini,1,CM-L,0,90,0,0,3,0,0,1,0,0,0,0,1
 4,Genoa,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,0,90,0,0,2,0,3,0,1,0,0,0,1
 4,Genoa,Frosinone,Frosinone,352751,Gabriele Calvani,1,CD-R,0,90,0,0,1,0,2,2,0,0,0,0,1
-4,Genoa,Frosinone,Frosinone,360714,Giorgi Kvernadze,1,AM-L,1,87,1,0,2,2,0,3,0,0,0,0,1
+4,Genoa,Frosinone,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,87,1,0,2,2,0,3,0,0,0,0,1
 4,Genoa,Frosinone,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,72,0,0,2,0,1,2,0,0,0,0,1
-4,Genoa,Frosinone,Frosinone,238296,Romano Schmid,1,AM,1,71,0,1,0,0,1,0,0,0,0,0,1
+4,Genoa,Frosinone,Frosinone,238296,Romano Schmid,1,AM,0,71,0,1,0,0,1,0,0,0,0,0,1
 4,Genoa,Frosinone,Frosinone,319265,Antonio Raimondo,1,F,0,71,0,0,1,0,1,1,0,0,0,0,1
-4,Genoa,Frosinone,Frosinone,333598,Giorgio Cittadini,1,CD-L,1,45,0,0,0,0,3,0,1,0,0,0,0
+4,Genoa,Frosinone,Frosinone,333598,Giorgio Cittadini,1,CD-L,0,45,0,0,0,0,3,0,1,0,0,0,0
 4,Genoa,Frosinone,Frosinone,300001,Ilario Monterisi,0,,0,45,0,0,1,0,0,0,0,0,0,0,1
 4,Genoa,Frosinone,Frosinone,306390,Tomas Bobcek,0,,0,19,0,0,1,1,0,0,0,0,0,0,0
 4,Genoa,Frosinone,Frosinone,364685,Luis Hasa,0,,0,19,0,0,3,1,0,0,0,0,0,0,0
@@ -1091,8 +1091,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Lecce,Monza,Lecce,241405,Youssef Maleh,1,CM-L,0,85,0,0,2,0,2,1,0,0,0,0,1
 4,Lecce,Monza,Lecce,304512,Nikola Stulic,1,F,0,74,0,0,0,0,2,1,0,0,0,0,1
 4,Lecce,Monza,Lecce,307893,Joel Monteiro,1,LF,0,74,0,0,0,0,0,0,0,0,0,0,1
-4,Lecce,Monza,Lecce,260004,Ivan Ilic,1,CM,1,66,0,2,0,0,1,0,0,0,0,0,1
-4,Lecce,Monza,Lecce,286582,Konan N’Dri,1,RF,1,45,0,0,0,0,3,0,1,0,0,0,1
+4,Lecce,Monza,Lecce,260004,Ivan Ilic,1,CM,0,66,0,2,0,0,1,0,0,0,0,0,1
+4,Lecce,Monza,Lecce,286582,Konan N’Dri,1,RF,0,45,0,0,0,0,3,0,1,0,0,0,1
 4,Lecce,Monza,Lecce,288429,Santiago Pierotti,0,,0,45,0,0,0,0,3,0,0,0,0,0,1
 4,Lecce,Monza,Lecce,334793,Oumar Ngom,0,,0,24,0,0,0,0,0,0,0,0,0,0,1
 4,Lecce,Monza,Lecce,330550,Amar Ahmed,0,,0,16,0,0,1,0,0,0,0,0,0,0,1
@@ -1154,8 +1154,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Sassuolo,Juventus,Sassuolo,272873,Jay Idzes,1,CD-R,0,81,0,0,1,0,2,2,0,0,0,0,0
 4,Sassuolo,Juventus,Sassuolo,173817,Domenico Berardi,1,AM-R,0,71,0,0,3,3,0,1,0,0,0,0,0
 4,Sassuolo,Juventus,Sassuolo,284212,Kristian Thorstvedt,1,AM,0,71,0,0,0,0,0,3,0,0,0,0,0
-4,Sassuolo,Juventus,Sassuolo,286929,Sebastiano Esposito,1,F,1,70,1,0,2,1,1,3,0,0,0,0,0
-4,Sassuolo,Juventus,Sassuolo,347408,Luca Lipani,1,CM-L,1,55,0,0,0,0,2,0,1,0,0,0,0
+4,Sassuolo,Juventus,Sassuolo,286929,Sebastiano Esposito,1,F,0,70,1,0,2,1,1,3,0,0,0,0,0
+4,Sassuolo,Juventus,Sassuolo,347408,Luca Lipani,1,CM-L,0,55,0,0,0,0,2,0,1,0,0,0,0
 4,Sassuolo,Juventus,Sassuolo,384170,Darryl Bakola,0,,0,35,0,1,0,0,0,1,0,0,0,0,2
 4,Sassuolo,Juventus,Sassuolo,331231,Benjamín Domínguez,0,,0,20,0,0,0,0,0,0,0,0,0,0,2
 4,Sassuolo,Juventus,Sassuolo,283375,Kieron Bowie,0,,0,19,1,0,1,1,0,0,0,0,0,0,2
@@ -1247,11 +1247,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Inter,Udinese,Inter,271769,Carlos Augusto,1,LWB,0,90,1,0,2,2,1,0,0,0,0,0,3
 4,Inter,Udinese,Inter,319167,Andy Diouf,1,RWB,0,90,0,1,1,0,0,0,0,0,0,0,3
 4,Inter,Udinese,Inter,362674,Pio Esposito,1,CF-L,0,90,1,0,2,1,2,2,0,0,0,0,3
-4,Inter,Udinese,Inter,177782,Piotr Zielinski,1,CM,1,82,0,1,3,0,1,1,0,0,0,0,2
-4,Inter,Udinese,Inter,147625,Henrikh Mkhitaryan,1,CM-L,1,70,0,0,6,1,0,1,1,0,0,0,2
+4,Inter,Udinese,Inter,177782,Piotr Zielinski,1,CM,0,82,0,1,3,0,1,1,0,0,0,0,2
+4,Inter,Udinese,Inter,217331,Marcus Thuram,1,CF-R,0,70,1,1,4,3,2,2,0,0,0,0,2
 4,Inter,Udinese,Inter,249280,Alessandro Bastoni,1,CD-L,0,70,0,0,0,0,1,1,0,0,0,0,2
+4,Inter,Udinese,Inter,147625,Henrikh Mkhitaryan,1,CM-L,0,62,0,0,6,1,0,1,1,0,0,0,2
 4,Inter,Udinese,Inter,157974,John Stones,1,CD,0,62,0,0,1,0,0,0,0,0,0,0,2
-4,Inter,Udinese,Inter,217331,Marcus Thuram,1,CF-R,1,62,1,1,4,3,2,2,0,0,0,0,2
 4,Inter,Udinese,Inter,190257,Curtis Jones,0,,0,28,0,0,0,0,0,0,0,0,0,0,1
 4,Inter,Udinese,Inter,215378,Benjamin Pavard,0,,0,28,0,0,0,0,0,0,0,0,0,0,1
 4,Inter,Udinese,Inter,194748,Federico Dimarco,0,,0,20,0,0,0,0,0,0,0,0,0,0,1
@@ -1263,23 +1263,23 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 4,Inter,Udinese,Udinese,242601,Enzo Ebosse,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,5
 4,Inter,Udinese,Udinese,295476,Maduka Okoye,1,G,0,90,0,0,0,0,0,0,0,0,0,7,5
 4,Inter,Udinese,Udinese,342837,James Abankwah,1,CD-R,0,90,1,0,1,1,2,2,0,0,0,0,5
-4,Inter,Udinese,Udinese,270817,Jurgen Ekkelenkamp,1,CF-L,1,80,1,0,2,1,0,1,0,0,0,0,5
-4,Inter,Udinese,Udinese,362376,Unai Gómez,1,CF-R,1,80,0,1,0,0,2,0,0,0,0,0,3
+4,Inter,Udinese,Udinese,233654,Keinan Davis,1,F,0,80,0,1,0,0,1,0,1,0,0,0,5
+4,Inter,Udinese,Udinese,270817,Jurgen Ekkelenkamp,1,CF-L,0,80,1,0,2,1,0,1,0,0,0,0,5
 4,Inter,Udinese,Udinese,221436,Mërgim Vojvoda,1,RWB,0,74,0,0,0,0,0,2,0,0,0,0,4
 4,Inter,Udinese,Udinese,347009,Lennon Miller,1,CM-L,0,73,0,0,0,0,2,0,0,0,0,0,4
-4,Inter,Udinese,Udinese,233654,Keinan Davis,1,F,1,61,0,1,0,0,1,0,1,0,0,0,5
+4,Inter,Udinese,Udinese,362376,Unai Gómez,1,CF-R,0,61,0,1,0,0,2,0,0,0,0,0,3
 4,Inter,Udinese,Udinese,377170,Idrissa Gueye,0,,0,29,1,0,1,1,0,0,0,0,0,0,2
 4,Inter,Udinese,Udinese,258933,Giorgi Chakvetadze,0,,0,17,0,0,0,0,0,0,0,0,0,0,1
 4,Inter,Udinese,Udinese,319437,Nicolò Bertola,0,,0,16,0,0,0,0,0,0,0,0,0,0,1
 4,Inter,Udinese,Udinese,219725,Sandi Lovric,0,,0,10,0,0,0,0,1,0,0,0,0,0,0
 4,Inter,Udinese,Udinese,263508,Bayo Youssouf,0,,0,10,0,1,1,1,0,0,0,0,0,0,0
+5,Monza,Sassuolo,Monza,248440,Samuele Birindelli,1,RWB,0,90,0,1,2,1,2,1,1,0,0,0,1
 5,Monza,Sassuolo,Monza,252385,Michael Folorunsho,1,CM-R,0,90,0,0,1,0,1,1,1,0,0,0,1
 5,Monza,Sassuolo,Monza,301278,Andrea Carboni,1,CD-L,0,90,0,0,0,0,1,1,0,0,0,0,1
 5,Monza,Sassuolo,Monza,301377,Noel Törnqvist,1,G,0,90,0,0,0,0,0,0,0,0,0,7,1
 5,Monza,Sassuolo,Monza,367635,Lorenzo Lucchesi,1,CD,0,90,0,0,1,1,1,0,0,0,0,0,1
 5,Monza,Sassuolo,Monza,384482,Gustavo Varela,1,F,0,90,2,0,3,2,1,1,1,0,0,0,1
 5,Monza,Sassuolo,Monza,390673,Eddy Kouadio,1,CD-R,0,90,0,0,1,1,2,0,1,0,0,0,1
-5,Monza,Sassuolo,Monza,248440,Samuele Birindelli,1,RWB,0,89,0,1,2,1,2,1,1,0,0,0,1
 5,Monza,Sassuolo,Monza,355359,Jay Robinson,1,CF-L,0,82,0,0,2,1,0,0,0,0,0,0,0
 5,Monza,Sassuolo,Monza,238885,Patrick Cutrone,1,CF-R,0,56,0,0,1,0,1,0,0,0,0,0,0
 5,Monza,Sassuolo,Monza,259871,Ricardo Mangas,1,LWB,0,56,0,0,1,0,1,0,0,0,0,0,0
@@ -1387,12 +1387,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Roma,Inter,Inter,177782,Piotr Zielinski,1,DM,0,90,0,0,1,0,0,1,0,0,0,0,2
 5,Roma,Inter,Inter,204441,Nicolò Barella,1,CM-R,0,90,0,0,0,0,0,1,1,0,0,0,2
 5,Roma,Inter,Inter,214562,Manuel Akanji,1,CD,0,90,0,0,1,0,1,1,1,0,0,0,2
+5,Roma,Inter,Inter,217331,Marcus Thuram,1,CF-L,0,90,0,1,3,1,3,4,0,0,0,0,2
+5,Roma,Inter,Inter,219713,Lautaro Martínez,1,CF-R,0,90,2,0,6,2,0,0,0,0,0,0,2
 5,Roma,Inter,Inter,240533,Josep Martínez,1,G,0,90,0,0,0,0,0,0,0,0,0,2,2
 5,Roma,Inter,Inter,266660,Yann Bisseck,1,CD-R,0,90,0,0,2,1,1,0,0,0,0,0,2
 5,Roma,Inter,Inter,319167,Andy Diouf,1,RWB,0,90,0,0,1,1,0,2,0,0,0,0,2
-5,Roma,Inter,Inter,217331,Marcus Thuram,1,CF-L,1,89,0,1,3,1,3,4,0,0,0,0,2
-5,Roma,Inter,Inter,219713,Lautaro Martínez,1,CF-R,1,89,2,0,6,2,0,0,0,0,0,0,2
-5,Roma,Inter,Inter,249280,Alessandro Bastoni,1,CD-L,1,63,0,0,1,0,1,0,1,0,0,0,2
+5,Roma,Inter,Inter,249280,Alessandro Bastoni,1,CD-L,0,63,0,0,1,0,1,0,1,0,0,0,2
 5,Roma,Inter,Inter,190257,Curtis Jones,1,CM-L,0,54,0,0,0,0,1,2,0,0,0,0,2
 5,Roma,Inter,Inter,194748,Federico Dimarco,1,LWB,0,54,0,0,0,0,0,0,0,0,0,0,2
 5,Roma,Inter,Inter,271769,Carlos Augusto,0,,0,36,0,0,0,0,0,0,0,0,0,0,0
@@ -1407,8 +1407,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Venezia,Lazio,Venezia,289560,Filip Stankovic,1,G,0,90,0,0,0,0,0,0,0,0,0,0,2
 5,Venezia,Lazio,Venezia,345152,Joel Schingtienne,1,CD-R,0,90,0,0,0,0,1,0,1,0,0,0,2
 5,Venezia,Lazio,Venezia,346916,Antoine Hainaut,1,RWB,0,90,0,0,1,1,2,0,0,0,0,0,2
-5,Venezia,Lazio,Venezia,265926,John Yeboah,1,CF-R,1,87,0,0,2,1,1,1,0,0,0,0,2
-5,Venezia,Lazio,Venezia,275983,Thierry Correia,1,LWB,1,76,0,0,2,0,2,3,1,0,0,0,2
+5,Venezia,Lazio,Venezia,265926,John Yeboah,1,CF-R,0,87,0,0,2,1,1,1,0,0,0,0,2
+5,Venezia,Lazio,Venezia,275983,Thierry Correia,1,LWB,0,76,0,0,2,0,2,3,1,0,0,0,2
 5,Venezia,Lazio,Venezia,275227,Thorir Johann Helgason,1,CM-L,0,73,0,0,1,0,1,0,0,0,0,0,2
 5,Venezia,Lazio,Venezia,288472,Akor Adams,1,CF-L,0,73,0,0,5,3,0,1,0,0,0,0,2
 5,Venezia,Lazio,Venezia,342763,Albion Rrahmani,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
@@ -1421,11 +1421,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Venezia,Lazio,Lazio,308944,Matteo Cancellieri,1,RF,0,90,0,0,1,0,1,5,0,0,0,0,0
 5,Venezia,Lazio,Lazio,333311,Oliver Provstgaard,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,0
 5,Venezia,Lazio,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,1,0,0,1,0,0,0,0,0
-5,Venezia,Lazio,Lazio,323113,Tijjani Noslin,1,F,1,87,1,0,2,1,0,0,0,0,0,0,0
-5,Venezia,Lazio,Lazio,288901,Nuno Tavares,1,LB,1,84,0,1,0,0,1,0,0,0,0,0,0
+5,Venezia,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,0,87,1,0,3,1,0,2,0,0,0,0,0
+5,Venezia,Lazio,Lazio,288901,Nuno Tavares,1,LB,0,84,0,1,0,0,1,0,0,0,0,0,0
 5,Venezia,Lazio,Lazio,330041,Romano Floriani,1,RB,0,78,0,0,0,0,1,0,0,0,0,0,0
-5,Venezia,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,1,77,1,0,3,1,0,2,0,0,0,0,0
 5,Venezia,Lazio,Lazio,282228,Kenneth Taylor,1,CM-L,0,77,0,0,3,0,1,1,0,0,0,0,0
+5,Venezia,Lazio,Lazio,323113,Tijjani Noslin,1,F,0,77,1,0,2,1,0,0,0,0,0,0,0
 5,Venezia,Lazio,Lazio,224044,Albert Gudmundsson,0,,0,13,0,0,0,0,1,0,0,0,0,0,0
 5,Venezia,Lazio,Lazio,239086,Andrea Pinamonti,0,,0,13,0,0,0,0,0,0,0,0,0,0,0
 5,Venezia,Lazio,Lazio,241430,Manuel Lazzari,0,,0,12,0,0,1,0,0,1,0,0,0,0,0
@@ -1468,10 +1468,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 5,Frosinone,Como,Frosinone,346840,Patrizio Masini,1,CM-L,0,90,0,0,1,0,3,0,0,0,0,0,0
 5,Frosinone,Como,Frosinone,346974,Gabriele Bracaglia,1,LB,0,90,0,0,2,1,1,1,1,0,0,0,0
 5,Frosinone,Como,Frosinone,352751,Gabriele Calvani,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
-5,Frosinone,Como,Frosinone,238296,Romano Schmid,1,AM,1,88,0,2,2,0,1,1,0,0,0,0,0
+5,Frosinone,Como,Frosinone,238296,Romano Schmid,1,AM,0,88,0,2,2,0,1,1,0,0,0,0,0
 5,Frosinone,Como,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,88,0,0,3,1,0,0,0,0,0,0,0
-5,Frosinone,Como,Frosinone,360714,Giorgi Kvernadze,1,AM-L,1,80,1,0,4,1,3,1,1,0,0,0,0
-5,Frosinone,Como,Frosinone,236038,Giacomo Calo,1,CM-R,1,79,1,0,2,1,2,1,0,0,0,0,0
+5,Frosinone,Como,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,80,1,0,4,1,3,1,1,0,0,0,0
+5,Frosinone,Como,Frosinone,236038,Giacomo Calo,1,CM-R,0,79,1,0,2,1,2,1,0,0,0,0,0
 5,Frosinone,Como,Frosinone,300001,Ilario Monterisi,1,CD-L,0,54,0,0,1,0,2,0,0,0,0,0,0
 5,Frosinone,Como,Frosinone,333598,Giorgio Cittadini,0,,0,36,0,0,0,0,1,0,0,0,0,0,0
 5,Frosinone,Como,Frosinone,388779,Matteo Cichella,0,,0,11,0,0,0,0,1,0,0,0,0,0,0
@@ -1595,11 +1595,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Genoa,Fiorentina,Genoa,270884,Morten Frendrup,1,CM-L,0,90,0,0,0,0,0,0,0,0,0,0,1
 6,Genoa,Fiorentina,Genoa,275444,Milutin Osmajic,1,F,0,90,1,1,2,1,1,4,0,0,0,0,1
 6,Genoa,Fiorentina,Genoa,281736,Leo Østigard,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
-6,Genoa,Fiorentina,Genoa,324256,Mikael Ellertsson,1,AM-R,1,82,0,1,1,0,2,0,0,0,0,0,1
+6,Genoa,Fiorentina,Genoa,324256,Mikael Ellertsson,1,AM-R,0,82,0,1,1,0,2,0,0,0,0,0,1
 6,Genoa,Fiorentina,Genoa,212476,Kingsley Ehizibue,1,RB,0,81,0,0,1,0,0,0,0,0,0,0,1
 6,Genoa,Fiorentina,Genoa,350205,Sebastian Otoa,1,CD-R,0,66,0,0,0,0,0,0,0,0,0,0,0
 6,Genoa,Fiorentina,Genoa,130036,Stephan El Shaarawy,1,AM-L,0,57,0,0,3,2,1,0,0,0,0,0,0
-6,Genoa,Fiorentina,Genoa,261054,Junior Messias,1,AM,1,57,1,0,1,1,0,3,0,0,0,0,0
+6,Genoa,Fiorentina,Genoa,261054,Junior Messias,1,AM,0,57,1,0,1,1,0,3,0,0,0,0,0
 6,Genoa,Fiorentina,Genoa,403234,Vitinha,0,,0,33,0,0,0,0,0,1,1,0,0,0,1
 6,Genoa,Fiorentina,Genoa,418840,Samuel Wiafe,0,,0,33,0,0,0,0,2,0,1,0,0,0,1
 6,Genoa,Fiorentina,Genoa,364761,Alessandro Marcandalli,0,,0,24,0,0,1,0,0,0,0,0,0,0,1
@@ -1705,12 +1705,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Como,Roma,Roma,206587,Pierluigi Gollini,1,G,0,90,0,0,0,0,0,0,0,0,0,4,0
 6,Como,Roma,Roma,212597,Gianluca Mancini,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 6,Como,Roma,Roma,242593,Evan Ndicka,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,0
-6,Como,Roma,Roma,259481,Donyell Malen,1,F,0,90,0,0,2,0,1,1,0,1,0,0,0
 6,Como,Roma,Roma,332354,Wesley,1,LWB,0,90,0,0,0,0,1,2,0,0,0,0,0
 6,Como,Roma,Roma,164839,Paulo Dybala,1,CF-R,0,89,0,0,3,2,1,2,0,0,0,0,0
 6,Como,Roma,Roma,285226,Manu Koné,1,CM-L,0,89,0,0,1,0,2,2,1,0,0,0,0
 6,Como,Roma,Roma,164826,Nahuel Molina,1,RWB,0,82,0,0,0,0,1,0,0,0,0,0,0
 6,Como,Roma,Roma,222529,Mario Hermoso,1,CD-L,0,60,0,0,1,0,0,1,0,0,0,0,0
+6,Como,Roma,Roma,259481,Donyell Malen,1,F,0,53,0,0,2,0,1,1,0,1,0,0,0
 6,Como,Roma,Roma,204320,Lorenzo Pellegrini,1,CF-L,0,45,0,0,2,0,0,0,0,0,0,0,0
 6,Como,Roma,Roma,323974,Matìas Soulè,0,,0,45,0,0,0,0,0,0,1,0,0,0,0
 6,Como,Roma,Roma,271555,Leonardo Balerdi,0,,0,30,0,0,0,0,0,0,0,0,0,0,0
@@ -1723,11 +1723,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lazio,Monza,Lazio,291550,Gustav Isaksen,1,RF,0,90,1,0,4,1,1,0,0,0,0,0,1
 6,Lazio,Monza,Lazio,330041,Romano Floriani,1,RB,0,90,0,0,2,0,2,0,0,0,0,0,1
 6,Lazio,Monza,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,1,1,0,0,0,0,0,0,1
-6,Lazio,Monza,Lazio,323113,Tijjani Noslin,1,F,1,75,0,2,1,1,0,2,0,0,0,0,1
-6,Lazio,Monza,Lazio,333311,Oliver Provstgaard,1,CD-L,1,75,0,0,0,0,1,0,1,0,0,0,1
-6,Lazio,Monza,Lazio,233622,Danilho Doekhi,1,CD-R,1,60,0,0,0,0,1,0,1,0,0,0,1
+6,Lazio,Monza,Lazio,288901,Nuno Tavares,1,LB,0,75,1,0,2,1,2,0,0,0,0,0,1
+6,Lazio,Monza,Lazio,323113,Tijjani Noslin,1,F,0,75,0,2,1,1,0,2,0,0,0,0,1
 6,Lazio,Monza,Lazio,250850,Davide Frattesi,1,CM-R,0,60,0,0,2,0,0,2,0,0,0,0,1
-6,Lazio,Monza,Lazio,288901,Nuno Tavares,1,LB,1,53,1,0,2,1,2,0,0,0,0,0,1
+6,Lazio,Monza,Lazio,333311,Oliver Provstgaard,1,CD-L,0,60,0,0,0,0,1,0,1,0,0,0,1
+6,Lazio,Monza,Lazio,233622,Danilho Doekhi,1,CD-R,0,53,0,0,0,0,1,0,1,0,0,0,1
 6,Lazio,Monza,Lazio,258910,Diogo Leite,0,,0,37,0,0,0,0,1,1,1,0,0,0,0
 6,Lazio,Monza,Lazio,295515,Fisayo Dele-Bashiru,0,,0,30,0,0,0,0,0,0,0,0,0,0,0
 6,Lazio,Monza,Lazio,305552,Josip Sutalo,0,,0,30,0,0,0,0,0,0,0,0,0,0,0
@@ -1736,7 +1736,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lazio,Monza,Monza,248440,Samuele Birindelli,1,RWB,0,90,0,0,4,0,0,0,0,0,0,0,3
 6,Lazio,Monza,Monza,301377,Noel Törnqvist,1,G,0,90,0,0,0,0,0,0,0,0,0,4,3
 6,Lazio,Monza,Monza,362776,Ebenezer Akinsanmiro,1,CM-L,0,90,0,0,1,0,0,2,0,0,0,0,3
-6,Lazio,Monza,Monza,367635,Lorenzo Lucchesi,1,CD,0,90,0,0,0,0,2,0,0,1,0,0,2
 6,Lazio,Monza,Monza,384482,Gustavo Varela,1,F,0,90,0,0,1,0,0,1,0,0,0,0,3
 6,Lazio,Monza,Monza,390673,Eddy Kouadio,1,CD-R,0,90,0,0,0,0,2,0,0,0,0,0,3
 6,Lazio,Monza,Monza,259871,Ricardo Mangas,1,LWB,0,70,0,0,0,0,0,0,0,0,0,0,2
@@ -1744,6 +1743,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lazio,Monza,Monza,297051,Exequiel Zeballos,1,CF-L,0,45,0,0,1,0,1,2,0,0,0,0,2
 6,Lazio,Monza,Monza,301278,Andrea Carboni,1,CD-L,0,45,0,0,0,0,1,0,1,0,0,0,2
 6,Lazio,Monza,Monza,283741,Cyril Ngonge,1,CF-R,0,36,0,0,0,0,0,0,0,0,0,0,2
+6,Lazio,Monza,Monza,367635,Lorenzo Lucchesi,1,CD,0,35,0,0,0,0,2,0,0,1,0,0,2
 6,Lazio,Monza,Monza,363886,Saba Goglichidze,0,,0,54,1,0,1,1,0,0,0,0,0,0,1
 6,Lazio,Monza,Monza,235453,Dany Mota,0,,0,45,0,1,5,4,2,2,0,0,0,0,1
 6,Lazio,Monza,Monza,376261,Manga Foe Ondoa,0,,0,45,0,0,0,0,1,1,0,0,0,0,1
@@ -1755,11 +1755,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lecce,Bologna,Lecce,307391,Jamil Siebert,1,CD-R,0,90,0,0,1,0,4,2,0,0,0,0,2
 6,Lecce,Bologna,Lecce,344844,Danilo Veiga,1,RB,0,90,0,1,0,0,3,0,0,0,0,0,2
 6,Lecce,Bologna,Lecce,379865,Tiago Gabriel,1,CD-L,0,90,0,0,1,0,1,2,0,0,0,0,2
-6,Lecce,Bologna,Lecce,241405,Youssef Maleh,1,CM-L,1,79,0,0,1,0,2,0,1,0,0,0,2
-6,Lecce,Bologna,Lecce,330550,Amar Ahmed,1,LF,1,79,1,0,1,1,1,1,0,0,0,0,2
+6,Lecce,Bologna,Lecce,241405,Youssef Maleh,1,CM-L,0,79,0,0,1,0,2,0,1,0,0,0,2
+6,Lecce,Bologna,Lecce,330550,Amar Ahmed,1,LF,0,79,1,0,1,1,1,1,0,0,0,0,2
 6,Lecce,Bologna,Lecce,288429,Santiago Pierotti,1,RF,0,62,0,0,0,0,1,0,0,0,0,0,1
-6,Lecce,Bologna,Lecce,3123406,Francisco Esteban Sánchez,1,F,1,62,0,0,1,0,2,0,1,0,0,0,1
-6,Lecce,Bologna,Lecce,260004,Ivan Ilic,1,CM,1,36,0,0,0,0,1,0,1,0,0,0,1
+6,Lecce,Bologna,Lecce,3123406,Francisco Esteban Sánchez,1,F,0,62,0,0,1,0,2,0,1,0,0,0,1
+6,Lecce,Bologna,Lecce,260004,Ivan Ilic,1,CM,0,36,0,0,0,0,1,0,1,0,0,0,1
 6,Lecce,Bologna,Lecce,334793,Oumar Ngom,0,,0,54,0,0,2,1,1,0,0,0,0,0,1
 6,Lecce,Bologna,Lecce,259744,Willem Geubbels,0,,0,28,0,0,3,0,0,0,0,0,0,0,1
 6,Lecce,Bologna,Lecce,286582,Konan N’Dri,0,,0,28,0,0,3,0,0,2,0,0,0,0,1
@@ -1772,10 +1772,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Lecce,Bologna,Bologna,291560,Nadir Zortea,1,RWB,0,90,0,0,2,1,1,1,0,0,0,0,1
 6,Lecce,Bologna,Bologna,388880,Massimo Pessina,1,G,0,90,0,0,0,0,0,0,0,0,0,4,1
 6,Lecce,Bologna,Bologna,261616,Juan Miranda,1,LWB,0,81,0,0,2,1,0,0,0,0,0,0,1
-6,Lecce,Bologna,Bologna,287790,Nicolò Cambiaghi,1,CF-L,1,81,0,2,1,0,0,6,0,0,0,0,1
+6,Lecce,Bologna,Bologna,287790,Nicolò Cambiaghi,1,CF-L,0,81,0,2,1,0,0,6,0,0,0,0,1
 6,Lecce,Bologna,Bologna,276654,Tommaso Pobega,1,CM-L,0,62,0,0,1,0,0,2,0,0,0,0,0
 6,Lecce,Bologna,Bologna,285438,Roberto Piccoli,1,F,0,62,0,0,0,0,3,4,0,0,0,0,0
-6,Lecce,Bologna,Bologna,272867,Torbjørn Heggem,1,CD-L,1,55,0,0,0,0,1,0,1,0,0,0,0
+6,Lecce,Bologna,Bologna,272867,Torbjørn Heggem,1,CD-L,0,55,0,0,0,0,1,0,1,0,0,0,0
 6,Lecce,Bologna,Bologna,361818,Eivind Helland,0,,0,35,0,0,0,0,0,0,0,0,0,0,1
 6,Lecce,Bologna,Bologna,320947,Oussama El Azzouzi,0,,0,28,0,0,1,1,1,0,1,0,0,0,1
 6,Lecce,Bologna,Bologna,337058,Jay Enem,0,,0,28,1,0,1,1,0,0,0,0,0,0,1
@@ -1847,10 +1847,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Cagliari,Juventus,Juventus,258968,Teun Koopmeiners,0,,0,6,0,0,0,0,0,0,0,0,0,0,0
 6,Atalanta,Venezia,Atalanta,99909,Thomas Kristensen,1,CD-R,0,90,0,0,2,0,0,0,0,0,0,0,1
 6,Atalanta,Venezia,Atalanta,182627,Davide Zappacosta,1,LB,0,90,0,0,3,0,0,0,0,0,0,0,1
-6,Atalanta,Venezia,Atalanta,237435,Eljif Elmas,1,AM-R,0,90,0,1,1,1,1,0,0,1,0,0,1
 6,Atalanta,Venezia,Atalanta,258158,Nikola Krstovic,1,F,0,90,2,1,7,4,4,3,0,0,0,0,1
 6,Atalanta,Venezia,Atalanta,278210,Éderson,1,CM-L,0,90,0,0,2,2,2,1,0,0,0,0,1
 6,Atalanta,Venezia,Atalanta,284804,Marco Carnesecchi,1,G,0,90,0,0,0,0,0,0,0,0,0,3,1
+6,Atalanta,Venezia,Atalanta,237435,Eljif Elmas,1,AM-R,0,89,0,1,1,1,1,0,0,1,0,0,1
 6,Atalanta,Venezia,Atalanta,118279,Jon Rowe,1,AM-L,0,76,0,0,3,1,1,1,0,0,0,0,1
 6,Atalanta,Venezia,Atalanta,194711,Franck Kessié,1,CM-R,0,76,1,0,2,2,2,0,0,0,0,0,1
 6,Atalanta,Venezia,Atalanta,268452,Raoul Bellanova,1,RB,0,67,0,0,0,0,1,1,0,0,0,0,1
@@ -1885,9 +1885,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Torino,Udinese,Torino,367168,Pietro Comuzzo,1,CD-R,0,90,0,0,1,0,0,0,0,0,0,0,1
 6,Torino,Udinese,Torino,403148,Alessio Cacciamani,1,LWB,0,90,0,0,0,0,0,3,0,0,0,0,1
 6,Torino,Udinese,Torino,213725,Ché Adams,1,CF-L,0,64,0,0,2,0,0,0,0,0,0,0,1
+6,Torino,Udinese,Torino,290592,Daniel Bragança,1,CM-L,0,54,1,0,2,1,0,0,0,0,0,0,1
 6,Torino,Udinese,Torino,297786,Gaetano Oristanio,1,CF-R,0,54,0,0,1,0,0,1,0,0,0,0,1
 6,Torino,Udinese,Torino,136865,Ricardo Rodríguez,1,CD-L,0,45,0,0,0,0,0,0,0,0,0,0,1
-6,Torino,Udinese,Torino,290592,Daniel Bragança,1,CM-L,0,36,1,0,2,1,0,0,0,0,0,0,1
 6,Torino,Udinese,Torino,239120,Adrian Ismajli,0,,0,45,0,0,0,0,0,0,0,0,0,0,0
 6,Torino,Udinese,Torino,206378,Nikola Vlasic,0,,0,36,0,0,0,0,1,1,0,0,0,0,0
 6,Torino,Udinese,Torino,245538,Sandro Kulenovic,0,,0,26,1,0,2,1,1,0,0,0,0,0,0
@@ -1910,13 +1910,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 6,Torino,Udinese,Udinese,252323,Lazar Jovanovic,0,,0,18,0,0,0,0,1,0,0,0,0,0,0
 6,Torino,Udinese,Udinese,360207,Juan David Arizala,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
 7,Frosinone,Sassuolo,Frosinone,238296,Romano Schmid,1,AM,0,90,0,0,1,1,0,0,0,0,0,0,2
+7,Frosinone,Sassuolo,Frosinone,319265,Antonio Raimondo,1,F,0,90,3,0,6,4,3,1,0,0,0,0,2
 7,Frosinone,Sassuolo,Frosinone,325056,Lorenzo Palmisani,1,G,0,90,0,0,0,0,0,0,0,0,0,4,2
 7,Frosinone,Sassuolo,Frosinone,333598,Giorgio Cittadini,1,CD-R,0,90,0,0,0,0,1,2,0,0,0,0,2
 7,Frosinone,Sassuolo,Frosinone,346840,Patrizio Masini,1,CM-L,0,90,0,0,0,0,2,1,0,0,0,0,2
 7,Frosinone,Sassuolo,Frosinone,346974,Gabriele Bracaglia,1,LB,0,90,0,0,1,1,0,0,0,0,0,0,2
 7,Frosinone,Sassuolo,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,90,0,0,3,1,0,0,0,0,0,0,2
-7,Frosinone,Sassuolo,Frosinone,319265,Antonio Raimondo,1,F,1,89,3,0,6,4,3,1,0,0,0,0,2
-7,Frosinone,Sassuolo,Frosinone,236038,Giacomo Calo,1,CM-R,1,80,1,0,5,2,1,1,0,0,0,0,2
+7,Frosinone,Sassuolo,Frosinone,236038,Giacomo Calo,1,CM-R,0,80,1,0,5,2,1,1,0,0,0,0,2
 7,Frosinone,Sassuolo,Frosinone,315213,Anthony Oyono,1,RB,0,80,0,0,0,0,1,2,0,0,0,0,2
 7,Frosinone,Sassuolo,Frosinone,300001,Ilario Monterisi,1,CD-L,0,74,0,0,0,0,3,1,0,0,0,0,2
 7,Frosinone,Sassuolo,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,74,0,0,4,1,0,1,0,0,0,0,2
@@ -1947,10 +1947,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Venezia,Napoli,Venezia,289560,Filip Stankovic,1,G,0,90,0,0,0,0,0,0,0,0,0,9,0
 7,Venezia,Napoli,Venezia,328300,Redouane Halhal,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,0
 7,Venezia,Napoli,Venezia,346916,Antoine Hainaut,1,RWB,0,90,0,0,0,0,0,0,0,0,0,0,0
-7,Venezia,Napoli,Venezia,275015,Simon Sohm,1,CM,1,82,0,1,0,0,0,0,0,0,0,0,0
+7,Venezia,Napoli,Venezia,275015,Simon Sohm,1,CM,0,82,0,1,0,0,0,0,0,0,0,0,0
 7,Venezia,Napoli,Venezia,186457,Matías Moreno,1,CD,0,72,0,0,0,0,1,0,0,0,0,0,0
 7,Venezia,Napoli,Venezia,181192,Ridgeciano Haps,1,LWB,0,71,0,0,0,0,0,1,0,0,0,0,0
-7,Venezia,Napoli,Venezia,221057,Toma Basic,1,CM-L,1,71,0,0,0,0,0,2,1,0,0,0,0
+7,Venezia,Napoli,Venezia,221057,Toma Basic,1,CM-L,0,71,0,0,0,0,0,2,1,0,0,0,0
 7,Venezia,Napoli,Venezia,265926,John Yeboah,1,CF-R,0,63,0,0,2,0,0,1,0,0,0,0,0
 7,Venezia,Napoli,Venezia,342763,Albion Rrahmani,0,,0,27,0,0,1,1,0,0,0,0,0,0,0
 7,Venezia,Napoli,Venezia,260188,Pasquale Mazzocchi,0,,0,19,0,0,0,0,0,0,0,0,0,0,0
@@ -1980,9 +1980,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Bologna,Inter,Bologna,250707,Nicoló Casale,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,3
 7,Bologna,Inter,Bologna,261616,Juan Miranda,1,LWB,0,90,0,1,0,0,1,0,1,0,0,0,3
 7,Bologna,Inter,Bologna,291560,Nadir Zortea,1,RWB,0,90,0,0,2,1,0,1,0,0,0,0,3
-7,Bologna,Inter,Bologna,276654,Tommaso Pobega,1,CM-L,1,76,1,0,3,1,1,1,1,0,0,0,2
+7,Bologna,Inter,Bologna,276654,Tommaso Pobega,1,CM-L,0,76,1,0,3,1,1,1,1,0,0,0,2
 7,Bologna,Inter,Bologna,287790,Nicolò Cambiaghi,1,CF-L,0,76,0,0,2,0,1,0,0,0,0,0,2
-7,Bologna,Inter,Bologna,304222,Arthur Theate,1,CD-L,1,63,0,0,1,0,0,1,1,0,0,0,1
+7,Bologna,Inter,Bologna,304222,Arthur Theate,1,CD-L,0,63,0,0,1,0,0,1,1,0,0,0,1
 7,Bologna,Inter,Bologna,285438,Roberto Piccoli,1,F,0,30,0,0,0,0,1,0,0,0,0,0,0
 7,Bologna,Inter,Bologna,337058,Jay Enem,0,,0,60,0,0,1,0,0,0,0,0,0,0,3
 7,Bologna,Inter,Bologna,361818,Eivind Helland,0,,0,27,0,0,0,0,0,0,0,0,0,0,2
@@ -1994,11 +1994,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Bologna,Inter,Inter,249280,Alessandro Bastoni,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,1
 7,Bologna,Inter,Inter,266660,Yann Bisseck,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,1
 7,Bologna,Inter,Inter,341494,Petar Sucic,1,CM-L,0,90,0,0,3,1,1,2,0,0,0,0,1
-7,Bologna,Inter,Inter,177782,Piotr Zielinski,1,CM,1,79,0,1,1,0,0,0,0,0,0,0,1
-7,Bologna,Inter,Inter,362674,Pio Esposito,1,CF-L,1,79,0,0,1,1,3,2,1,0,0,0,1
+7,Bologna,Inter,Inter,177782,Piotr Zielinski,1,CM,0,79,0,1,1,0,0,0,0,0,0,0,1
+7,Bologna,Inter,Inter,217331,Marcus Thuram,1,CF-R,0,79,1,0,2,1,1,0,1,0,0,0,1
 7,Bologna,Inter,Inter,194748,Federico Dimarco,1,LWB,0,69,0,0,1,0,1,0,0,0,0,0,1
 7,Bologna,Inter,Inter,286369,Luis Henrique,1,RWB,0,69,0,0,2,1,0,0,0,0,0,0,1
-7,Bologna,Inter,Inter,217331,Marcus Thuram,1,CF-R,1,58,1,0,2,1,1,0,1,0,0,0,1
+7,Bologna,Inter,Inter,362674,Pio Esposito,1,CF-L,0,58,0,0,1,1,3,2,1,0,0,0,1
 7,Bologna,Inter,Inter,309185,Ange-Yoan Bonny,0,,0,32,1,0,3,2,2,0,0,0,0,0,0
 7,Bologna,Inter,Inter,271769,Carlos Augusto,0,,0,21,1,1,1,1,1,0,1,0,0,0,0
 7,Bologna,Inter,Inter,319167,Andy Diouf,0,,0,21,0,0,0,0,0,0,0,0,0,0,0
@@ -2011,8 +2011,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Roma,Genoa,Roma,271555,Leonardo Balerdi,1,CD-R,0,90,0,0,1,0,2,0,0,0,0,0,0
 7,Roma,Genoa,Roma,323974,Matìas Soulè,1,CF-R,0,90,0,0,2,1,0,1,1,0,0,0,0
 7,Roma,Genoa,Roma,297300,Devyne Rensch,1,LWB,0,88,0,0,0,0,0,1,0,0,0,0,0
-7,Roma,Genoa,Roma,409371,Emanuele Lulli,1,RWB,1,88,1,0,1,1,0,1,0,0,0,0,0
-7,Roma,Genoa,Roma,360235,Niccolò Pisilli,1,CM-L,1,78,0,0,1,1,2,0,1,0,0,0,0
+7,Roma,Genoa,Roma,360235,Niccolò Pisilli,1,CM-L,0,88,0,0,1,1,2,0,1,0,0,0,0
+7,Roma,Genoa,Roma,409371,Emanuele Lulli,1,RWB,0,78,1,0,1,1,0,1,0,0,0,0,0
 7,Roma,Genoa,Roma,336104,Konstantinos Koulierakis,1,CD-L,0,63,0,0,1,0,2,1,0,0,0,0,0
 7,Roma,Genoa,Roma,387204,Rodrigo Mora,1,CF-L,0,63,0,0,3,1,0,1,0,0,0,0,0
 7,Roma,Genoa,Roma,204320,Lorenzo Pellegrini,0,,0,27,0,0,0,0,0,0,0,0,0,0,0
@@ -2072,9 +2072,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Fiorentina,Como,Fiorentina,310216,Radu Dragusin,1,CD-R,0,90,0,0,0,0,2,1,0,0,0,0,3
 7,Fiorentina,Como,Fiorentina,312757,Mateo Pellegrino,1,F,0,90,0,0,2,1,1,0,0,0,0,0,3
 7,Fiorentina,Como,Fiorentina,367743,Alieu Njie,1,AM-L,0,90,0,0,4,0,1,1,0,0,0,0,3
-7,Fiorentina,Como,Fiorentina,376473,Franco Mastantuono,1,AM-R,0,79,0,0,2,0,0,3,1,0,0,0,3
+7,Fiorentina,Como,Fiorentina,360061,Cher Ndour,1,CM-R,0,79,0,0,1,1,1,0,1,0,0,0,3
 7,Fiorentina,Como,Fiorentina,367861,Álex Jiménez,1,RB,0,69,0,0,1,0,0,0,0,0,0,0,3
-7,Fiorentina,Como,Fiorentina,360061,Cher Ndour,1,CM-R,0,68,0,0,1,1,1,0,1,0,0,0,3
+7,Fiorentina,Como,Fiorentina,376473,Franco Mastantuono,1,AM-R,0,69,0,0,2,0,0,3,1,0,0,0,3
 7,Fiorentina,Como,Fiorentina,364156,Viery,1,LB,0,64,0,0,1,1,0,2,0,0,0,0,3
 7,Fiorentina,Como,Fiorentina,262591,Pedro Gonçalves,1,AM,0,63,0,0,2,1,1,0,0,0,0,0,3
 7,Fiorentina,Como,Fiorentina,297784,Wilfried Gnonto,0,,0,27,0,0,1,0,0,2,0,0,0,0,0
@@ -2089,9 +2089,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Fiorentina,Como,Como,265912,Maxence Caqueret,1,AM-L,0,90,0,1,2,1,0,3,0,0,0,0,1
 7,Fiorentina,Como,Como,323273,Ivan Smolcic,1,RB,0,90,0,0,0,0,1,0,0,0,0,0,1
 7,Fiorentina,Como,Como,291285,Lucas Da Cunha,1,CM-L,0,83,0,0,1,1,0,0,0,0,0,0,1
-7,Fiorentina,Como,Como,387723,Mattia Liberali,1,AM-R,1,83,1,0,4,1,1,1,0,0,0,0,1
-7,Fiorentina,Como,Como,337970,Nico Paz,1,AM,1,61,1,1,4,2,3,0,1,0,0,0,1
-7,Fiorentina,Como,Como,192146,Álex Valle,1,LB,1,45,0,1,0,0,2,0,1,0,0,0,1
+7,Fiorentina,Como,Como,387723,Mattia Liberali,1,AM-R,0,83,1,0,4,1,1,1,0,0,0,0,1
+7,Fiorentina,Como,Como,337970,Nico Paz,1,AM,0,61,1,1,4,2,3,0,1,0,0,0,1
+7,Fiorentina,Como,Como,192146,Álex Valle,1,LB,0,45,0,1,0,0,2,0,1,0,0,0,1
 7,Fiorentina,Como,Como,227784,Trevoh Chalobah,1,CD-R,0,14,0,0,0,0,0,0,0,0,0,0,0
 7,Fiorentina,Como,Como,380318,Jacobo Ramón,0,,0,76,0,0,0,0,1,0,1,0,0,0,1
 7,Fiorentina,Como,Como,317233,Kaiki,0,,0,45,0,0,1,0,2,1,0,0,0,0,0
@@ -2153,9 +2153,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Juventus,Lazio,Lazio,330041,Romano Floriani,1,RB,0,90,0,0,0,0,0,0,0,0,0,0,0
 7,Juventus,Lazio,Lazio,333311,Oliver Provstgaard,1,CD-L,0,90,1,0,2,1,0,0,0,0,0,0,0
 7,Juventus,Lazio,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,0,0,1,0,0,0,0,0,0
-7,Juventus,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,1,86,0,1,0,0,1,0,1,0,0,0,0
-7,Juventus,Lazio,Lazio,291550,Gustav Isaksen,1,RF,1,79,1,0,3,1,1,0,0,0,0,0,0
-7,Juventus,Lazio,Lazio,282228,Kenneth Taylor,1,CM-L,1,69,0,0,0,0,0,3,1,0,0,0,0
+7,Juventus,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,0,86,0,1,0,0,1,0,1,0,0,0,0
+7,Juventus,Lazio,Lazio,291550,Gustav Isaksen,1,RF,0,79,1,0,3,1,1,0,0,0,0,0,0
+7,Juventus,Lazio,Lazio,282228,Kenneth Taylor,1,CM-L,0,69,0,0,0,0,0,3,1,0,0,0,0
 7,Juventus,Lazio,Lazio,323113,Tijjani Noslin,1,F,0,69,0,0,0,0,1,0,0,0,0,0,0
 7,Juventus,Lazio,Lazio,239086,Andrea Pinamonti,0,,0,21,0,1,1,0,0,1,0,0,0,0,0
 7,Juventus,Lazio,Lazio,295515,Fisayo Dele-Bashiru,0,,0,21,1,0,1,1,0,0,0,0,0,0,0
@@ -2167,11 +2167,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Monza,Cagliari,Monza,301377,Noel Törnqvist,1,G,0,90,0,0,0,0,0,0,0,0,0,5,0
 7,Monza,Cagliari,Monza,363886,Saba Goglichidze,1,CD,0,90,0,0,0,0,0,3,0,0,0,0,0
 7,Monza,Cagliari,Monza,376261,Manga Foe Ondoa,1,CM-R,0,90,0,1,0,0,1,2,0,0,0,0,0
-7,Monza,Cagliari,Monza,355359,Jay Robinson,1,CF-L,1,87,1,0,3,1,1,0,0,0,0,0,0
+7,Monza,Cagliari,Monza,355359,Jay Robinson,1,CF-L,0,87,1,0,3,1,1,0,0,0,0,0,0
 7,Monza,Cagliari,Monza,362776,Ebenezer Akinsanmiro,1,CM-L,0,81,0,0,0,0,0,3,0,0,0,0,0
-7,Monza,Cagliari,Monza,384482,Gustavo Varela,1,F,1,81,2,1,2,2,0,1,0,0,0,0,0
-7,Monza,Cagliari,Monza,390673,Eddy Kouadio,1,CD-R,1,81,1,0,1,1,2,0,0,0,0,0,0
-7,Monza,Cagliari,Monza,235453,Dany Mota,1,CF-R,1,64,0,1,3,2,0,2,0,0,0,0,0
+7,Monza,Cagliari,Monza,384482,Gustavo Varela,1,F,0,81,2,1,2,2,0,1,0,0,0,0,0
+7,Monza,Cagliari,Monza,390673,Eddy Kouadio,1,CD-R,0,81,1,0,1,1,2,0,0,0,0,0,0
+7,Monza,Cagliari,Monza,235453,Dany Mota,1,CF-R,0,64,0,1,3,2,0,2,0,0,0,0,0
 7,Monza,Cagliari,Monza,272892,Andrea Colpani,0,,0,26,0,0,1,0,0,2,0,0,0,0,0
 7,Monza,Cagliari,Monza,238885,Patrick Cutrone,0,,0,9,0,0,1,0,0,0,0,0,0,0,0
 7,Monza,Cagliari,Monza,252385,Michael Folorunsho,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
@@ -2201,8 +2201,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Parma,Torino,Parma,366526,Mariano Troilo,1,CD,0,90,0,0,3,1,1,2,1,0,0,0,3
 7,Parma,Torino,Parma,276653,Adrián Bernabé,1,CM-R,0,80,0,0,1,1,0,4,0,0,0,0,3
 7,Parma,Torino,Parma,287430,El Bilal Toure,1,CF-L,0,70,0,0,3,1,1,0,0,0,0,0,3
-7,Parma,Torino,Parma,396009,Sascha Britschgi,1,RWB,1,70,0,0,0,0,1,0,1,0,0,0,3
-7,Parma,Torino,Parma,196860,Diego Carlos,1,CD-R,1,45,0,0,3,2,1,0,1,0,0,0,2
+7,Parma,Torino,Parma,396009,Sascha Britschgi,1,RWB,0,70,0,0,0,0,1,0,1,0,0,0,3
+7,Parma,Torino,Parma,196860,Diego Carlos,1,CD-R,0,45,0,0,3,2,1,0,1,0,0,0,2
 7,Parma,Torino,Parma,323118,Giovanni Fabbian,1,CF-R,0,45,0,0,1,0,0,1,0,0,0,0,2
 7,Parma,Torino,Parma,413818,Simone Lontani,0,,0,45,0,0,4,0,1,0,0,0,0,0,1
 7,Parma,Torino,Parma,417783,Dominik Drobnic,0,,0,45,0,0,0,0,0,0,0,0,0,0,1
@@ -2215,11 +2215,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 7,Parma,Torino,Torino,290592,Daniel Bragança,1,CM-L,0,90,0,0,1,0,2,0,0,0,0,0,0
 7,Parma,Torino,Torino,367168,Pietro Comuzzo,1,CD-L,0,90,0,0,2,0,2,0,1,0,0,0,0
 7,Parma,Torino,Torino,403148,Alessio Cacciamani,1,LWB,0,90,0,0,0,0,1,1,0,0,0,0,0
-7,Parma,Torino,Torino,189974,Giovanni Simeone,1,CF-L,1,83,2,0,3,2,1,1,0,0,0,0,0
+7,Parma,Torino,Torino,189974,Giovanni Simeone,1,CF-L,0,83,2,0,3,2,1,1,0,0,0,0,0
 7,Parma,Torino,Torino,206378,Nikola Vlasic,1,CM-R,0,73,0,0,0,0,1,0,0,0,0,0,0
-7,Parma,Torino,Torino,364590,Rafik Belghali,1,RWB,1,73,0,2,0,0,1,0,0,0,0,0,0
+7,Parma,Torino,Torino,364590,Rafik Belghali,1,RWB,0,73,0,2,0,0,1,0,0,0,0,0,0
 7,Parma,Torino,Torino,210392,Rolando Mandragora,1,CM,0,63,0,0,0,0,4,1,0,0,0,0,0
-7,Parma,Torino,Torino,213725,Ché Adams,1,CF-R,1,63,1,0,2,1,0,0,0,0,0,0,0
+7,Parma,Torino,Torino,213725,Ché Adams,1,CF-R,0,63,1,0,2,1,0,0,0,0,0,0,0
 7,Parma,Torino,Torino,245538,Sandro Kulenovic,0,,0,27,0,0,0,0,2,0,0,0,0,0,0
 7,Parma,Torino,Torino,338266,Gvidas Gineitis,0,,0,27,0,0,0,0,1,1,0,0,0,0,0
 7,Parma,Torino,Torino,277865,Zakaria Aboukhlal,0,,0,17,0,0,0,0,0,1,0,0,0,0,0
@@ -2231,9 +2231,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Torino,Monza,Torino,252406,Lucas Perri,1,G,0,90,0,0,0,0,0,0,0,0,0,2,2
 8,Torino,Monza,Torino,274258,Saúl Coco,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,2
 8,Torino,Monza,Torino,367168,Pietro Comuzzo,1,CD-L,0,90,0,0,1,1,0,0,0,0,0,0,2
-8,Torino,Monza,Torino,305589,Kian Fitz-Jim,1,CM-L,1,84,1,0,1,1,0,0,0,0,0,0,1
-8,Torino,Monza,Torino,189974,Giovanni Simeone,1,CF-R,1,71,0,1,2,0,0,0,0,0,0,0,1
-8,Torino,Monza,Torino,364590,Rafik Belghali,1,RWB,1,71,1,0,2,2,0,0,0,0,0,0,1
+8,Torino,Monza,Torino,364590,Rafik Belghali,1,RWB,0,84,1,0,2,2,0,0,0,0,0,0,1
+8,Torino,Monza,Torino,189974,Giovanni Simeone,1,CF-R,0,71,0,1,2,0,0,0,0,0,0,0,1
+8,Torino,Monza,Torino,305589,Kian Fitz-Jim,1,CM-L,0,71,1,0,1,1,0,0,0,0,0,0,1
 8,Torino,Monza,Torino,403148,Alessio Cacciamani,1,LWB,0,71,0,0,0,0,1,0,0,0,0,0,1
 8,Torino,Monza,Torino,210392,Rolando Mandragora,1,DM,0,51,0,0,2,0,1,1,0,0,0,0,1
 8,Torino,Monza,Torino,338266,Gvidas Gineitis,0,,0,39,0,1,0,0,1,0,0,0,0,0,1
@@ -2279,10 +2279,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Cagliari,Bologna,Bologna,276654,Tommaso Pobega,1,CM-L,0,90,0,0,1,0,0,1,0,0,0,0,0
 8,Cagliari,Bologna,Bologna,287790,Nicolò Cambiaghi,1,CF-L,0,90,0,0,0,0,1,9,0,0,0,0,0
 8,Cagliari,Bologna,Bologna,304222,Arthur Theate,1,CD-L,0,90,0,0,0,0,2,0,0,0,0,0,0
-8,Cagliari,Bologna,Bologna,180956,Federico Bernardeschi,1,CF-R,1,88,1,0,4,2,3,5,1,0,0,0,0
+8,Cagliari,Bologna,Bologna,180956,Federico Bernardeschi,1,CF-R,0,88,1,0,4,2,3,5,1,0,0,0,0
 8,Cagliari,Bologna,Bologna,91873,Matteo Darmian,1,CD-R,0,85,0,0,1,0,0,0,0,0,0,0,0
 8,Cagliari,Bologna,Bologna,238407,Jens Odgaard,1,F,0,75,0,0,1,1,1,2,0,0,0,0,0
-8,Cagliari,Bologna,Bologna,261616,Juan Miranda,1,LWB,1,75,0,1,0,0,0,2,0,0,0,0,0
+8,Cagliari,Bologna,Bologna,261616,Juan Miranda,1,LWB,0,75,0,1,0,0,0,2,0,0,0,0,0
 8,Cagliari,Bologna,Bologna,291560,Nadir Zortea,1,RWB,0,75,0,0,1,0,1,0,0,0,0,0,0
 8,Cagliari,Bologna,Bologna,331770,Rahim Alhassane,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
 8,Cagliari,Bologna,Bologna,365160,Mikel Amondarain,0,,0,15,0,0,0,0,1,1,0,0,0,0,0
@@ -2344,9 +2344,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Napoli,Roma,Roma,323974,Matìas Soulè,1,CF-R,0,90,1,0,4,1,0,2,0,0,0,0,3
 8,Napoli,Roma,Roma,332354,Wesley,1,LWB,0,90,0,1,3,0,1,1,0,0,0,0,3
 8,Napoli,Roma,Roma,212597,Gianluca Mancini,1,CD-R,0,84,0,0,0,0,0,0,0,0,0,0,3
-8,Napoli,Roma,Roma,259481,Donyell Malen,1,CF-L,1,84,0,1,4,1,1,0,0,0,0,0,3
+8,Napoli,Roma,Roma,259481,Donyell Malen,1,CF-L,0,84,0,1,4,1,1,0,0,0,0,0,3
 8,Napoli,Roma,Roma,222529,Mario Hermoso,1,CD-L,0,58,0,0,3,0,0,0,0,0,0,0,2
-8,Napoli,Roma,Roma,297300,Devyne Rensch,1,RWB,1,58,0,0,0,0,1,0,1,0,0,0,2
+8,Napoli,Roma,Roma,297300,Devyne Rensch,1,RWB,0,58,0,0,0,0,1,0,1,0,0,0,2
 8,Napoli,Roma,Roma,360235,Niccolò Pisilli,1,CM-L,0,58,0,0,0,0,0,1,0,0,0,0,2
 8,Napoli,Roma,Roma,164826,Nahuel Molina,0,,0,32,0,0,0,0,0,0,0,0,0,0,1
 8,Napoli,Roma,Roma,250284,Santiago Castro,0,,0,32,0,1,2,0,0,0,0,0,0,0,1
@@ -2362,8 +2362,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Lazio,Parma,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,1,1,0,1,0,0,0,0,1
 8,Lazio,Parma,Lazio,204669,Mattia Zaccagni,1,LF,0,77,0,0,3,1,1,2,0,0,0,0,0
 8,Lazio,Parma,Lazio,291550,Gustav Isaksen,1,RF,0,77,0,0,5,0,0,3,0,0,0,0,0
-8,Lazio,Parma,Lazio,282228,Kenneth Taylor,1,CM-L,1,71,1,0,2,2,0,1,0,0,0,0,0
-8,Lazio,Parma,Lazio,333311,Oliver Provstgaard,1,CD-L,1,45,0,0,0,0,2,0,1,0,0,0,0
+8,Lazio,Parma,Lazio,282228,Kenneth Taylor,1,CM-L,0,71,1,0,2,2,0,1,0,0,0,0,0
+8,Lazio,Parma,Lazio,333311,Oliver Provstgaard,1,CD-L,0,45,0,0,0,0,2,0,1,0,0,0,0
 8,Lazio,Parma,Lazio,258910,Diogo Leite,0,,0,45,0,0,1,0,0,1,0,0,0,0,1
 8,Lazio,Parma,Lazio,295515,Fisayo Dele-Bashiru,0,,0,19,0,0,1,0,0,0,0,0,0,0,1
 8,Lazio,Parma,Lazio,218439,Alfonso Pedraza,0,,0,13,0,0,0,0,0,0,0,0,0,0,1
@@ -2376,9 +2376,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Lazio,Parma,Parma,366526,Mariano Troilo,1,CD,0,90,0,0,1,0,0,0,0,0,0,0,2
 8,Lazio,Parma,Parma,417783,Dominik Drobnic,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,2
 8,Lazio,Parma,Parma,301980,José Romero,1,CF-L,0,78,0,0,2,2,0,2,0,0,0,0,2
-8,Lazio,Parma,Parma,196860,Diego Carlos,1,CD-R,1,72,0,0,0,0,1,1,0,0,1,0,2
+8,Lazio,Parma,Parma,196860,Diego Carlos,1,CD-R,0,72,0,0,0,0,1,1,0,0,1,0,2
 8,Lazio,Parma,Parma,339198,Christian Ordoñez,1,CM-L,0,63,0,0,0,0,0,0,0,0,0,0,2
-8,Lazio,Parma,Parma,218857,Vincent Sierro,1,CM,1,45,0,0,0,0,3,0,1,0,0,0,0
+8,Lazio,Parma,Parma,218857,Vincent Sierro,1,CM,0,45,0,0,0,0,3,0,1,0,0,0,0
 8,Lazio,Parma,Parma,276653,Adrián Bernabé,0,,0,45,0,0,0,0,1,0,0,0,0,0,2
 8,Lazio,Parma,Parma,413818,Simone Lontani,0,,0,27,1,0,3,1,0,0,0,0,0,0,0
 8,Lazio,Parma,Parma,310860,Matija Frigan,0,,0,18,0,0,0,0,0,1,0,0,0,0,0
@@ -2440,8 +2440,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Atalanta,Frosinone,Frosinone,315213,Anthony Oyono,1,RB,0,89,0,0,0,0,0,1,0,0,0,0,4
 8,Atalanta,Frosinone,Frosinone,333598,Giorgio Cittadini,1,CD-L,0,75,0,0,1,1,4,2,0,0,0,0,4
 8,Atalanta,Frosinone,Frosinone,346840,Patrizio Masini,1,CM-L,0,65,0,0,1,0,2,0,0,0,0,0,4
-8,Atalanta,Frosinone,Frosinone,360714,Giorgi Kvernadze,1,AM-L,1,65,0,0,2,0,1,1,1,0,0,0,4
-8,Atalanta,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,1,45,0,0,0,0,1,0,1,0,0,0,3
+8,Atalanta,Frosinone,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,65,0,0,2,0,1,1,1,0,0,0,4
+8,Atalanta,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,0,45,0,0,0,0,1,0,1,0,0,0,3
 8,Atalanta,Frosinone,Frosinone,260005,Aleksa Terzic,0,,0,45,1,0,4,1,0,0,1,0,0,0,1
 8,Atalanta,Frosinone,Frosinone,252447,Alessio Zerbin,0,,0,25,0,0,0,0,0,0,0,0,0,0,0
 8,Atalanta,Frosinone,Frosinone,388779,Matteo Cichella,0,,0,25,0,0,0,0,1,0,0,0,0,0,0
@@ -2455,8 +2455,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Genoa,Venezia,Genoa,324256,Mikael Ellertsson,1,RWB,0,90,1,0,1,1,2,2,0,0,0,0,0
 8,Genoa,Venezia,Genoa,306935,Mario Mitaj,1,LWB,0,81,0,0,1,0,0,0,0,0,0,0,0
 8,Genoa,Venezia,Genoa,418840,Samuel Wiafe,1,CM-L,0,81,0,0,0,0,2,2,0,0,0,0,0
-8,Genoa,Venezia,Genoa,350205,Sebastian Otoa,1,CD-R,1,70,0,0,0,0,3,2,1,0,0,0,0
-8,Genoa,Venezia,Genoa,130036,Stephan El Shaarawy,1,CF-L,1,62,0,1,0,0,0,0,0,0,0,0,0
+8,Genoa,Venezia,Genoa,350205,Sebastian Otoa,1,CD-R,0,70,0,0,0,0,3,2,1,0,0,0,0
+8,Genoa,Venezia,Genoa,130036,Stephan El Shaarawy,1,CF-L,0,62,0,1,0,0,0,0,0,0,0,0,0
 8,Genoa,Venezia,Genoa,261054,Junior Messias,1,CF-R,0,62,0,0,2,0,0,1,0,0,0,0,0
 8,Genoa,Venezia,Genoa,270884,Morten Frendrup,0,,0,28,0,0,0,0,1,0,0,0,0,0,0
 8,Genoa,Venezia,Genoa,297220,Lorenzo Colombo,0,,0,28,0,0,1,1,1,2,0,0,0,0,0
@@ -2496,13 +2496,13 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Lecce,Juventus,Lecce,304512,Nikola Stulic,0,,0,4,0,0,0,0,0,0,0,0,0,0,0
 8,Lecce,Juventus,Juventus,204082,Guglielmo Vicario,1,G,0,90,0,0,0,0,0,0,0,0,0,4,0
 8,Lecce,Juventus,Juventus,227697,Jhon Lucumí,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,0
+8,Lecce,Juventus,Juventus,256715,Weston McKennie,1,CM-R,0,90,1,0,1,1,1,0,0,0,0,0,0
 8,Lecce,Juventus,Juventus,258307,Bremer,1,CD,0,90,0,0,1,0,0,1,0,0,0,0,0
 8,Lecce,Juventus,Juventus,258968,Teun Koopmeiners,1,CM-L,0,90,0,0,0,0,1,1,0,0,0,0,0
 8,Lecce,Juventus,Juventus,290129,Pierre Kalulu,1,RWB,0,90,0,0,0,0,1,0,0,0,0,0,0
 8,Lecce,Juventus,Juventus,298349,Nick Woltemade,1,CF-R,0,90,0,0,1,0,0,3,0,0,0,0,0
 8,Lecce,Juventus,Juventus,323147,Federico Gatti,1,CD-R,0,90,0,1,0,0,1,1,0,0,0,0,0
-8,Lecce,Juventus,Juventus,256715,Weston McKennie,1,CM-R,1,89,1,0,1,1,1,0,0,0,0,0,0
-8,Lecce,Juventus,Juventus,320074,Douglas Luiz,1,DM,1,83,1,1,1,1,2,2,0,0,0,0,0
+8,Lecce,Juventus,Juventus,320074,Douglas Luiz,1,DM,0,83,1,1,1,1,2,2,0,0,0,0,0
 8,Lecce,Juventus,Juventus,252971,Randal Kolo Muani,1,CF-L,0,68,0,0,1,0,1,1,0,0,0,0,0
 8,Lecce,Juventus,Juventus,308029,Andrea Cambiaso,1,LWB,0,68,0,0,1,0,2,1,0,0,0,0,0
 8,Lecce,Juventus,Juventus,24412,Juan Cabal,0,,0,22,0,0,1,0,1,0,0,0,0,0,0
@@ -2528,21 +2528,20 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 8,Udinese,AC Milan,AC Milan,76762,Luka Modric,1,CM-R,0,90,0,1,0,0,1,1,1,0,0,0,0
 8,Udinese,AC Milan,AC Milan,189026,Mike Maignan,1,G,0,90,0,0,0,0,0,0,0,0,0,5,0
 8,Udinese,AC Milan,AC Milan,225607,Christian Pulisic,1,CF-L,0,90,1,0,4,2,1,0,0,0,0,0,0
+8,Udinese,AC Milan,AC Milan,288896,Gonçalo Ramos,1,F,0,90,0,0,4,1,6,3,1,0,0,0,0
 8,Udinese,AC Milan,AC Milan,290375,Strahinja Pavlovic,1,CD,0,90,0,0,1,0,0,0,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,303973,Ardon Jashari,1,CM-L,0,90,0,0,1,1,0,0,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,309570,Koni De Winter,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,388239,Sankhoun Diawara,1,CD-L,0,90,0,0,0,0,0,1,0,0,0,0,0
-8,Udinese,AC Milan,AC Milan,288896,Gonçalo Ramos,1,F,1,89,0,0,4,1,6,3,1,0,0,0,0
 8,Udinese,AC Milan,AC Milan,345637,Davide Bartesaghi,1,LWB,0,85,0,0,3,0,2,0,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,236210,Fikayo Tomori,1,RWB,0,73,0,0,1,0,0,1,0,0,0,0,0
-8,Udinese,AC Milan,AC Milan,322771,Omari Hutchinson,1,CF-R,1,72,1,0,1,1,1,1,0,0,0,0,0
-8,Udinese,AC Milan,AC Milan,186505,Ruben Loftus-Cheek,0,,0,18,0,0,2,1,0,0,0,0,0,0,0
+8,Udinese,AC Milan,AC Milan,322771,Omari Hutchinson,1,CF-R,0,73,1,0,1,1,1,1,0,0,0,0,0
+8,Udinese,AC Milan,AC Milan,186505,Ruben Loftus-Cheek,0,,0,17,0,0,2,1,0,0,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,307527,Yunus Musah,0,,0,17,0,0,0,0,0,0,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,359754,Alphadjo Cissè,0,,0,5,0,0,2,1,0,0,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,377563,Francesco Camarda,0,,0,1,0,0,0,0,1,0,0,0,0,0,0
 8,Udinese,AC Milan,AC Milan,403807,Christian Comotto,0,,0,1,0,0,0,0,0,0,0,0,0,0,0
 9,Sassuolo,Lazio,Sassuolo,261399,Stefano Turati,1,G,0,90,0,0,0,0,0,0,0,0,0,2,6
-9,Sassuolo,Lazio,Sassuolo,284212,Kristian Thorstvedt,1,AM,0,90,0,0,1,0,1,0,0,1,0,0,3
 9,Sassuolo,Lazio,Sassuolo,290418,Josh Doig,1,LB,0,90,0,0,1,0,0,0,0,0,0,0,6
 9,Sassuolo,Lazio,Sassuolo,291729,Cas Odenthal,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,6
 9,Sassuolo,Lazio,Sassuolo,347408,Luca Lipani,1,CM-R,0,90,0,0,0,0,1,1,0,0,0,0,6
@@ -2552,6 +2551,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Sassuolo,Lazio,Sassuolo,173817,Domenico Berardi,1,AM-R,0,63,0,0,0,0,0,3,1,0,0,0,5
 9,Sassuolo,Lazio,Sassuolo,286929,Sebastiano Esposito,1,F,0,63,1,0,1,1,0,2,0,0,0,0,5
 9,Sassuolo,Lazio,Sassuolo,384170,Darryl Bakola,1,CM-L,0,45,0,0,2,0,0,0,0,0,0,0,4
+9,Sassuolo,Lazio,Sassuolo,284212,Kristian Thorstvedt,1,AM,0,31,0,0,1,0,1,0,0,1,0,0,3
 9,Sassuolo,Lazio,Sassuolo,347018,Sulemana,0,,0,45,0,0,0,0,0,0,0,0,0,0,2
 9,Sassuolo,Lazio,Sassuolo,283375,Kieron Bowie,0,,0,27,0,0,0,0,0,0,0,0,0,0,1
 9,Sassuolo,Lazio,Sassuolo,287677,Fali Candé,0,,0,27,0,0,0,0,1,0,0,0,0,0,1
@@ -2563,11 +2563,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Sassuolo,Lazio,Lazio,265140,Christos Mandas,1,G,0,90,0,0,0,0,0,0,0,0,0,0,2
 9,Sassuolo,Lazio,Lazio,305552,Josip Sutalo,1,CD-R,0,90,0,0,0,0,1,0,0,0,1,0,2
 9,Sassuolo,Lazio,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,0,0,0,0,0,0,0,0,2
-9,Sassuolo,Lazio,Lazio,323113,Tijjani Noslin,1,F,1,71,2,0,4,2,1,0,0,0,0,0,2
+9,Sassuolo,Lazio,Lazio,323113,Tijjani Noslin,1,F,0,71,2,0,4,2,1,0,0,0,0,0,2
 9,Sassuolo,Lazio,Lazio,288901,Nuno Tavares,1,LB,0,63,0,0,0,0,1,0,0,0,0,0,2
-9,Sassuolo,Lazio,Lazio,291550,Gustav Isaksen,1,RF,1,63,1,1,1,1,1,1,0,0,0,0,2
-9,Sassuolo,Lazio,Lazio,330041,Romano Floriani,1,RB,1,62,1,0,1,1,2,0,0,0,0,0,2
-9,Sassuolo,Lazio,Lazio,282228,Kenneth Taylor,1,CM-L,1,45,1,1,1,1,1,1,1,0,0,0,2
+9,Sassuolo,Lazio,Lazio,291550,Gustav Isaksen,1,RF,0,63,1,1,1,1,1,1,0,0,0,0,2
+9,Sassuolo,Lazio,Lazio,330041,Romano Floriani,1,RB,0,62,1,0,1,1,2,0,0,0,0,0,2
+9,Sassuolo,Lazio,Lazio,282228,Kenneth Taylor,1,CM-L,0,45,1,1,1,1,1,1,1,0,0,0,2
 9,Sassuolo,Lazio,Lazio,295515,Fisayo Dele-Bashiru,0,,0,45,0,1,1,0,0,0,0,0,0,0,0
 9,Sassuolo,Lazio,Lazio,241430,Manuel Lazzari,0,,0,28,0,0,0,0,1,0,0,0,0,0,0
 9,Sassuolo,Lazio,Lazio,218439,Alfonso Pedraza,0,,0,27,0,0,0,0,0,0,0,0,0,0,0
@@ -2580,10 +2580,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Roma,Cagliari,Roma,336104,Konstantinos Koulierakis,1,CD-L,0,90,0,0,2,0,0,0,0,0,0,0,2
 9,Roma,Cagliari,Roma,360235,Niccolò Pisilli,1,CM-L,0,90,1,0,2,1,1,0,0,0,0,0,2
 9,Roma,Cagliari,Roma,212597,Gianluca Mancini,1,CD-R,0,82,0,0,1,1,2,1,0,0,0,0,2
-9,Roma,Cagliari,Roma,409371,Emanuele Lulli,1,RWB,1,76,1,1,2,1,0,1,0,0,0,0,1
+9,Roma,Cagliari,Roma,409371,Emanuele Lulli,1,RWB,0,76,1,1,2,1,0,1,0,0,0,0,1
 9,Roma,Cagliari,Roma,146335,Marten de Roon,1,CM,0,56,0,0,0,0,3,1,0,0,0,0,1
 9,Roma,Cagliari,Roma,250284,Santiago Castro,1,CF-L,0,56,0,0,2,1,1,0,0,0,0,0,1
-9,Roma,Cagliari,Roma,164826,Nahuel Molina,1,LWB,1,45,0,1,1,0,0,0,0,0,0,0,1
+9,Roma,Cagliari,Roma,164826,Nahuel Molina,1,LWB,0,45,0,1,1,0,0,0,0,0,0,0,1
 9,Roma,Cagliari,Roma,332354,Wesley,0,,0,45,0,0,0,0,1,0,0,0,0,0,1
 9,Roma,Cagliari,Roma,259481,Donyell Malen,0,,0,34,1,0,4,1,0,1,0,0,0,0,1
 9,Roma,Cagliari,Roma,387204,Rodrigo Mora,0,,0,34,1,0,1,1,0,0,0,0,0,0,1
@@ -2612,9 +2612,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Torino,Como,Torino,274258,Saúl Coco,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,3
 9,Torino,Como,Torino,367168,Pietro Comuzzo,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,3
 9,Torino,Como,Torino,290592,Daniel Bragança,1,CM,0,89,0,0,0,0,0,0,0,0,0,0,2
-9,Torino,Como,Torino,364590,Rafik Belghali,1,RWB,1,89,0,0,2,1,3,0,1,0,0,0,2
+9,Torino,Como,Torino,364590,Rafik Belghali,1,RWB,0,89,0,0,2,1,3,0,1,0,0,0,2
 9,Torino,Como,Torino,189974,Giovanni Simeone,1,CF-R,0,74,0,0,3,1,0,1,0,0,0,0,0
-9,Torino,Como,Torino,305589,Kian Fitz-Jim,1,CM-L,1,55,0,1,0,0,1,0,0,0,0,0,0
+9,Torino,Como,Torino,305589,Kian Fitz-Jim,1,CM-L,0,55,0,1,0,0,1,0,0,0,0,0,0
 9,Torino,Como,Torino,403148,Alessio Cacciamani,1,LWB,0,55,0,0,0,0,1,1,0,0,0,0,0
 9,Torino,Como,Torino,271191,Nathan Patterson,0,,0,35,0,0,0,0,1,1,0,0,0,0,3
 9,Torino,Como,Torino,338266,Gvidas Gineitis,0,,0,35,0,0,1,1,1,0,0,0,0,0,3
@@ -2644,10 +2644,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,AC Milan,Bologna,AC Milan,309570,Koni De Winter,1,CD-R,0,90,0,0,0,0,2,0,0,0,0,0,4
 9,AC Milan,Bologna,AC Milan,359754,Alphadjo Cissè,1,AM,0,90,2,0,2,2,2,1,0,0,0,0,4
 9,AC Milan,Bologna,AC Milan,288896,Gonçalo Ramos,1,F,0,87,0,0,0,0,1,4,0,0,0,0,4
-9,AC Milan,Bologna,AC Milan,345637,Davide Bartesaghi,1,AM-L,1,63,0,0,0,0,0,1,0,0,1,0,3
+9,AC Milan,Bologna,AC Milan,345637,Davide Bartesaghi,1,AM-L,0,63,0,0,0,0,0,1,0,0,1,0,3
 9,AC Milan,Bologna,AC Milan,214689,Pervis Estupiñán,1,LB,0,58,0,0,1,0,0,0,0,0,0,0,1
 9,AC Milan,Bologna,AC Milan,322771,Omari Hutchinson,1,AM-R,0,58,0,0,0,0,0,0,0,0,0,0,1
-9,AC Milan,Bologna,AC Milan,236210,Fikayo Tomori,1,RB,1,45,0,1,1,0,1,1,0,0,0,0,1
+9,AC Milan,Bologna,AC Milan,236210,Fikayo Tomori,1,RB,0,45,0,1,1,0,1,1,0,0,0,0,1
 9,AC Milan,Bologna,AC Milan,76762,Luka Modric,0,,0,45,0,0,0,0,0,0,0,0,0,0,3
 9,AC Milan,Bologna,AC Milan,225607,Christian Pulisic,0,,0,32,0,0,1,1,0,1,0,0,0,0,3
 9,AC Milan,Bologna,AC Milan,388239,Sankhoun Diawara,0,,0,32,0,0,0,0,0,0,0,0,0,0,3
@@ -2691,10 +2691,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Parma,Udinese,Udinese,295476,Maduka Okoye,1,G,0,90,0,0,0,0,0,0,0,0,0,2,0
 9,Parma,Udinese,Udinese,342837,James Abankwah,1,CD-R,0,90,0,0,1,0,3,3,0,0,0,0,0
 9,Parma,Udinese,Udinese,384519,Matteo Palma,1,CD-L,0,90,0,0,1,0,3,1,0,0,0,0,0
-9,Parma,Udinese,Udinese,251388,Nicolò Zaniolo,1,CF-R,1,84,0,0,3,0,0,3,1,0,0,0,0
+9,Parma,Udinese,Udinese,251388,Nicolò Zaniolo,1,CF-R,0,84,0,0,3,0,0,3,1,0,0,0,0
 9,Parma,Udinese,Udinese,258933,Giorgi Chakvetadze,1,CM-L,0,83,0,0,0,0,2,0,0,0,0,0,0
 9,Parma,Udinese,Udinese,193919,Hassane Kamara,1,LWB,0,71,0,0,1,0,2,0,0,0,0,0,0
-9,Parma,Udinese,Udinese,237055,Jesper Karlström,1,CM-R,1,71,0,0,3,0,0,1,1,0,0,0,0
+9,Parma,Udinese,Udinese,237055,Jesper Karlström,1,CM-R,0,71,0,0,3,0,0,1,1,0,0,0,0
 9,Parma,Udinese,Udinese,319437,Nicolò Bertola,1,RWB,0,63,0,0,1,1,1,2,0,0,0,0,0
 9,Parma,Udinese,Udinese,221436,Mërgim Vojvoda,0,,0,27,0,0,1,0,0,1,0,0,0,0,0
 9,Parma,Udinese,Udinese,242601,Enzo Ebosse,0,,0,19,0,0,0,0,0,0,0,0,0,0,0
@@ -2771,10 +2771,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Monza,Napoli,Monza,355859,Adam Bakoune,1,RWB,0,90,0,0,0,0,1,0,0,0,0,0,4
 9,Monza,Napoli,Monza,384482,Gustavo Varela,1,F,0,90,1,0,6,3,0,1,0,0,0,0,4
 9,Monza,Napoli,Monza,367635,Lorenzo Lucchesi,1,CD-L,0,74,0,0,0,0,0,0,0,0,0,0,4
-9,Monza,Napoli,Monza,355359,Jay Robinson,1,CF-L,1,69,0,1,0,0,2,1,0,0,0,0,4
+9,Monza,Napoli,Monza,355359,Jay Robinson,1,CF-L,0,69,0,1,0,0,2,1,0,0,0,0,4
 9,Monza,Napoli,Monza,283741,Cyril Ngonge,1,CF-R,0,60,0,0,0,0,0,0,0,0,0,0,2
-9,Monza,Napoli,Monza,376261,Manga Foe Ondoa,1,CM-R,1,60,0,0,3,1,2,0,1,0,0,0,2
-9,Monza,Napoli,Monza,363886,Saba Goglichidze,1,CD,1,45,0,0,0,0,1,0,1,0,0,0,1
+9,Monza,Napoli,Monza,376261,Manga Foe Ondoa,1,CM-R,0,60,0,0,3,1,2,0,1,0,0,0,2
+9,Monza,Napoli,Monza,363886,Saba Goglichidze,1,CD,0,45,0,0,0,0,1,0,1,0,0,0,1
 9,Monza,Napoli,Monza,301278,Andrea Carboni,0,,0,45,0,0,0,0,0,0,0,0,0,0,3
 9,Monza,Napoli,Monza,272892,Andrea Colpani,0,,0,30,0,0,1,0,1,0,0,0,0,0,2
 9,Monza,Napoli,Monza,362776,Ebenezer Akinsanmiro,0,,0,30,0,0,0,0,0,2,0,0,0,0,2
@@ -2786,9 +2786,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Monza,Napoli,Napoli,255344,Noa Lang,1,LF,0,90,0,1,1,1,0,1,0,0,0,0,1
 9,Monza,Napoli,Napoli,255850,Scott McTominay,1,CM-L,0,90,0,0,5,1,0,2,0,0,0,0,1
 9,Monza,Napoli,Napoli,297360,Rafa Marín,1,CD-L,0,90,1,0,1,1,1,0,0,0,0,0,1
-9,Monza,Napoli,Napoli,188306,Matteo Politano,1,RF,1,81,1,1,2,1,0,2,0,0,0,0,1
+9,Monza,Napoli,Napoli,309273,Rasmus Højlund,1,F,0,81,1,0,3,2,0,1,0,0,0,0,1
+9,Monza,Napoli,Napoli,188306,Matteo Politano,1,RF,0,63,1,1,2,1,0,2,0,0,0,0,1
 9,Monza,Napoli,Napoli,215721,Frank Anguissa,1,CM-R,0,63,0,0,1,0,0,1,0,0,0,0,1
-9,Monza,Napoli,Napoli,309273,Rasmus Højlund,1,F,1,63,1,0,3,2,0,1,0,0,0,0,1
 9,Monza,Napoli,Napoli,205576,Amir Rrahmani,1,CD-R,0,45,0,0,0,0,1,0,0,0,0,0,1
 9,Monza,Napoli,Napoli,188412,Stanislav Lobotka,1,CM,0,17,0,0,0,0,0,1,0,0,0,0,0
 9,Monza,Napoli,Napoli,274217,Billy Gilmour,0,,0,73,0,0,0,0,1,1,0,0,0,0,1
@@ -2803,10 +2803,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Frosinone,Lecce,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,90,0,2,6,1,1,2,0,0,0,0,1
 9,Frosinone,Lecce,Frosinone,388779,Matteo Cichella,1,CM-R,0,90,1,0,1,1,0,1,0,0,0,0,1
 9,Frosinone,Lecce,Frosinone,352751,Gabriele Calvani,1,CD-R,0,80,0,0,1,0,1,0,0,0,0,0,0
-9,Frosinone,Lecce,Frosinone,236038,Giacomo Calo,1,CM-L,1,77,1,0,3,2,0,3,0,0,0,0,0
-9,Frosinone,Lecce,Frosinone,238296,Romano Schmid,1,AM,1,77,0,1,2,0,0,1,0,0,0,0,0
-9,Frosinone,Lecce,Frosinone,319265,Antonio Raimondo,1,F,1,70,1,0,2,1,2,2,0,0,0,0,0
-9,Frosinone,Lecce,Frosinone,356536,Farès Ghedjemis,1,AM-R,1,70,0,1,5,1,0,0,0,0,0,0,0
+9,Frosinone,Lecce,Frosinone,236038,Giacomo Calo,1,CM-L,0,77,1,0,3,2,0,3,0,0,0,0,0
+9,Frosinone,Lecce,Frosinone,238296,Romano Schmid,1,AM,0,77,0,1,2,0,0,1,0,0,0,0,0
+9,Frosinone,Lecce,Frosinone,319265,Antonio Raimondo,1,F,0,70,1,0,2,1,2,2,0,0,0,0,0
+9,Frosinone,Lecce,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,70,0,1,5,1,0,0,0,0,0,0,0
 9,Frosinone,Lecce,Frosinone,335061,Daniel Birligea,0,,0,20,2,0,3,2,1,1,0,0,0,0,1
 9,Frosinone,Lecce,Frosinone,347409,Seydou Fini,0,,0,20,0,0,0,0,0,0,0,0,0,0,1
 9,Frosinone,Lecce,Frosinone,324433,Anouar El Azzouzi,0,,0,13,0,0,0,0,0,0,0,0,0,0,1
@@ -2818,7 +2818,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Frosinone,Lecce,Lecce,334793,Oumar Ngom,1,CM-R,0,90,0,0,0,0,2,0,1,0,0,0,5
 9,Frosinone,Lecce,Lecce,344844,Danilo Veiga,1,RWB,0,90,0,0,0,0,2,1,0,0,0,0,5
 9,Frosinone,Lecce,Lecce,379865,Tiago Gabriel,1,CD,0,90,0,0,1,0,2,2,1,0,0,0,5
-9,Frosinone,Lecce,Lecce,307893,Joel Monteiro,1,CF-L,0,82,1,0,3,2,0,0,0,0,0,0,4
+9,Frosinone,Lecce,Lecce,307893,Joel Monteiro,1,CF-L,0,83,1,0,3,2,0,0,0,0,0,0,4
 9,Frosinone,Lecce,Lecce,326642,Omri Gandelman,1,CF-R,0,58,0,0,2,0,2,0,0,0,0,0,2
 9,Frosinone,Lecce,Lecce,241405,Youssef Maleh,1,CM-L,0,57,0,0,1,0,2,0,0,0,0,0,2
 9,Frosinone,Lecce,Lecce,3123406,Francisco Esteban Sánchez,1,F,0,57,0,0,2,1,1,2,0,0,0,0,2
@@ -2832,12 +2832,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Fiorentina,Atalanta,Fiorentina,139008,Joao Victor,1,LB,0,90,1,0,5,2,1,1,0,0,0,0,2
 9,Fiorentina,Atalanta,Fiorentina,276237,Marco Brescianini,1,CM-L,0,90,0,0,2,1,1,2,0,0,0,0,2
 9,Fiorentina,Atalanta,Fiorentina,310216,Radu Dragusin,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,2
+9,Fiorentina,Atalanta,Fiorentina,312757,Mateo Pellegrino,1,F,0,90,0,0,2,0,2,1,1,0,0,0,2
 9,Fiorentina,Atalanta,Fiorentina,360061,Cher Ndour,1,CM-R,0,90,0,0,2,0,0,0,0,0,0,0,2
 9,Fiorentina,Atalanta,Fiorentina,364156,Viery,1,CD-L,0,90,0,0,0,0,0,0,1,0,0,0,2
 9,Fiorentina,Atalanta,Fiorentina,367861,Álex Jiménez,1,RB,0,90,0,1,4,0,1,2,0,0,0,0,2
 9,Fiorentina,Atalanta,Fiorentina,376473,Franco Mastantuono,1,RF,0,90,0,0,4,0,3,4,0,0,0,0,2
-9,Fiorentina,Atalanta,Fiorentina,367743,Alieu Njie,1,LF,1,89,1,1,2,1,0,1,0,0,0,0,1
-9,Fiorentina,Atalanta,Fiorentina,312757,Mateo Pellegrino,1,F,1,69,0,0,2,0,2,1,1,0,0,0,2
+9,Fiorentina,Atalanta,Fiorentina,367743,Alieu Njie,1,LF,0,69,1,1,2,1,0,1,0,0,0,0,1
 9,Fiorentina,Atalanta,Fiorentina,276254,Nicolò Fagioli,1,CM,0,45,0,0,1,0,0,0,0,0,0,0,1
 9,Fiorentina,Atalanta,Fiorentina,386989,Christ Inao Oulaï,0,,0,45,0,0,1,0,0,1,0,0,0,0,1
 9,Fiorentina,Atalanta,Fiorentina,297784,Wilfried Gnonto,0,,0,21,0,0,2,0,2,0,1,0,0,0,1
@@ -2850,8 +2850,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 9,Fiorentina,Atalanta,Atalanta,296319,Charles De Ketelaere,1,AM,0,90,1,1,2,2,2,1,0,0,0,0,2
 9,Fiorentina,Atalanta,Atalanta,303988,Lorenzo Bernasconi,1,LB,0,90,0,0,1,1,0,0,0,0,0,0,2
 9,Fiorentina,Atalanta,Atalanta,399540,Relja Obric,1,CD-L,0,90,0,0,0,0,2,2,1,0,0,0,2
-9,Fiorentina,Atalanta,Atalanta,237435,Eljif Elmas,1,AM-R,1,84,0,0,1,0,2,0,1,0,0,0,1
-9,Fiorentina,Atalanta,Atalanta,288488,Nicola Zalewski,1,AM-L,1,58,1,1,1,1,2,3,0,0,0,0,2
+9,Fiorentina,Atalanta,Atalanta,288488,Nicola Zalewski,1,AM-L,0,84,1,1,1,1,2,3,0,0,0,0,2
+9,Fiorentina,Atalanta,Atalanta,237435,Eljif Elmas,1,AM-R,0,58,0,0,1,0,2,0,1,0,0,0,1
 9,Fiorentina,Atalanta,Atalanta,276692,Gianluca Gaetano,1,CM-R,0,57,0,0,2,0,0,2,0,0,0,0,1
 9,Fiorentina,Atalanta,Atalanta,99909,Thomas Kristensen,1,CD-R,0,4,0,0,0,0,0,0,0,0,0,0,0
 9,Fiorentina,Atalanta,Atalanta,309812,Giorgio Scalvini,0,,0,86,0,0,0,0,0,0,0,0,0,0,2
@@ -2864,11 +2864,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Bologna,Monza,Bologna,261616,Juan Miranda,1,LWB,0,90,0,1,1,1,0,2,0,0,0,0,1
 10,Bologna,Monza,Bologna,287790,Nicolò Cambiaghi,1,CF-L,0,90,0,0,0,0,0,5,0,0,0,0,1
 10,Bologna,Monza,Bologna,304222,Arthur Theate,1,CD-L,0,90,0,0,0,0,1,2,0,0,0,0,1
-10,Bologna,Monza,Bologna,180956,Federico Bernardeschi,1,CF-R,1,83,1,0,1,1,0,2,0,0,0,0,1
-10,Bologna,Monza,Bologna,276654,Tommaso Pobega,1,CM-L,1,83,1,0,1,1,1,1,1,0,0,0,1
+10,Bologna,Monza,Bologna,180956,Federico Bernardeschi,1,CF-R,0,83,1,0,1,1,0,2,0,0,0,0,1
+10,Bologna,Monza,Bologna,291560,Nadir Zortea,1,RWB,0,83,0,0,0,0,2,1,1,0,0,0,1
 10,Bologna,Monza,Bologna,309110,Martin Vitík,1,CD-R,0,75,0,0,1,0,1,0,0,0,0,0,1
-10,Bologna,Monza,Bologna,291560,Nadir Zortea,1,RWB,0,74,0,0,0,0,2,1,1,0,0,0,1
-10,Bologna,Monza,Bologna,238407,Jens Odgaard,1,F,1,64,0,0,3,1,4,1,1,0,0,0,1
+10,Bologna,Monza,Bologna,276654,Tommaso Pobega,1,CM-L,0,74,1,0,1,1,1,1,1,0,0,0,1
+10,Bologna,Monza,Bologna,238407,Jens Odgaard,1,F,0,64,0,0,3,1,4,1,1,0,0,0,1
 10,Bologna,Monza,Bologna,355997,Samuel Mbangula,0,,0,26,0,0,1,0,0,2,0,0,0,0,0
 10,Bologna,Monza,Bologna,320947,Oussama El Azzouzi,0,,0,16,0,0,0,0,1,0,0,0,0,0,0
 10,Bologna,Monza,Bologna,91873,Matteo Darmian,0,,0,15,0,0,0,0,0,0,0,0,0,0,0
@@ -2896,9 +2896,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Udinese,Roma,Udinese,342837,James Abankwah,1,CD-R,0,90,0,0,0,0,1,2,0,0,0,0,5
 10,Udinese,Roma,Udinese,347009,Lennon Miller,1,CM-L,0,90,0,0,3,2,3,0,1,0,0,0,5
 10,Udinese,Roma,Udinese,384519,Matteo Palma,1,CD-L,0,90,1,0,3,3,0,2,0,0,0,0,5
-10,Udinese,Roma,Udinese,193919,Hassane Kamara,1,LWB,1,82,0,1,1,0,1,0,0,0,0,0,4
+10,Udinese,Roma,Udinese,193919,Hassane Kamara,1,LWB,0,82,0,1,1,0,1,0,0,0,0,0,4
 10,Udinese,Roma,Udinese,237055,Jesper Karlström,1,CM-R,0,82,0,0,0,0,0,1,0,0,0,0,4
-10,Udinese,Roma,Udinese,251388,Nicolò Zaniolo,1,CF-R,1,67,1,0,4,1,2,2,0,0,0,0,4
+10,Udinese,Roma,Udinese,251388,Nicolò Zaniolo,1,CF-R,0,67,1,0,4,1,2,2,0,0,0,0,4
 10,Udinese,Roma,Udinese,233654,Keinan Davis,1,F,0,56,0,0,0,0,1,0,0,0,0,0,4
 10,Udinese,Roma,Udinese,270817,Jurgen Ekkelenkamp,1,CF-L,0,56,0,0,0,0,0,0,0,0,0,0,4
 10,Udinese,Roma,Udinese,258933,Giorgi Chakvetadze,0,,0,34,0,0,0,0,1,0,0,0,0,0,1
@@ -2913,10 +2913,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Udinese,Roma,Roma,242593,Evan Ndicka,1,CD,0,90,1,0,1,1,0,1,0,0,0,0,2
 10,Udinese,Roma,Roma,340705,Daniele Ghilardi,1,CD-R,0,90,1,0,1,1,2,2,0,0,0,0,2
 10,Udinese,Roma,Roma,222529,Mario Hermoso,1,CD-L,0,84,0,0,0,0,3,1,0,0,0,0,2
-10,Udinese,Roma,Roma,323974,Matìas Soulè,1,CF-R,1,79,0,2,2,0,0,1,0,0,0,0,2
-10,Udinese,Roma,Roma,387204,Rodrigo Mora,1,CF-L,1,79,1,0,1,1,0,0,0,0,0,0,1
-10,Udinese,Roma,Roma,259481,Donyell Malen,1,F,1,59,1,0,5,3,0,3,0,0,0,0,1
-10,Udinese,Roma,Roma,332354,Wesley,1,LWB,1,59,0,1,0,0,1,1,0,0,0,0,2
+10,Udinese,Roma,Roma,323974,Matìas Soulè,1,CF-R,0,79,0,2,2,0,0,1,0,0,0,0,2
+10,Udinese,Roma,Roma,332354,Wesley,1,LWB,0,79,0,1,0,0,1,1,0,0,0,0,2
+10,Udinese,Roma,Roma,259481,Donyell Malen,1,F,0,59,1,0,5,3,0,3,0,0,0,0,1
+10,Udinese,Roma,Roma,387204,Rodrigo Mora,1,CF-L,0,59,1,0,1,1,0,0,0,0,0,0,1
 10,Udinese,Roma,Roma,250284,Santiago Castro,0,,0,31,0,1,0,0,1,1,0,0,0,0,1
 10,Udinese,Roma,Roma,360235,Niccolò Pisilli,0,,0,31,0,0,1,1,0,0,0,0,0,0,1
 10,Udinese,Roma,Roma,212597,Gianluca Mancini,0,,0,11,0,0,0,0,0,0,0,0,0,0,0
@@ -2928,11 +2928,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,AC Milan,Inter,AC Milan,290375,Strahinja Pavlovic,1,CD-L,0,90,0,0,1,0,2,1,0,0,0,0,1
 10,AC Milan,Inter,AC Milan,309570,Koni De Winter,1,CD,0,90,0,0,0,0,1,3,1,0,0,0,1
 10,AC Milan,Inter,AC Milan,324097,Mario Gila,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,1
-10,AC Milan,Inter,AC Milan,225607,Christian Pulisic,1,CF-L,1,89,1,0,1,1,1,1,0,0,0,0,1
 10,AC Milan,Inter,AC Milan,288896,Gonçalo Ramos,1,F,0,89,0,0,0,0,0,1,0,0,0,0,1
+10,AC Milan,Inter,AC Milan,340678,Diego Moreira,1,RWB,0,89,1,2,1,1,0,1,1,0,0,0,1
 10,AC Milan,Inter,AC Milan,388239,Sankhoun Diawara,1,LWB,0,83,0,0,0,0,0,1,0,0,0,0,1
+10,AC Milan,Inter,AC Milan,225607,Christian Pulisic,1,CF-L,0,82,1,0,1,1,1,1,0,0,0,0,1
 10,AC Milan,Inter,AC Milan,307527,Yunus Musah,1,CM-L,0,82,0,0,0,0,1,2,0,0,0,0,1
-10,AC Milan,Inter,AC Milan,340678,Diego Moreira,1,RWB,1,82,1,2,1,1,0,1,1,0,0,0,1
 10,AC Milan,Inter,AC Milan,303973,Ardon Jashari,0,,0,8,0,0,0,0,0,1,0,0,0,0,0
 10,AC Milan,Inter,AC Milan,359754,Alphadjo Cissè,0,,0,8,0,0,1,1,0,1,0,0,0,0,0
 10,AC Milan,Inter,AC Milan,345637,Davide Bartesaghi,0,,0,7,0,0,0,0,0,0,0,0,0,0,0
@@ -2993,9 +2993,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Frosinone,Torino,Frosinone,352751,Gabriele Calvani,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 10,Frosinone,Torino,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,90,1,0,5,3,0,0,0,0,0,0,0
 10,Frosinone,Torino,Frosinone,334986,Enzo Tchato,1,RB,0,80,0,0,0,0,1,0,0,0,0,0,0
-10,Frosinone,Torino,Frosinone,360714,Giorgi Kvernadze,1,AM-L,1,80,0,1,0,0,0,3,0,0,0,0,0
+10,Frosinone,Torino,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,80,0,1,0,0,0,3,0,0,0,0,0
 10,Frosinone,Torino,Frosinone,238296,Romano Schmid,1,AM,0,67,0,0,0,0,0,1,0,0,0,0,0
-10,Frosinone,Torino,Frosinone,346840,Patrizio Masini,1,CM-R,1,67,0,0,0,0,4,2,1,0,0,0,0
+10,Frosinone,Torino,Frosinone,346840,Patrizio Masini,1,CM-R,0,67,0,0,0,0,4,2,1,0,0,0,0
 10,Frosinone,Torino,Frosinone,319265,Antonio Raimondo,1,F,0,30,0,0,4,0,0,1,0,0,0,0,0
 10,Frosinone,Torino,Frosinone,335061,Daniel Birligea,0,,0,60,0,0,2,2,2,0,0,0,0,0,0
 10,Frosinone,Torino,Frosinone,364685,Luis Hasa,0,,0,23,0,0,1,1,2,0,0,0,0,0,0
@@ -3042,9 +3042,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Lazio,Cagliari,Cagliari,361506,Juan Rodríguez,1,CD-L,0,90,0,0,1,0,1,0,1,0,0,0,2
 10,Lazio,Cagliari,Cagliari,186437,Alessandro Deiola,1,CD-R,0,89,0,0,0,0,1,0,0,0,0,0,2
 10,Lazio,Cagliari,Cagliari,290545,Daniel Maldini,1,AM,0,64,0,0,0,0,1,0,0,0,0,0,1
-10,Lazio,Cagliari,Cagliari,333938,Jacopo Fazzini,1,AM-L,1,64,0,0,1,0,2,0,1,0,0,0,1
-10,Lazio,Cagliari,Cagliari,261173,M'Bala Nzola,1,F,1,45,1,0,1,1,1,0,0,0,0,0,1
-10,Lazio,Cagliari,Cagliari,324705,Alieu Fadera,1,AM-R,1,32,0,1,1,0,2,1,0,0,0,0,0
+10,Lazio,Cagliari,Cagliari,333938,Jacopo Fazzini,1,AM-L,0,64,0,0,1,0,2,0,1,0,0,0,1
+10,Lazio,Cagliari,Cagliari,261173,M'Bala Nzola,1,F,0,45,1,0,1,1,1,0,0,0,0,0,1
+10,Lazio,Cagliari,Cagliari,324705,Alieu Fadera,1,AM-R,0,32,0,1,1,0,2,1,0,0,0,0,0
 10,Lazio,Cagliari,Cagliari,346596,Raphael Kofler,0,,0,58,0,0,0,0,0,1,0,0,0,0,2
 10,Lazio,Cagliari,Cagliari,418819,Paul Mendy,0,,0,45,0,0,0,0,2,2,0,0,0,0,1
 10,Lazio,Cagliari,Cagliari,407930,Joseph Liteta,0,,0,26,0,0,0,0,0,0,0,0,0,0,1
@@ -3072,10 +3072,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Lecce,Genoa,Genoa,281736,Leo Østigard,1,CD,0,90,0,0,0,0,0,1,0,0,0,0,1
 10,Lecce,Genoa,Genoa,324256,Mikael Ellertsson,1,RWB,0,90,0,0,0,0,0,3,0,0,0,0,1
 10,Lecce,Genoa,Genoa,364761,Alessandro Marcandalli,1,CD-R,0,90,0,0,0,0,1,0,0,0,0,0,1
-10,Lecce,Genoa,Genoa,261054,Junior Messias,1,CF-L,1,86,1,1,1,1,1,2,0,0,0,0,1
-10,Lecce,Genoa,Genoa,275444,Milutin Osmajic,1,F,1,86,1,0,2,1,1,1,0,0,0,0,1
-10,Lecce,Genoa,Genoa,257058,Hamed Traoré,1,CM-L,1,80,0,0,2,0,1,1,1,0,0,0,1
-10,Lecce,Genoa,Genoa,130036,Stephan El Shaarawy,1,LWB,1,60,0,1,3,0,1,1,0,0,0,0,1
+10,Lecce,Genoa,Genoa,261054,Junior Messias,1,CF-L,0,86,1,1,1,1,1,2,0,0,0,0,1
+10,Lecce,Genoa,Genoa,275444,Milutin Osmajic,1,F,0,86,1,0,2,1,1,1,0,0,0,0,1
+10,Lecce,Genoa,Genoa,257058,Hamed Traoré,1,CM-L,0,80,0,0,2,0,1,1,1,0,0,0,1
+10,Lecce,Genoa,Genoa,130036,Stephan El Shaarawy,1,LWB,0,60,0,1,3,0,1,1,0,0,0,0,1
 10,Lecce,Genoa,Genoa,418840,Samuel Wiafe,1,CF-R,0,60,0,0,1,0,1,0,0,0,0,0,1
 10,Lecce,Genoa,Genoa,212476,Kingsley Ehizibue,0,,0,30,0,0,0,0,1,1,0,0,0,0,0
 10,Lecce,Genoa,Genoa,403234,Vitinha,0,,0,30,0,0,2,1,0,1,0,0,0,0,0
@@ -3103,9 +3103,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Juventus,Napoli,Napoli,255850,Scott McTominay,1,CM-L,0,90,0,0,0,0,1,1,0,0,0,0,2
 10,Juventus,Napoli,Napoli,282564,Lorenzo Lucca,1,F,0,90,0,0,3,1,1,4,0,0,0,0,2
 10,Juventus,Napoli,Napoli,297360,Rafa Marín,1,CD-L,0,90,0,0,1,0,3,1,1,0,0,0,2
-10,Juventus,Napoli,Napoli,367690,Luca Marianucci,1,CD-R,0,90,0,0,0,0,2,0,0,1,0,0,1
 10,Juventus,Napoli,Napoli,215721,Frank Anguissa,1,CM,0,79,0,0,0,0,1,0,0,0,0,0,1
 10,Juventus,Napoli,Napoli,234881,Mathías Olivera,1,LB,0,79,0,0,0,0,0,0,0,0,0,0,1
+10,Juventus,Napoli,Napoli,367690,Luca Marianucci,1,CD-R,0,75,0,0,0,0,2,0,0,1,0,0,1
 10,Juventus,Napoli,Napoli,188306,Matteo Politano,1,RF,0,61,0,0,0,0,0,0,0,0,0,0,0
 10,Juventus,Napoli,Napoli,134947,Kevin De Bruyne,1,CM-R,0,45,0,0,0,0,0,0,0,0,0,0,0
 10,Juventus,Napoli,Napoli,155904,Giovanni Di Lorenzo,1,RB,0,45,0,0,1,0,0,1,0,0,0,0,0
@@ -3120,11 +3120,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Sassuolo,Fiorentina,Sassuolo,272719,Armand Laurienté,1,LF,0,90,2,0,3,2,1,3,0,0,0,0,4
 10,Sassuolo,Fiorentina,Sassuolo,272873,Jay Idzes,1,CD-R,0,90,0,0,0,0,1,1,0,0,0,0,4
 10,Sassuolo,Fiorentina,Sassuolo,287677,Fali Candé,1,CD-L,0,90,0,0,0,0,4,1,0,0,0,0,4
-10,Sassuolo,Fiorentina,Sassuolo,286929,Sebastiano Esposito,1,F,1,89,0,1,1,0,1,0,0,0,0,0,3
+10,Sassuolo,Fiorentina,Sassuolo,286929,Sebastiano Esposito,1,F,0,89,0,1,1,0,1,0,0,0,0,0,3
 10,Sassuolo,Fiorentina,Sassuolo,288483,Sebastian Walukiewicz,1,RB,0,77,0,0,0,0,0,2,0,0,0,0,2
 10,Sassuolo,Fiorentina,Sassuolo,290418,Josh Doig,1,LB,0,77,0,0,0,0,0,0,0,0,0,0,2
 10,Sassuolo,Fiorentina,Sassuolo,344917,Vasilije Adzic,1,CM-R,0,59,0,0,0,0,1,0,0,0,0,0,2
-10,Sassuolo,Fiorentina,Sassuolo,347018,Sulemana,1,CM-L,1,45,0,0,0,0,1,0,1,0,0,0,1
+10,Sassuolo,Fiorentina,Sassuolo,347018,Sulemana,1,CM-L,0,45,0,0,0,0,1,0,1,0,0,0,1
 10,Sassuolo,Fiorentina,Sassuolo,384170,Darryl Bakola,0,,0,45,0,0,1,0,0,2,0,0,0,0,3
 10,Sassuolo,Fiorentina,Sassuolo,283375,Kieron Bowie,0,,0,31,0,0,1,0,2,0,0,0,0,0,2
 10,Sassuolo,Fiorentina,Sassuolo,304217,Rafael Obrador,0,,0,13,0,0,0,0,0,0,0,0,0,0,2
@@ -3136,11 +3136,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Sassuolo,Fiorentina,Fiorentina,360061,Cher Ndour,1,CM-R,0,90,0,1,0,0,3,0,0,0,0,0,2
 10,Sassuolo,Fiorentina,Fiorentina,364156,Viery,1,CD-L,0,90,0,0,2,0,0,1,0,0,0,0,2
 10,Sassuolo,Fiorentina,Fiorentina,367861,Álex Jiménez,1,RB,0,90,0,0,0,0,1,1,0,0,0,0,2
-10,Sassuolo,Fiorentina,Fiorentina,376473,Franco Mastantuono,1,RF,1,89,1,0,5,2,1,0,0,0,0,0,2
-10,Sassuolo,Fiorentina,Fiorentina,312757,Mateo Pellegrino,1,F,1,77,1,0,2,2,4,2,0,0,0,0,2
-10,Sassuolo,Fiorentina,Fiorentina,367743,Alieu Njie,1,LF,1,77,1,1,2,1,3,0,1,0,0,0,1
-10,Sassuolo,Fiorentina,Fiorentina,276237,Marco Brescianini,1,CM-L,1,63,0,1,0,0,0,1,0,0,0,0,2
+10,Sassuolo,Fiorentina,Fiorentina,376473,Franco Mastantuono,1,RF,0,89,1,0,5,2,1,0,0,0,0,0,2
+10,Sassuolo,Fiorentina,Fiorentina,276237,Marco Brescianini,1,CM-L,0,77,0,1,0,0,0,1,0,0,0,0,2
+10,Sassuolo,Fiorentina,Fiorentina,312757,Mateo Pellegrino,1,F,0,77,1,0,2,2,4,2,0,0,0,0,2
 10,Sassuolo,Fiorentina,Fiorentina,276254,Nicolò Fagioli,1,CM,0,63,0,0,0,0,0,1,0,0,0,0,1
+10,Sassuolo,Fiorentina,Fiorentina,367743,Alieu Njie,1,LF,0,63,1,1,2,1,3,0,1,0,0,0,1
 10,Sassuolo,Fiorentina,Fiorentina,297784,Wilfried Gnonto,0,,0,27,0,0,0,0,2,0,1,0,0,0,1
 10,Sassuolo,Fiorentina,Fiorentina,386989,Christ Inao Oulaï,0,,0,27,0,0,0,0,0,1,0,0,0,0,1
 10,Sassuolo,Fiorentina,Fiorentina,262591,Pedro Gonçalves,0,,0,13,0,1,0,0,0,0,0,0,0,0,0
@@ -3167,10 +3167,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 10,Atalanta,Parma,Parma,366510,Giovanni Daffara,1,G,0,90,0,0,0,0,0,0,0,0,0,6,0
 10,Atalanta,Parma,Parma,366526,Mariano Troilo,1,CD,0,90,0,0,0,0,1,1,0,0,0,0,0
 10,Atalanta,Parma,Parma,396009,Sascha Britschgi,1,RWB,0,90,0,0,0,0,0,0,0,0,0,0,0
-10,Atalanta,Parma,Parma,218857,Vincent Sierro,1,CM,1,89,0,1,0,0,2,1,0,0,0,0,0
+10,Atalanta,Parma,Parma,218857,Vincent Sierro,1,CM,0,89,0,1,0,0,2,1,0,0,0,0,0
 10,Atalanta,Parma,Parma,287430,El Bilal Toure,1,CF-R,0,74,0,0,0,0,1,0,0,0,0,0,0
-10,Atalanta,Parma,Parma,413818,Simone Lontani,1,CF-L,1,74,1,0,1,1,0,2,0,0,0,0,0
-10,Atalanta,Parma,Parma,323118,Giovanni Fabbian,1,CM-R,1,67,1,1,1,1,1,0,0,0,0,0,0
+10,Atalanta,Parma,Parma,323118,Giovanni Fabbian,1,CM-R,0,74,1,1,1,1,1,0,0,0,0,0,0
+10,Atalanta,Parma,Parma,413818,Simone Lontani,1,CF-L,0,67,1,0,1,1,0,2,0,0,0,0,0
 10,Atalanta,Parma,Parma,417783,Dominik Drobnic,1,CD-L,0,45,0,0,0,0,1,0,0,0,0,0,0
 10,Atalanta,Parma,Parma,288540,Abdoulaye Ndiaye,0,,0,45,0,0,0,0,0,1,0,0,0,0,0
 10,Atalanta,Parma,Parma,339198,Christian Ordoñez,0,,0,23,0,0,1,0,0,0,0,0,0,0,0
@@ -3185,9 +3185,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Venezia,Udinese,Venezia,289560,Filip Stankovic,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
 11,Venezia,Udinese,Venezia,328300,Redouane Halhal,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,1
 11,Venezia,Udinese,Venezia,346916,Antoine Hainaut,1,RWB,0,90,0,1,4,1,0,1,0,0,0,0,1
-11,Venezia,Udinese,Venezia,260188,Pasquale Mazzocchi,1,LWB,1,85,0,1,1,0,1,0,1,0,0,0,1
+11,Venezia,Udinese,Venezia,221057,Toma Basic,1,CM-L,0,85,1,0,2,1,0,1,0,0,0,0,1
 11,Venezia,Udinese,Venezia,265926,John Yeboah,1,CF-R,0,84,0,0,2,0,0,0,0,0,0,0,1
-11,Venezia,Udinese,Venezia,221057,Toma Basic,1,CM-L,1,70,1,0,2,1,0,1,0,0,0,0,1
+11,Venezia,Udinese,Venezia,260188,Pasquale Mazzocchi,1,LWB,0,70,0,1,1,0,1,0,1,0,0,0,1
 11,Venezia,Udinese,Venezia,181192,Ridgeciano Haps,0,,0,20,0,0,0,0,0,0,0,0,0,0,0
 11,Venezia,Udinese,Venezia,259357,Lion Lauberbach,0,,0,6,0,0,0,0,0,0,0,0,0,0,0
 11,Venezia,Udinese,Venezia,275227,Thorir Johann Helgason,0,,0,5,0,0,0,0,1,0,0,0,0,0,0
@@ -3214,9 +3214,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Cagliari,Frosinone,Cagliari,346596,Raphael Kofler,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 11,Cagliari,Frosinone,Cagliari,361506,Juan Rodríguez,1,CD-L,0,90,0,0,1,0,0,0,0,0,0,0,0
 11,Cagliari,Frosinone,Cagliari,6729,Alessandro Romano,1,CM,0,78,0,0,1,1,2,1,0,0,0,0,0
-11,Cagliari,Frosinone,Cagliari,411232,Nicola Grandu,1,LB,1,78,0,0,0,0,1,0,1,0,0,0,0
+11,Cagliari,Frosinone,Cagliari,411232,Nicola Grandu,1,LB,0,78,0,0,0,0,1,0,1,0,0,0,0
 11,Cagliari,Frosinone,Cagliari,290545,Daniel Maldini,1,LF,0,65,0,0,2,0,1,3,0,0,0,0,0
-11,Cagliari,Frosinone,Cagliari,418819,Paul Mendy,1,F,1,65,0,1,2,1,3,2,0,0,0,0,0
+11,Cagliari,Frosinone,Cagliari,418819,Paul Mendy,1,F,0,65,0,1,2,1,3,2,0,0,0,0,0
 11,Cagliari,Frosinone,Cagliari,407931,Yael Trepy,1,RF,0,28,0,0,1,1,1,1,0,0,0,0,0
 11,Cagliari,Frosinone,Cagliari,387844,Alessandro Sugamele,0,,0,62,0,0,1,0,2,1,0,0,0,0,0
 11,Cagliari,Frosinone,Cagliari,304151,Kevin Carlos,0,,0,25,0,0,2,0,0,1,0,0,0,0,0
@@ -3230,10 +3230,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Cagliari,Frosinone,Frosinone,352751,Gabriele Calvani,1,CD-R,0,90,0,0,1,0,1,0,0,0,0,0,1
 11,Cagliari,Frosinone,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,90,0,0,3,1,0,0,0,0,0,0,1
 11,Cagliari,Frosinone,Frosinone,388779,Matteo Cichella,1,CM-R,0,81,0,0,4,2,0,0,0,0,0,0,1
-11,Cagliari,Frosinone,Frosinone,315213,Anthony Oyono,1,RB,1,71,0,0,0,0,1,2,1,0,0,0,1
+11,Cagliari,Frosinone,Frosinone,315213,Anthony Oyono,1,RB,0,71,0,0,0,0,1,2,1,0,0,0,1
 11,Cagliari,Frosinone,Frosinone,238296,Romano Schmid,1,AM,0,65,0,0,1,0,1,1,0,0,0,0,1
 11,Cagliari,Frosinone,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,65,0,0,3,0,0,1,0,0,0,0,1
-11,Cagliari,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,1,45,0,0,0,0,1,1,1,0,0,0,1
+11,Cagliari,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,0,45,0,0,0,0,1,1,1,0,0,0,1
 11,Cagliari,Frosinone,Frosinone,334986,Enzo Tchato,0,,0,45,0,0,0,0,1,0,0,0,0,0,0
 11,Cagliari,Frosinone,Frosinone,252447,Alessio Zerbin,0,,0,25,0,0,0,0,0,1,0,0,0,0,0
 11,Cagliari,Frosinone,Frosinone,364685,Luis Hasa,0,,0,25,0,0,2,0,0,1,0,0,0,0,0
@@ -3273,15 +3273,15 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Torino,Lecce,Lecce,324661,Sadik Fofana,0,,0,3,0,0,0,0,0,0,0,0,0,0,0
 11,Parma,Bologna,Parma,261274,Emanuele Valeri,1,LWB,0,90,0,0,1,0,1,3,0,0,0,0,2
 11,Parma,Bologna,Parma,272694,Enrico Del Prato,1,CD-R,0,90,0,0,1,0,1,0,1,0,0,0,2
-11,Parma,Bologna,Parma,288540,Abdoulaye Ndiaye,1,CD-L,0,90,0,0,0,0,1,0,0,1,0,0,0
 11,Parma,Bologna,Parma,316609,Mandela Keita,1,CM-L,0,90,0,0,0,0,2,0,0,0,0,0,2
 11,Parma,Bologna,Parma,366510,Giovanni Daffara,1,G,0,90,0,0,0,0,0,0,0,0,0,8,2
 11,Parma,Bologna,Parma,366526,Mariano Troilo,1,CD,0,90,0,0,1,0,2,3,1,0,0,0,2
+11,Parma,Bologna,Parma,218857,Vincent Sierro,1,CM,0,82,1,0,1,1,0,0,0,0,0,0,2
 11,Parma,Bologna,Parma,323118,Giovanni Fabbian,1,CM-R,0,82,0,0,1,0,0,4,0,0,0,0,2
-11,Parma,Bologna,Parma,218857,Vincent Sierro,1,CM,0,81,1,0,1,1,0,0,0,0,0,0,2
 11,Parma,Bologna,Parma,356358,Benjamin Cremaschi,1,RWB,0,45,0,0,0,0,0,0,0,0,0,0,0
 11,Parma,Bologna,Parma,413818,Simone Lontani,1,CF-L,0,45,0,0,3,0,0,0,0,0,0,0,0
 11,Parma,Bologna,Parma,301980,José Romero,1,CF-R,0,22,0,0,0,0,2,2,1,0,0,0,0
+11,Parma,Bologna,Parma,288540,Abdoulaye Ndiaye,1,CD-L,0,9,0,0,0,0,1,0,0,1,0,0,0
 11,Parma,Bologna,Parma,287430,El Bilal Toure,0,,0,68,0,0,1,1,1,0,0,0,0,0,2
 11,Parma,Bologna,Parma,361749,Nesta Elphege,0,,0,45,0,0,1,0,1,0,0,0,0,0,2
 11,Parma,Bologna,Parma,396009,Sascha Britschgi,0,,0,45,0,0,0,0,0,1,0,0,0,0,2
@@ -3293,9 +3293,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Parma,Bologna,Bologna,202429,Lewis Ferguson,1,CM-R,0,90,0,0,1,0,1,1,0,0,0,0,1
 11,Parma,Bologna,Bologna,276654,Tommaso Pobega,1,CM-L,0,90,0,0,2,1,1,0,0,0,0,0,1
 11,Parma,Bologna,Bologna,304222,Arthur Theate,1,CD-L,0,90,1,0,4,2,1,1,0,0,0,0,1
-11,Parma,Bologna,Bologna,250707,Nicoló Casale,1,CD,1,75,0,0,3,1,3,1,1,0,0,0,0
+11,Parma,Bologna,Bologna,287790,Nicolò Cambiaghi,1,CF-L,0,75,0,1,2,1,0,1,0,0,0,0,0
 11,Parma,Bologna,Bologna,238407,Jens Odgaard,1,F,0,59,0,0,3,2,1,1,0,0,0,0,0
-11,Parma,Bologna,Bologna,287790,Nicolò Cambiaghi,1,CF-L,1,59,0,1,2,1,0,1,0,0,0,0,0
+11,Parma,Bologna,Bologna,250707,Nicoló Casale,1,CD,0,59,0,0,3,1,3,1,1,0,0,0,0
 11,Parma,Bologna,Bologna,291560,Nadir Zortea,1,RWB,0,45,0,0,1,0,0,1,0,0,0,0,0
 11,Parma,Bologna,Bologna,261616,Juan Miranda,1,LWB,0,26,0,0,1,0,0,0,0,0,0,0,0
 11,Parma,Bologna,Bologna,355997,Samuel Mbangula,0,,0,64,0,0,3,0,0,1,0,0,0,0,1
@@ -3310,10 +3310,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Roma,Sassuolo,Roma,323974,Matìas Soulè,1,CF-R,0,90,0,0,2,1,0,1,0,0,0,0,0
 11,Roma,Sassuolo,Roma,332354,Wesley,1,LWB,0,90,0,0,0,0,0,2,0,0,0,0,0
 11,Roma,Sassuolo,Roma,271555,Leonardo Balerdi,1,CD-R,0,85,0,0,4,2,3,1,0,0,0,0,0
-11,Roma,Sassuolo,Roma,222529,Mario Hermoso,1,CD-L,1,77,1,0,2,1,0,2,0,0,0,0,0
-11,Roma,Sassuolo,Roma,259481,Donyell Malen,1,F,1,77,0,1,6,3,0,0,0,0,0,0,0
+11,Roma,Sassuolo,Roma,222529,Mario Hermoso,1,CD-L,0,77,1,0,2,1,0,2,0,0,0,0,0
+11,Roma,Sassuolo,Roma,259481,Donyell Malen,1,F,0,77,0,1,6,3,0,0,0,0,0,0,0
 11,Roma,Sassuolo,Roma,285226,Manu Koné,1,CM-L,0,66,0,0,2,0,0,1,0,0,0,0,0
-11,Roma,Sassuolo,Roma,387204,Rodrigo Mora,1,CF-L,1,66,1,0,4,1,0,0,0,0,0,0,0
+11,Roma,Sassuolo,Roma,387204,Rodrigo Mora,1,CF-L,0,66,1,0,4,1,0,0,0,0,0,0,0
 11,Roma,Sassuolo,Roma,146335,Marten de Roon,0,,0,24,0,0,0,0,0,2,0,0,0,0,0
 11,Roma,Sassuolo,Roma,360235,Niccolò Pisilli,0,,0,24,0,0,2,1,1,0,0,0,0,0,0
 11,Roma,Sassuolo,Roma,250284,Santiago Castro,0,,0,13,0,0,0,0,0,1,0,0,0,0,0
@@ -3344,8 +3344,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Napoli,Lazio,Napoli,297360,Rafa Marín,1,CD-L,0,90,0,0,1,0,1,0,0,0,0,0,1
 11,Napoli,Lazio,Napoli,134947,Kevin De Bruyne,1,CF-R,0,83,0,0,1,1,2,0,0,0,0,0,1
 11,Napoli,Lazio,Napoli,309273,Rasmus Højlund,1,F,0,74,0,0,3,1,1,2,0,0,0,0,1
-11,Napoli,Lazio,Napoli,332411,Antonio Vergara,1,RWB,1,74,0,0,0,0,2,2,1,0,0,0,1
-11,Napoli,Lazio,Napoli,274217,Billy Gilmour,1,CM-R,1,69,0,0,0,0,0,0,1,0,0,0,1
+11,Napoli,Lazio,Napoli,332411,Antonio Vergara,1,RWB,0,74,0,0,0,0,2,2,1,0,0,0,1
+11,Napoli,Lazio,Napoli,274217,Billy Gilmour,1,CM-R,0,69,0,0,0,0,0,0,1,0,0,0,1
 11,Napoli,Lazio,Napoli,215721,Frank Anguissa,0,,0,21,0,0,0,0,1,0,0,0,0,0,0
 11,Napoli,Lazio,Napoli,188306,Matteo Politano,0,,0,16,0,0,0,0,0,1,0,0,0,0,0
 11,Napoli,Lazio,Napoli,282564,Lorenzo Lucca,0,,0,16,0,0,2,1,0,0,0,0,0,0,0
@@ -3390,9 +3390,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Genoa,AC Milan,AC Milan,324097,Mario Gila,1,CD-R,0,90,0,0,0,0,3,1,1,0,0,0,1
 11,Genoa,AC Milan,AC Milan,340678,Diego Moreira,1,RWB,0,90,0,0,1,0,0,0,0,0,0,0,1
 11,Genoa,AC Milan,AC Milan,307527,Yunus Musah,1,LWB,0,87,0,0,0,0,1,1,0,0,0,0,0
-11,Genoa,AC Milan,AC Milan,359754,Alphadjo Cissè,1,CF-L,1,79,1,0,1,1,1,0,0,0,0,0,0
-11,Genoa,AC Milan,AC Milan,388239,Sankhoun Diawara,1,CD-L,1,62,0,0,0,0,0,0,1,0,0,0,0
-11,Genoa,AC Milan,AC Milan,225607,Christian Pulisic,1,CF-R,1,61,1,0,1,1,1,2,1,0,0,0,0
+11,Genoa,AC Milan,AC Milan,225607,Christian Pulisic,1,CF-R,0,79,1,0,1,1,1,2,1,0,0,0,0
+11,Genoa,AC Milan,AC Milan,388239,Sankhoun Diawara,1,CD-L,0,62,0,0,0,0,0,0,1,0,0,0,0
+11,Genoa,AC Milan,AC Milan,359754,Alphadjo Cissè,1,CF-L,0,61,1,0,1,1,1,0,0,0,0,0,0
 11,Genoa,AC Milan,AC Milan,322771,Omari Hutchinson,0,,0,29,0,0,0,0,0,1,0,0,0,0,1
 11,Genoa,AC Milan,AC Milan,303919,Filippo Terracciano,0,,0,28,0,0,0,0,0,0,0,0,0,0,1
 11,Genoa,AC Milan,AC Milan,303973,Ardon Jashari,0,,0,11,0,0,0,0,0,1,0,0,0,0,1
@@ -3433,10 +3433,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Inter,Como,Inter,249280,Alessandro Bastoni,1,CD,0,90,0,0,0,0,3,0,0,0,0,0,0
 11,Inter,Como,Inter,267711,Djed Spence,1,RWB,0,90,0,1,0,0,0,1,0,0,0,0,0
 11,Inter,Como,Inter,271769,Carlos Augusto,1,CD-L,0,90,0,0,2,1,2,0,0,0,0,0,0
-11,Inter,Como,Inter,362674,Pio Esposito,1,CF-R,1,88,1,0,1,1,1,2,1,0,0,0,0
+11,Inter,Como,Inter,217331,Marcus Thuram,1,CF-L,0,88,1,0,5,1,0,1,0,0,0,0,0
 11,Inter,Como,Inter,194748,Federico Dimarco,1,LWB,0,87,0,0,4,1,0,0,0,0,0,0,0
 11,Inter,Como,Inter,170785,Hakan Çalhanoglu,1,CM,0,81,0,0,0,0,1,0,0,0,0,0,0
-11,Inter,Como,Inter,217331,Marcus Thuram,1,CF-L,1,73,1,0,5,1,0,1,0,0,0,0,0
+11,Inter,Como,Inter,362674,Pio Esposito,1,CF-R,0,73,1,0,1,1,1,2,1,0,0,0,0
 11,Inter,Como,Inter,177782,Piotr Zielinski,1,CM-L,0,72,0,0,0,0,0,1,0,0,0,0,0
 11,Inter,Como,Inter,147625,Henrikh Mkhitaryan,0,,0,18,0,0,0,0,0,1,0,0,0,0,0
 11,Inter,Como,Inter,309185,Ange-Yoan Bonny,0,,0,17,0,0,0,0,1,0,0,0,0,0,0
@@ -3466,10 +3466,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Fiorentina,Juventus,Fiorentina,364156,Viery,1,CD-L,0,90,0,0,1,0,1,0,0,0,0,0,2
 11,Fiorentina,Juventus,Fiorentina,367861,Álex Jiménez,1,RB,0,90,0,0,0,0,0,2,0,0,0,0,2
 11,Fiorentina,Juventus,Fiorentina,376473,Franco Mastantuono,1,AM-R,0,90,0,0,6,2,0,1,0,0,0,0,2
-11,Fiorentina,Juventus,Fiorentina,312757,Mateo Pellegrino,1,F,1,86,1,0,4,2,1,3,0,0,0,0,2
-11,Fiorentina,Juventus,Fiorentina,367743,Alieu Njie,1,AM-L,1,86,1,0,3,1,2,2,0,0,0,0,2
-11,Fiorentina,Juventus,Fiorentina,262591,Pedro Gonçalves,1,AM,1,65,0,1,2,0,3,1,0,0,0,0,1
-11,Fiorentina,Juventus,Fiorentina,386989,Christ Inao Oulaï,1,CM-L,1,65,0,0,0,0,4,3,1,0,0,0,1
+11,Fiorentina,Juventus,Fiorentina,312757,Mateo Pellegrino,1,F,0,86,1,0,4,2,1,3,0,0,0,0,2
+11,Fiorentina,Juventus,Fiorentina,367743,Alieu Njie,1,AM-L,0,86,1,0,3,1,2,2,0,0,0,0,2
+11,Fiorentina,Juventus,Fiorentina,262591,Pedro Gonçalves,1,AM,0,65,0,1,2,0,3,1,0,0,0,0,1
+11,Fiorentina,Juventus,Fiorentina,386989,Christ Inao Oulaï,1,CM-L,0,65,0,0,0,0,4,3,1,0,0,0,1
 11,Fiorentina,Juventus,Fiorentina,276237,Marco Brescianini,0,,0,25,0,0,1,1,0,0,0,0,0,0,1
 11,Fiorentina,Juventus,Fiorentina,276254,Nicolò Fagioli,0,,0,25,0,0,0,0,1,0,0,0,0,0,1
 11,Fiorentina,Juventus,Fiorentina,289511,Beto,0,,0,4,0,0,1,0,1,0,0,0,0,0,0
@@ -3483,8 +3483,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 11,Fiorentina,Juventus,Juventus,227697,Jhon Lucumí,1,CD-L,0,89,0,0,1,0,0,0,0,0,0,0,2
 11,Fiorentina,Juventus,Juventus,256715,Weston McKennie,1,RM,0,78,0,0,1,0,0,0,0,0,0,0,2
 11,Fiorentina,Juventus,Juventus,206153,Jérémie Boga,1,LM,0,57,0,0,0,0,1,4,0,0,0,0,2
-11,Fiorentina,Juventus,Juventus,298349,Nick Woltemade,1,CF-L,1,57,1,0,3,2,2,2,0,0,0,0,2
-11,Fiorentina,Juventus,Juventus,24412,Juan Cabal,1,LB,1,56,0,0,3,2,1,0,1,0,0,0,2
+11,Fiorentina,Juventus,Juventus,298349,Nick Woltemade,1,CF-L,0,57,1,0,3,2,2,2,0,0,0,0,2
+11,Fiorentina,Juventus,Juventus,24412,Juan Cabal,1,LB,0,56,0,0,3,2,1,0,1,0,0,0,2
 11,Fiorentina,Juventus,Juventus,271873,Zeki Çelik,0,,0,34,0,0,0,0,1,2,0,0,0,0,0
 11,Fiorentina,Juventus,Juventus,260300,Edon Zhegrova,0,,0,33,0,0,0,0,1,1,0,0,0,0,0
 11,Fiorentina,Juventus,Juventus,391034,Kerim Alajbegovic,0,,0,33,0,0,1,1,2,0,0,0,0,0,0
@@ -3529,10 +3529,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Lazio,Lecce,Lazio,282228,Kenneth Taylor,1,CM-L,0,90,0,1,0,0,0,1,0,0,0,0,0
 12,Lazio,Lecce,Lazio,330041,Romano Floriani,1,RB,0,90,0,0,0,0,1,1,0,0,0,0,0
 12,Lazio,Lecce,Lazio,239086,Andrea Pinamonti,1,F,0,88,0,0,0,0,1,1,0,0,0,0,0
-12,Lazio,Lecce,Lazio,323113,Tijjani Noslin,1,LF,1,83,2,0,3,2,0,1,0,0,0,0,0
+12,Lazio,Lecce,Lazio,323113,Tijjani Noslin,1,LF,0,83,2,0,3,2,0,1,0,0,0,0,0
 12,Lazio,Lecce,Lazio,345323,Reda Belahyane,1,CM,0,83,0,0,1,1,0,0,0,0,0,0,0
 12,Lazio,Lecce,Lazio,218439,Alfonso Pedraza,1,LB,0,78,0,0,0,0,0,1,0,0,0,0,0
-12,Lazio,Lecce,Lazio,291550,Gustav Isaksen,1,RF,1,78,0,1,0,0,1,2,0,0,0,0,0
+12,Lazio,Lecce,Lazio,291550,Gustav Isaksen,1,RF,0,78,0,1,0,0,1,2,0,0,0,0,0
 12,Lazio,Lecce,Lazio,251144,Luca Pellegrini,0,,0,12,0,0,0,0,2,0,1,0,0,0,0
 12,Lazio,Lecce,Lazio,308944,Matteo Cancellieri,0,,0,12,0,1,0,0,0,0,0,0,0,0,0
 12,Lazio,Lecce,Lazio,285969,Nicolò Rovella,0,,0,7,0,0,0,0,0,0,0,0,0,0,0
@@ -3558,9 +3558,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Parma,Roma,Parma,272694,Enrico Del Prato,1,CD-R,0,90,0,0,4,0,0,0,0,0,0,0,5
 12,Parma,Roma,Parma,308939,Franco Carboni,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,5
 12,Parma,Roma,Parma,316609,Mandela Keita,1,CM-L,0,90,0,0,1,1,1,3,0,0,0,0,5
+12,Parma,Roma,Parma,361749,Nesta Elphege,1,F,0,90,1,0,5,1,0,1,0,0,0,0,4
 12,Parma,Roma,Parma,366510,Giovanni Daffara,1,G,0,90,0,0,0,0,0,1,0,0,0,4,5
 12,Parma,Roma,Parma,366526,Mariano Troilo,1,CD,0,90,0,1,1,1,0,0,0,0,0,0,5
-12,Parma,Roma,Parma,361749,Nesta Elphege,1,F,0,89,1,0,5,1,0,1,0,0,0,0,4
 12,Parma,Roma,Parma,218857,Vincent Sierro,1,CM-R,0,75,0,0,0,0,1,0,0,0,0,0,3
 12,Parma,Roma,Parma,396009,Sascha Britschgi,1,RWB,0,75,0,0,0,0,0,0,0,0,0,0,3
 12,Parma,Roma,Parma,323118,Giovanni Fabbian,1,CF-R,0,67,0,0,2,1,1,1,0,0,0,0,1
@@ -3576,11 +3576,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Parma,Roma,Roma,238798,Mile Svilar,1,G,0,90,0,0,0,0,0,0,0,0,0,5,1
 12,Parma,Roma,Roma,259481,Donyell Malen,1,F,0,90,4,0,5,4,1,0,0,0,0,0,1
 12,Parma,Roma,Roma,285226,Manu Koné,1,CM-L,0,90,0,0,1,0,2,0,0,0,0,0,1
-12,Parma,Roma,Roma,387204,Rodrigo Mora,1,CF-L,1,84,1,0,3,1,0,0,0,0,0,0,1
+12,Parma,Roma,Roma,387204,Rodrigo Mora,1,CF-L,0,84,1,0,3,1,0,0,0,0,0,0,1
 12,Parma,Roma,Roma,164826,Nahuel Molina,1,LWB,0,83,0,0,2,1,0,0,0,0,0,0,1
 12,Parma,Roma,Roma,164839,Paulo Dybala,1,CF-R,0,62,0,0,2,1,0,3,0,0,0,0,1
 12,Parma,Roma,Roma,271555,Leonardo Balerdi,1,CD,0,56,0,0,0,0,0,0,0,0,0,0,1
-12,Parma,Roma,Roma,409371,Emanuele Lulli,1,RWB,1,56,0,1,0,0,1,1,0,0,0,0,1
+12,Parma,Roma,Roma,409371,Emanuele Lulli,1,RWB,0,56,0,1,0,0,1,1,0,0,0,0,1
 12,Parma,Roma,Roma,242593,Evan Ndicka,0,,0,34,0,0,0,0,0,1,0,0,0,0,0
 12,Parma,Roma,Roma,332354,Wesley,0,,0,34,0,2,0,0,1,0,0,0,0,0,0
 12,Parma,Roma,Roma,323974,Matìas Soulè,0,,0,28,0,0,1,1,0,0,0,0,0,0,0
@@ -3624,8 +3624,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Juventus,Venezia,Juventus,258307,Bremer,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,0
 12,Juventus,Venezia,Juventus,258968,Teun Koopmeiners,1,CM-L,0,90,1,0,1,1,1,2,0,0,0,0,0
 12,Juventus,Venezia,Juventus,260300,Edon Zhegrova,1,AM-R,0,90,0,1,3,2,1,0,0,0,0,0,0
-12,Juventus,Venezia,Juventus,252971,Randal Kolo Muani,1,F,1,84,1,0,2,2,0,4,0,0,0,0,0
-12,Juventus,Venezia,Juventus,24412,Juan Cabal,1,LB,1,74,1,0,1,1,0,0,0,0,0,0,0
+12,Juventus,Venezia,Juventus,252971,Randal Kolo Muani,1,F,0,84,1,0,2,2,0,4,0,0,0,0,0
+12,Juventus,Venezia,Juventus,24412,Juan Cabal,1,LB,0,74,1,0,1,1,0,0,0,0,0,0,0
 12,Juventus,Venezia,Juventus,271873,Zeki Çelik,1,RB,0,68,0,0,1,0,0,0,0,0,0,0,0
 12,Juventus,Venezia,Juventus,320074,Douglas Luiz,1,CM-R,0,45,0,0,1,1,0,0,0,0,0,0,0
 12,Juventus,Venezia,Juventus,391034,Kerim Alajbegovic,1,AM-L,0,45,0,0,1,0,0,1,0,0,0,0,0
@@ -3674,9 +3674,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Bologna,Udinese,Udinese,342837,James Abankwah,1,RWB,0,90,0,0,1,0,2,0,0,0,0,0,1
 12,Bologna,Udinese,Udinese,150081,Christian Kabasele,1,CD-R,0,87,0,0,0,0,1,0,0,0,0,0,1
 12,Bologna,Udinese,Udinese,276267,Jakub Piotrowski,1,DM,0,87,0,0,0,0,1,2,0,0,0,0,1
-12,Bologna,Udinese,Udinese,251388,Nicolò Zaniolo,1,CF-L,1,79,1,0,3,2,0,2,0,0,0,0,1
+12,Bologna,Udinese,Udinese,251388,Nicolò Zaniolo,1,CF-L,0,79,1,0,3,2,0,2,0,0,0,0,1
 12,Bologna,Udinese,Udinese,219725,Sandi Lovric,1,CM-R,0,56,0,0,1,1,0,4,0,0,0,0,1
-12,Bologna,Udinese,Udinese,384519,Matteo Palma,1,CD-L,1,56,0,0,1,0,2,0,1,0,0,0,1
+12,Bologna,Udinese,Udinese,384519,Matteo Palma,1,CD-L,0,56,0,0,1,0,2,0,1,0,0,0,1
 12,Bologna,Udinese,Udinese,263508,Bayo Youssouf,0,,0,34,0,0,1,0,1,0,0,0,0,0,0
 12,Bologna,Udinese,Udinese,270010,Alessandro Zanoli,0,,0,34,0,0,0,0,0,0,0,0,0,0,0
 12,Bologna,Udinese,Udinese,221436,Mërgim Vojvoda,0,,0,11,0,0,0,0,0,0,0,0,0,0,0
@@ -3720,10 +3720,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,AC Milan,Frosinone,AC Milan,309570,Koni De Winter,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,1
 12,AC Milan,Frosinone,AC Milan,324097,Mario Gila,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,1
 12,AC Milan,Frosinone,AC Milan,340678,Diego Moreira,1,RWB,0,90,0,1,3,2,0,2,0,0,0,0,1
-12,AC Milan,Frosinone,AC Milan,225607,Christian Pulisic,1,CF-R,1,81,1,0,2,1,0,0,0,0,0,0,1
+12,AC Milan,Frosinone,AC Milan,225607,Christian Pulisic,1,CF-R,0,81,1,0,2,1,0,0,0,0,0,0,1
 12,AC Milan,Frosinone,AC Milan,307527,Yunus Musah,1,CM-L,0,71,0,0,0,0,0,3,0,0,0,0,1
 12,AC Milan,Frosinone,AC Milan,388239,Sankhoun Diawara,1,CD-L,0,71,0,0,1,1,0,0,0,0,0,0,1
-12,AC Milan,Frosinone,AC Milan,288896,Gonçalo Ramos,1,CF-L,1,51,1,0,2,1,2,2,0,0,0,0,1
+12,AC Milan,Frosinone,AC Milan,288896,Gonçalo Ramos,1,CF-L,0,51,1,0,2,1,2,2,0,0,0,0,1
 12,AC Milan,Frosinone,AC Milan,345637,Davide Bartesaghi,1,LWB,0,45,0,0,0,0,0,0,0,0,0,0,1
 12,AC Milan,Frosinone,AC Milan,303973,Ardon Jashari,0,,0,45,1,0,1,1,1,0,0,0,0,0,0
 12,AC Milan,Frosinone,AC Milan,359754,Alphadjo Cissè,0,,0,39,1,0,1,1,1,3,1,0,0,0,0
@@ -3736,11 +3736,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,AC Milan,Frosinone,Frosinone,346840,Patrizio Masini,1,CM-L,0,90,1,0,2,1,2,0,0,0,0,0,5
 12,AC Milan,Frosinone,Frosinone,352751,Gabriele Calvani,1,CD-R,0,90,0,0,0,0,1,0,0,0,1,0,5
 12,AC Milan,Frosinone,Frosinone,356536,Farès Ghedjemis,1,CF-R,0,90,0,0,4,1,0,0,0,0,0,0,5
-12,AC Milan,Frosinone,Frosinone,236038,Giacomo Calo,1,CM-R,1,76,0,0,1,0,4,0,1,0,0,0,5
+12,AC Milan,Frosinone,Frosinone,236038,Giacomo Calo,1,CM-R,0,76,0,0,1,0,4,0,1,0,0,0,5
 12,AC Milan,Frosinone,Frosinone,238296,Romano Schmid,1,CM,0,74,0,0,1,0,0,0,0,0,0,0,5
 12,AC Milan,Frosinone,Frosinone,334986,Enzo Tchato,1,LWB,0,62,0,0,0,0,0,0,0,0,0,0,4
 12,AC Milan,Frosinone,Frosinone,360714,Giorgi Kvernadze,1,CF-L,0,62,0,0,2,1,1,0,0,0,0,0,4
-12,AC Milan,Frosinone,Frosinone,333598,Giorgio Cittadini,1,CD-L,1,45,0,0,1,0,2,0,1,0,0,0,2
+12,AC Milan,Frosinone,Frosinone,333598,Giorgio Cittadini,1,CD-L,0,45,0,0,1,0,2,0,1,0,0,0,2
 12,AC Milan,Frosinone,Frosinone,318394,Wisdom Amey,0,,0,45,0,0,0,0,1,1,0,0,0,0,3
 12,AC Milan,Frosinone,Frosinone,260005,Aleksa Terzic,0,,0,28,0,0,1,0,0,0,0,0,0,0,1
 12,AC Milan,Frosinone,Frosinone,335061,Daniel Birligea,0,,0,28,0,0,0,0,0,0,0,0,0,0,1
@@ -3754,9 +3754,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Atalanta,Inter,Atalanta,309812,Giorgio Scalvini,1,CD-R,0,90,0,0,0,0,1,1,1,0,0,0,4
 12,Atalanta,Inter,Atalanta,258158,Nikola Krstovic,1,F,0,88,0,0,3,2,1,1,0,0,0,0,4
 12,Atalanta,Inter,Atalanta,268452,Raoul Bellanova,1,RB,0,88,0,0,0,0,0,1,0,0,0,0,4
-12,Atalanta,Inter,Atalanta,237435,Eljif Elmas,1,AM-R,1,73,1,0,3,1,0,0,0,0,0,0,3
+12,Atalanta,Inter,Atalanta,288488,Nicola Zalewski,1,AM-L,0,73,0,2,1,1,1,1,0,0,0,0,3
+12,Atalanta,Inter,Atalanta,237435,Eljif Elmas,1,AM-R,0,68,1,0,3,1,0,0,0,0,0,0,3
 12,Atalanta,Inter,Atalanta,278210,Éderson,1,CM-L,0,68,0,0,0,0,1,2,0,0,0,0,3
-12,Atalanta,Inter,Atalanta,288488,Nicola Zalewski,1,AM-L,1,68,0,2,1,1,1,1,0,0,0,0,3
 12,Atalanta,Inter,Atalanta,118279,Jon Rowe,0,,0,22,0,1,0,0,0,1,0,0,0,0,1
 12,Atalanta,Inter,Atalanta,189668,Mario Pasalic,0,,0,22,0,0,1,1,0,0,0,0,0,0,1
 12,Atalanta,Inter,Atalanta,271679,Giacomo Raspadori,0,,0,17,0,0,0,0,0,0,0,0,0,0,1
@@ -3769,8 +3769,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Atalanta,Inter,Inter,267711,Djed Spence,1,RWB,0,90,0,0,0,0,0,0,0,0,0,0,4
 12,Atalanta,Inter,Inter,271769,Carlos Augusto,1,CD-L,0,90,0,0,1,0,1,0,1,0,0,0,4
 12,Atalanta,Inter,Inter,147625,Henrikh Mkhitaryan,1,CM-L,0,77,0,0,0,0,3,1,0,0,0,0,2
-12,Atalanta,Inter,Inter,362674,Pio Esposito,1,CF-R,1,77,3,0,5,4,1,0,0,0,0,0,2
-12,Atalanta,Inter,Inter,194748,Federico Dimarco,1,LWB,1,64,0,1,1,0,0,0,0,0,0,0,1
+12,Atalanta,Inter,Inter,362674,Pio Esposito,1,CF-R,0,77,3,0,5,4,1,0,0,0,0,0,2
+12,Atalanta,Inter,Inter,194748,Federico Dimarco,1,LWB,0,64,0,1,1,0,0,0,0,0,0,0,1
 12,Atalanta,Inter,Inter,204441,Nicolò Barella,1,CM-R,0,64,0,0,3,0,1,0,0,0,0,0,1
 12,Atalanta,Inter,Inter,170785,Hakan Çalhanoglu,1,CM,0,33,0,0,1,0,0,0,0,0,0,0,0
 12,Atalanta,Inter,Inter,341494,Petar Sucic,0,,0,57,1,0,1,1,2,1,0,0,0,0,4
@@ -3784,11 +3784,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 12,Monza,Fiorentina,Monza,353013,Leonardo Colombo,1,CM,0,90,0,0,1,0,0,2,0,0,0,0,0
 12,Monza,Fiorentina,Monza,363886,Saba Goglichidze,1,CD,0,90,0,0,0,0,1,1,0,0,0,0,0
 12,Monza,Fiorentina,Monza,384482,Gustavo Varela,1,CF-R,0,90,2,0,4,2,1,1,0,0,0,0,0
-12,Monza,Fiorentina,Monza,224455,Matteo Pessina,1,CM-L,1,85,0,1,1,1,0,0,0,0,0,0,0
+12,Monza,Fiorentina,Monza,224455,Matteo Pessina,1,CM-L,0,85,0,1,1,1,0,0,0,0,0,0,0
 12,Monza,Fiorentina,Monza,248440,Samuele Birindelli,1,RWB,0,85,0,0,2,1,1,0,0,0,0,0,0
 12,Monza,Fiorentina,Monza,362776,Ebenezer Akinsanmiro,1,CM-R,0,74,0,0,0,0,0,1,0,0,0,0,0
 12,Monza,Fiorentina,Monza,390673,Eddy Kouadio,1,CD-R,0,74,0,0,0,0,1,0,0,0,0,0,0
-12,Monza,Fiorentina,Monza,355359,Jay Robinson,1,CF-L,1,67,1,0,2,1,0,2,0,0,0,0,0
+12,Monza,Fiorentina,Monza,355359,Jay Robinson,1,CF-L,0,67,1,0,2,1,0,2,0,0,0,0,0
 12,Monza,Fiorentina,Monza,235453,Dany Mota,0,,0,23,0,0,2,0,0,1,0,0,0,0,0
 12,Monza,Fiorentina,Monza,364223,Jan Ziólkowski,0,,0,16,0,0,0,0,0,0,0,0,0,0,0
 12,Monza,Fiorentina,Monza,376261,Manga Foe Ondoa,0,,0,16,0,0,0,0,2,0,0,0,0,0,0
@@ -3832,10 +3832,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Venezia,Bologna,Bologna,304222,Arthur Theate,1,CD-L,0,90,0,0,1,1,2,0,0,0,0,0,0
 13,Venezia,Bologna,Bologna,331770,Rahim Alhassane,1,LWB,0,90,0,0,1,0,1,1,0,0,0,0,0
 13,Venezia,Bologna,Bologna,276654,Tommaso Pobega,1,CM-L,0,88,0,0,1,1,0,0,0,0,0,0,0
-13,Venezia,Bologna,Bologna,238407,Jens Odgaard,1,F,1,66,0,0,2,1,2,3,1,0,0,0,0
+13,Venezia,Bologna,Bologna,238407,Jens Odgaard,1,F,0,66,0,0,2,1,2,3,1,0,0,0,0
 13,Venezia,Bologna,Bologna,180956,Federico Bernardeschi,1,CF-R,0,56,0,0,1,0,0,0,0,0,0,0,0
 13,Venezia,Bologna,Bologna,355997,Samuel Mbangula,1,CF-L,0,56,0,0,0,0,0,3,0,0,0,0,0
-13,Venezia,Bologna,Bologna,309110,Martin Vitík,1,CD-R,1,45,0,0,0,0,1,0,1,0,0,0,0
+13,Venezia,Bologna,Bologna,309110,Martin Vitík,1,CD-R,0,45,0,0,0,0,1,0,1,0,0,0,0
 13,Venezia,Bologna,Bologna,91873,Matteo Darmian,0,,0,45,0,0,0,0,0,0,0,0,0,0,0
 13,Venezia,Bologna,Bologna,234426,Riccardo Orsolini,0,,0,34,0,0,0,0,1,1,0,0,0,0,0
 13,Venezia,Bologna,Bologna,287790,Nicolò Cambiaghi,0,,0,34,0,0,1,0,0,0,0,0,0,0,0
@@ -3847,11 +3847,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Frosinone,Parma,Frosinone,346840,Patrizio Masini,1,CM-R,0,90,0,1,2,1,2,0,0,0,0,0,0
 13,Frosinone,Parma,Frosinone,352751,Gabriele Calvani,1,CD-R,0,90,0,0,1,0,1,0,0,0,0,0,0
 13,Frosinone,Parma,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,90,0,0,1,1,0,0,0,0,0,0,0
-13,Frosinone,Parma,Frosinone,306390,Tomas Bobcek,1,F,1,82,3,0,6,4,4,0,0,0,0,0,0
+13,Frosinone,Parma,Frosinone,306390,Tomas Bobcek,1,F,0,82,3,0,6,4,4,0,0,0,0,0,0
 13,Frosinone,Parma,Frosinone,346974,Gabriele Bracaglia,1,LB,0,79,0,0,0,0,1,0,0,0,0,0,0
 13,Frosinone,Parma,Frosinone,236038,Giacomo Calo,1,CM-L,0,78,0,0,4,0,0,2,0,0,0,0,0
 13,Frosinone,Parma,Frosinone,360714,Giorgi Kvernadze,1,AM-L,0,74,0,0,1,1,1,1,0,0,0,0,0
-13,Frosinone,Parma,Frosinone,300001,Ilario Monterisi,1,CD-L,1,45,0,0,1,0,1,1,1,0,0,0,0
+13,Frosinone,Parma,Frosinone,300001,Ilario Monterisi,1,CD-L,0,45,0,0,1,0,1,1,1,0,0,0,0
 13,Frosinone,Parma,Frosinone,333598,Giorgio Cittadini,0,,0,45,0,0,0,0,3,0,0,0,0,0,0
 13,Frosinone,Parma,Frosinone,252447,Alessio Zerbin,0,,0,16,0,1,0,0,0,0,0,0,0,0,0
 13,Frosinone,Parma,Frosinone,388779,Matteo Cichella,0,,0,12,0,0,0,0,1,0,0,0,0,0,0
@@ -3894,10 +3894,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Torino,Lazio,Lazio,265140,Christos Mandas,1,G,0,90,0,0,0,0,0,0,0,0,0,6,1
 13,Torino,Lazio,Lazio,333311,Oliver Provstgaard,1,CD-L,0,90,1,0,2,1,2,0,0,0,0,0,1
 13,Torino,Lazio,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,0,0,1,0,0,0,0,0,1
-13,Torino,Lazio,Lazio,291550,Gustav Isaksen,1,RF,1,82,1,0,2,1,1,3,0,0,0,0,1
+13,Torino,Lazio,Lazio,291550,Gustav Isaksen,1,RF,0,82,1,0,2,1,1,3,0,0,0,0,1
 13,Torino,Lazio,Lazio,330041,Romano Floriani,1,RB,0,82,0,0,0,0,1,2,0,0,0,0,1
 13,Torino,Lazio,Lazio,295515,Fisayo Dele-Bashiru,1,CM-L,0,76,0,0,2,0,0,0,0,0,0,0,1
-13,Torino,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,1,70,0,2,2,0,0,3,0,0,0,0,1
+13,Torino,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,0,70,0,2,2,0,0,3,0,0,0,0,1
 13,Torino,Lazio,Lazio,323113,Tijjani Noslin,1,F,0,70,0,0,1,0,0,0,0,0,0,0,1
 13,Torino,Lazio,Lazio,224044,Albert Gudmundsson,0,,0,20,0,0,1,0,0,0,0,0,0,0,0
 13,Torino,Lazio,Lazio,239086,Andrea Pinamonti,0,,0,20,0,0,2,0,0,0,0,0,0,0,0
@@ -3911,10 +3911,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Inter,Genoa,Inter,319167,Andy Diouf,1,RWB,0,90,0,0,1,0,1,0,0,0,0,0,0
 13,Inter,Genoa,Inter,341494,Petar Sucic,1,CM,0,90,1,0,1,1,1,0,0,0,0,0,0
 13,Inter,Genoa,Inter,194748,Federico Dimarco,1,LWB,0,83,0,0,1,0,0,0,0,0,0,0,0
-13,Inter,Genoa,Inter,219713,Lautaro Martínez,1,CF-L,1,83,1,1,2,1,0,0,0,0,0,0,0
-13,Inter,Genoa,Inter,217331,Marcus Thuram,1,CF-R,1,59,2,0,4,2,0,1,0,0,0,0,0
-13,Inter,Genoa,Inter,271769,Carlos Augusto,1,CD-L,1,59,0,0,2,0,0,0,1,0,0,0,0
-13,Inter,Genoa,Inter,204441,Nicolò Barella,1,CM-R,1,58,0,0,1,0,1,1,1,0,0,0,0
+13,Inter,Genoa,Inter,217331,Marcus Thuram,1,CF-R,0,83,2,0,4,2,0,1,0,0,0,0,0
+13,Inter,Genoa,Inter,219713,Lautaro Martínez,1,CF-L,0,59,1,1,2,1,0,0,0,0,0,0,0
+13,Inter,Genoa,Inter,271769,Carlos Augusto,1,CD-L,0,59,0,0,2,0,0,0,1,0,0,0,0
+13,Inter,Genoa,Inter,204441,Nicolò Barella,1,CM-R,0,58,0,0,1,0,1,1,1,0,0,0,0
 13,Inter,Genoa,Inter,177782,Piotr Zielinski,0,,0,32,0,0,2,0,1,0,0,0,0,0,0
 13,Inter,Genoa,Inter,157974,John Stones,0,,0,31,0,0,0,0,0,0,0,0,0,0,0
 13,Inter,Genoa,Inter,362674,Pio Esposito,0,,0,31,0,0,1,0,0,1,0,0,0,0,0
@@ -4003,11 +4003,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Roma,Monza,Roma,271555,Leonardo Balerdi,1,CD-R,0,90,0,0,1,0,2,0,1,0,0,0,0
 13,Roma,Monza,Roma,285226,Manu Koné,1,CM-L,0,90,0,1,3,0,0,0,0,0,0,0,0
 13,Roma,Monza,Roma,409371,Emanuele Lulli,1,RWB,0,90,0,0,1,0,0,1,0,0,0,0,0
-13,Roma,Monza,Roma,387204,Rodrigo Mora,1,CF-L,1,88,0,1,0,0,0,0,0,0,0,0,0
+13,Roma,Monza,Roma,387204,Rodrigo Mora,1,CF-L,0,88,0,1,0,0,0,0,0,0,0,0,0
 13,Roma,Monza,Roma,222529,Mario Hermoso,1,CD-L,0,71,0,0,1,1,2,1,0,0,0,0,0
 13,Roma,Monza,Roma,332354,Wesley,1,LWB,0,70,0,0,1,1,1,2,0,0,0,0,0
-13,Roma,Monza,Roma,323974,Matìas Soulè,1,CF-R,1,58,2,0,2,2,0,0,0,0,0,0,0
-13,Roma,Monza,Roma,259481,Donyell Malen,1,F,1,45,1,1,3,1,0,2,0,0,0,0,0
+13,Roma,Monza,Roma,323974,Matìas Soulè,1,CF-R,0,58,2,0,2,2,0,0,0,0,0,0,0
+13,Roma,Monza,Roma,259481,Donyell Malen,1,F,0,45,1,1,3,1,0,2,0,0,0,0,0
 13,Roma,Monza,Roma,250284,Santiago Castro,0,,0,45,1,0,4,2,1,0,0,0,0,0,0
 13,Roma,Monza,Roma,164839,Paulo Dybala,0,,0,32,0,0,1,1,0,1,0,0,0,0,0
 13,Roma,Monza,Roma,340705,Daniele Ghilardi,0,,0,20,0,1,1,0,0,0,0,0,0,0,0
@@ -4035,10 +4035,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Como,Juventus,Como,311475,Martin Baturina,1,AM-L,0,90,0,0,0,0,0,0,0,0,0,0,0
 13,Como,Juventus,Como,337970,Nico Paz,1,AM,0,90,1,1,5,4,0,1,0,0,0,0,0
 13,Como,Juventus,Como,380318,Jacobo Ramón,1,CD-R,0,90,0,0,3,0,1,0,0,0,0,0,0
-13,Como,Juventus,Como,262071,Tasos Douvikas,1,F,1,84,2,0,3,2,0,0,0,0,0,0,0
+13,Como,Juventus,Como,262071,Tasos Douvikas,1,F,0,84,2,0,3,2,0,0,0,0,0,0,0
 13,Como,Juventus,Como,227784,Trevoh Chalobah,1,CD-L,0,70,0,0,1,0,0,1,0,0,0,0,0
-13,Como,Juventus,Como,291285,Lucas Da Cunha,1,AM-R,1,70,0,0,2,1,1,1,1,0,0,0,0
-13,Como,Juventus,Como,192146,Álex Valle,1,LB,1,36,0,0,0,0,1,0,1,0,0,0,0
+13,Como,Juventus,Como,291285,Lucas Da Cunha,1,AM-R,0,70,0,0,2,1,1,1,1,0,0,0,0
+13,Como,Juventus,Como,192146,Álex Valle,1,LB,0,36,0,0,0,0,1,0,1,0,0,0,0
 13,Como,Juventus,Como,264211,Luis Milla,1,CM-R,0,35,0,0,2,0,1,0,0,0,0,0,0
 13,Como,Juventus,Como,276822,Samuele Ricci,0,,0,55,0,0,1,0,1,1,0,0,0,0,0
 13,Como,Juventus,Como,317233,Kaiki,0,,0,54,0,0,0,0,1,1,0,0,0,0,0
@@ -4047,7 +4047,6 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Como,Juventus,Como,411276,Matteo Papaccioli,0,,0,6,0,0,0,0,0,0,0,0,0,0,0
 13,Como,Juventus,Juventus,204082,Guglielmo Vicario,1,G,0,90,0,0,0,0,0,0,0,0,0,5,3
 13,Como,Juventus,Juventus,227697,Jhon Lucumí,1,CD-L,0,90,0,0,0,0,0,1,0,0,0,0,3
-13,Como,Juventus,Juventus,252971,Randal Kolo Muani,1,CF-R,0,90,0,0,0,0,0,1,0,1,0,0,0
 13,Como,Juventus,Juventus,256715,Weston McKennie,1,CM-R,0,90,0,0,0,0,0,1,0,0,0,0,3
 13,Como,Juventus,Juventus,258307,Bremer,1,CD,0,90,0,0,1,0,0,0,0,0,0,0,3
 13,Como,Juventus,Juventus,258968,Teun Koopmeiners,1,CM-L,0,90,0,0,1,1,0,0,0,0,0,0,3
@@ -4056,6 +4055,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Como,Juventus,Juventus,297337,Pape Matar Sarr,1,CM,0,70,0,0,0,0,0,0,0,0,0,0,2
 13,Como,Juventus,Juventus,298349,Nick Woltemade,1,CF-L,0,70,0,0,1,0,0,1,0,0,0,0,2
 13,Como,Juventus,Juventus,308029,Andrea Cambiaso,1,LWB,0,70,0,0,0,0,1,1,0,0,0,0,2
+13,Como,Juventus,Juventus,252971,Randal Kolo Muani,1,CF-R,0,5,0,0,0,0,0,1,0,1,0,0,0
 13,Como,Juventus,Juventus,312659,Francisco Conceição,0,,0,20,0,0,1,0,0,1,0,0,0,0,1
 13,Como,Juventus,Juventus,388606,Jeff Ekhator,0,,0,20,0,0,1,0,2,0,0,0,0,0,1
 13,Como,Juventus,Juventus,391034,Kerim Alajbegovic,0,,0,20,0,0,1,0,0,0,0,0,0,0,1
@@ -4068,9 +4068,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Lecce,Atalanta,Lecce,307391,Jamil Siebert,1,CD-L,0,90,0,0,4,0,1,0,0,0,0,0,2
 13,Lecce,Atalanta,Lecce,318604,Kialonda Gaspar,1,CD-R,0,90,0,0,2,1,1,1,1,0,0,0,2
 13,Lecce,Atalanta,Lecce,344844,Danilo Veiga,1,RB,0,90,0,0,1,0,1,2,1,0,0,0,2
-13,Lecce,Atalanta,Lecce,341756,Medon Berisha,1,RM,0,70,1,0,3,2,0,0,0,0,0,0,2
-13,Lecce,Atalanta,Lecce,307893,Joel Monteiro,1,CF-R,0,62,0,0,1,0,4,0,1,0,0,0,2
+13,Lecce,Atalanta,Lecce,307893,Joel Monteiro,1,CF-R,0,70,0,0,1,0,4,0,1,0,0,0,2
 13,Lecce,Atalanta,Lecce,334793,Oumar Ngom,1,CM-L,0,62,0,0,0,0,1,0,0,0,0,0,2
+13,Lecce,Atalanta,Lecce,341756,Medon Berisha,1,RM,0,62,1,0,3,2,0,0,0,0,0,0,2
 13,Lecce,Atalanta,Lecce,330550,Amar Ahmed,1,LM,0,32,0,0,1,1,1,0,0,0,0,0,2
 13,Lecce,Atalanta,Lecce,286582,Konan N’Dri,0,,0,58,0,0,2,2,2,0,0,0,0,0,0
 13,Lecce,Atalanta,Lecce,241405,Youssef Maleh,0,,0,28,0,0,0,0,1,1,0,0,0,0,0
@@ -4080,11 +4080,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 13,Lecce,Atalanta,Atalanta,174915,Marco Sportiello,1,G,0,90,0,0,0,0,0,0,0,0,0,7,1
 13,Lecce,Atalanta,Atalanta,182627,Davide Zappacosta,1,LB,0,90,0,0,0,0,1,1,0,0,0,0,1
 13,Lecce,Atalanta,Atalanta,189668,Mario Pasalic,1,CM-L,0,90,0,0,1,1,0,2,0,0,0,0,1
+13,Lecce,Atalanta,Atalanta,194711,Franck Kessié,1,CM-R,0,90,0,0,2,0,1,2,0,0,0,0,1
 13,Lecce,Atalanta,Atalanta,237435,Eljif Elmas,1,AM-R,0,90,1,0,1,1,0,1,0,0,0,0,1
 13,Lecce,Atalanta,Atalanta,258158,Nikola Krstovic,1,F,0,90,1,0,3,2,3,0,0,0,0,0,1
 13,Lecce,Atalanta,Atalanta,309812,Giorgio Scalvini,1,CD-L,0,90,0,0,0,0,1,1,0,0,0,0,1
-13,Lecce,Atalanta,Atalanta,288488,Nicola Zalewski,1,AM-L,1,89,0,2,0,0,1,3,0,0,0,0,1
-13,Lecce,Atalanta,Atalanta,194711,Franck Kessié,1,CM-R,1,82,0,0,2,0,1,2,0,0,0,0,1
+13,Lecce,Atalanta,Atalanta,288488,Nicola Zalewski,1,AM-L,0,82,0,2,0,0,1,3,0,0,0,0,1
 13,Lecce,Atalanta,Atalanta,268452,Raoul Bellanova,1,RB,0,60,0,0,0,0,0,0,0,0,0,0,1
 13,Lecce,Atalanta,Atalanta,296319,Charles De Ketelaere,1,AM,0,60,0,0,0,0,0,1,0,0,0,0,1
 13,Lecce,Atalanta,Atalanta,118279,Jon Rowe,0,,0,30,0,0,1,0,2,1,0,0,0,0,0
@@ -4161,9 +4161,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Monza,Como,Monza,353013,Leonardo Colombo,1,CM-R,0,90,0,0,0,0,1,2,0,0,0,0,0
 14,Monza,Como,Monza,364223,Jan Ziólkowski,1,CD,0,90,0,0,0,0,1,0,0,0,0,0,0
 14,Monza,Como,Monza,367635,Lorenzo Lucchesi,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,0
-14,Monza,Como,Monza,384482,Gustavo Varela,1,F,1,89,1,0,5,3,0,1,0,0,0,0,0
-14,Monza,Como,Monza,235453,Dany Mota,1,CF-R,1,76,0,1,2,0,2,0,0,0,0,0,0
-14,Monza,Como,Monza,390673,Eddy Kouadio,1,CD-R,1,76,0,0,0,0,1,1,1,0,0,0,0
+14,Monza,Como,Monza,384482,Gustavo Varela,1,F,0,90,1,0,5,3,0,1,0,0,0,0,0
+14,Monza,Como,Monza,235453,Dany Mota,1,CF-R,0,76,0,1,2,0,2,0,0,0,0,0,0
+14,Monza,Como,Monza,390673,Eddy Kouadio,1,CD-R,0,76,0,0,0,0,1,1,1,0,0,0,0
 14,Monza,Como,Monza,355359,Jay Robinson,1,CF-L,0,74,0,0,1,0,3,1,0,0,0,0,0
 14,Monza,Como,Monza,248440,Samuele Birindelli,1,RWB,0,45,0,0,0,0,0,1,0,0,0,0,0
 14,Monza,Como,Monza,234951,Idrissa Touré,0,,0,45,0,0,0,0,0,0,0,0,0,0,0
@@ -4193,11 +4193,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Frosinone,Inter,Frosinone,325056,Lorenzo Palmisani,1,G,0,90,0,0,0,0,0,0,0,0,0,7,4
 14,Frosinone,Inter,Frosinone,333598,Giorgio Cittadini,1,CD-L,0,90,0,0,0,0,3,3,0,0,0,0,4
 14,Frosinone,Inter,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,90,1,0,5,3,1,1,0,0,0,0,4
-14,Frosinone,Inter,Frosinone,346840,Patrizio Masini,1,CM-R,1,89,0,0,2,0,3,1,1,0,0,0,2
+14,Frosinone,Inter,Frosinone,346840,Patrizio Masini,1,CM-R,0,89,0,0,2,0,3,1,1,0,0,0,2
 14,Frosinone,Inter,Frosinone,238296,Romano Schmid,1,AM,0,78,0,0,0,0,2,1,0,0,0,0,2
 14,Frosinone,Inter,Frosinone,346974,Gabriele Bracaglia,1,LB,0,78,0,0,2,0,2,0,0,0,0,0,2
-14,Frosinone,Inter,Frosinone,300001,Ilario Monterisi,1,CD-R,1,69,0,0,0,0,5,1,1,0,0,0,1
-14,Frosinone,Inter,Frosinone,306390,Tomas Bobcek,1,F,1,69,1,1,2,1,0,3,0,0,0,0,1
+14,Frosinone,Inter,Frosinone,300001,Ilario Monterisi,1,CD-R,0,69,0,0,0,0,5,1,1,0,0,0,1
+14,Frosinone,Inter,Frosinone,306390,Tomas Bobcek,1,F,0,69,1,1,2,1,0,3,0,0,0,0,1
 14,Frosinone,Inter,Frosinone,319265,Antonio Raimondo,0,,0,21,0,0,0,0,0,0,0,0,0,0,3
 14,Frosinone,Inter,Frosinone,352751,Gabriele Calvani,0,,0,21,0,0,0,0,1,0,0,0,0,0,3
 14,Frosinone,Inter,Frosinone,260005,Aleksa Terzic,0,,0,12,0,0,0,0,0,0,0,0,0,0,2
@@ -4209,11 +4209,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Frosinone,Inter,Inter,267711,Djed Spence,1,RWB,0,90,0,0,2,1,1,2,0,0,0,0,4
 14,Frosinone,Inter,Inter,271769,Carlos Augusto,1,CD-L,0,90,0,0,3,0,0,1,0,0,0,0,4
 14,Frosinone,Inter,Inter,341494,Petar Sucic,1,CM,0,90,0,0,3,0,2,3,1,0,0,0,4
-14,Frosinone,Inter,Inter,194748,Federico Dimarco,1,LWB,1,83,0,1,1,1,0,1,0,0,0,0,4
+14,Frosinone,Inter,Inter,219713,Lautaro Martínez,1,CF-L,0,83,0,1,4,0,1,5,0,0,0,0,4
 14,Frosinone,Inter,Inter,204441,Nicolò Barella,1,CM-R,0,76,0,0,2,0,1,0,0,0,0,0,4
-14,Frosinone,Inter,Inter,219713,Lautaro Martínez,1,CF-L,1,76,0,1,4,0,1,5,0,0,0,0,4
+14,Frosinone,Inter,Inter,217331,Marcus Thuram,1,CF-R,0,76,1,0,3,1,3,3,0,0,0,0,4
 14,Frosinone,Inter,Inter,177782,Piotr Zielinski,1,CM-L,0,56,0,0,0,0,1,2,0,0,0,0,4
-14,Frosinone,Inter,Inter,217331,Marcus Thuram,1,CF-R,1,56,1,0,3,1,3,3,0,0,0,0,4
+14,Frosinone,Inter,Inter,194748,Federico Dimarco,1,LWB,0,56,0,1,1,1,0,1,0,0,0,0,4
 14,Frosinone,Inter,Inter,190257,Curtis Jones,0,,0,34,0,1,3,2,1,1,0,0,0,0,0
 14,Frosinone,Inter,Inter,362674,Pio Esposito,0,,0,34,2,0,2,2,0,0,0,0,0,0,0
 14,Frosinone,Inter,Inter,309185,Ange-Yoan Bonny,0,,0,14,0,0,3,1,0,0,0,0,0,0,0
@@ -4259,8 +4259,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Genoa,Torino,Genoa,306935,Mario Mitaj,1,LWB,0,90,0,0,1,0,1,0,0,0,0,0,2
 14,Genoa,Torino,Genoa,324256,Mikael Ellertsson,1,RWB,0,90,0,0,2,0,3,2,0,0,0,0,2
 14,Genoa,Torino,Genoa,364761,Alessandro Marcandalli,1,CD,0,90,0,0,0,0,1,1,0,0,0,0,2
-14,Genoa,Torino,Genoa,261054,Junior Messias,1,CF-R,1,85,1,0,1,1,1,3,0,0,0,0,1
-14,Genoa,Torino,Genoa,257058,Hamed Traoré,1,CF-L,1,75,1,1,2,1,0,1,0,0,0,0,1
+14,Genoa,Torino,Genoa,257058,Hamed Traoré,1,CF-L,0,85,1,1,2,1,0,1,0,0,0,0,1
+14,Genoa,Torino,Genoa,261054,Junior Messias,1,CF-R,0,75,1,0,1,1,1,3,0,0,0,0,1
 14,Genoa,Torino,Genoa,222446,Djibril Sow,1,CM-L,0,72,0,0,1,0,1,1,0,0,0,0,1
 14,Genoa,Torino,Genoa,418840,Samuel Wiafe,0,,0,18,0,0,1,0,1,0,0,0,0,0,1
 14,Genoa,Torino,Genoa,403234,Vitinha,0,,0,15,0,0,0,0,0,0,0,0,0,0,1
@@ -4274,8 +4274,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Genoa,Torino,Torino,367168,Pietro Comuzzo,1,CD-R,0,90,0,1,2,0,1,0,0,0,0,0,2
 14,Genoa,Torino,Torino,189974,Giovanni Simeone,1,CF-L,0,66,0,0,0,0,0,4,0,0,0,0,2
 14,Genoa,Torino,Torino,206378,Nikola Vlasic,1,CM-R,0,66,0,0,2,0,0,0,0,0,0,0,2
+14,Genoa,Torino,Torino,338266,Gvidas Gineitis,1,CD-L,0,45,0,0,0,0,2,2,1,0,0,0,1
 14,Genoa,Torino,Torino,384300,Niccolò Fortini,1,LWB,0,45,0,0,0,0,0,0,0,0,0,0,1
-14,Genoa,Torino,Torino,338266,Gvidas Gineitis,1,CD-L,0,34,0,0,0,0,2,2,1,0,0,0,1
 14,Genoa,Torino,Torino,239120,Adrian Ismajli,0,,0,45,0,0,0,0,0,1,0,0,0,0,1
 14,Genoa,Torino,Torino,364590,Rafik Belghali,0,,0,32,0,0,0,0,1,1,0,0,0,0,1
 14,Genoa,Torino,Torino,193644,Duván Zapata,0,,0,24,0,0,2,0,1,0,0,0,0,0,0
@@ -4284,14 +4284,14 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Lazio,Atalanta,Lazio,218439,Alfonso Pedraza,1,LB,0,90,0,0,1,0,1,0,1,0,0,0,2
 14,Lazio,Atalanta,Lazio,250850,Davide Frattesi,1,CM-R,0,90,0,0,3,1,0,1,0,0,0,0,2
 14,Lazio,Atalanta,Lazio,265140,Christos Mandas,1,G,0,90,0,0,0,0,1,0,0,0,0,6,2
-14,Lazio,Atalanta,Lazio,295515,Fisayo Dele-Bashiru,1,CM-L,0,90,0,1,0,0,1,0,0,1,0,0,2
 14,Lazio,Atalanta,Lazio,333311,Oliver Provstgaard,1,CD-L,0,90,0,0,0,0,0,0,0,0,0,0,2
 14,Lazio,Atalanta,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,0,0,0,0,0,0,0,0,2
-14,Lazio,Atalanta,Lazio,330041,Romano Floriani,1,RB,1,83,1,0,1,1,0,0,0,0,0,0,2
-14,Lazio,Atalanta,Lazio,204669,Mattia Zaccagni,1,LF,1,76,1,0,2,1,3,1,0,0,0,0,2
+14,Lazio,Atalanta,Lazio,330041,Romano Floriani,1,RB,0,83,1,0,1,1,0,0,0,0,0,0,2
+14,Lazio,Atalanta,Lazio,204669,Mattia Zaccagni,1,LF,0,76,1,0,2,1,3,1,0,0,0,0,2
 14,Lazio,Atalanta,Lazio,291550,Gustav Isaksen,1,RF,0,76,0,0,3,2,0,5,0,0,0,0,2
+14,Lazio,Atalanta,Lazio,295515,Fisayo Dele-Bashiru,1,CM-L,0,74,0,1,0,0,1,0,0,1,0,0,2
 14,Lazio,Atalanta,Lazio,233622,Danilho Doekhi,1,CD-R,0,66,0,0,0,0,2,1,0,0,0,0,2
-14,Lazio,Atalanta,Lazio,323113,Tijjani Noslin,1,F,1,66,0,1,5,0,1,0,0,0,0,0,2
+14,Lazio,Atalanta,Lazio,323113,Tijjani Noslin,1,F,0,66,0,1,5,0,1,0,0,0,0,0,2
 14,Lazio,Atalanta,Lazio,239086,Andrea Pinamonti,0,,0,24,0,0,0,0,0,3,0,0,0,0,0
 14,Lazio,Atalanta,Lazio,258910,Diogo Leite,0,,0,24,0,0,0,0,0,0,0,0,0,0,0
 14,Lazio,Atalanta,Lazio,285969,Nicolò Rovella,0,,0,14,0,0,0,0,0,0,0,0,0,0,0
@@ -4319,10 +4319,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Juventus,Udinese,Juventus,271873,Zeki Çelik,1,RWB,0,90,0,0,0,0,1,0,0,0,0,0,0
 14,Juventus,Udinese,Juventus,290129,Pierre Kalulu,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,0
 14,Juventus,Udinese,Juventus,258968,Teun Koopmeiners,1,CM-L,0,83,0,0,1,0,1,1,0,0,0,0,0
-14,Juventus,Udinese,Juventus,298349,Nick Woltemade,1,F,1,83,1,0,3,2,1,0,0,0,0,0,0
-14,Juventus,Udinese,Juventus,391034,Kerim Alajbegovic,1,CF-L,0,77,1,0,3,1,4,1,0,0,0,0,0
+14,Juventus,Udinese,Juventus,391034,Kerim Alajbegovic,1,CF-L,0,83,1,0,3,1,4,1,0,0,0,0,0
+14,Juventus,Udinese,Juventus,298349,Nick Woltemade,1,F,0,78,1,0,3,2,1,0,0,0,0,0,0
 14,Juventus,Udinese,Juventus,308029,Andrea Cambiaso,1,LWB,0,70,0,0,2,2,1,0,0,0,0,0,0
-14,Juventus,Udinese,Juventus,312659,Francisco Conceição,1,CF-R,1,70,0,1,2,0,1,2,0,0,0,0,0
+14,Juventus,Udinese,Juventus,312659,Francisco Conceição,1,CF-R,0,70,0,1,2,0,1,2,0,0,0,0,0
 14,Juventus,Udinese,Juventus,76017,Nico González,0,,0,20,0,0,1,0,1,0,0,0,0,0,0
 14,Juventus,Udinese,Juventus,323147,Federico Gatti,0,,0,20,0,0,0,0,0,0,0,0,0,0,0
 14,Juventus,Udinese,Juventus,206153,Jérémie Boga,0,,0,12,1,0,1,1,0,0,0,0,0,0,0
@@ -4383,10 +4383,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Venezia,Sassuolo,Venezia,328300,Redouane Halhal,1,CD-R,0,90,0,0,3,1,0,2,0,0,0,0,1
 14,Venezia,Sassuolo,Venezia,346916,Antoine Hainaut,1,RWB,0,90,0,1,3,1,2,0,1,0,0,0,1
 14,Venezia,Sassuolo,Venezia,288472,Akor Adams,1,CF-L,0,83,0,0,4,0,2,0,0,0,0,0,1
-14,Venezia,Sassuolo,Venezia,263705,Gianluca Busio,1,CM-L,1,70,0,0,3,1,0,1,1,0,0,0,1
-14,Venezia,Sassuolo,Venezia,276636,Enrique Perez,1,CM-R,1,53,0,0,1,0,3,0,1,0,0,0,1
+14,Venezia,Sassuolo,Venezia,263705,Gianluca Busio,1,CM-L,0,70,0,0,3,1,0,1,1,0,0,0,1
+14,Venezia,Sassuolo,Venezia,276636,Enrique Perez,1,CM-R,0,53,0,0,1,0,3,0,1,0,0,0,1
 14,Venezia,Sassuolo,Venezia,186457,Matías Moreno,1,CD,0,45,0,0,1,0,1,1,1,0,0,0,1
-14,Venezia,Sassuolo,Venezia,275015,Simon Sohm,1,CM,1,45,0,0,0,0,1,0,1,0,0,0,1
+14,Venezia,Sassuolo,Venezia,275015,Simon Sohm,1,CM,0,45,0,0,0,0,1,0,1,0,0,0,1
 14,Venezia,Sassuolo,Venezia,286317,Andrea Adorante,0,,0,45,2,0,4,3,1,0,0,0,0,0,0
 14,Venezia,Sassuolo,Venezia,366972,Matteo Dagasso,0,,0,45,0,0,2,0,0,0,0,0,0,0,0
 14,Venezia,Sassuolo,Venezia,221057,Toma Basic,0,,0,37,0,0,2,0,0,1,0,0,0,0,0
@@ -4397,12 +4397,12 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Venezia,Sassuolo,Sassuolo,194766,Duje Caleta-Car,1,CD-L,0,90,0,0,0,0,1,0,1,0,0,0,2
 14,Venezia,Sassuolo,Sassuolo,259838,Arijanet Muric,1,G,0,90,0,0,0,0,0,1,0,0,0,5,2
 14,Venezia,Sassuolo,Sassuolo,272873,Jay Idzes,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,2
-14,Venezia,Sassuolo,Sassuolo,283375,Kieron Bowie,1,F,0,90,1,0,1,1,2,1,0,1,0,0,0
 14,Venezia,Sassuolo,Sassuolo,284212,Kristian Thorstvedt,1,CM-L,0,82,0,0,1,0,2,2,0,0,0,0,2
 14,Venezia,Sassuolo,Sassuolo,290418,Josh Doig,1,LB,0,82,0,0,0,0,1,2,0,0,0,0,2
 14,Venezia,Sassuolo,Sassuolo,288483,Sebastian Walukiewicz,1,RB,0,81,0,0,0,0,0,0,0,0,0,0,2
 14,Venezia,Sassuolo,Sassuolo,272719,Armand Laurienté,1,LF,0,71,0,0,1,0,0,3,1,0,0,0,1
 14,Venezia,Sassuolo,Sassuolo,384170,Darryl Bakola,1,CM-R,0,45,0,0,0,0,0,2,0,0,0,0,0
+14,Venezia,Sassuolo,Sassuolo,283375,Kieron Bowie,1,F,0,18,1,0,1,1,2,1,0,1,0,0,0
 14,Venezia,Sassuolo,Sassuolo,292199,Ignace van der Brempt,0,,0,45,0,0,0,0,1,1,0,0,0,0,2
 14,Venezia,Sassuolo,Sassuolo,347018,Sulemana,0,,0,19,0,0,0,0,0,0,0,0,0,0,1
 14,Venezia,Sassuolo,Sassuolo,286929,Sebastiano Esposito,0,,0,9,0,0,0,0,0,0,0,0,0,0,0
@@ -4415,8 +4415,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Fiorentina,Cagliari,Fiorentina,360061,Cher Ndour,1,CM-R,0,90,0,0,3,2,2,0,0,0,0,0,1
 14,Fiorentina,Cagliari,Fiorentina,367861,Álex Jiménez,1,RB,0,90,0,1,2,0,0,0,0,0,0,0,1
 14,Fiorentina,Cagliari,Fiorentina,386989,Christ Inao Oulaï,1,CM,0,90,1,0,2,1,1,3,0,0,0,0,1
-14,Fiorentina,Cagliari,Fiorentina,312757,Mateo Pellegrino,1,F,1,88,2,0,8,4,2,1,0,0,0,0,1
-14,Fiorentina,Cagliari,Fiorentina,262591,Pedro Gonçalves,1,LF,1,76,0,0,6,3,1,0,1,0,0,0,1
+14,Fiorentina,Cagliari,Fiorentina,312757,Mateo Pellegrino,1,F,0,88,2,0,8,4,2,1,0,0,0,0,1
+14,Fiorentina,Cagliari,Fiorentina,262591,Pedro Gonçalves,1,LF,0,76,0,0,6,3,1,0,1,0,0,0,1
 14,Fiorentina,Cagliari,Fiorentina,376473,Franco Mastantuono,1,RF,0,76,0,0,3,0,0,2,0,0,0,0,1
 14,Fiorentina,Cagliari,Fiorentina,401558,Víctor Valdepeñas,1,LB,0,30,0,0,0,0,0,1,0,0,0,0,1
 14,Fiorentina,Cagliari,Fiorentina,139008,Joao Victor,0,,0,60,0,0,1,0,2,1,0,0,0,0,0
@@ -4428,9 +4428,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 14,Fiorentina,Cagliari,Cagliari,290545,Daniel Maldini,1,CF-L,0,90,0,1,0,0,2,2,0,0,0,0,3
 14,Fiorentina,Cagliari,Cagliari,322913,Adam Obert,1,LB,0,90,0,0,0,0,0,0,0,0,0,0,3
 14,Fiorentina,Cagliari,Cagliari,332684,Zé Pedro,1,RB,0,90,0,0,0,0,1,2,0,0,0,0,3
-14,Fiorentina,Cagliari,Cagliari,418819,Paul Mendy,1,F,0,90,0,0,0,0,3,3,0,1,0,0,2
-14,Fiorentina,Cagliari,Cagliari,186437,Alessandro Deiola,1,CD-R,1,89,0,0,1,0,0,0,1,0,0,0,2
-14,Fiorentina,Cagliari,Cagliari,6729,Alessandro Romano,1,CM-L,1,81,0,0,1,1,1,1,1,0,0,0,2
+14,Fiorentina,Cagliari,Cagliari,186437,Alessandro Deiola,1,CD-R,0,89,0,0,1,0,0,0,1,0,0,0,2
+14,Fiorentina,Cagliari,Cagliari,418819,Paul Mendy,1,F,0,87,0,0,0,0,3,3,0,1,0,0,2
+14,Fiorentina,Cagliari,Cagliari,6729,Alessandro Romano,1,CM-L,0,81,0,0,1,1,1,1,1,0,0,0,2
 14,Fiorentina,Cagliari,Cagliari,202332,Harry Winks,1,CM,0,81,0,0,0,0,1,0,0,0,0,0,2
 14,Fiorentina,Cagliari,Cagliari,333938,Jacopo Fazzini,1,CF-R,0,63,0,0,0,0,2,2,0,0,0,0,2
 14,Fiorentina,Cagliari,Cagliari,361506,Juan Rodríguez,1,CD-L,0,45,0,0,0,0,0,0,0,0,0,0,2
@@ -4447,24 +4447,24 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Udinese,Frosinone,Udinese,270817,Jurgen Ekkelenkamp,1,CM-L,0,90,0,0,4,1,0,1,0,0,0,0,3
 15,Udinese,Frosinone,Udinese,295476,Maduka Okoye,1,G,0,90,0,0,0,0,0,1,0,0,0,8,3
 15,Udinese,Frosinone,Udinese,219725,Sandi Lovric,1,CM-R,0,86,0,0,2,0,1,1,0,0,0,0,2
-15,Udinese,Frosinone,Udinese,342837,James Abankwah,1,CD-L,1,86,1,0,2,1,3,1,1,0,0,0,2
-15,Udinese,Frosinone,Udinese,251388,Nicolò Zaniolo,1,CF-R,1,82,1,0,2,1,3,0,1,0,0,0,2
+15,Udinese,Frosinone,Udinese,251388,Nicolò Zaniolo,1,CF-R,0,86,1,0,2,1,3,0,1,0,0,0,2
+15,Udinese,Frosinone,Udinese,342837,James Abankwah,1,CD-L,0,82,1,0,2,1,3,1,1,0,0,0,2
 15,Udinese,Frosinone,Udinese,193919,Hassane Kamara,1,LWB,0,62,0,0,1,0,1,0,0,0,0,0,2
 15,Udinese,Frosinone,Udinese,252323,Lazar Jovanovic,0,,0,28,0,0,0,0,0,1,0,0,0,0,1
 15,Udinese,Frosinone,Udinese,360207,Juan David Arizala,0,,0,8,0,0,1,1,0,0,0,0,0,0,1
 15,Udinese,Frosinone,Udinese,347009,Lennon Miller,0,,0,4,0,0,0,0,0,0,0,0,0,0,1
 15,Udinese,Frosinone,Udinese,408146,Giulio Vinciati,0,,0,4,0,0,0,0,0,0,0,0,0,0,1
 15,Udinese,Frosinone,Frosinone,236038,Giacomo Calo,1,CM-L,0,90,0,1,1,1,0,4,0,0,0,0,2
+15,Udinese,Frosinone,Frosinone,238296,Romano Schmid,1,AM,0,90,1,0,2,1,0,1,0,0,0,0,2
 15,Udinese,Frosinone,Frosinone,300001,Ilario Monterisi,1,CD-R,0,90,1,0,2,2,5,0,1,0,0,0,2
 15,Udinese,Frosinone,Frosinone,315213,Anthony Oyono,1,RB,0,90,0,0,1,0,0,1,0,0,0,0,2
 15,Udinese,Frosinone,Frosinone,325056,Lorenzo Palmisani,1,G,0,90,0,0,0,0,0,0,0,0,0,3,2
 15,Udinese,Frosinone,Frosinone,346840,Patrizio Masini,1,CM-R,0,90,0,0,2,0,5,1,1,0,0,0,2
 15,Udinese,Frosinone,Frosinone,346974,Gabriele Bracaglia,1,LB,0,90,0,0,1,1,3,0,1,0,0,0,2
-15,Udinese,Frosinone,Frosinone,333598,Giorgio Cittadini,1,CD-L,1,89,0,0,0,0,1,1,1,0,0,0,1
-15,Udinese,Frosinone,Frosinone,356536,Farès Ghedjemis,1,AM-R,1,89,1,1,6,4,1,1,0,0,0,0,2
-15,Udinese,Frosinone,Frosinone,238296,Romano Schmid,1,AM,1,71,1,0,2,1,0,1,0,0,0,0,2
+15,Udinese,Frosinone,Frosinone,356536,Farès Ghedjemis,1,AM-R,0,90,1,1,6,4,1,1,0,0,0,0,2
+15,Udinese,Frosinone,Frosinone,252447,Alessio Zerbin,1,AM-L,0,71,0,1,2,1,1,0,0,0,0,0,1
 15,Udinese,Frosinone,Frosinone,306390,Tomas Bobcek,1,F,0,71,0,0,0,0,1,0,0,0,0,0,1
-15,Udinese,Frosinone,Frosinone,252447,Alessio Zerbin,1,AM-L,1,59,0,1,2,1,1,0,0,0,0,0,1
+15,Udinese,Frosinone,Frosinone,333598,Giorgio Cittadini,1,CD-L,0,59,0,0,0,0,1,1,1,0,0,0,1
 15,Udinese,Frosinone,Frosinone,368011,Omar Fayed,0,,0,31,0,0,0,0,0,0,1,0,0,0,1
 15,Udinese,Frosinone,Frosinone,319265,Antonio Raimondo,0,,0,19,0,0,0,0,1,0,0,0,0,0,1
 15,Udinese,Frosinone,Frosinone,347409,Seydou Fini,0,,0,19,0,0,2,1,0,0,0,0,0,0,1
@@ -4493,7 +4493,7 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Cagliari,Venezia,Venezia,289560,Filip Stankovic,1,G,0,90,0,0,0,0,0,0,0,0,0,3,0
 15,Cagliari,Venezia,Venezia,328300,Redouane Halhal,1,CD-R,0,90,0,0,1,0,0,4,1,0,0,0,0
 15,Cagliari,Venezia,Venezia,286128,Armel Bella-Kotchap,1,CD,0,79,0,0,1,0,0,1,0,0,0,0,0
-15,Cagliari,Venezia,Venezia,221057,Toma Basic,1,CM-R,0,71,0,0,0,0,2,1,1,0,0,0,0
+15,Cagliari,Venezia,Venezia,221057,Toma Basic,1,CM-R,0,72,0,0,0,0,2,1,1,0,0,0,0
 15,Cagliari,Venezia,Venezia,265926,John Yeboah,1,CF-R,0,66,0,0,2,1,1,0,0,0,0,0,0
 15,Cagliari,Venezia,Venezia,346916,Antoine Hainaut,1,RWB,0,66,0,0,0,0,0,0,0,0,0,0,0
 15,Cagliari,Venezia,Venezia,275015,Simon Sohm,1,CM,0,45,0,0,0,0,0,0,0,0,0,0,0
@@ -4538,9 +4538,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Como,Bologna,Como,262071,Tasos Douvikas,1,F,0,90,0,1,2,1,2,4,0,0,0,0,1
 15,Como,Bologna,Como,291285,Lucas Da Cunha,1,CM-R,0,90,0,0,1,1,1,0,0,0,0,0,1
 15,Como,Bologna,Como,380318,Jacobo Ramón,1,CD-R,0,90,1,0,2,1,1,1,0,0,0,0,1
-15,Como,Bologna,Como,337970,Nico Paz,1,AM,1,89,0,1,3,0,2,0,0,0,0,0,1
+15,Como,Bologna,Como,337970,Nico Paz,1,AM,0,89,0,1,3,0,2,0,0,0,0,0,1
 15,Como,Bologna,Como,276822,Samuele Ricci,1,CM-L,0,63,0,0,1,0,0,1,0,0,0,0,1
-15,Como,Bologna,Como,337858,Jayden Addai,1,AM-R,1,53,0,0,0,0,3,1,1,0,0,0,1
+15,Como,Bologna,Como,337858,Jayden Addai,1,AM-R,0,53,0,0,0,0,3,1,1,0,0,0,1
 15,Como,Bologna,Como,311475,Martin Baturina,1,AM-L,0,45,0,0,0,0,1,3,0,0,0,0,1
 15,Como,Bologna,Como,317233,Kaiki,1,LB,0,45,0,0,0,0,1,1,0,0,0,0,1
 15,Como,Bologna,Como,192146,Álex Valle,0,,0,45,1,0,1,1,0,1,0,0,0,0,0
@@ -4554,11 +4554,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Como,Bologna,Bologna,287790,Nicolò Cambiaghi,1,CF-L,0,90,0,0,2,0,1,4,0,0,0,0,2
 15,Como,Bologna,Bologna,291560,Nadir Zortea,1,RWB,0,90,0,0,1,0,3,1,0,0,0,0,2
 15,Como,Bologna,Bologna,304222,Arthur Theate,1,CD-L,0,90,0,0,0,0,1,0,1,0,0,0,2
-15,Como,Bologna,Bologna,250707,Nicoló Casale,1,CD,1,83,0,0,1,0,1,1,1,0,0,0,0
-15,Como,Bologna,Bologna,261616,Juan Miranda,1,LWB,1,70,0,1,2,1,1,3,0,0,0,0,1
-15,Como,Bologna,Bologna,276654,Tommaso Pobega,1,CM-L,1,70,0,0,0,0,1,0,1,0,0,0,1
-15,Como,Bologna,Bologna,202429,Lewis Ferguson,1,CM-R,1,60,1,0,1,1,1,2,0,0,0,0,2
+15,Como,Bologna,Bologna,202429,Lewis Ferguson,1,CM-R,0,83,1,0,1,1,1,2,0,0,0,0,2
+15,Como,Bologna,Bologna,261616,Juan Miranda,1,LWB,0,70,0,1,2,1,1,3,0,0,0,0,1
+15,Como,Bologna,Bologna,276654,Tommaso Pobega,1,CM-L,0,70,0,0,0,0,1,0,1,0,0,0,1
 15,Como,Bologna,Bologna,234426,Riccardo Orsolini,1,CF-R,0,60,0,0,2,1,0,1,0,0,0,0,0
+15,Como,Bologna,Bologna,250707,Nicoló Casale,1,CD,0,60,0,0,1,0,1,1,1,0,0,0,0
 15,Como,Bologna,Bologna,180956,Federico Bernardeschi,0,,0,30,0,0,1,0,1,0,0,0,0,0,2
 15,Como,Bologna,Bologna,361818,Eivind Helland,0,,0,30,0,0,0,0,1,0,0,0,0,0,2
 15,Como,Bologna,Bologna,228333,Nikola Moro,0,,0,20,0,0,0,0,0,0,0,0,0,0,1
@@ -4570,11 +4570,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Lazio,Roma,Lazio,330041,Romano Floriani,1,RB,0,90,0,0,0,0,0,1,0,0,0,0,1
 15,Lazio,Roma,Lazio,333311,Oliver Provstgaard,1,CD-L,0,90,0,0,0,0,1,0,1,0,0,0,1
 15,Lazio,Roma,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,0,0,1,0,0,0,0,0,1
-15,Lazio,Roma,Lazio,204669,Mattia Zaccagni,1,LF,1,78,1,0,2,1,2,6,0,0,0,0,1
+15,Lazio,Roma,Lazio,204669,Mattia Zaccagni,1,LF,0,78,1,0,2,1,2,6,0,0,0,0,1
 15,Lazio,Roma,Lazio,288901,Nuno Tavares,1,LB,0,78,0,0,1,0,1,1,0,0,0,0,1
 15,Lazio,Roma,Lazio,282228,Kenneth Taylor,1,CM-L,0,68,0,0,0,0,0,1,0,0,0,0,1
-15,Lazio,Roma,Lazio,291550,Gustav Isaksen,1,RF,1,68,0,1,1,0,0,1,0,0,0,0,1
-15,Lazio,Roma,Lazio,258910,Diogo Leite,1,CD-R,1,45,0,0,0,0,3,1,1,0,0,0,1
+15,Lazio,Roma,Lazio,291550,Gustav Isaksen,1,RF,0,68,0,1,1,0,0,1,0,0,0,0,1
+15,Lazio,Roma,Lazio,258910,Diogo Leite,1,CD-R,0,45,0,0,0,0,3,1,1,0,0,0,1
 15,Lazio,Roma,Lazio,233622,Danilho Doekhi,0,,0,45,0,0,0,0,1,0,0,0,0,0,0
 15,Lazio,Roma,Lazio,285969,Nicolò Rovella,0,,0,22,0,0,0,0,2,2,1,0,0,0,0
 15,Lazio,Roma,Lazio,308944,Matteo Cancellieri,0,,0,22,0,0,0,0,0,0,0,0,0,0,0
@@ -4586,8 +4586,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Lazio,Roma,Roma,259481,Donyell Malen,1,F,0,90,1,0,6,2,1,5,0,0,0,0,2
 15,Lazio,Roma,Roma,271555,Leonardo Balerdi,1,CD-R,0,90,0,0,1,0,4,1,1,0,0,0,2
 15,Lazio,Roma,Roma,323974,Matìas Soulè,1,CF-L,0,90,0,0,1,0,0,2,0,0,0,0,2
-15,Lazio,Roma,Roma,164839,Paulo Dybala,1,CF-R,1,86,0,0,3,0,2,1,1,0,0,0,2
-15,Lazio,Roma,Roma,222529,Mario Hermoso,1,CD-L,1,82,0,0,1,0,2,1,1,0,0,0,2
+15,Lazio,Roma,Roma,164839,Paulo Dybala,1,CF-R,0,86,0,0,3,0,2,1,1,0,0,0,2
+15,Lazio,Roma,Roma,222529,Mario Hermoso,1,CD-L,0,82,0,0,1,0,2,1,1,0,0,0,2
 15,Lazio,Roma,Roma,285226,Manu Koné,1,CM-R,0,78,0,0,0,0,1,1,0,0,0,0,2
 15,Lazio,Roma,Roma,409371,Emanuele Lulli,1,RWB,0,78,0,0,1,0,3,0,0,0,0,0,2
 15,Lazio,Roma,Roma,164826,Nahuel Molina,1,LWB,0,45,0,0,0,0,0,0,0,0,0,0,1
@@ -4618,10 +4618,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Inter,Torino,Torino,274258,Saúl Coco,1,CD-R,0,90,0,0,1,1,3,1,0,0,0,0,3
 15,Inter,Torino,Torino,336394,Cesare Casadei,1,CM-R,0,90,0,0,1,0,0,2,0,0,0,0,3
 15,Inter,Torino,Torino,338266,Gvidas Gineitis,1,LWB,0,90,0,2,0,0,1,0,0,0,0,0,3
-15,Inter,Torino,Torino,367168,Pietro Comuzzo,1,CD-L,0,90,0,0,0,0,2,0,0,1,0,0,2
+15,Inter,Torino,Torino,367168,Pietro Comuzzo,1,CD-L,0,84,0,0,0,0,2,0,0,1,0,0,2
 15,Inter,Torino,Torino,290592,Daniel Bragança,1,CM-L,0,75,0,0,1,0,1,0,0,0,0,0,2
 15,Inter,Torino,Torino,193644,Duván Zapata,1,CF-L,0,59,0,0,0,0,2,2,0,0,0,0,2
-15,Inter,Torino,Torino,213725,Ché Adams,1,CF-R,0,8,1,0,3,1,0,0,0,0,0,0,2
+15,Inter,Torino,Torino,213725,Ché Adams,1,CF-R,0,58,1,0,3,1,0,0,0,0,0,0,2
 15,Inter,Torino,Torino,189974,Giovanni Simeone,0,,0,32,1,0,2,1,0,1,0,0,0,0,1
 15,Inter,Torino,Torino,251141,Pietro Pellegri,0,,0,28,0,0,0,0,1,0,0,0,0,0,0
 15,Inter,Torino,Torino,305589,Kian Fitz-Jim,0,,0,12,0,0,1,0,0,0,0,0,0,0,0
@@ -4633,9 +4633,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Parma,Fiorentina,Parma,361749,Nesta Elphege,1,CF-R,0,90,1,0,1,1,3,2,0,0,0,0,0
 15,Parma,Fiorentina,Parma,366510,Giovanni Daffara,1,G,0,90,0,0,0,0,0,0,0,0,0,3,0
 15,Parma,Fiorentina,Parma,366526,Mariano Troilo,1,CD,0,90,0,0,0,0,3,1,0,0,0,0,0
-15,Parma,Fiorentina,Parma,276653,Adrián Bernabé,1,CM-R,1,83,0,0,1,0,1,2,1,0,0,0,0
+15,Parma,Fiorentina,Parma,276653,Adrián Bernabé,1,CM-R,0,83,0,0,1,0,1,2,1,0,0,0,0
 15,Parma,Fiorentina,Parma,286764,Hans Nicolussi Caviglia,1,CM,0,83,0,0,1,0,1,2,0,0,0,0,0
-15,Parma,Fiorentina,Parma,253569,Pontus Almqvist,1,RWB,1,69,0,0,2,0,1,1,1,0,0,0,0
+15,Parma,Fiorentina,Parma,253569,Pontus Almqvist,1,RWB,0,69,0,0,2,0,1,1,1,0,0,0,0
 15,Parma,Fiorentina,Parma,316609,Mandela Keita,1,CM-L,0,69,0,0,0,0,4,3,0,0,0,0,0
 15,Parma,Fiorentina,Parma,310860,Matija Frigan,1,CF-L,0,58,0,0,3,0,0,1,0,0,0,0,0
 15,Parma,Fiorentina,Parma,301980,José Romero,0,,0,32,0,0,3,0,2,0,1,0,0,0,0
@@ -4650,8 +4650,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Parma,Fiorentina,Fiorentina,312757,Mateo Pellegrino,1,F,0,90,0,0,7,1,1,2,0,0,0,0,1
 15,Parma,Fiorentina,Fiorentina,367861,Álex Jiménez,1,RB,0,90,0,0,2,1,1,0,1,0,0,0,1
 15,Parma,Fiorentina,Fiorentina,386989,Christ Inao Oulaï,1,CM,0,90,0,0,1,0,0,4,0,0,0,0,1
-15,Parma,Fiorentina,Fiorentina,376473,Franco Mastantuono,1,CF-R,1,84,0,0,4,1,3,2,0,0,0,0,1
-15,Parma,Fiorentina,Fiorentina,139008,Joao Victor,1,LB,1,65,0,0,1,0,1,1,1,0,0,0,1
+15,Parma,Fiorentina,Fiorentina,376473,Franco Mastantuono,1,CF-R,0,84,0,0,4,1,3,2,0,0,0,0,1
+15,Parma,Fiorentina,Fiorentina,139008,Joao Victor,1,LB,0,65,0,0,1,0,1,1,1,0,0,0,1
 15,Parma,Fiorentina,Fiorentina,360061,Cher Ndour,1,CM-R,0,65,0,0,1,0,4,1,0,0,0,0,1
 15,Parma,Fiorentina,Fiorentina,356213,Arthur Atta,1,CF-L,0,45,0,0,0,0,0,1,0,0,0,0,1
 15,Parma,Fiorentina,Fiorentina,367743,Alieu Njie,0,,0,45,0,0,3,0,1,0,0,0,0,0,0
@@ -4695,10 +4695,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 15,Atalanta,Genoa,Atalanta,268452,Raoul Bellanova,1,RB,0,90,0,0,0,0,0,1,0,0,0,0,0
 15,Atalanta,Genoa,Atalanta,288488,Nicola Zalewski,1,AM-L,0,90,0,0,3,3,0,3,0,0,0,0,0
 15,Atalanta,Genoa,Atalanta,309812,Giorgio Scalvini,1,CD-L,0,90,0,0,0,0,4,0,1,0,0,0,0
-15,Atalanta,Genoa,Atalanta,258158,Nikola Krstovic,1,F,1,87,1,0,6,3,3,2,0,0,0,0,0
+15,Atalanta,Genoa,Atalanta,258158,Nikola Krstovic,1,F,0,87,1,0,6,3,3,2,0,0,0,0,0
 15,Atalanta,Genoa,Atalanta,182627,Davide Zappacosta,1,LB,0,75,0,0,2,0,2,1,0,0,0,0,0
 15,Atalanta,Genoa,Atalanta,194711,Franck Kessié,1,CM-R,0,75,0,0,1,0,0,1,0,0,0,0,0
-15,Atalanta,Genoa,Atalanta,237435,Eljif Elmas,1,AM-R,1,75,1,0,1,1,0,0,0,0,0,0,0
+15,Atalanta,Genoa,Atalanta,237435,Eljif Elmas,1,AM-R,0,75,1,0,1,1,0,0,0,0,0,0,0
 15,Atalanta,Genoa,Atalanta,296319,Charles De Ketelaere,1,AM,0,66,0,0,2,0,0,0,0,0,0,0,0
 15,Atalanta,Genoa,Atalanta,278210,Éderson,0,,0,24,0,0,0,0,0,1,0,0,0,0,0
 15,Atalanta,Genoa,Atalanta,118279,Jon Rowe,0,,0,15,0,1,1,0,0,0,0,0,0,0,0
@@ -4776,10 +4776,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Frosinone,Lazio,Lazio,333311,Oliver Provstgaard,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,2
 16,Frosinone,Lazio,Lazio,345323,Reda Belahyane,1,CM,0,90,0,0,0,0,2,0,0,0,0,0,2
 16,Frosinone,Lazio,Lazio,323113,Tijjani Noslin,1,F,0,76,0,0,2,0,0,1,0,0,0,0,0
-16,Frosinone,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,1,65,1,0,4,1,1,0,1,0,0,0,0
-16,Frosinone,Lazio,Lazio,291550,Gustav Isaksen,1,RF,1,65,1,1,4,3,1,2,0,0,0,0,0
-16,Frosinone,Lazio,Lazio,295515,Fisayo Dele-Bashiru,1,CM-R,1,48,1,1,2,2,2,1,0,0,0,0,0
-16,Frosinone,Lazio,Lazio,330041,Romano Floriani,1,RB,1,48,0,0,0,0,1,0,1,0,0,0,0
+16,Frosinone,Lazio,Lazio,204669,Mattia Zaccagni,1,LF,0,65,1,0,4,1,1,0,1,0,0,0,0
+16,Frosinone,Lazio,Lazio,291550,Gustav Isaksen,1,RF,0,65,1,1,4,3,1,2,0,0,0,0,0
+16,Frosinone,Lazio,Lazio,295515,Fisayo Dele-Bashiru,1,CM-R,0,48,1,1,2,2,2,1,0,0,0,0,0
+16,Frosinone,Lazio,Lazio,330041,Romano Floriani,1,RB,0,48,0,0,0,0,1,0,1,0,0,0,0
 16,Frosinone,Lazio,Lazio,241430,Manuel Lazzari,0,,0,42,0,0,0,0,1,0,1,0,0,0,2
 16,Frosinone,Lazio,Lazio,250850,Davide Frattesi,0,,0,42,1,1,2,1,0,0,0,0,0,0,2
 16,Frosinone,Lazio,Lazio,239086,Andrea Pinamonti,0,,0,25,0,0,0,0,0,0,0,0,0,0,2
@@ -4807,9 +4807,9 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Lecce,Inter,Inter,215378,Benjamin Pavard,1,CD-R,0,90,0,0,0,0,2,2,0,0,0,0,1
 16,Lecce,Inter,Inter,240109,Aleksandar Stankovic,1,CM,0,90,0,0,0,0,2,1,0,0,0,0,1
 16,Lecce,Inter,Inter,267711,Djed Spence,1,RWB,0,85,0,0,0,0,0,1,0,0,0,0,1
-16,Lecce,Inter,Inter,219713,Lautaro Martínez,1,CF-L,1,76,0,2,2,2,0,3,0,0,0,0,1
 16,Lecce,Inter,Inter,266660,Yann Bisseck,1,CD-L,0,76,0,0,0,0,0,0,0,0,0,0,1
-16,Lecce,Inter,Inter,362674,Pio Esposito,1,CF-R,1,62,1,1,1,1,1,1,0,0,0,0,1
+16,Lecce,Inter,Inter,362674,Pio Esposito,1,CF-R,0,76,1,1,1,1,1,1,0,0,0,0,1
+16,Lecce,Inter,Inter,219713,Lautaro Martínez,1,CF-L,0,62,0,2,2,2,0,3,0,0,0,0,1
 16,Lecce,Inter,Inter,147625,Henrikh Mkhitaryan,1,CM-L,0,61,0,0,0,0,1,0,0,0,0,0,1
 16,Lecce,Inter,Inter,190257,Curtis Jones,0,,0,29,0,0,0,0,0,2,0,0,0,0,0
 16,Lecce,Inter,Inter,217331,Marcus Thuram,0,,0,28,1,0,1,1,0,0,0,0,0,0,0
@@ -4823,10 +4823,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Sassuolo,Parma,Sassuolo,292199,Ignace van der Brempt,1,RB,0,90,0,0,1,0,0,2,0,0,0,0,1
 16,Sassuolo,Parma,Sassuolo,347018,Sulemana,1,CM-R,0,90,0,0,1,0,2,0,0,0,0,0,1
 16,Sassuolo,Parma,Sassuolo,135743,Nemanja Matic,1,CM,0,85,0,0,1,0,0,2,0,0,0,0,1
-16,Sassuolo,Parma,Sassuolo,286929,Sebastiano Esposito,1,F,1,84,1,0,5,2,2,1,0,0,0,0,1
+16,Sassuolo,Parma,Sassuolo,286929,Sebastiano Esposito,1,F,0,84,1,0,5,2,2,1,0,0,0,0,1
 16,Sassuolo,Parma,Sassuolo,272719,Armand Laurienté,1,LF,0,77,0,0,3,1,1,1,0,0,0,0,1
 16,Sassuolo,Parma,Sassuolo,304217,Rafael Obrador,1,LB,0,77,0,0,0,0,0,1,0,0,0,0,1
-16,Sassuolo,Parma,Sassuolo,173817,Domenico Berardi,1,RF,1,61,0,0,4,0,2,2,1,0,0,0,1
+16,Sassuolo,Parma,Sassuolo,173817,Domenico Berardi,1,RF,0,61,0,0,4,0,2,2,1,0,0,0,1
 16,Sassuolo,Parma,Sassuolo,330259,Cristian Volpato,0,,0,29,0,0,1,0,0,2,0,0,0,0,0
 16,Sassuolo,Parma,Sassuolo,290418,Josh Doig,0,,0,13,0,0,0,0,0,1,0,0,0,0,0
 16,Sassuolo,Parma,Sassuolo,331231,Benjamín Domínguez,0,,0,13,1,0,1,1,1,0,1,0,0,0,0
@@ -4835,14 +4835,14 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Sassuolo,Parma,Parma,261274,Emanuele Valeri,1,LWB,0,90,1,0,1,1,1,0,0,0,1,0,4
 16,Sassuolo,Parma,Parma,272694,Enrico Del Prato,1,CD-R,0,90,0,1,1,0,0,0,0,0,0,0,4
 16,Sassuolo,Parma,Parma,288540,Abdoulaye Ndiaye,1,CD-L,0,90,0,0,0,0,0,2,0,0,0,0,4
+16,Sassuolo,Parma,Parma,316609,Mandela Keita,1,CM-L,0,90,0,0,0,0,6,2,1,0,0,0,3
 16,Sassuolo,Parma,Parma,361749,Nesta Elphege,1,CF-R,0,90,0,0,1,0,1,1,1,0,0,0,4
 16,Sassuolo,Parma,Parma,366510,Giovanni Daffara,1,G,0,90,0,0,0,0,0,0,0,0,0,5,4
 16,Sassuolo,Parma,Parma,366526,Mariano Troilo,1,CD,0,90,0,0,1,0,1,3,0,0,0,0,4
-16,Sassuolo,Parma,Parma,316609,Mandela Keita,1,CM-L,1,89,0,0,0,0,6,2,1,0,0,0,3
 16,Sassuolo,Parma,Parma,413818,Simone Lontani,1,CF-L,0,60,0,0,2,1,0,0,0,0,0,0,0
 16,Sassuolo,Parma,Parma,276653,Adrián Bernabé,1,CM-R,0,59,0,0,2,0,0,1,1,0,0,0,0
 16,Sassuolo,Parma,Parma,286764,Hans Nicolussi Caviglia,1,CM,0,59,0,0,0,0,1,1,0,0,0,0,0
-16,Sassuolo,Parma,Parma,253569,Pontus Almqvist,1,RWB,1,31,0,0,0,0,0,0,1,0,0,0,0
+16,Sassuolo,Parma,Parma,253569,Pontus Almqvist,1,RWB,0,31,0,0,0,0,0,0,1,0,0,0,0
 16,Sassuolo,Parma,Parma,194718,Ousmane Diallo,0,,0,59,0,0,0,0,0,2,0,0,0,0,4
 16,Sassuolo,Parma,Parma,218857,Vincent Sierro,0,,0,31,0,0,0,0,2,0,1,0,0,0,4
 16,Sassuolo,Parma,Parma,339198,Christian Ordoñez,0,,0,31,0,0,0,0,1,0,1,0,0,0,4
@@ -4889,8 +4889,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Roma,Juventus,Roma,259481,Donyell Malen,1,F,0,80,0,0,2,1,0,0,0,0,0,0,3
 16,Roma,Juventus,Roma,164839,Paulo Dybala,1,CF-R,0,76,0,0,1,1,0,2,0,0,0,0,2
 16,Roma,Juventus,Roma,409371,Emanuele Lulli,1,RWB,0,67,0,0,0,0,1,0,0,0,0,0,2
+16,Roma,Juventus,Roma,146335,Marten de Roon,1,CM-L,0,45,0,0,0,0,1,0,1,0,0,0,2
 16,Roma,Juventus,Roma,297300,Devyne Rensch,1,LWB,0,45,0,0,0,0,0,1,0,0,0,0,2
-16,Roma,Juventus,Roma,146335,Marten de Roon,1,CM-L,0,44,0,0,0,0,1,0,1,0,0,0,2
 16,Roma,Juventus,Roma,285226,Manu Koné,0,,0,45,0,0,1,0,0,1,0,0,0,0,1
 16,Roma,Juventus,Roma,360235,Niccolò Pisilli,0,,0,45,0,0,0,0,0,0,0,0,0,0,1
 16,Roma,Juventus,Roma,340705,Daniele Ghilardi,0,,0,23,0,0,0,0,1,2,0,0,0,0,1
@@ -4918,11 +4918,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Fiorentina,Bologna,Fiorentina,310216,Radu Dragusin,1,CD-R,0,90,0,0,0,0,2,1,1,0,0,0,3
 16,Fiorentina,Bologna,Fiorentina,356213,Arthur Atta,1,CM-L,0,90,0,0,1,0,1,4,0,0,0,0,3
 16,Fiorentina,Bologna,Fiorentina,364156,Viery,1,CD-L,0,90,0,0,1,1,1,0,1,0,0,0,3
-16,Fiorentina,Bologna,Fiorentina,386989,Christ Inao Oulaï,1,CM,0,90,0,0,1,1,2,1,0,1,0,0,1
+16,Fiorentina,Bologna,Fiorentina,367861,Álex Jiménez,1,LB,0,73,0,1,2,1,0,0,0,0,0,0,2
 16,Fiorentina,Bologna,Fiorentina,297784,Wilfried Gnonto,1,RF,0,60,0,0,2,2,1,1,0,0,0,0,1
+16,Fiorentina,Bologna,Fiorentina,312757,Mateo Pellegrino,1,F,0,60,1,0,1,1,1,3,0,0,0,0,1
+16,Fiorentina,Bologna,Fiorentina,386989,Christ Inao Oulaï,1,CM,0,54,0,0,1,1,2,1,0,1,0,0,1
 16,Fiorentina,Bologna,Fiorentina,262591,Pedro Gonçalves,1,LF,0,13,0,0,1,1,0,0,0,0,0,0,0
-16,Fiorentina,Bologna,Fiorentina,312757,Mateo Pellegrino,1,F,0,12,1,0,1,1,1,3,0,0,0,0,1
-16,Fiorentina,Bologna,Fiorentina,367861,Álex Jiménez,1,LB,0,12,0,1,2,1,0,0,0,0,0,0,2
 16,Fiorentina,Bologna,Fiorentina,139008,Joao Victor,0,,0,61,0,0,0,0,0,1,0,0,0,0,2
 16,Fiorentina,Bologna,Fiorentina,289511,Beto,0,,0,30,0,0,0,0,1,0,0,0,0,0,2
 16,Fiorentina,Bologna,Fiorentina,360061,Cher Ndour,0,,0,30,0,0,1,0,0,0,0,0,0,0,2
@@ -4934,11 +4934,11 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Fiorentina,Bologna,Bologna,261616,Juan Miranda,1,LWB,0,90,0,0,0,0,0,1,1,0,0,0,1
 16,Fiorentina,Bologna,Bologna,287790,Nicolò Cambiaghi,1,CF-L,0,90,0,0,2,1,1,5,0,0,0,0,1
 16,Fiorentina,Bologna,Bologna,304222,Arthur Theate,1,CD-L,0,90,0,0,0,0,2,0,0,0,0,0,1
-16,Fiorentina,Bologna,Bologna,355997,Samuel Mbangula,1,CF-R,0,87,0,1,0,0,1,1,0,0,0,0,1
+16,Fiorentina,Bologna,Bologna,355997,Samuel Mbangula,1,CF-R,0,88,0,1,0,0,1,1,0,0,0,0,1
 16,Fiorentina,Bologna,Bologna,228333,Nikola Moro,1,CM-L,0,81,0,0,0,0,1,1,0,0,0,0,1
-16,Fiorentina,Bologna,Bologna,91873,Matteo Darmian,1,CD-R,1,62,1,0,2,2,1,0,1,0,0,0,1
-16,Fiorentina,Bologna,Bologna,291560,Nadir Zortea,1,RWB,1,45,0,0,1,0,1,1,1,0,0,0,1
-16,Fiorentina,Bologna,Bologna,320947,Oussama El Azzouzi,1,CM-R,1,45,0,0,0,0,2,1,1,0,0,0,1
+16,Fiorentina,Bologna,Bologna,91873,Matteo Darmian,1,CD-R,0,62,1,0,2,2,1,0,1,0,0,0,1
+16,Fiorentina,Bologna,Bologna,291560,Nadir Zortea,1,RWB,0,45,0,0,1,0,1,1,1,0,0,0,1
+16,Fiorentina,Bologna,Bologna,320947,Oussama El Azzouzi,1,CM-R,0,45,0,0,0,0,2,1,1,0,0,0,1
 16,Fiorentina,Bologna,Bologna,285438,Roberto Piccoli,0,,0,45,1,1,2,1,1,0,0,0,0,0,0
 16,Fiorentina,Bologna,Bologna,365160,Mikel Amondarain,0,,0,45,0,0,0,0,1,0,0,0,0,0,0
 16,Fiorentina,Bologna,Bologna,272867,Torbjørn Heggem,0,,0,28,0,0,0,0,0,0,0,0,0,0,0
@@ -4983,8 +4983,8 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Venezia,Monza,Venezia,289560,Filip Stankovic,1,G,0,90,0,0,0,0,0,0,1,0,0,2,2
 16,Venezia,Monza,Venezia,328300,Redouane Halhal,1,CD-R,0,90,0,0,0,0,0,0,0,0,0,0,2
 16,Venezia,Monza,Venezia,186457,Matías Moreno,1,CD,0,82,0,0,0,0,0,0,0,0,0,0,2
-16,Venezia,Monza,Venezia,263705,Gianluca Busio,1,CF-L,1,82,0,1,1,0,0,2,0,0,0,0,2
-16,Venezia,Monza,Venezia,346916,Antoine Hainaut,1,RWB,1,74,0,0,0,0,1,0,1,0,0,0,2
+16,Venezia,Monza,Venezia,263705,Gianluca Busio,1,CF-L,0,82,0,1,1,0,0,2,0,0,0,0,2
+16,Venezia,Monza,Venezia,346916,Antoine Hainaut,1,RWB,0,74,0,0,0,0,1,0,1,0,0,0,2
 16,Venezia,Monza,Venezia,366972,Matteo Dagasso,1,CM-L,0,74,0,0,0,0,0,0,0,0,0,0,2
 16,Venezia,Monza,Venezia,388285,Toni Fernández,1,CF-R,0,52,0,0,0,0,0,0,0,0,0,0,1
 16,Venezia,Monza,Venezia,286317,Andrea Adorante,0,,0,38,0,0,1,0,0,0,0,0,0,0,1
@@ -4999,10 +4999,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Venezia,Monza,Monza,364223,Jan Ziólkowski,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,1
 16,Venezia,Monza,Monza,390673,Eddy Kouadio,1,CD-R,0,90,0,0,0,0,0,1,0,0,0,0,1
 16,Venezia,Monza,Monza,301278,Andrea Carboni,1,CD-L,0,85,0,0,0,0,0,0,0,0,0,0,1
-16,Venezia,Monza,Monza,384482,Gustavo Varela,1,CF-L,1,85,1,0,1,1,1,0,1,0,0,0,1
+16,Venezia,Monza,Monza,384482,Gustavo Varela,1,CF-L,0,85,1,0,1,1,1,0,1,0,0,0,1
+16,Venezia,Monza,Monza,353013,Leonardo Colombo,1,CM,0,74,0,0,4,0,2,0,1,0,0,0,1
 16,Venezia,Monza,Monza,355359,Jay Robinson,1,CF-R,0,74,0,0,1,1,0,0,0,0,0,0,1
-16,Venezia,Monza,Monza,362776,Ebenezer Akinsanmiro,1,CM-R,1,74,1,0,3,1,0,0,0,0,0,0,1
-16,Venezia,Monza,Monza,353013,Leonardo Colombo,1,CM,1,53,0,0,4,0,2,0,1,0,0,0,1
+16,Venezia,Monza,Monza,362776,Ebenezer Akinsanmiro,1,CM-R,0,53,1,0,3,1,0,0,0,0,0,0,1
 16,Venezia,Monza,Monza,235453,Dany Mota,0,,0,37,0,0,1,0,0,1,0,0,0,0,0
 16,Venezia,Monza,Monza,297051,Exequiel Zeballos,0,,0,16,0,0,2,1,0,1,0,0,0,0,0
 16,Venezia,Monza,Monza,376261,Manga Foe Ondoa,0,,0,16,0,0,1,0,0,0,0,0,0,0,0
@@ -5045,10 +5045,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Atalanta,Napoli,Atalanta,189668,Mario Pasalic,1,CM-L,0,90,0,0,1,0,1,2,0,0,0,0,2
 16,Atalanta,Napoli,Atalanta,268452,Raoul Bellanova,1,RB,0,90,0,0,1,0,0,1,0,0,0,0,2
 16,Atalanta,Napoli,Atalanta,309812,Giorgio Scalvini,1,CD-L,0,90,0,0,0,0,1,0,0,0,0,0,2
-16,Atalanta,Napoli,Atalanta,288488,Nicola Zalewski,1,AM-L,1,79,0,1,1,1,1,1,0,0,0,0,2
+16,Atalanta,Napoli,Atalanta,258158,Nikola Krstovic,1,F,0,79,1,0,2,1,0,1,0,0,0,0,2
 16,Atalanta,Napoli,Atalanta,296319,Charles De Ketelaere,1,AM,0,79,0,0,1,1,0,1,0,0,0,0,2
-16,Atalanta,Napoli,Atalanta,258158,Nikola Krstovic,1,F,1,72,1,0,2,1,0,1,0,0,0,0,2
-16,Atalanta,Napoli,Atalanta,194711,Franck Kessié,1,CM-R,1,59,1,0,1,1,2,0,1,0,0,0,2
+16,Atalanta,Napoli,Atalanta,288488,Nicola Zalewski,1,AM-L,0,72,0,1,1,1,1,1,0,0,0,0,2
+16,Atalanta,Napoli,Atalanta,194711,Franck Kessié,1,CM-R,0,59,1,0,1,1,2,0,1,0,0,0,2
 16,Atalanta,Napoli,Atalanta,237435,Eljif Elmas,1,AM-R,0,59,0,0,1,0,1,1,0,0,0,0,2
 16,Atalanta,Napoli,Atalanta,118279,Jon Rowe,0,,0,31,0,0,0,0,0,1,0,0,0,0,0
 16,Atalanta,Napoli,Atalanta,278210,Éderson,0,,0,31,0,0,0,0,1,0,0,0,0,0,0
@@ -5061,10 +5061,10 @@ gameweek,home,away,club,player,name,started,spot,about,minutes,goals,assists,sho
 16,Atalanta,Napoli,Napoli,282585,Benoît Badiashile,1,CD,0,90,0,0,0,0,0,0,0,0,0,0,2
 16,Atalanta,Napoli,Napoli,297360,Rafa Marín,1,CD-R,0,90,0,0,0,0,3,0,0,0,0,0,2
 16,Atalanta,Napoli,Napoli,346622,Costantino Favasuli,1,LWB,0,90,0,0,2,0,2,2,0,0,0,0,2
-16,Atalanta,Napoli,Napoli,188306,Matteo Politano,1,CF-R,1,87,0,1,1,1,0,1,0,0,0,0,2
+16,Atalanta,Napoli,Napoli,309273,Rasmus Højlund,1,F,0,87,1,0,3,2,0,1,0,0,0,0,2
 16,Atalanta,Napoli,Napoli,255344,Noa Lang,1,CF-L,0,71,0,0,1,0,1,0,0,0,0,0,2
+16,Atalanta,Napoli,Napoli,188306,Matteo Politano,1,CF-R,0,67,0,1,1,1,0,1,0,0,0,0,2
 16,Atalanta,Napoli,Napoli,274217,Billy Gilmour,1,CM-R,0,67,0,0,0,0,0,0,0,0,0,0,2
-16,Atalanta,Napoli,Napoli,309273,Rasmus Højlund,1,F,1,67,1,0,3,2,0,1,0,0,0,0,2
 16,Atalanta,Napoli,Napoli,155904,Giovanni Di Lorenzo,1,RWB,0,45,0,1,0,0,0,0,0,0,0,0,1
 16,Atalanta,Napoli,Napoli,148974,Leonardo Spinazzola,0,,0,45,0,0,1,0,0,0,0,0,0,0,1
 16,Atalanta,Napoli,Napoli,188412,Stanislav Lobotka,0,,0,23,0,0,0,0,0,0,0,0,0,0,0
