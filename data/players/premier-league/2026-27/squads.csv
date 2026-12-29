@@ -10,7 +10,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 9,Hincapie,Piero Hincapié,Arsenal,Defender,a,100,,0,0,5.2
 10,White,Benjamin White,Arsenal,Defender,a,100,,1,0,5.2
 11,Mosquera,Cristhian Mosquera,Arsenal,Defender,a,100,,0,0,5.0
-12,Saka,Bukayo Saka,Arsenal,Midfielder,i,0,Thigh injury - Expected back 30 Dec,0,0,9.4
+12,Saka,Bukayo Saka,Arsenal,Midfielder,i,0,Thigh injury - Expected back 2 Jan,0,0,9.4
 13,Rice,Declan Rice,Arsenal,Midfielder,a,100,,2,0,7.4
 14,Eze,Eberechi Eze,Arsenal,Midfielder,a,,,0,0,6.2
 15,Ødegaard,Martin Ødegaard,Arsenal,Midfielder,a,,,1,0,6.8
@@ -583,7 +583,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 666,Thompson,Kyran Thompson,Newcastle,Midfielder,a,,,0,0,4.5
 681,Bernardinho Cá,Afner Bernardinho Cá,Newcastle,Forward,a,,,0,0,4.5
 167,Delap,Liam Delap,Nottingham Forest,Forward,a,100,,6,0,5.3
-201,Muñoz,Daniel Muñoz Mejía,Nottingham Forest,Defender,a,,,2,0,5.2
+201,Muñoz,Daniel Muñoz Mejía,Nottingham Forest,Defender,d,75,Knee injury - 75% chance of playing,2,0,5.2
 467,Sels,Matz Sels,Nottingham Forest,Goalkeeper,a,,,0,0,4.9
 468,John,John Victor Maciel Furtado,Nottingham Forest,Goalkeeper,a,,,0,0,4.4
 469,N.Williams,Neco Williams,Nottingham Forest,Defender,a,100,,1,0,4.7
@@ -603,13 +603,13 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 484,Hutchinson,Omari Hutchinson,Nottingham Forest,Midfielder,u,0,Has joined AC Milan on loan for the rest of the season,0,0,5.4
 485,Bakwa,Dilane Bakwa,Nottingham Forest,Midfielder,u,0,Has joined Lille on loan for the rest of the season,0,0,5.5
 486,McAtee,James McAtee,Nottingham Forest,Midfielder,a,100,,4,0,5.5
-487,Dominguez,Nicolás Domínguez,Nottingham Forest,Midfielder,d,75,Muscular injury - 75% chance of playing,0,0,4.7
+487,Dominguez,Nicolás Domínguez,Nottingham Forest,Midfielder,a,100,,0,0,4.7
 488,I.Sangaré,Ibrahim Sangaré,Nottingham Forest,Midfielder,a,100,,2,0,4.6
 489,Yates,Ryan Yates,Nottingham Forest,Midfielder,a,100,,0,0,4.3
 490,Wood,Chris Wood,Nottingham Forest,Forward,i,0,Hamstring injury - Expected back 5 Jan,0,0,5.6
 491,Igor Jesus,Igor Jesus Maciel da Cruz,Nottingham Forest,Forward,a,100,,2,0,5.6
 493,Kalimuendo,Arnaud Kalimuendo,Nottingham Forest,Forward,a,,,0,0,5.3
-558,Schlager,Xaver Schlager,Nottingham Forest,Midfielder,a,100,,1,0,4.9
+558,Schlager,Xaver Schlager,Nottingham Forest,Midfielder,d,75,Knee injury - 75% chance of playing,1,0,4.9
 581,Diomande,Ousmane Diomande,Nottingham Forest,Defender,a,,,4,0,5.3
 590,Benda,Steven Benda,Nottingham Forest,Goalkeeper,a,,,0,0,4.5
 679,McDonnell,Grady McDonnell,Nottingham Forest,Midfielder,a,,,0,0,4.5
@@ -656,7 +656,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 494,Vicario,Guglielmo Vicario,Tottenham,Goalkeeper,u,0,Has joined Juventus on loan for the rest of the season,0,0,4.5
 495,Austin,Brandon Austin,Tottenham,Goalkeeper,a,,,0,0,4.0
 496,Kinsky,Antonín Kinský,Tottenham,Goalkeeper,a,,,0,0,4.5
-497,Dubravka,Martin Dubravka,Tottenham,Goalkeeper,a,,,0,0,3.8
+497,Dubravka,Martin Dubravka,Tottenham,Goalkeeper,i,0,Unspecified injury - Expected back 3 Jan,0,0,3.8
 498,Senesi,Marcos Senesi Barón,Tottenham,Defender,a,,,1,0,5.6
 499,Pedro Porro,Pedro Porro Sauceda,Tottenham,Defender,a,100,,3,0,5.3
 500,Romero,Cristian Romero,Tottenham,Defender,u,0,Has joined Atletico Madrid permanently,0,0,5.0
