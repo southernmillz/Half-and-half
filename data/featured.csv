@@ -47,3 +47,33 @@ day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
 2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Fulham,Arsenal,2026-12-30T19:30Z,away,0.5271
 2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Newcastle,Nottingham Forest,2026-12-30T19:30Z,home_scores,0.802
 2026-12-30,featured_3,0.1647,2026-12-27T22:10Z,premier-league,Ipswich Town,Chelsea,2026-12-30T20:15Z,over_2,0.6027
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,serie-a,Cagliari,Genoa,2027-01-02T11:30Z,under_3,0.8085
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,serie-a,Torino,Venezia,2027-01-02T14:00Z,home_or_draw,0.8034
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,premier-league,Arsenal,Ipswich Town,2027-01-02T15:00Z,home,0.7726
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,premier-league,Liverpool,Coventry City,2027-01-02T15:00Z,over_1,0.8479
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,serie-a,Roma,Frosinone,2027-01-02T17:00Z,over_2,0.751
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,la-liga,Real Sociedad,Osasuna,2027-01-02T17:30Z,home_scores,0.8321
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,la-liga,Espanyol,Barcelona,2027-01-02T20:00Z,away,0.6586
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,ligue-1,Monaco,Nice,2027-01-02T20:00Z,home_scores,0.8375
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,ligue-1,Toulouse,Angers,2027-01-02T20:00Z,home_or_draw,0.8292
+2027-01-02,featured_1,0.077,2026-12-30T11:49Z,ligue-1,Troyes,Rennes,2027-01-02T20:00Z,over_2,0.633
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,premier-league,Brighton,Man United,2027-01-02T12:30Z,over_1,0.8359
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,la-liga,Rayo Vallecano,Atlético Madrid,2027-01-02T13:00Z,away_scores,0.8129
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,serie-a,Fiorentina,Lazio,2027-01-02T14:00Z,away_scores,0.8194
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,premier-league,Liverpool,Coventry City,2027-01-02T15:00Z,home,0.7222
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,ligue-1,Brest,Marseille,2027-01-02T16:00Z,both_score,0.618
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,serie-a,Roma,Frosinone,2027-01-02T17:00Z,home,0.6857
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,serie-a,Monza,AC Milan,2027-01-02T19:45Z,away_or_draw,0.7956
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,la-liga,Espanyol,Barcelona,2027-01-02T20:00Z,over_2,0.6088
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,ligue-1,Lorient,Auxerre,2027-01-02T20:00Z,home_or_draw,0.7702
+2027-01-02,featured_2,0.0533,2026-12-30T11:49Z,ligue-1,Troyes,Rennes,2027-01-02T20:00Z,over_1,0.8377
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,premier-league,Brighton,Man United,2027-01-02T12:30Z,home_or_draw,0.7603
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,la-liga,Rayo Vallecano,Atlético Madrid,2027-01-02T13:00Z,away_or_draw,0.7587
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,serie-a,Fiorentina,Lazio,2027-01-02T14:00Z,over_1,0.7712
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,serie-a,Torino,Venezia,2027-01-02T14:00Z,home_scores,0.8048
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,premier-league,Brentford,Crystal Palace,2027-01-02T15:00Z,over_1,0.834
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,premier-league,Liverpool,Coventry City,2027-01-02T15:00Z,over_2,0.6359
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,ligue-1,Brest,Marseille,2027-01-02T16:00Z,away_scores,0.8076
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,la-liga,Real Sociedad,Osasuna,2027-01-02T17:30Z,both_score,0.5836
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,serie-a,Monza,AC Milan,2027-01-02T19:45Z,away,0.584
+2027-01-02,featured_3,0.0316,2026-12-30T11:49Z,ligue-1,Toulouse,Angers,2027-01-02T20:00Z,home,0.6045

@@ -63,3 +63,21 @@ day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
 2027-01-01,goals,0.1305,2026-12-29T21:11Z,premier-league,Leeds United,Everton,2027-01-01T20:00Z,under_2,0.5052
 2027-01-01,mixed,0.3415,2026-12-29T21:11Z,premier-league,Leeds United,Everton,2027-01-01T20:00Z,home,0.5015
 2027-01-01,mixed,0.3415,2026-12-29T21:11Z,premier-league,Leeds United,Everton,2027-01-01T20:00Z,under_3,0.7244
+2027-01-02,steady,0.7173,2026-12-30T11:49Z,premier-league,Liverpool,Coventry City,2027-01-02T15:00Z,over_1,0.8479
+2027-01-02,steady,0.7173,2026-12-30T11:49Z,serie-a,Roma,Frosinone,2027-01-02T17:00Z,home_or_draw,0.846
+2027-01-02,winners,0.5579,2026-12-30T11:49Z,premier-league,Arsenal,Ipswich Town,2027-01-02T15:00Z,home,0.7726
+2027-01-02,winners,0.5579,2026-12-30T11:49Z,premier-league,Liverpool,Coventry City,2027-01-02T15:00Z,home,0.7222
+2027-01-02,goals,0.3023,2026-12-30T11:49Z,premier-league,Liverpool,Coventry City,2027-01-02T15:00Z,over_2,0.6359
+2027-01-02,goals,0.3023,2026-12-30T11:49Z,serie-a,Roma,Frosinone,2027-01-02T17:00Z,over_2,0.751
+2027-01-02,goals,0.3023,2026-12-30T11:49Z,ligue-1,Troyes,Rennes,2027-01-02T20:00Z,over_2,0.633
+2027-01-02,mixed,0.3989,2026-12-30T11:49Z,serie-a,Roma,Frosinone,2027-01-02T17:00Z,home,0.6857
+2027-01-02,mixed,0.3989,2026-12-30T11:49Z,ligue-1,Monaco,Nice,2027-01-02T20:00Z,home_scores,0.8375
+2027-01-02,mixed,0.3989,2026-12-30T11:49Z,ligue-1,Toulouse,Angers,2027-01-02T20:00Z,home_or_draw,0.8292
+2027-01-02,mixed,0.3989,2026-12-30T11:49Z,ligue-1,Troyes,Rennes,2027-01-02T20:00Z,over_1,0.8377
+2027-01-02,long,0.0502,2026-12-30T11:49Z,serie-a,Torino,Venezia,2027-01-02T14:00Z,home,0.5641
+2027-01-02,long,0.0502,2026-12-30T11:49Z,premier-league,Arsenal,Ipswich Town,2027-01-02T15:00Z,home,0.7726
+2027-01-02,long,0.0502,2026-12-30T11:49Z,premier-league,Liverpool,Coventry City,2027-01-02T15:00Z,home,0.7222
+2027-01-02,long,0.0502,2026-12-30T11:49Z,serie-a,Roma,Frosinone,2027-01-02T17:00Z,home,0.6857
+2027-01-02,long,0.0502,2026-12-30T11:49Z,serie-a,Monza,AC Milan,2027-01-02T19:45Z,away,0.584
+2027-01-02,long,0.0502,2026-12-30T11:49Z,la-liga,Espanyol,Barcelona,2027-01-02T20:00Z,away,0.6586
+2027-01-02,long,0.0502,2026-12-30T11:49Z,ligue-1,Toulouse,Angers,2027-01-02T20:00Z,home,0.6045
