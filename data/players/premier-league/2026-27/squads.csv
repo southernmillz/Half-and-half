@@ -3,10 +3,10 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 2,Arrizabalaga,Kepa Arrizabalaga Revuelta,Arsenal,Goalkeeper,a,,,0,0,4.9
 3,Meslier,Illan Meslier,Arsenal,Goalkeeper,a,,,0,0,4.8
 4,Gabriel,Gabriel dos Santos Magalhães,Arsenal,Defender,a,,,3,0,8.4
-5,J.Timber,Jurriën Timber,Arsenal,Defender,a,100,,2,0,6.5
+5,J.Timber,Jurriën Timber,Arsenal,Defender,a,100,,3,0,6.5
 6,Saliba,William Saliba,Arsenal,Defender,a,100,,1,0,6.0
 7,Lewis-Skelly,Myles Lewis-Skelly,Arsenal,Midfielder,a,,,2,0,5.2
-8,Calafiori,Riccardo Calafiori,Arsenal,Defender,a,100,,2,0,5.5
+8,Calafiori,Riccardo Calafiori,Arsenal,Defender,a,100,,2,0,5.4
 9,Hincapie,Piero Hincapié,Arsenal,Defender,a,100,,0,0,5.2
 10,White,Benjamin White,Arsenal,Defender,a,100,,1,0,5.2
 11,Mosquera,Cristhian Mosquera,Arsenal,Defender,a,100,,0,0,5.0
@@ -31,7 +31,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 29,M.Bizot,Marco Bizot,Aston Villa,Goalkeeper,a,100,,0,0,4.4
 30,Digne,Lucas Digne,Aston Villa,Defender,u,0,Has joined Paris Saint-Germain permanently,0,0,4.5
 32,Cash,Matty Cash,Aston Villa,Defender,a,100,,7,0,4.3
-33,Mings,Tyrone Mings,Aston Villa,Defender,a,100,,1,0,4.4
+33,Mings,Tyrone Mings,Aston Villa,Defender,s,0,Suspended until 16 Jan,1,1,4.4
 34,Pau,Pau Torres,Aston Villa,Defender,a,100,,1,0,4.4
 35,Bogarde,Lamare Bogarde,Aston Villa,Midfielder,a,,,0,0,4.8
 36,Maatsen,Ian Maatsen,Aston Villa,Defender,a,100,,3,0,4.4
@@ -48,8 +48,8 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 50,Burrowes,Bradley Burrowes,Aston Villa,Midfielder,a,,,0,0,4.3
 51,George Hemmings,George Hemmings,Aston Villa,Midfielder,a,100,,0,0,4.2
 52,Alysson,Alysson Edward Franco da Rocha dos Santos,Aston Villa,Midfielder,a,100,,4,0,5.1
-53,Manzambi,Johan Manzambi,Aston Villa,Midfielder,a,100,,2,0,6.3
-54,Gomes,Joao Gomes,Aston Villa,Midfielder,s,0,Suspended until 2 Jan,3,2,5.5
+53,Manzambi,Johan Manzambi,Aston Villa,Midfielder,a,100,,3,0,6.4
+54,Gomes,Joao Gomes,Aston Villa,Midfielder,a,100,,3,2,5.5
 55,Watkins,Ollie Watkins,Aston Villa,Forward,u,0,Has joined Al Hilal permanently,0,0,7.8
 56,Abraham,Tammy Abraham,Aston Villa,Forward,a,100,,0,0,5.5
 160,Garnacho,Alejandro Garnacho Ferreyra,Aston Villa,Midfielder,a,100,,0,0,5.6
@@ -61,7 +61,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 607,Lynch,Luka Lynch,Aston Villa,Midfielder,u,0,Has joined Oxford United on loan until January,0,0,4.5
 611,Wan-Bissaka,Aaron Wan-Bissaka,Aston Villa,Defender,a,100,,0,0,4.5
 618,Goretzka,Leon Goretzka,Aston Villa,Midfielder,i,0,Unspecified injury - Expected back 16 Jan,1,0,5.9
-630,Harwood-Bellis,Taylor Harwood-Bellis,Aston Villa,Defender,a,,,0,0,4.5
+630,Harwood-Bellis,Taylor Harwood-Bellis,Aston Villa,Defender,a,,,1,0,4.5
 631,Mbaye,Ibrahim Mbaye,Aston Villa,Midfielder,a,,,0,0,6.0
 667,Wright,James Wright,Aston Villa,Goalkeeper,a,,,0,0,4.0
 672,Cissé,Modou Kéba Cissé,Aston Villa,Defender,a,,,0,0,4.5
@@ -69,14 +69,14 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 58,Forster,Fraser Forster,Bournemouth,Goalkeeper,a,,,0,0,3.9
 59,Dennis,Will Dennis,Bournemouth,Goalkeeper,u,0,Has joined MK Dons permanently,0,0,4.0
 60,Hill,James Hill,Bournemouth,Defender,d,75,Head injury - 75% chance of playing,2,0,6.0
-61,Truffert,Adrien Truffert,Bournemouth,Defender,s,0,Suspended until 2 Jan,5,0,5.4
+61,Truffert,Adrien Truffert,Bournemouth,Defender,a,100,,5,0,5.4
 62,Diakité,Bafodé Diakité,Bournemouth,Defender,a,,,0,0,4.9
 63,Milosavljević,Veljko Milosavljevic,Bournemouth,Defender,a,100,,0,0,4.9
 64,Smith,Adam Smith,Bournemouth,Defender,a,,,4,0,4.5
 65,J.Araujo,Julián Araujo Zúñiga,Bournemouth,Defender,a,100,,0,0,4.4
 66,Soler,Julio Soler Barreto,Bournemouth,Defender,a,100,,0,0,4.0
 67,Rayan,Rayan Vitor Simplício Rocha,Bournemouth,Midfielder,a,,,0,0,6.3
-68,Tavernier,Marcus Tavernier,Bournemouth,Midfielder,a,,,4,0,6.7
+68,Tavernier,Marcus Tavernier,Bournemouth,Midfielder,a,,,4,0,6.6
 69,Scott,Alex Scott,Bournemouth,Midfielder,a,100,,3,0,5.9
 70,Kluivert,Justin Kluivert,Bournemouth,Midfielder,a,100,,1,1,5.9
 71,Cook,Lewis Cook,Bournemouth,Midfielder,a,,,3,0,4.8
@@ -100,7 +100,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 85,Van den Berg,Sepp van den Berg,Brentford,Defender,a,100,,0,0,4.9
 86,Lewis-Potter,Keane Lewis-Potter,Brentford,Midfielder,a,,,0,0,5.7
 87,Ajer,Kristoffer Ajer,Brentford,Defender,a,100,,3,0,4.8
-88,Kayode,Michael Kayode,Brentford,Defender,a,,,2,0,4.6
+88,Kayode,Michael Kayode,Brentford,Defender,a,,,3,0,4.6
 89,Henry,Rico Henry,Brentford,Defender,i,0,Hip injury - Unknown return date,0,0,4.3
 90,Hickey,Aaron Hickey,Brentford,Defender,i,0,Hamstring injury - Unknown return date,1,0,4.4
 92,Ji-soo,Kim Ji-soo,Brentford,Defender,a,,,0,0,4.4
@@ -163,7 +163,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 28,Martinez,Emiliano Martínez Romero,Chelsea,Goalkeeper,a,100,,1,0,4.9
 40,Rogers,Morgan Rogers,Chelsea,Midfielder,a,,,3,0,8.1
 101,Henderson,Jordan Henderson,Chelsea,Midfielder,a,100,,2,0,4.9
-136,Welbeck,Danny Welbeck,Chelsea,Forward,a,100,,0,0,5.7
+136,Welbeck,Danny Welbeck,Chelsea,Forward,d,75,Unspecified injury - 75% chance of playing,0,0,5.7
 140,Sánchez,Robert Lynch Sánchez,Chelsea,Goalkeeper,u,0,Has joined Como on loan for the rest of the season,0,0,4.9
 141,Jörgensen,Filip Jörgensen,Chelsea,Goalkeeper,u,0,Has joined RC Strasbourg on loan for the rest of the season,0,0,5.0
 142,James,Reece James,Chelsea,Defender,i,0,Knee injury - Unknown return date,1,0,5.2
@@ -180,11 +180,11 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 156,Neto,Pedro Lomba Neto,Chelsea,Midfielder,a,,,4,0,6.6
 157,Estêvão,Estêvão Almeida de Oliveira Gonçalves,Chelsea,Midfielder,a,,,0,0,6.3
 158,Gittens,Jamie Bynoe-Gittens,Chelsea,Midfielder,a,100,,0,0,5.8
-159,Caicedo,Moisés Caicedo Corozo,Chelsea,Midfielder,a,100,,3,0,5.3
+159,Caicedo,Moisés Caicedo Corozo,Chelsea,Midfielder,a,100,,4,0,5.3
 161,Lavia,Roméo Lavia,Chelsea,Midfielder,a,,,3,0,5.0
 163,D.Essugo,Dário Luís Essugo,Chelsea,Midfielder,u,0,Has joined RC Strasbourg on loan for the rest of the season,0,0,4.5
 164,Quenda,Geovany Quenda,Chelsea,Midfielder,a,100,,0,0,5.2
-165,João Pedro,João Pedro Junqueira de Jesus,Chelsea,Forward,a,100,,1,0,7.7
+165,João Pedro,João Pedro Junqueira de Jesus,Chelsea,Forward,a,100,,1,0,7.8
 168,Marc Guiu,Marc Guiu Paz,Chelsea,Forward,u,0,Has joined RB Leipzig permanently,0,0,5.0
 169,Mheuka,Shumaira Mheuka,Chelsea,Forward,a,,,0,0,4.5
 170,Emegha,Emmanuel Emegha,Chelsea,Forward,i,0,Hamstring injury - Unknown return date,1,0,4.9
@@ -192,13 +192,14 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 560,Penders,Mike Penders,Chelsea,Goalkeeper,a,,,1,0,4.4
 561,Anselmino,Aaron Anselmino,Chelsea,Defender,i,0,Thigh injury - Unknown return date,0,0,4.5
 568,Barco,Valentín Barco,Chelsea,Midfielder,a,,,2,0,5.3
-583,Chavarria,Pep Chavarría,Chelsea,Defender,a,100,,1,0,4.9
+583,Chavarria,Pep Chavarría,Chelsea,Defender,a,100,,2,0,4.9
 662,Nicoll-Jazuli,Mahdi Nicoll-Jazuli,Chelsea,Midfielder,a,,,0,0,4.5
 669,Sharman-Lowe,Teddy Sharman-Lowe,Chelsea,Goalkeeper,a,,,0,0,3.9
 670,Subuloye,Olutayo Subuloye,Chelsea,Defender,a,,,0,0,4.0
 690,Watson,Reggie Watson,Chelsea,Midfielder,a,,,0,0,4.5
+693,Ezenwata,Chizaram Ezenwata,Chelsea,Forward,a,,,0,0,4.5
 91,Pinnock,Ethan Pinnock,Coventry City,Defender,a,,,2,0,4.5
-104,Onyeka,Frank Onyeka,Coventry City,Midfielder,a,100,,1,0,4.7
+104,Onyeka,Frank Onyeka,Coventry City,Midfielder,s,0,Suspended until 6 Jan,0,1,4.7
 110,Rushworth,Carl Rushworth,Coventry City,Goalkeeper,a,,,0,0,4.4
 171,Dovin,Oliver Dovin,Coventry City,Goalkeeper,u,0,not included in squad.,0,0,4.0
 172,Wilson,Ben Wilson,Coventry City,Goalkeeper,a,,,0,0,4.3
@@ -228,17 +229,17 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 196,Markelo,Jahnoah Markelo,Coventry City,Forward,u,0,Has joined Shabab Al-Ahli Dubai permanently,0,0,5.0
 197,Bassette,Norman Bassette,Coventry City,Forward,u,0,Has joined KVC Westerlo on loan for the rest of the season,0,0,4.5
 492,Awoniyi,Taiwo Awoniyi,Coventry City,Forward,i,0,Ankle injury - Unknown return date,0,1,5.3
-575,Yirenkyi,Caleb Yirenkyi,Coventry City,Midfielder,s,0,Suspended until 2 Jan,5,0,4.6
+575,Yirenkyi,Caleb Yirenkyi,Coventry City,Midfielder,a,100,,5,0,4.6
 584,Hamer,Gustavo Hamer,Coventry City,Midfielder,a,,,3,0,5.2
 599,Cherif,Sidiki Cherif,Coventry City,Forward,a,,,0,0,5.0
 623,Bentley,Dan Bentley,Coventry City,Goalkeeper,a,,,0,0,3.9
 655,Gboho,Yann Gboho,Coventry City,Midfielder,a,,,0,0,5.5
-656,Mfuni,Stephen Mfuni,Coventry City,Defender,a,,,0,0,4.0
+656,Mfuni,Stephen Mfuni,Coventry City,Defender,a,,,1,0,4.0
 42,Guessand,Evann Guessand,Crystal Palace,Midfielder,a,100,,0,0,5.3
 153,Disasi,Axel Disasi,Crystal Palace,Defender,a,100,,1,1,4.4
-198,Henderson,Dean Henderson,Crystal Palace,Goalkeeper,a,100,,0,0,4.9
+198,Henderson,Dean Henderson,Crystal Palace,Goalkeeper,a,100,,1,0,4.9
 199,Benitez,Walter Benítez,Crystal Palace,Goalkeeper,a,,,0,0,4.4
-202,Richards,Chris Richards,Crystal Palace,Defender,a,,,3,0,4.8
+202,Richards,Chris Richards,Crystal Palace,Defender,a,,,4,0,4.8
 203,Canvot,Jaydee Canvot,Crystal Palace,Defender,a,100,,2,0,4.7
 204,Mitchell,Tyrick Mitchell,Crystal Palace,Defender,a,100,,0,0,4.2
 205,Sosa,Borna Sosa,Crystal Palace,Defender,u,0,Has joined FC Cologne on loan for the rest of the season,0,0,4.5
@@ -302,7 +303,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 251,Lecomte,Benjamin Lecomte,Fulham,Goalkeeper,i,0,Achilles injury - Unknown return date,0,0,3.9
 252,McNally,Alfie McNally,Fulham,Goalkeeper,u,0,Has joined York City on loan for the rest of the season,0,0,4.0
 253,Andersen,Joachim Andersen,Fulham,Defender,a,100,,1,0,5.0
-254,Robinson,Antonee Robinson,Fulham,Defender,a,100,,1,1,4.3
+254,Robinson,Antonee Robinson,Fulham,Defender,a,100,,2,1,4.3
 255,J.Cuenca,Jorge Cuenca Barreno,Fulham,Defender,a,,,1,0,4.4
 256,Tete,Kenny Tete,Fulham,Defender,a,100,,2,0,4.4
 257,Bassey,Calvin Bassey,Fulham,Defender,a,100,,6,0,4.5
@@ -319,7 +320,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 271,Muniz,Rodrigo Muniz Carvalho,Fulham,Forward,a,,,3,0,5.3
 272,Kusi-Asare,Jonah Kusi-Asare,Fulham,Forward,a,,,0,0,4.2
 569,Gonzalo,Gonzalo García,Fulham,Forward,a,,,1,0,5.5
-570,Palacios,César Palacios,Fulham,Midfielder,a,,,1,0,5.2
+570,Palacios,César Palacios,Fulham,Midfielder,a,,,1,0,5.1
 580,Charles,Shea Charles,Fulham,Midfielder,a,100,,5,0,4.9
 610,De Fougerolles,Luc De Fougerolles,Fulham,Defender,u,0,has joined  Real Salt Lake on loan for the rest of the seaon.,0,0,4.0
 626,Zepa,Macaulay Zepa,Fulham,Midfielder,a,,,0,0,4.3
@@ -351,7 +352,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 292,Ömür,Abdülkadir Ömür,Hull City,Midfielder,a,,,0,0,4.8
 293,Kamara,Abu Kamara,Hull City,Midfielder,u,0,Has joined Portsmouth permanently,0,0,5.0
 294,Zambrano,Óscar Zambrano,Hull City,Midfielder,a,100,,0,0,4.4
-295,McBurnie,Oli McBurnie,Hull City,Forward,i,0,Thigh injury - Unknown return date,6,0,5.5
+295,McBurnie,Oli McBurnie,Hull City,Forward,i,0,Thigh injury - Unknown return date,6,0,5.4
 296,Akintola,David Akintola,Hull City,Midfielder,u,0,Has joined Omonoia FC permanently,0,0,5.0
 297,Gyabi,Darko Gyabi,Hull City,Midfielder,d,75,Thigh injury - 75% chance of playing,0,0,4.4
 298,Destan,Enis Destan,Hull City,Forward,u,0,Has joined Konyaspor permanently,0,0,4.5
@@ -363,7 +364,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 574,Hjertø-Dahl,Jens Hjertø-Dahl,Hull City,Midfielder,a,,,0,0,4.7
 576,Stroud,Elliot Stroud,Hull City,Midfielder,i,0,Calf injury - Unknown return date,3,0,4.8
 585,Herrington,Lucas Herrington,Hull City,Defender,a,,,1,0,3.9
-586,Mendy,Nobel Mendy,Hull City,Defender,d,75,Thigh injury - 75% chance of playing,4,0,4.1
+586,Mendy,Nobel Mendy,Hull City,Defender,i,0,Hamstring injury - Expected back 31 Jan,4,0,4.1
 589,Gourna-Douath,Lucas Gourna-Douath,Hull City,Midfielder,a,100,,5,0,4.9
 617,Cho,Mohamed-Ali Cho,Hull City,Midfielder,a,100,,0,0,5.0
 632,Ansah,Ilyas Ansah,Hull City,Forward,a,100,,0,0,4.9
@@ -373,23 +374,23 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 645,Mouzakitis,Christos Mouzakitis,Hull City,Midfielder,a,,,0,0,5.0
 692,Robinson,Ben Robinson,Hull City,Defender,a,,,0,0,4.0
 259,Diop,Issa Diop,Ipswich Town,Defender,a,,,4,0,3.8
-267,Lukić,Saša Lukić,Ipswich Town,Midfielder,a,100,,4,0,4.9
+267,Lukić,Saša Lukić,Ipswich Town,Midfielder,d,75,Unspecified injury - 75% chance of playing,4,0,4.9
 300,Walton,Christian Walton,Ipswich Town,Goalkeeper,a,,,3,0,4.4
 301,Palmer,Alex Palmer,Ipswich Town,Goalkeeper,a,,,0,0,3.8
 302,Button,David Button,Ipswich Town,Goalkeeper,a,,,0,0,3.9
 303,Kipré,Cédric Kipré,Ipswich Town,Defender,a,,,1,0,3.8
-304,O'Shea,Dara O'Shea,Ipswich Town,Defender,a,,,0,0,3.9
+304,O'Shea,Dara O'Shea,Ipswich Town,Defender,a,,,0,0,3.8
 305,Davis,Leif Davis,Ipswich Town,Defender,a,100,,3,0,3.9
 306,Greaves,Jacob Greaves,Ipswich Town,Defender,a,,,2,0,3.8
 307,Johnson,Ben Johnson,Ipswich Town,Defender,u,0,Has joined Stoke City on loan for the rest of the season,0,0,4.0
 308,Furlong,Darnell Furlong,Ipswich Town,Defender,i,0,Knee injury - Unknown return date,0,0,3.8
-309,Núñez,Marcelino Núñez,Ipswich Town,Midfielder,a,,,0,0,4.7
+309,Núñez,Marcelino Núñez,Ipswich Town,Midfielder,a,,,1,0,4.7
 310,Matusiwa,Azor Matusiwa,Ipswich Town,Midfielder,a,100,,0,0,4.9
 311,Burns,Wes Burns,Ipswich Town,Midfielder,u,0,Has joined Leicester City permanently,0,0,5.0
 312,Taylor,Jack Taylor,Ipswich Town,Midfielder,a,100,,0,0,4.4
 313,Clarke,Jack Clarke,Ipswich Town,Midfielder,a,,,2,0,5.1
 314,Ogbene,Chiedozie Ogbene,Ipswich Town,Midfielder,u,0,Has joined Lincoln City on loan until January,0,0,4.9
-315,Fatawu,Abdul Fatawu,Ipswich Town,Midfielder,a,100,,3,1,5.3
+315,Fatawu,Abdul Fatawu,Ipswich Town,Midfielder,a,100,,4,1,5.3
 316,Emersonn,Emersonn Correia da Silva,Ipswich Town,Forward,a,100,,1,0,5.2
 317,Hirst,George Hirst,Ipswich Town,Forward,u,0,Has joined Stoke City permanently,0,0,5.0
 318,Philogene,Jaden Philogene,Ipswich Town,Midfielder,a,100,,0,0,5.3
@@ -431,7 +432,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 347,Nmecha,Lukas Nmecha,Leeds United,Forward,a,100,,0,0,5.2
 348,Piroe,Joël Piroe,Leeds United,Forward,u,0,Has joined West Ham United on loan for the rest of the season,0,0,5.0
 349,Mateo Joseph,Mateo Joseph Fernández-Regatillo,Leeds United,Forward,i,0,Knee injury - Unknown return date,0,0,4.4
-385,Trafford,James Trafford,Leeds United,Goalkeeper,a,,,0,0,5.2
+385,Trafford,James Trafford,Leeds United,Goalkeeper,a,,,0,0,5.3
 598,Elvedi,Nico Elvedi,Leeds United,Defender,a,100,,2,0,4.5
 603,Lienou,Jayden Lienou,Leeds United,Defender,a,,,0,0,3.9
 604,Cresswell,Alfie Cresswell,Leeds United,Midfielder,a,,,0,0,4.4
@@ -448,7 +449,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 355,Davies,Harvey Davies,Liverpool,Goalkeeper,a,,,0,0,3.9
 356,Virgil,Virgil van Dijk,Liverpool,Defender,d,50,Knee injury - 50% chance of playing,3,0,6.4
 357,Frimpong,Jeremie Frimpong,Liverpool,Defender,a,100,,2,0,5.1
-358,Kerkez,Milos Kerkez,Liverpool,Defender,s,0,Suspended until 2 Jan,5,0,5.2
+358,Kerkez,Milos Kerkez,Liverpool,Defender,a,100,,5,0,5.2
 359,Gomez,Joe Gomez,Liverpool,Defender,a,100,,1,0,4.9
 360,Bradley,Conor Bradley,Liverpool,Defender,i,0,Knee injury - Unknown return date,0,0,4.9
 361,Lucky,Wellity Lucky,Liverpool,Defender,a,,,0,0,3.9
@@ -462,7 +463,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 369,Ngumoha,Rio Ngumoha,Liverpool,Midfielder,a,,,0,0,5.7
 370,Chiesa,Federico Chiesa,Liverpool,Midfielder,a,100,,0,0,5.3
 371,Gravenberch,Ryan Gravenberch,Liverpool,Midfielder,i,0,Foot injury - Unknown return date,0,1,5.8
-372,Mac Allister,Alexis Mac Allister,Liverpool,Midfielder,a,100,,5,0,5.4
+372,Mac Allister,Alexis Mac Allister,Liverpool,Midfielder,a,100,,6,0,5.4
 373,C.Jones,Curtis Jones,Liverpool,Midfielder,u,0,Has joined Internazionale permanently,0,0,5.5
 374,Endo,Endo Wataru,Liverpool,Midfielder,i,0,Muscular injury - Expected back 30 Jan,0,0,4.8
 375,Nyoni,Trey Nyoni,Liverpool,Midfielder,a,,,2,0,4.8
@@ -474,8 +475,8 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 381,Koumas,Lewis Koumas,Liverpool,Midfielder,a,,,0,0,4.8
 382,Danns,Jayden Danns,Liverpool,Forward,a,100,,0,0,4.5
 383,Elliott,Harvey Elliott,Liverpool,Midfielder,u,0,Has joined Valencia on loan for the rest of the season,0,0,5.4
-579,Araujo,Ronald Araujo,Liverpool,Defender,a,100,,5,0,5.5
-627,Barcola,Bradley Barcola,Liverpool,Midfielder,a,100,,4,1,8.0
+579,Araujo,Ronald Araujo,Liverpool,Defender,a,100,,6,0,5.5
+627,Barcola,Bradley Barcola,Liverpool,Midfielder,d,75,Leg injury - 75% chance of playing,4,1,7.9
 678,Chambers,Luke Chambers,Liverpool,Defender,a,,,0,0,4.0
 682,Ndiaye,Talla Ndiaye,Liverpool,Defender,a,,,0,0,4.0
 688,Wright,Will Wright,Liverpool,Forward,a,,,0,0,4.5
@@ -514,12 +515,12 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 653,Samba,Floyd Samba,Man City,Midfielder,a,,,0,0,4.4
 43,Tielemans,Youri Tielemans,Man United,Midfielder,a,100,,1,0,5.5
 131,Baleba,Carlos Baleba,Man United,Midfielder,i,0,Hamstring injury - Expected back 1 Feb,0,0,4.8
-162,Andrey Santos,Andrey Nascimento dos Santos,Man United,Midfielder,a,,,4,0,4.6
+162,Andrey Santos,Andrey Nascimento dos Santos,Man United,Midfielder,s,0,Suspended until 7 Jan,5,0,4.6
 325,Darlow,Karl Darlow,Man United,Goalkeeper,a,100,,0,0,4.4
 412,Lammens,Senne Lammens,Man United,Goalkeeper,a,,,0,0,4.7
 413,Bayindir,Altay Bayındır,Man United,Goalkeeper,u,0,Has joined Celta Vigo on loan for the rest of the season,0,0,4.5
 414,Heaton,Tom Heaton,Man United,Goalkeeper,a,100,,0,0,4.0
-415,Dorgu,Patrick Dorgu,Man United,Midfielder,a,100,,2,0,5.7
+415,Dorgu,Patrick Dorgu,Man United,Midfielder,a,100,,3,0,5.7
 416,De Ligt,Matthijs de Ligt,Man United,Defender,d,25,Unspecified injury - 25% chance of playing,1,0,4.9
 417,Dalot,Diogo Dalot Teixeira,Man United,Defender,a,,,2,0,4.6
 418,Maguire,Harry Maguire,Man United,Defender,a,100,,6,0,4.5
@@ -535,7 +536,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 428,Cunha,Matheus Santos Carneiro da Cunha,Man United,Midfielder,d,50,Unspecified injury - 50% chance of playing,0,0,7.7
 429,Rashford,Marcus Rashford,Man United,Midfielder,a,100,,1,0,6.9
 430,Mount,Mason Mount,Man United,Midfielder,i,0,Unspecified injury - Unknown return date,1,0,5.4
-431,Amad,Amad Diallo,Man United,Midfielder,a,100,,0,0,5.6
+431,Amad,Amad Diallo,Man United,Midfielder,a,100,,1,0,5.6
 432,Mainoo,Kobbie Mainoo,Man United,Midfielder,a,100,,1,0,5.5
 433,Ugarte,Manuel Ugarte Ribeiro,Man United,Midfielder,i,0,Knee injury - Unknown return date,0,0,5.0
 434,J.Fletcher,Jack Fletcher,Man United,Midfielder,a,,,0,0,4.8
@@ -544,7 +545,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 437,Bendito Mantato,Bendito Mantato,Man United,Midfielder,a,,,0,0,4.3
 438,Fletcher,Tyler Fletcher,Man United,Midfielder,a,,,0,0,4.3
 439,Šeško,Benjamin Sesko,Man United,Forward,i,0,Shin injury - Unknown return date,0,0,6.8
-440,Zirkzee,Joshua Zirkzee,Man United,Forward,a,100,,1,0,5.3
+440,Zirkzee,Joshua Zirkzee,Man United,Forward,a,100,,1,0,5.2
 441,Obi,Chido Obi,Man United,Forward,u,0,Has joined Willem II on loan for the rest of the season,0,0,4.5
 683,Armer,Daniel Armer,Man United,Defender,a,,,0,0,4.0
 684,Munro,Reece Munro,Man United,Defender,a,,,0,0,4.0
@@ -555,15 +556,15 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 445,Thiaw,Malick Thiaw,Newcastle,Defender,a,100,,2,0,4.9
 446,Schär,Fabian Schär,Newcastle,Defender,a,100,,3,0,4.8
 447,Botman,Sven Botman,Newcastle,Defender,a,100,,2,0,4.9
-448,Burn,Dan Burn,Newcastle,Defender,a,100,,4,0,4.8
+448,Burn,Dan Burn,Newcastle,Defender,s,0,Suspended until 16 Jan,4,1,4.8
 449,Hall,Lewis Hall,Newcastle,Defender,a,100,,2,0,5.3
 450,Livramento,Tino Livramento,Newcastle,Defender,i,0,Hamstring injury - Unknown return date,1,0,4.8
 451,A.Murphy,Alex Murphy,Newcastle,Defender,u,0,Has joined FC Kaiserslautern on loan for the rest of the season,0,0,4.0
-453,Barnes,Harvey Barnes,Newcastle,Midfielder,a,,,1,0,6.7
+453,Barnes,Harvey Barnes,Newcastle,Midfielder,a,,,1,0,6.8
 454,Elanga,Anthony Elanga,Newcastle,Midfielder,a,100,,2,0,5.9
 456,J.Ramsey,Jacob Ramsey,Newcastle,Midfielder,a,100,,4,1,4.8
 457,J.Murphy,Jacob Murphy,Newcastle,Midfielder,a,,,3,0,5.9
-458,Joelinton,Joelinton Cássio Apolinário de Lira,Newcastle,Midfielder,a,100,,3,0,5.4
+458,Joelinton,Joelinton Cássio Apolinário de Lira,Newcastle,Midfielder,a,100,,4,0,5.4
 459,L.Miley,Lewis Miley,Newcastle,Midfielder,a,100,,3,0,5.5
 460,Willock,Joe Willock,Newcastle,Midfielder,a,100,,0,0,5.0
 461,Touré,Bazoumana Touré,Newcastle,Midfielder,a,100,,0,0,5.6
@@ -589,7 +590,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 468,John,John Victor Maciel Furtado,Nottingham Forest,Goalkeeper,a,,,0,0,4.4
 469,N.Williams,Neco Williams,Nottingham Forest,Defender,a,100,,1,0,4.7
 470,Morato,Felipe Rodrigues da Silva,Nottingham Forest,Defender,u,0,Has joined West Ham on loan for the rest of the season,0,0,5.0
-471,Milenković,Nikola Milenković,Nottingham Forest,Defender,a,100,,2,0,5.4
+471,Milenković,Nikola Milenković,Nottingham Forest,Defender,a,100,,3,0,5.4
 472,Murillo,Murillo Costa dos Santos,Nottingham Forest,Defender,a,100,,5,0,5.5
 473,Aina,Ola Aina,Nottingham Forest,Defender,a,,,3,0,4.0
 474,Jair Cunha,Jair Paula da Cunha Filho,Nottingham Forest,Defender,a,100,,2,0,4.4
@@ -611,7 +612,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 491,Igor Jesus,Igor Jesus Maciel da Cruz,Nottingham Forest,Forward,a,100,,2,0,5.6
 493,Kalimuendo,Arnaud Kalimuendo,Nottingham Forest,Forward,a,,,0,0,5.3
 558,Schlager,Xaver Schlager,Nottingham Forest,Midfielder,a,100,,1,0,4.9
-581,Diomande,Ousmane Diomande,Nottingham Forest,Defender,a,,,4,0,5.3
+581,Diomande,Ousmane Diomande,Nottingham Forest,Defender,d,75,Illness - 75% chance of playing,4,0,5.3
 590,Benda,Steven Benda,Nottingham Forest,Goalkeeper,a,,,0,0,4.5
 679,McDonnell,Grady McDonnell,Nottingham Forest,Midfielder,a,,,0,0,4.5
 501,Danso,Kevin Danso,Sunderland,Defender,a,100,,1,1,5.0
@@ -625,11 +626,11 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 536,Reinildo,Reinildo Mandava,Sunderland,Defender,a,100,,1,1,4.4
 537,Seelt,Jenson Seelt,Sunderland,Defender,u,0,Has joined Swansea City on loan for the rest of the season,0,0,4.5
 538,Hjelde,Leo Fuhr Hjelde,Sunderland,Defender,u,0,Has joined KV Mechelen on loan for the rest of the season,0,0,4.0
-539,O'Nien,Luke O'Nien,Sunderland,Defender,a,,,3,0,3.9
+539,O'Nien,Luke O'Nien,Sunderland,Defender,a,,,4,0,3.9
 540,Masuaku,Arthur Masuaku,Sunderland,Defender,u,0,Has joined Konyaspor permanently,0,0,4.0
 541,Meunier,Thomas Meunier,Sunderland,Defender,d,25,Muscular injury - 25% chance of playing,1,1,4.4
 542,E.Le Fée,Enzo Le Fée,Sunderland,Midfielder,a,100,,1,0,5.6
-543,Diarra,Habib Diarra,Sunderland,Midfielder,d,75,Unspecified injury - 75% chance of playing,0,0,5.3
+543,Diarra,Habib Diarra,Sunderland,Midfielder,d,50,Unspecified injury - 50% chance of playing,0,0,5.3
 544,Xhaka,Granit Xhaka,Sunderland,Midfielder,i,0,Calf injury - Unknown return date,2,0,5.2
 545,Sadiki,Noah Sadiki,Sunderland,Midfielder,a,100,,2,0,4.7
 546,Adingra,Simon Adingra,Sunderland,Midfielder,u,0,Has joined Ajax on loan for the rest of the season,0,0,4.9
@@ -637,10 +638,10 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 548,Rigg,Chris Rigg,Sunderland,Midfielder,d,50,Unspecified injury - 50% chance of playing,1,0,4.7
 549,Talbi,Chemsdine Talbi,Sunderland,Midfielder,i,0,Hamstring injury - Expected back 16 Jan,0,0,5.2
 550,Jocelin.T,Djiamgone Jocelin Ta Bi,Sunderland,Midfielder,a,,,1,0,4.9
-551,N.Angulo,Nilson Angulo,Sunderland,Midfielder,s,0,Suspended until 2 Jan,5,0,4.9
+551,N.Angulo,Nilson Angulo,Sunderland,Midfielder,a,100,,5,0,4.9
 552,Brobbey,Brian Brobbey,Sunderland,Forward,i,0,Unspecified injury - Unknown return date,2,0,5.6
 553,Isidor,Wilson Isidor,Sunderland,Forward,a,100,,0,0,5.3
-612,Methalie,Dayann Méthalie,Sunderland,Defender,a,100,,1,0,4.5
+612,Methalie,Dayann Méthalie,Sunderland,Defender,d,50,Unspecified injury - 50% chance of playing,1,0,4.5
 613,Ahoka,Jules Ahoka,Sunderland,Midfielder,a,,,2,0,4.4
 646,Fofana,Malick Fofana,Sunderland,Midfielder,a,,,0,0,5.3
 651,J.Angulo,Juan Angulo,Sunderland,Forward,a,,,0,0,4.4
@@ -649,6 +650,8 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 675,Proctor,Tom Proctor,Sunderland,Midfielder,a,,,0,0,4.5
 677,Jones,Jenson Jones,Sunderland,Defender,a,,,0,0,4.0
 685,Whittaker,Jack Whittaker,Sunderland,Midfielder,a,,,0,0,4.5
+694,Kindon,Ben Kindon,Sunderland,Defender,a,,,0,0,4.0
+695,Scott,Felix Scott,Sunderland,Midfielder,a,,,0,0,4.5
 112,Van Hecke,Jan Paul van Hecke,Tottenham,Defender,a,100,,3,0,5.1
 147,Tosin,Tosin Adarabioyo,Tottenham,Defender,i,0,Calf injury - Expected back 6 Jan,0,0,4.3
 401,Marmoush,Omar Marmoush,Tottenham,Forward,n,0,Ineligible to face parent club - Expected back 6 Jan,1,0,7.0
@@ -670,7 +673,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 509,Byfield,Jun'ai Byfield,Tottenham,Defender,a,,,0,0,4.0
 510,Rowswell,James Rowswell,Tottenham,Defender,a,,,0,0,3.9
 511,Souza,João Victor de Souza Menezes,Tottenham,Defender,u,0,Has joined FC Porto on loan for the rest of the season,0,0,4.0
-512,Kudus,Mohammed Kudus,Tottenham,Midfielder,d,75,Knee injury - 75% chance of playing,2,0,6.4
+512,Kudus,Mohammed Kudus,Tottenham,Midfielder,d,75,Knee injury - 75% chance of playing,2,0,6.3
 513,Xavi,Xavi Simons,Tottenham,Midfielder,i,0,Knee injury - Unknown return date,0,0,5.9
 514,Tel,Mathys Tel,Tottenham,Midfielder,a,100,,1,0,5.6
 515,Maddison,James Maddison,Tottenham,Midfielder,a,100,,3,0,6.3
