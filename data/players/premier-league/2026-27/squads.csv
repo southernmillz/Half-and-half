@@ -601,7 +601,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 479,Bindon,Tyler Bindon,Nottingham Forest,Defender,u,0,Has joined Charlton Athletic on loan for the rest of the season,0,0,4.0
 480,Gibbs-White,Morgan Gibbs-White,Nottingham Forest,Midfielder,a,100,,0,0,7.9
 482,Hudson-Odoi,Callum Hudson-Odoi,Nottingham Forest,Midfielder,a,100,,1,0,5.7
-483,Ndoye,Dan Ndoye,Nottingham Forest,Midfielder,d,75,Thigh injury - 75% chance of playing,2,0,5.4
+483,Ndoye,Dan Ndoye,Nottingham Forest,Midfielder,d,25,Thigh injury - 25% chance of playing,2,0,5.4
 484,Hutchinson,Omari Hutchinson,Nottingham Forest,Midfielder,u,0,Has joined AC Milan on loan for the rest of the season,0,0,5.4
 485,Bakwa,Dilane Bakwa,Nottingham Forest,Midfielder,u,0,Has joined Lille on loan for the rest of the season,0,0,5.5
 486,McAtee,James McAtee,Nottingham Forest,Midfielder,a,100,,4,0,5.5

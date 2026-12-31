@@ -81,3 +81,20 @@ day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
 2027-01-02,long,0.0502,2026-12-30T11:49Z,serie-a,Monza,AC Milan,2027-01-02T19:45Z,away,0.584
 2027-01-02,long,0.0502,2026-12-30T11:49Z,la-liga,Espanyol,Barcelona,2027-01-02T20:00Z,away,0.6586
 2027-01-02,long,0.0502,2026-12-30T11:49Z,ligue-1,Toulouse,Angers,2027-01-02T20:00Z,home,0.6045
+2027-01-03,steady,0.7101,2026-12-31T17:52Z,ligue-1,Paris FC,Le Havre,2027-01-03T16:15Z,home_scores,0.8382
+2027-01-03,steady,0.7101,2026-12-31T17:52Z,premier-league,Man City,Tottenham,2027-01-03T16:30Z,home_scores,0.8472
+2027-01-03,winners,0.5642,2026-12-31T17:52Z,serie-a,Inter,Sassuolo,2027-01-03T11:30Z,home,0.7531
+2027-01-03,winners,0.5642,2026-12-31T17:52Z,la-liga,Real Madrid,Getafe,2027-01-03T15:15Z,home,0.7492
+2027-01-03,goals,0.2963,2026-12-31T17:52Z,serie-a,Inter,Sassuolo,2027-01-03T11:30Z,over_2,0.7393
+2027-01-03,goals,0.2963,2026-12-31T17:52Z,premier-league,Chelsea,Newcastle,2027-01-03T14:00Z,both_score,0.622
+2027-01-03,goals,0.2963,2026-12-31T17:52Z,la-liga,Real Madrid,Getafe,2027-01-03T15:15Z,not_both,0.6442
+2027-01-03,mixed,0.392,2026-12-31T17:52Z,serie-a,Como,Lecce,2027-01-03T14:00Z,home,0.688
+2027-01-03,mixed,0.392,2026-12-31T17:52Z,ligue-1,Paris FC,Le Havre,2027-01-03T16:15Z,home_or_draw,0.8286
+2027-01-03,mixed,0.392,2026-12-31T17:52Z,la-liga,Málaga,Elche,2027-01-03T17:30Z,away_scores,0.8293
+2027-01-03,mixed,0.392,2026-12-31T17:52Z,la-liga,Racing Santander,Athletic Bilbao,2027-01-03T17:30Z,over_1,0.8291
+2027-01-03,long,0.0744,2026-12-31T17:52Z,serie-a,Inter,Sassuolo,2027-01-03T11:30Z,home,0.7531
+2027-01-03,long,0.0744,2026-12-31T17:52Z,la-liga,Villarreal,Sevilla,2027-01-03T13:00Z,home,0.5593
+2027-01-03,long,0.0744,2026-12-31T17:52Z,serie-a,Como,Lecce,2027-01-03T14:00Z,home,0.688
+2027-01-03,long,0.0744,2026-12-31T17:52Z,la-liga,Real Madrid,Getafe,2027-01-03T15:15Z,home,0.7492
+2027-01-03,long,0.0744,2026-12-31T17:52Z,ligue-1,Paris FC,Le Havre,2027-01-03T16:15Z,home,0.601
+2027-01-03,long,0.0744,2026-12-31T17:52Z,premier-league,Man City,Tottenham,2027-01-03T16:30Z,home,0.5701
