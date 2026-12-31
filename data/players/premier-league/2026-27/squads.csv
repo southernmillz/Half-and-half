@@ -80,7 +80,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 69,Scott,Alex Scott,Bournemouth,Midfielder,a,100,,3,0,5.9
 70,Kluivert,Justin Kluivert,Bournemouth,Midfielder,a,100,,1,1,5.9
 71,Cook,Lewis Cook,Bournemouth,Midfielder,a,,,3,0,4.8
-72,Gannon-Doak,Ben Gannon-Doak,Bournemouth,Midfielder,a,100,,0,0,4.7
+72,Gannon-Doak,Ben Gannon-Doak,Bournemouth,Midfielder,i,0,Concussion - Expected back 5 Jan,0,0,4.7
 73,Adams,Tyler Adams,Bournemouth,Midfielder,a,100,,4,0,5.0
 74,Brooks,David Brooks,Bournemouth,Midfielder,a,100,,1,0,4.9
 75,Christie,Ryan Christie,Bournemouth,Midfielder,s,0,Suspended until 5 Jan,5,0,5.0
@@ -268,8 +268,8 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 588,Khalaili,Anan Khalaili,Crystal Palace,Defender,a,100,,4,0,4.9
 595,Gozo,Zavier Gozo,Crystal Palace,Midfielder,a,,,0,0,4.8
 633,Ahanor,Honest Ahanor,Crystal Palace,Defender,i,0,Hamstring injury - Expected back 6 Jan,0,0,4.5
-643,Chilwell,Ben Chilwell,Crystal Palace,Defender,d,50,Calf injury - 50% chance of playing,2,0,4.3
-644,Timber,Quinten Timber,Crystal Palace,Midfielder,i,0,Ankle injury - Expected back 2 Jan,0,0,4.8
+643,Chilwell,Ben Chilwell,Crystal Palace,Defender,i,0,Calf injury - Expected back 24 Jan,2,0,4.3
+644,Timber,Quinten Timber,Crystal Palace,Midfielder,d,50,Ankle injury - 50% chance of playing,0,0,4.8
 647,Osorio,Darío Osorio,Crystal Palace,Midfielder,a,,,3,0,5.4
 686,Benetton,Lucca Benetton,Crystal Palace,Goalkeeper,a,,,0,0,4.0
 691,Benamar,Dean Benamar,Crystal Palace,Defender,a,,,0,0,4.0
@@ -337,7 +337,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 277,Egan,John Egan,Hull City,Defender,a,,,4,0,3.9
 278,Hughes,Charlie Hughes,Hull City,Defender,a,100,,0,0,3.9
 279,Ajayi,Semi Ajayi,Hull City,Defender,a,100,,3,0,4.2
-280,Coyle,Lewie Coyle,Hull City,Defender,i,0,Concussion - Expected back 2 Jan,2,0,4.0
+280,Coyle,Lewie Coyle,Hull City,Defender,d,75,Concussion - 75% chance of playing,2,0,4.0
 281,Drameh,Cody Drameh,Hull City,Defender,u,0,Has joined Genoa permanently,0,0,4.0
 282,Giles,Ryan Giles,Hull City,Defender,a,100,,2,0,4.0
 283,Jacob,Matty Jacob,Hull City,Defender,u,0,Has joined Newport County on loan until January,0,0,4.0
@@ -590,7 +590,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 468,John,John Victor Maciel Furtado,Nottingham Forest,Goalkeeper,a,,,0,0,4.4
 469,N.Williams,Neco Williams,Nottingham Forest,Defender,a,100,,1,0,4.7
 470,Morato,Felipe Rodrigues da Silva,Nottingham Forest,Defender,u,0,Has joined West Ham on loan for the rest of the season,0,0,5.0
-471,Milenković,Nikola Milenković,Nottingham Forest,Defender,a,100,,3,0,5.4
+471,Milenković,Nikola Milenković,Nottingham Forest,Defender,d,75,Ankle injury - 75% chance of playing,3,0,5.4
 472,Murillo,Murillo Costa dos Santos,Nottingham Forest,Defender,a,100,,5,0,5.5
 473,Aina,Ola Aina,Nottingham Forest,Defender,a,,,3,0,4.0
 474,Jair Cunha,Jair Paula da Cunha Filho,Nottingham Forest,Defender,a,100,,2,0,4.4
