@@ -98,3 +98,9 @@ day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
 2027-01-03,long,0.0744,2026-12-31T17:52Z,la-liga,Real Madrid,Getafe,2027-01-03T15:15Z,home,0.7492
 2027-01-03,long,0.0744,2026-12-31T17:52Z,ligue-1,Paris FC,Le Havre,2027-01-03T16:15Z,home,0.601
 2027-01-03,long,0.0744,2026-12-31T17:52Z,premier-league,Man City,Tottenham,2027-01-03T16:30Z,home,0.5701
+2027-01-04,steady,0.733,2027-01-01T23:32Z,la-liga,Real Betis,Alavés,2027-01-04T20:00Z,home_scores,0.8244
+2027-01-04,steady,0.733,2027-01-01T23:32Z,la-liga,Real Betis,Alavés,2027-01-04T20:00Z,over_1,0.7881
+2027-01-04,goals,0.4482,2027-01-01T23:32Z,la-liga,Real Betis,Alavés,2027-01-04T20:00Z,both_score,0.5663
+2027-01-04,goals,0.4482,2027-01-01T23:32Z,la-liga,Real Betis,Alavés,2027-01-04T20:00Z,over_2,0.5483
+2027-01-04,mixed,0.3231,2027-01-01T23:32Z,la-liga,Real Betis,Alavés,2027-01-04T20:00Z,home,0.5084
+2027-01-04,mixed,0.3231,2027-01-01T23:32Z,la-liga,Real Betis,Alavés,2027-01-04T20:00Z,under_3,0.6751

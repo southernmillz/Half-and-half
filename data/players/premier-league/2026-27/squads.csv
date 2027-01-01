@@ -85,7 +85,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 74,Brooks,David Brooks,Bournemouth,Midfielder,a,100,,1,0,4.9
 75,Christie,Ryan Christie,Bournemouth,Midfielder,s,0,Suspended until 5 Jan,5,0,5.0
 76,Tóth.A,Alex Tóth,Bournemouth,Midfielder,i,0,Hamstring injury - Unknown return date,0,0,4.8
-77,Adli,Amine Adli,Bournemouth,Midfielder,a,100,,1,0,4.8
+77,Adli,Amine Adli,Bournemouth,Midfielder,d,75,Illness - 75% chance of playing,1,0,4.8
 78,Kroupi.Jr,Junior Kroupi,Bournemouth,Midfielder,a,100,,1,0,7.3
 79,Evanilson,Francisco Evanilson de Lima Barbosa,Bournemouth,Forward,a,,,1,0,6.5
 80,Enes Ünal,Enes Ünal,Bournemouth,Forward,u,0,Has joined Getafe permanently,0,0,5.5
@@ -282,7 +282,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 230,Branthwaite,Jarrad Branthwaite,Everton,Defender,a,100,,1,0,5.5
 231,Keane,Michael Keane,Everton,Defender,a,,,0,0,4.6
 232,O'Brien,Jake O'Brien,Everton,Defender,a,,,1,0,4.8
-233,Mykolenko,Vitalii Mykolenko,Everton,Defender,a,100,,4,0,4.4
+233,Mykolenko,Vitalii Mykolenko,Everton,Defender,a,100,,5,0,4.4
 234,Patterson,Nathan Patterson,Everton,Defender,u,0,Has joined Torino permanently,0,0,4.5
 235,Aznou,Adam Aznou,Everton,Defender,u,0,Has joined Malaga on loan for the rest of the season,0,0,4.0
 236,Dewsbury-Hall,Kiernan Dewsbury-Hall,Everton,Midfielder,a,,,2,0,6.6
@@ -374,7 +374,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 645,Mouzakitis,Christos Mouzakitis,Hull City,Midfielder,a,,,0,0,5.0
 692,Robinson,Ben Robinson,Hull City,Defender,a,,,0,0,4.0
 259,Diop,Issa Diop,Ipswich Town,Defender,a,,,4,0,3.8
-267,Lukić,Saša Lukić,Ipswich Town,Midfielder,d,75,Unspecified injury - 75% chance of playing,4,0,4.9
+267,Lukić,Saša Lukić,Ipswich Town,Midfielder,d,50,Hamstring injury - 50% chance of playing,4,0,4.9
 300,Walton,Christian Walton,Ipswich Town,Goalkeeper,a,,,3,0,4.4
 301,Palmer,Alex Palmer,Ipswich Town,Goalkeeper,a,,,0,0,3.8
 302,Button,David Button,Ipswich Town,Goalkeeper,a,,,0,0,3.9
@@ -449,7 +449,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 355,Davies,Harvey Davies,Liverpool,Goalkeeper,a,,,0,0,3.9
 356,Virgil,Virgil van Dijk,Liverpool,Defender,d,25,Knee injury - 25% chance of playing,3,0,6.3
 357,Frimpong,Jeremie Frimpong,Liverpool,Defender,a,100,,2,0,5.1
-358,Kerkez,Milos Kerkez,Liverpool,Defender,a,100,,5,0,5.2
+358,Kerkez,Milos Kerkez,Liverpool,Defender,d,75,Illness - 75% chance of playing,5,0,5.2
 359,Gomez,Joe Gomez,Liverpool,Defender,a,100,,1,0,4.9
 360,Bradley,Conor Bradley,Liverpool,Defender,i,0,Knee injury - Unknown return date,0,0,4.9
 361,Lucky,Wellity Lucky,Liverpool,Defender,a,,,0,0,3.9
@@ -601,7 +601,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 479,Bindon,Tyler Bindon,Nottingham Forest,Defender,u,0,Has joined Charlton Athletic on loan for the rest of the season,0,0,4.0
 480,Gibbs-White,Morgan Gibbs-White,Nottingham Forest,Midfielder,a,100,,0,0,7.9
 482,Hudson-Odoi,Callum Hudson-Odoi,Nottingham Forest,Midfielder,a,100,,1,0,5.7
-483,Ndoye,Dan Ndoye,Nottingham Forest,Midfielder,d,25,Thigh injury - 25% chance of playing,2,0,5.4
+483,Ndoye,Dan Ndoye,Nottingham Forest,Midfielder,d,25,Hip injury - 25% chance of playing,2,0,5.4
 484,Hutchinson,Omari Hutchinson,Nottingham Forest,Midfielder,u,0,Has joined AC Milan on loan for the rest of the season,0,0,5.4
 485,Bakwa,Dilane Bakwa,Nottingham Forest,Midfielder,u,0,Has joined Lille on loan for the rest of the season,0,0,5.5
 486,McAtee,James McAtee,Nottingham Forest,Midfielder,a,100,,4,0,5.5
