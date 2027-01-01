@@ -337,7 +337,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 277,Egan,John Egan,Hull City,Defender,a,,,4,0,3.9
 278,Hughes,Charlie Hughes,Hull City,Defender,a,100,,0,0,3.9
 279,Ajayi,Semi Ajayi,Hull City,Defender,a,100,,3,0,4.2
-280,Coyle,Lewie Coyle,Hull City,Defender,d,75,Concussion - 75% chance of playing,2,0,4.0
+280,Coyle,Lewie Coyle,Hull City,Defender,a,100,,2,0,4.0
 281,Drameh,Cody Drameh,Hull City,Defender,u,0,Has joined Genoa permanently,0,0,4.0
 282,Giles,Ryan Giles,Hull City,Defender,a,100,,2,0,4.0
 283,Jacob,Matty Jacob,Hull City,Defender,u,0,Has joined Newport County on loan until January,0,0,4.0
@@ -362,7 +362,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 563,Morita,Hidemasa Morita,Hull City,Midfielder,i,0,Groin injury - Unknown return date,0,0,4.9
 572,Tzolakis,Konstantinos Tzolakis,Hull City,Goalkeeper,a,,,2,0,4.8
 574,Hjertø-Dahl,Jens Hjertø-Dahl,Hull City,Midfielder,a,,,0,0,4.7
-576,Stroud,Elliot Stroud,Hull City,Midfielder,i,0,Calf injury - Unknown return date,3,0,4.8
+576,Stroud,Elliot Stroud,Hull City,Midfielder,d,50,Calf injury - 50% chance of playing,3,0,4.8
 585,Herrington,Lucas Herrington,Hull City,Defender,a,,,1,0,3.9
 586,Mendy,Nobel Mendy,Hull City,Defender,i,0,Hamstring injury - Expected back 31 Jan,4,0,4.1
 589,Gourna-Douath,Lucas Gourna-Douath,Hull City,Midfielder,a,100,,5,0,4.9
@@ -447,7 +447,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 353,Pecsi,Armin Pecsi,Liverpool,Goalkeeper,u,0,Has joined TSV Hartberg on loan for the rest of the season,0,0,4.0
 354,Jaros,Vitezslav Jaros,Liverpool,Goalkeeper,i,0,Knee injury - Unknown return date,0,0,4.0
 355,Davies,Harvey Davies,Liverpool,Goalkeeper,a,,,0,0,3.9
-356,Virgil,Virgil van Dijk,Liverpool,Defender,d,50,Knee injury - 50% chance of playing,3,0,6.3
+356,Virgil,Virgil van Dijk,Liverpool,Defender,d,25,Knee injury - 25% chance of playing,3,0,6.3
 357,Frimpong,Jeremie Frimpong,Liverpool,Defender,a,100,,2,0,5.1
 358,Kerkez,Milos Kerkez,Liverpool,Defender,a,100,,5,0,5.2
 359,Gomez,Joe Gomez,Liverpool,Defender,a,100,,1,0,4.9
@@ -462,7 +462,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 368,Szoboszlai,Dominik Szoboszlai,Liverpool,Midfielder,a,100,,1,0,6.9
 369,Ngumoha,Rio Ngumoha,Liverpool,Midfielder,a,,,0,0,5.7
 370,Chiesa,Federico Chiesa,Liverpool,Midfielder,a,100,,0,0,5.3
-371,Gravenberch,Ryan Gravenberch,Liverpool,Midfielder,i,0,Foot injury - Unknown return date,0,1,5.8
+371,Gravenberch,Ryan Gravenberch,Liverpool,Midfielder,d,50,Foot injury - 50% chance of playing,0,1,5.8
 372,Mac Allister,Alexis Mac Allister,Liverpool,Midfielder,a,100,,6,0,5.4
 373,C.Jones,Curtis Jones,Liverpool,Midfielder,u,0,Has joined Internazionale permanently,0,0,5.5
 374,Endo,Endo Wataru,Liverpool,Midfielder,i,0,Muscular injury - Expected back 30 Jan,0,0,4.8
@@ -628,14 +628,14 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 538,Hjelde,Leo Fuhr Hjelde,Sunderland,Defender,u,0,Has joined KV Mechelen on loan for the rest of the season,0,0,4.0
 539,O'Nien,Luke O'Nien,Sunderland,Defender,a,,,4,0,3.9
 540,Masuaku,Arthur Masuaku,Sunderland,Defender,u,0,Has joined Konyaspor permanently,0,0,4.0
-541,Meunier,Thomas Meunier,Sunderland,Defender,d,25,Muscular injury - 25% chance of playing,1,1,4.4
+541,Meunier,Thomas Meunier,Sunderland,Defender,d,50,Muscular injury - 50% chance of playing,1,1,4.4
 542,E.Le Fée,Enzo Le Fée,Sunderland,Midfielder,a,100,,1,0,5.6
 543,Diarra,Habib Diarra,Sunderland,Midfielder,d,50,Unspecified injury - 50% chance of playing,0,0,5.3
 544,Xhaka,Granit Xhaka,Sunderland,Midfielder,i,0,Calf injury - Unknown return date,2,0,5.2
 545,Sadiki,Noah Sadiki,Sunderland,Midfielder,a,100,,2,0,4.7
 546,Adingra,Simon Adingra,Sunderland,Midfielder,u,0,Has joined Ajax on loan for the rest of the season,0,0,4.9
-547,Mundle,Romaine Mundle,Sunderland,Midfielder,i,0,Knee injury - Expected back 2 Jan,0,0,4.8
-548,Rigg,Chris Rigg,Sunderland,Midfielder,d,50,Unspecified injury - 50% chance of playing,1,0,4.7
+547,Mundle,Romaine Mundle,Sunderland,Midfielder,d,50,Knee injury - 50% chance of playing,0,0,4.8
+548,Rigg,Chris Rigg,Sunderland,Midfielder,d,75,Unspecified injury - 75% chance of playing,1,0,4.7
 549,Talbi,Chemsdine Talbi,Sunderland,Midfielder,i,0,Hamstring injury - Expected back 16 Jan,0,0,5.2
 550,Jocelin.T,Djiamgone Jocelin Ta Bi,Sunderland,Midfielder,a,,,1,0,4.9
 551,N.Angulo,Nilson Angulo,Sunderland,Midfielder,a,100,,5,0,4.9
