@@ -125,7 +125,7 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 661,Balcombe,Ellery Balcombe,Brentford,Goalkeeper,a,,,0,0,4.0
 109,Verbruggen,Bart Verbruggen,Brighton,Goalkeeper,a,,,0,0,5.0
 111,Steele,Jason Steele,Brighton,Goalkeeper,a,,,0,0,3.8
-113,F.Kadıoğlu,Ferdi Kadıoğlu,Brighton,Defender,a,100,,2,0,4.3
+113,F.Kadıoğlu,Ferdi Kadıoğlu,Brighton,Defender,a,100,,3,0,4.3
 114,Boscagli,Olivier Boscagli,Brighton,Defender,a,100,,5,0,4.5
 115,De Cuyper,Maxim De Cuyper,Brighton,Defender,a,,,4,0,5.9
 116,Dunk,Lewis Dunk,Brighton,Defender,i,0,Hip injury - Unknown return date,2,0,4.4
@@ -524,11 +524,11 @@ player,name,full_name,club,position,status,chance,note,yellow_cards,red_cards,pr
 416,De Ligt,Matthijs de Ligt,Man United,Defender,d,25,Unspecified injury - 25% chance of playing,1,0,4.9
 417,Dalot,Diogo Dalot Teixeira,Man United,Defender,a,,,2,0,4.6
 418,Maguire,Harry Maguire,Man United,Defender,a,100,,6,0,4.5
-419,Martinez,Lisandro Martínez,Man United,Defender,d,75,Unspecified injury - 75% chance of playing,2,1,4.8
+419,Martinez,Lisandro Martínez,Man United,Defender,a,100,,2,1,4.8
 420,Yoro,Leny Yoro,Man United,Defender,i,0,Hamstring injury - Unknown return date,1,1,4.8
-421,Heaven,Ayden Heaven,Man United,Defender,a,100,,2,0,4.2
+421,Heaven,Ayden Heaven,Man United,Defender,d,75,Illness - 75% chance of playing,2,0,4.2
 422,Mazraoui,Noussair Mazraoui,Man United,Defender,a,100,,1,0,4.3
-423,Shaw,Luke Shaw,Man United,Defender,a,100,,3,0,4.2
+423,Shaw,Luke Shaw,Man United,Defender,d,75,Illness - 75% chance of playing,3,0,4.2
 424,Amass,Harry Amass,Man United,Defender,a,,,0,0,3.9
 425,Fredricson,Tyler Fredricson,Man United,Defender,u,0,Has joined Lausanne-Sport permanently,0,0,4.0
 426,B.Fernandes,Bruno Borges Fernandes,Man United,Midfielder,a,100,,4,0,11.8

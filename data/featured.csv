@@ -101,3 +101,18 @@ day,kind,chance,made_at,league,home,away,kickoff,pick,pick_chance
 2027-01-03,featured_3,0.0476,2026-12-31T17:52Z,serie-a,Parma,Napoli,2027-01-03T17:00Z,away_or_draw,0.803
 2027-01-03,featured_3,0.0476,2026-12-31T17:52Z,la-liga,Málaga,Elche,2027-01-03T17:30Z,over_1,0.7901
 2027-01-03,featured_3,0.0476,2026-12-31T17:52Z,la-liga,Racing Santander,Athletic Bilbao,2027-01-03T17:30Z,over_2,0.6109
+2027-01-05,featured_1,0.2269,2027-01-02T19:24Z,serie-a,Venezia,Roma,2027-01-05T17:30Z,away,0.7102
+2027-01-05,featured_1,0.2269,2027-01-02T19:24Z,premier-league,Arsenal,Brentford,2027-01-05T19:30Z,over_1,0.7953
+2027-01-05,featured_1,0.2269,2027-01-02T19:24Z,premier-league,Brighton,Bournemouth,2027-01-05T19:30Z,both_score,0.6059
+2027-01-05,featured_1,0.2269,2027-01-02T19:24Z,premier-league,Nottingham Forest,Hull City,2027-01-05T19:30Z,home_scores,0.8178
+2027-01-05,featured_1,0.2269,2027-01-02T19:24Z,serie-a,AC Milan,Fiorentina,2027-01-05T19:45Z,home_or_draw,0.8107
+2027-01-05,featured_2,0.1632,2027-01-02T19:24Z,serie-a,Genoa,Monza,2027-01-05T17:30Z,home_or_draw,0.6844
+2027-01-05,featured_2,0.1632,2027-01-02T19:24Z,premier-league,Arsenal,Brentford,2027-01-05T19:30Z,home_scores,0.8485
+2027-01-05,featured_2,0.1632,2027-01-02T19:24Z,premier-league,Brighton,Bournemouth,2027-01-05T19:30Z,over_1,0.8144
+2027-01-05,featured_2,0.1632,2027-01-02T19:24Z,premier-league,Everton,Aston Villa,2027-01-05T19:30Z,both_score,0.5794
+2027-01-05,featured_2,0.1632,2027-01-02T19:24Z,serie-a,AC Milan,Fiorentina,2027-01-05T19:45Z,home,0.5956
+2027-01-05,featured_3,0.1592,2027-01-02T19:24Z,serie-a,Genoa,Monza,2027-01-05T17:30Z,home_scores,0.7782
+2027-01-05,featured_3,0.1592,2027-01-02T19:24Z,serie-a,Venezia,Roma,2027-01-05T17:30Z,not_both,0.5779
+2027-01-05,featured_3,0.1592,2027-01-02T19:24Z,premier-league,Arsenal,Brentford,2027-01-05T19:30Z,home,0.5696
+2027-01-05,featured_3,0.1592,2027-01-02T19:24Z,premier-league,Nottingham Forest,Hull City,2027-01-05T19:30Z,home_or_draw,0.7939
+2027-01-05,featured_3,0.1592,2027-01-02T19:24Z,premier-league,Sunderland,Liverpool,2027-01-05T20:15Z,over_1,0.7825
